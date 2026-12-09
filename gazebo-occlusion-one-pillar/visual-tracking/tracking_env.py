@@ -193,8 +193,9 @@ def safe_tracking_clearance_factor(clearance):
     return SAFE_TRACKING_MARGIN_FACTOR + (1.0 - SAFE_TRACKING_MARGIN_FACTOR) * min(fraction, 1.0)
 
 
-def safe_effective_tracking_reward(valid, distance, bearing, safety_factor, *, target_gap_m=GOAL):
-    """Score geometric tracking even when the visible in-band bonus is unavailable."""
+def safe_effective_tracking_reward(visible, valid, distance, bearing, safety_factor, *, target_gap_m=GOAL):
+    if not visible:
+        return 0.0
     distance_weight, center_weight = LEGACY_CAR_WEIGHTS["legacy-car"]
     distance_score = math.exp(-0.5 * ((distance - target_gap_m) / LEGACY_CAR_DISTANCE_SCALE_M) ** 2)
     center_score = max(0.0, 1.0 - abs(bearing) / HORIZONTAL_FOV_HALF_RAD)
@@ -207,13 +208,11 @@ def safe_tracking_reward_config(target_gap_m=GOAL):
     distance_weight, center_weight = LEGACY_CAR_WEIGHTS["legacy-car"]
     return dict(
         valid_tracking_weight=SAFE_TRACKING_VALID_WEIGHT,
-        valid_tracking_requires_visibility=True,
         smooth_tracking_weight=1.0 - SAFE_TRACKING_VALID_WEIGHT,
-        smooth_tracking_requires_visibility=False,
         distance_weight=distance_weight, center_weight=center_weight,
         gap_band_m=[target_gap_m - TOLERANCE, target_gap_m + TOLERANCE],
         gap_scale_m=LEGACY_CAR_DISTANCE_SCALE_M, bearing_scale_deg=HORIZONTAL_FOV_HALF_DEG,
-        step_scale=6 / CONTROL_HZ, collision=-COLLISION_PENALTY,
+        step_scale=6 / CONTROL_HZ, lost=0.0, collision=-COLLISION_PENALTY,
         clearance_factor_knots=[[0.0, 0.0], [SAFE_TRACKING_MARGIN_M, SAFE_TRACKING_MARGIN_FACTOR],
                                 [SAFE_TRACKING_FULL_CLEARANCE_M, 1.0]],
     )
@@ -654,7 +653,7 @@ class GazeboTracking(gym.Env):
             if failed:
                 info["valid"] = False
             reward = -COLLISION_PENALTY if failed else safe_effective_tracking_reward(
-                info["valid"], info["distance"], info["bearing"], factor,
+                info["visible"], info["valid"], info["distance"], info["bearing"], factor,
                 target_gap_m=self.target_gap_m,
             )
             return self.observation(), reward, failed, not failed and self.elapsed >= self.duration, info

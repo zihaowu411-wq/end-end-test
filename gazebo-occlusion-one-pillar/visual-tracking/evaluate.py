@@ -115,7 +115,7 @@ def evaluate(args):
                 if video:
                     video.add(env, info, seed, scores)
             episodes.append(dict(
-                seed=seed, return_=sum(row["reward"] for row in scores),
+                seed=seed, return_=float(sum(row["reward"] for row in scores)),
                 valid=sum(row["valid"] for row in scores) / env.duration,
                 visible=sum(row["visible"] for row in scores) / env.duration,
                 gap_mae=float(np.mean([abs(row["distance"] - env.target_gap_m) for row in scores])),
@@ -210,6 +210,9 @@ def evaluate(args):
             if args.stage == "C2":
                 from multi_pillar_env import RouteClearanceShaping as TransverseClearanceShaping
             report["reward"]["transverse_clearance_shaping"] = TransverseClearanceShaping.config()
+            if args.stage == "C1" and args.free_flight_3d:
+                from quad_tracking_env import FreeFlightC1QuadTracking
+                report["reward"]["unsafe_forward_approach"] = FreeFlightC1QuadTracking.approach_penalty_config()
         if args.tracking_reward in ("luo", "luo-progress"):
             report["luo_c_m"] = args.luo_position_scale
         if args.tracking_reward == "luo-progress":

@@ -273,6 +273,9 @@ def train(args):
         if args.stage == "C2":
             from multi_pillar_env import RouteClearanceShaping as TransverseClearanceShaping
         config["reward"]["transverse_clearance_shaping"] = TransverseClearanceShaping.config()
+        if args.stage == "C1" and args.free_flight_3d:
+            from quad_tracking_env import FreeFlightC1QuadTracking
+            config["reward"]["unsafe_forward_approach"] = FreeFlightC1QuadTracking.approach_penalty_config()
     if args.observation == "truth":
         from quad_tracking_env import TruthQuadTracking
         config["observation_fields"] = TruthQuadTracking.fields_for(args.observe_target_motion)

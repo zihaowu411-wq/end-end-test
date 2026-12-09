@@ -689,6 +689,51 @@ class RandomizedC1QuadTracking(IdealQuadTracking):
 
 
 class FreeFlightC1QuadTracking(ObstacleVerticalMotion, RandomizedC1QuadTracking):
+    approach_margin_m = 0.08
+    approach_range_m = 1.0
+    approach_gap_scale_m = 0.25
+    approach_speed_scale_mps = 0.8
+    max_approach_penalty = 0.18
+
+    @classmethod
+    def approach_penalty_config(cls):
+        return dict(
+            margin_m=cls.approach_margin_m,
+            approach_range_m=cls.approach_range_m,
+            gap_scale_m=cls.approach_gap_scale_m,
+            speed_scale_mps=cls.approach_speed_scale_mps,
+            max_penalty=cls.max_approach_penalty,
+        )
+
+    def unsafe_approach_penalty(self, info):
+        shape = self.transverse_shaping
+        if shape is None or info["past_pillar"]:
+            return 0.0
+
+        x, y, yaw = info["x"], info["y"], info["yaw"]
+        c, s = math.cos(yaw), math.sin(yaw)
+        aligned = c * shape.forward[0] + s * shape.forward[1]
+        across = c * shape.left[0] + s * shape.left[1]
+        half_x, half_y = self.collision_half_size
+        body_forward = half_x * abs(aligned) + half_y * abs(across)
+        body_lateral = half_x * abs(across) + half_y * abs(aligned)
+        pillar_forward = sum(abs(axis) * half for axis, half in zip(shape.forward, PILLAR_HALF_SIZE))
+
+        front_gap = -shape.project(x, y, shape.forward) - pillar_forward - body_forward
+        proximity = max(0.0, min(1.0, 1.0 - front_gap / self.approach_range_m))
+        lateral = abs(shape.project(x, y, shape.left))
+        side_gap = shape.obstacle_half_width + body_lateral + self.approach_margin_m - lateral
+        shortage = max(0.0, min(1.0, side_gap / self.approach_gap_scale_m))
+        velocity = aligned * info["v"] - across * info["lateral"]
+        advancing = max(0.0, min(1.0, velocity / self.approach_speed_scale_mps))
+        return self.max_approach_penalty * proximity * shortage * advancing
+
+    def step(self, action):
+        obs, reward, terminated, truncated, info = super().step(action)
+        penalty = 0.0 if terminated or truncated else self.unsafe_approach_penalty(info)
+        info["unsafe_approach_penalty"] = penalty
+        return obs, reward - penalty, terminated, truncated, info
+
     def target_crossing_steps(self):
         return (int(np.searchsorted([p.y for p in self.target_path], self.pillar_center[1])),)
 
