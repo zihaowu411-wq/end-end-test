@@ -18,7 +18,7 @@ from tracking_env import (
 
 
 def evaluate(args):
-    torch.set_num_threads(2)
+    torch.set_num_threads(1)
     torch.set_num_interop_threads(1)
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=False)
@@ -200,7 +200,9 @@ def evaluate(args):
                 for episode in episodes
             ]))
         if args.tracking_reward == SAFE_EFFECTIVE_TRACKING:
-            report["reward"] = safe_tracking_reward_config(env.target_gap_m)
+            report["reward"] = safe_tracking_reward_config(
+                env.target_gap_m, vertical_center=args.stage in ("C1", "C2") and getattr(args, "free_flight_3d", False)
+            )
         if args.stage == "C2":
             report["target_route"] = env.layout_config(env.c2_route)
         if getattr(args, "smooth_c1_route", False):
@@ -210,9 +212,6 @@ def evaluate(args):
             if args.stage == "C2":
                 from multi_pillar_env import RouteClearanceShaping as TransverseClearanceShaping
             report["reward"]["transverse_clearance_shaping"] = TransverseClearanceShaping.config()
-            if args.stage == "C1" and args.free_flight_3d:
-                from quad_tracking_env import FreeFlightC1QuadTracking
-                report["reward"]["unsafe_forward_approach"] = FreeFlightC1QuadTracking.approach_penalty_config()
         if args.tracking_reward in ("luo", "luo-progress"):
             report["luo_c_m"] = args.luo_position_scale
         if args.tracking_reward == "luo-progress":

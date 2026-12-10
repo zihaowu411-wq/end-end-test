@@ -4,7 +4,7 @@ from functools import partial
 import json
 import math
 from pathlib import Path
-from time import monotonic
+from time import monotonic, sleep
 
 import numpy as np
 import torch
@@ -131,6 +131,7 @@ class Progress(BaseCallback):
 
 def make_env(args, directory, index):
     instance = directory / f"sim-{index}"
+    sleep(0.8 * index)
     side = 1 if index % 2 == 0 else -1
     pillar_x, pillar_y = args.mirrored_pillar or (0.0, 0.0)
     environment = GazeboTracking
@@ -256,7 +257,9 @@ def train(args):
         config["reward"].update(distance_curve="linear",
                                 gap_scale=LEGACY_CAR_LINEAR_DISTANCE_SCALES[args.tracking_reward])
     if args.tracking_reward == SAFE_EFFECTIVE_TRACKING:
-        config["reward"] = safe_tracking_reward_config(target_gap_m)
+        config["reward"] = safe_tracking_reward_config(
+            target_gap_m, vertical_center=args.stage in ("C1", "C2") and getattr(args, "free_flight_3d", False)
+        )
     if getattr(args, "free_flight_3d", False):
         from quad_tracking_env import FreeFlightQuadTracking, ObstacleVerticalMotion
 
@@ -273,9 +276,6 @@ def train(args):
         if args.stage == "C2":
             from multi_pillar_env import RouteClearanceShaping as TransverseClearanceShaping
         config["reward"]["transverse_clearance_shaping"] = TransverseClearanceShaping.config()
-        if args.stage == "C1" and args.free_flight_3d:
-            from quad_tracking_env import FreeFlightC1QuadTracking
-            config["reward"]["unsafe_forward_approach"] = FreeFlightC1QuadTracking.approach_penalty_config()
     if args.observation == "truth":
         from quad_tracking_env import TruthQuadTracking
         config["observation_fields"] = TruthQuadTracking.fields_for(args.observe_target_motion)

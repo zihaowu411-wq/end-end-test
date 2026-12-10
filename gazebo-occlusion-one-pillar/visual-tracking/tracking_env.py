@@ -74,6 +74,8 @@ LEGACY_CAR_LOST_REWARD = -0.35
 LEGACY_CAR_ACTION_CHANGE_WEIGHT = 0.025
 SAFE_EFFECTIVE_TRACKING = "safe-effective-tracking"
 SAFE_TRACKING_VALID_WEIGHT = 0.8
+SAFE_TRACKING_3D_DISTANCE_WEIGHT = 0.40
+SAFE_TRACKING_VERTICAL_CENTER_WEIGHT = 0.30
 SAFE_TRACKING_MARGIN_M = 0.30
 SAFE_TRACKING_MARGIN_FACTOR = 0.83
 SAFE_TRACKING_FULL_CLEARANCE_M = 2.0
@@ -193,20 +195,25 @@ def safe_tracking_clearance_factor(clearance):
     return SAFE_TRACKING_MARGIN_FACTOR + (1.0 - SAFE_TRACKING_MARGIN_FACTOR) * min(fraction, 1.0)
 
 
-def safe_effective_tracking_reward(visible, valid, distance, bearing, safety_factor, *, target_gap_m=GOAL):
+def safe_effective_tracking_reward(visible, valid, distance, bearing, safety_factor, *,
+                                   target_gap_m=GOAL, vertical_center_score=None):
     if not visible:
         return 0.0
     distance_weight, center_weight = LEGACY_CAR_WEIGHTS["legacy-car"]
     distance_score = math.exp(-0.5 * ((distance - target_gap_m) / LEGACY_CAR_DISTANCE_SCALE_M) ** 2)
     center_score = max(0.0, 1.0 - abs(bearing) / HORIZONTAL_FOV_HALF_RAD)
-    score = distance_weight * distance_score + center_weight * center_score
+    if vertical_center_score is None:
+        score = distance_weight * distance_score + center_weight * center_score
+    else:
+        score = (SAFE_TRACKING_3D_DISTANCE_WEIGHT * distance_score + center_weight * center_score
+                 + SAFE_TRACKING_VERTICAL_CENTER_WEIGHT * vertical_center_score)
     tracking = SAFE_TRACKING_VALID_WEIGHT * valid + (1.0 - SAFE_TRACKING_VALID_WEIGHT) * score
     return (6 / CONTROL_HZ) * tracking * safety_factor
 
 
-def safe_tracking_reward_config(target_gap_m=GOAL):
+def safe_tracking_reward_config(target_gap_m=GOAL, *, vertical_center=False):
     distance_weight, center_weight = LEGACY_CAR_WEIGHTS["legacy-car"]
-    return dict(
+    config = dict(
         valid_tracking_weight=SAFE_TRACKING_VALID_WEIGHT,
         smooth_tracking_weight=1.0 - SAFE_TRACKING_VALID_WEIGHT,
         distance_weight=distance_weight, center_weight=center_weight,
@@ -216,6 +223,11 @@ def safe_tracking_reward_config(target_gap_m=GOAL):
         clearance_factor_knots=[[0.0, 0.0], [SAFE_TRACKING_MARGIN_M, SAFE_TRACKING_MARGIN_FACTOR],
                                 [SAFE_TRACKING_FULL_CLEARANCE_M, 1.0]],
     )
+    if vertical_center:
+        config.update(distance_weight=SAFE_TRACKING_3D_DISTANCE_WEIGHT,
+                      vertical_center_weight=SAFE_TRACKING_VERTICAL_CENTER_WEIGHT,
+                      vertical_center_reference="normalized_camera_row")
+    return config
 
 
 def blocked_by_pillar(x1, y1, x2, y2, center=(0.0, 0.0), *, pillar_half_size=PILLAR_HALF_SIZE):
@@ -654,7 +666,7 @@ class GazeboTracking(gym.Env):
                 info["valid"] = False
             reward = -COLLISION_PENALTY if failed else safe_effective_tracking_reward(
                 info["visible"], info["valid"], info["distance"], info["bearing"], factor,
-                target_gap_m=self.target_gap_m,
+                target_gap_m=self.target_gap_m, vertical_center_score=info.get("vertical_center_score"),
             )
             return self.observation(), reward, failed, not failed and self.elapsed >= self.duration, info
 

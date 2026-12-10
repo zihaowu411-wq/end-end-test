@@ -1,0 +1,25 @@
+2026-12-10T22:41:08+08:00 waiting-for-512
+2026-12-11T01:13:17+08:00 evaluating-final
+Finished batch 28410 28414
+Finished batch 28435 28439
+Finished batch 28420 28424
+Finished batch 28400 28404
+Finished batch 28430 28434
+Finished batch 28445 28449
+Finished batch 28425 28429
+Retry batch 28480 0 1
+Finished batch 28440 28444
+Finished batch 28415 28419
+Finished batch 28405 28409
+Finished batch 28450 28454
+Finished batch 28485 28489
+Finished batch 28495 28499
+Finished batch 28460 28464
+Finished batch 28480 28484
+Finished batch 28465 28469
+Finished batch 28490 28494
+Finished batch 28470 28474
+Finished batch 28455 28459
+Finished batch 28475 28479
+{"episodes": 100, "successes": 77, "success_rate": 0.77, "valid_rate": 0.870685625, "collisions": 23, "altitude_boundaries": 0, "above_altitude_limit": 0, "below_altitude_limit": 0, "safe_full_routes": 77, "all_checkpoints": 81, "visible_rate": 0.8707960416666667, "end_reasons": {"completed": 77, "collision": 23}, "stage": "C2", "rounds": 512, "new_environment_steps": 1048576, "deterministic": true, "first_seed": 28400, "last_seed": 28499, "model": "/root/autodl-tmp/results/c2-vertical-centering-512-Ks0k9blv/train/final.zip", "model_sha256": "3b91d2bfbf4614e5ea60b00df1b7bfa243eb84e18c63d12758c81ae7d37f1127", "success_definition": "complete entire route, pass all four checkpoints, no terminal collision or boundary, effective tracking >= 95%", "routes": {"weave": {"episodes": 46, "successes": 28, "success_rate": 0.6086956521739131, "valid_rate": 0.7639832427536232, "collisions": 18, "altitude_boundaries": 0, "above_altitude_limit": 0, "below_altitude_limit": 0, "safe_full_routes": 28, "all_checkpoints": 31, "visible_rate": 0.7641870471014492, "end_reasons": {"collision": 18, "completed": 28}}, "figure-eight": {"episodes": 54, "successes": 49, "success_rate": 0.9074074074074074, "valid_rate": 0.9615802469135802, "collisions": 5, "altitude_boundaries": 0, "above_altitude_limit": 0, "below_altitude_limit": 0, "safe_full_routes": 49, "all_checkpoints": 50, "visible_rate": 0.9616111111111111, "end_reasons": {"completed": 49, "collision": 5}}}}
+2026-12-11T01:45:09+08:00 complete

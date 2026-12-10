@@ -1,0 +1,159 @@
+diff --git a/gazebo-occlusion-one-pillar/visual-tracking/evaluate.py b/gazebo-occlusion-one-pillar/visual-tracking/evaluate.py
+index 37d3d6b..2eb380b 100644
+--- a/gazebo-occlusion-one-pillar/visual-tracking/evaluate.py
++++ b/gazebo-occlusion-one-pillar/visual-tracking/evaluate.py
+@@ -18,7 +18,7 @@ from tracking_env import (
+ 
+ 
+ def evaluate(args):
+-    torch.set_num_threads(2)
++    torch.set_num_threads(1)
+     torch.set_num_interop_threads(1)
+     output = args.output.resolve()
+     output.mkdir(parents=True, exist_ok=False)
+@@ -115,7 +115,7 @@ def evaluate(args):
+                 if video:
+                     video.add(env, info, seed, scores)
+             episodes.append(dict(
+-                seed=seed, return_=sum(row["reward"] for row in scores),
++                seed=seed, return_=float(sum(row["reward"] for row in scores)),
+                 valid=sum(row["valid"] for row in scores) / env.duration,
+                 visible=sum(row["visible"] for row in scores) / env.duration,
+                 gap_mae=float(np.mean([abs(row["distance"] - env.target_gap_m) for row in scores])),
+@@ -200,7 +200,9 @@ def evaluate(args):
+                 for episode in episodes
+             ]))
+         if args.tracking_reward == SAFE_EFFECTIVE_TRACKING:
+-            report["reward"] = safe_tracking_reward_config(env.target_gap_m)
++            report["reward"] = safe_tracking_reward_config(
++                env.target_gap_m, vertical_center=args.stage == "C1" and getattr(args, "free_flight_3d", False)
++            )
+         if args.stage == "C2":
+             report["target_route"] = env.layout_config(env.c2_route)
+         if getattr(args, "smooth_c1_route", False):
+diff --git a/gazebo-occlusion-one-pillar/visual-tracking/quad_tracking_env.py b/gazebo-occlusion-one-pillar/visual-tracking/quad_tracking_env.py
+index 5900ba2..cbd8440 100644
+--- a/gazebo-occlusion-one-pillar/visual-tracking/quad_tracking_env.py
++++ b/gazebo-occlusion-one-pillar/visual-tracking/quad_tracking_env.py
+@@ -246,7 +246,7 @@ class QuadTracking(GazeboTracking):
+         self.drive(self.pursuer, forward, yaw_rate, lateral=lateral)
+         return {"v": forward, "lateral": lateral, "omega": yaw_rate}
+ 
+-    def target_in_camera(self, pursuer, target, cx, cy):
++    def camera_projection(self, pursuer, target):
+         dx, dy, dz = target.x - pursuer.x, target.y - pursuer.y, target.z - pursuer.z
+         c, s = math.cos(pursuer.yaw), math.sin(pursuer.yaw)
+         cr, sr = math.cos(pursuer.roll), math.sin(pursuer.roll)
+@@ -257,8 +257,15 @@ class QuadTracking(GazeboTracking):
+         vertical = sp * forward + cp * dz
+         horizontal = math.atan2(cr * lateral + sr * vertical, depth)
+         elevation = math.atan2(-sr * lateral + cr * vertical, depth)
++        return depth, horizontal, elevation
++
++    def vertical_fov_tangent(self):
+         width, height = self.camera_resolution
+-        vertical_limit = math.atan(math.tan(HORIZONTAL_FOV_HALF_RAD) * height / width)
++        return math.tan(HORIZONTAL_FOV_HALF_RAD) * height / width
++
++    def target_in_camera(self, pursuer, target, cx, cy):
++        depth, horizontal, elevation = self.camera_projection(pursuer, target)
++        vertical_limit = math.atan(self.vertical_fov_tangent())
+         return horizontal, depth > 0 and abs(horizontal) <= HORIZONTAL_FOV_HALF_RAD and abs(elevation) <= vertical_limit
+ 
+     def measure(self, pursuer, target, collided):
+@@ -689,6 +696,16 @@ class RandomizedC1QuadTracking(IdealQuadTracking):
+ 
+ 
+ class FreeFlightC1QuadTracking(ObstacleVerticalMotion, RandomizedC1QuadTracking):
++    def measure(self, pursuer, target, collided):
++        info = super().measure(pursuer, target, collided)
++        depth, _, elevation = self.camera_projection(pursuer, target)
++        score = 0.0
++        if depth > 0:
++            relative_row = math.tan(elevation) / self.vertical_fov_tangent()
++            score = max(0.0, 1.0 - abs(relative_row))
++        info.update(vertical_center_score=score, vertical_elevation_deg=math.degrees(elevation))
++        return info
++
+     def target_crossing_steps(self):
+         return (int(np.searchsorted([p.y for p in self.target_path], self.pillar_center[1])),)
+ 
+diff --git a/gazebo-occlusion-one-pillar/visual-tracking/tracking_env.py b/gazebo-occlusion-one-pillar/visual-tracking/tracking_env.py
+index 3f071e6..b11ea5a 100644
+--- a/gazebo-occlusion-one-pillar/visual-tracking/tracking_env.py
++++ b/gazebo-occlusion-one-pillar/visual-tracking/tracking_env.py
+@@ -74,6 +74,8 @@ LEGACY_CAR_LOST_REWARD = -0.35
+ LEGACY_CAR_ACTION_CHANGE_WEIGHT = 0.025
+ SAFE_EFFECTIVE_TRACKING = "safe-effective-tracking"
+ SAFE_TRACKING_VALID_WEIGHT = 0.8
++SAFE_TRACKING_3D_DISTANCE_WEIGHT = 0.40
++SAFE_TRACKING_VERTICAL_CENTER_WEIGHT = 0.30
+ SAFE_TRACKING_MARGIN_M = 0.30
+ SAFE_TRACKING_MARGIN_FACTOR = 0.83
+ SAFE_TRACKING_FULL_CLEARANCE_M = 2.0
+@@ -193,20 +195,25 @@ def safe_tracking_clearance_factor(clearance):
+     return SAFE_TRACKING_MARGIN_FACTOR + (1.0 - SAFE_TRACKING_MARGIN_FACTOR) * min(fraction, 1.0)
+ 
+ 
+-def safe_effective_tracking_reward(visible, valid, distance, bearing, safety_factor, *, target_gap_m=GOAL):
++def safe_effective_tracking_reward(visible, valid, distance, bearing, safety_factor, *,
++                                   target_gap_m=GOAL, vertical_center_score=None):
+     if not visible:
+         return 0.0
+     distance_weight, center_weight = LEGACY_CAR_WEIGHTS["legacy-car"]
+     distance_score = math.exp(-0.5 * ((distance - target_gap_m) / LEGACY_CAR_DISTANCE_SCALE_M) ** 2)
+     center_score = max(0.0, 1.0 - abs(bearing) / HORIZONTAL_FOV_HALF_RAD)
+-    score = distance_weight * distance_score + center_weight * center_score
++    if vertical_center_score is None:
++        score = distance_weight * distance_score + center_weight * center_score
++    else:
++        score = (SAFE_TRACKING_3D_DISTANCE_WEIGHT * distance_score + center_weight * center_score
++                 + SAFE_TRACKING_VERTICAL_CENTER_WEIGHT * vertical_center_score)
+     tracking = SAFE_TRACKING_VALID_WEIGHT * valid + (1.0 - SAFE_TRACKING_VALID_WEIGHT) * score
+     return (6 / CONTROL_HZ) * tracking * safety_factor
+ 
+ 
+-def safe_tracking_reward_config(target_gap_m=GOAL):
++def safe_tracking_reward_config(target_gap_m=GOAL, *, vertical_center=False):
+     distance_weight, center_weight = LEGACY_CAR_WEIGHTS["legacy-car"]
+-    return dict(
++    config = dict(
+         valid_tracking_weight=SAFE_TRACKING_VALID_WEIGHT,
+         smooth_tracking_weight=1.0 - SAFE_TRACKING_VALID_WEIGHT,
+         distance_weight=distance_weight, center_weight=center_weight,
+@@ -216,6 +223,11 @@ def safe_tracking_reward_config(target_gap_m=GOAL):
+         clearance_factor_knots=[[0.0, 0.0], [SAFE_TRACKING_MARGIN_M, SAFE_TRACKING_MARGIN_FACTOR],
+                                 [SAFE_TRACKING_FULL_CLEARANCE_M, 1.0]],
+     )
++    if vertical_center:
++        config.update(distance_weight=SAFE_TRACKING_3D_DISTANCE_WEIGHT,
++                      vertical_center_weight=SAFE_TRACKING_VERTICAL_CENTER_WEIGHT,
++                      vertical_center_reference="normalized_camera_row")
++    return config
+ 
+ 
+ def blocked_by_pillar(x1, y1, x2, y2, center=(0.0, 0.0), *, pillar_half_size=PILLAR_HALF_SIZE):
+@@ -654,7 +666,7 @@ class GazeboTracking(gym.Env):
+                 info["valid"] = False
+             reward = -COLLISION_PENALTY if failed else safe_effective_tracking_reward(
+                 info["visible"], info["valid"], info["distance"], info["bearing"], factor,
+-                target_gap_m=self.target_gap_m,
++                target_gap_m=self.target_gap_m, vertical_center_score=info.get("vertical_center_score"),
+             )
+             return self.observation(), reward, failed, not failed and self.elapsed >= self.duration, info
+ 
+diff --git a/gazebo-occlusion-one-pillar/visual-tracking/train.py b/gazebo-occlusion-one-pillar/visual-tracking/train.py
+index bab8fd0..1682cce 100644
+--- a/gazebo-occlusion-one-pillar/visual-tracking/train.py
++++ b/gazebo-occlusion-one-pillar/visual-tracking/train.py
+@@ -256,7 +256,9 @@ def train(args):
+         config["reward"].update(distance_curve="linear",
+                                 gap_scale=LEGACY_CAR_LINEAR_DISTANCE_SCALES[args.tracking_reward])
+     if args.tracking_reward == SAFE_EFFECTIVE_TRACKING:
+-        config["reward"] = safe_tracking_reward_config(target_gap_m)
++        config["reward"] = safe_tracking_reward_config(
++            target_gap_m, vertical_center=args.stage == "C1" and getattr(args, "free_flight_3d", False)
++        )
+     if getattr(args, "free_flight_3d", False):
+         from quad_tracking_env import FreeFlightQuadTracking, ObstacleVerticalMotion
+ 

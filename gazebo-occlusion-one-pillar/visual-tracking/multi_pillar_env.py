@@ -208,5 +208,10 @@ class MultiPillarQuadTracking(IdealQuadTracking):
 class FreeFlightC2QuadTracking(ObstacleVerticalMotion, MultiPillarQuadTracking):
     require_interior_encounters = True
 
+    def measure(self, pursuer, target, collided):
+        info = super().measure(pursuer, target, collided)
+        info.update(self.vertical_center_measurement(pursuer, target))
+        return info
+
     def target_crossing_steps(self):
         return tuple(event.sample_index for event in self.layout.encounters)

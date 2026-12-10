@@ -1,0 +1,40 @@
+{
+  "stage": "C2",
+  "training_candidates": {
+    "training_tracking": {
+      "saved_model": "/root/autodl-tmp/results/c2-vertical-centering-512-Ks0k9blv/training-candidates/round-173.zip",
+      "sha256": "315180ffd6ddda09c1f188b36b1a8b24b5bb8ddb039a9dbcca83ca945896e6fb",
+      "source_model": "/root/autodl-tmp/results/c2-vertical-centering-512-Ks0k9blv/train/checkpoint-2994176.zip",
+      "cumulative_sample_count_in_saved_checkpoint": 2994176,
+      "training_window": {
+        "rollout_policy_completed_rounds": 173,
+        "cumulative_sample_count_at_log": 2993152,
+        "mean_effective_tracking_rate": 0.9990000000000001,
+        "mean_return": 748.22,
+        "collisions": 0,
+        "training_passing_episodes": 20,
+        "episodes": 20
+      }
+    },
+    "training_return": {
+      "saved_model": "/root/autodl-tmp/results/c2-vertical-centering-512-Ks0k9blv/training-candidates/round-140.zip",
+      "sha256": "af2c5a6ba330657f0b2c0022efa183a35a5ffc2a6ac5c43c184d80973399f80b",
+      "source_model": "/root/autodl-tmp/results/c2-vertical-centering-512-Ks0k9blv/train/checkpoint-2926592.zip",
+      "cumulative_sample_count_in_saved_checkpoint": 2926592,
+      "training_window": {
+        "rollout_policy_completed_rounds": 140,
+        "cumulative_sample_count_at_log": 2926592,
+        "mean_effective_tracking_rate": 0.995,
+        "mean_return": 777.59,
+        "collisions": 0,
+        "training_passing_episodes": 20,
+        "episodes": 20
+      }
+    }
+  },
+  "independent_evaluation": "pending",
+  "selection_notes": "Training metrics use a rolling window of 20 completed episodes. The checkpoint was saved before the subsequent PPO update.",
+  "actual_training_config": "/root/autodl-tmp/results/c2-vertical-centering-512-Ks0k9blv/train/config.json",
+  "final_model": "/root/autodl-tmp/results/c2-vertical-centering-512-Ks0k9blv/train/final.zip",
+  "final_model_evaluation": "/root/autodl-tmp/results/c2-vertical-centering-512-Ks0k9blv/final-evaluation/c2-final-evaluation.json"
+}
