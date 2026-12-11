@@ -1,0 +1,17 @@
+{
+  "seed": 34259,
+  "steps": 600,
+  "completed": true,
+  "planned_tunnel_passages": 2,
+  "observed_tunnel_exits": 2,
+  "valid_rate": 0.375,
+  "visible_rate": 0.6433333333333333,
+  "occlusion_s": 2.3,
+  "collision": false,
+  "out_of_bounds": false,
+  "height_violation": false,
+  "target_collision": false,
+  "tracking_error_m": 1.6976486100715351,
+  "minimum_vertical_clearance_m": 1.8000000000000003,
+  "trace": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/evaluation/part-05/trace.csv"
+}

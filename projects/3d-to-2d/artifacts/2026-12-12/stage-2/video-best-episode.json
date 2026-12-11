@@ -1,0 +1,12 @@
+{
+  "seed": 34201,
+  "steps": 600,
+  "completed": true,
+  "valid_rate": 0.8716666666666667,
+  "visible_rate": 0.8716666666666667,
+  "collision": false,
+  "out_of_bounds": false,
+  "height_violation": false,
+  "tunnel_passages": 2,
+  "round": 208
+}

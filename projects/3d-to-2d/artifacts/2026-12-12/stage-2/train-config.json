@@ -1,0 +1,12 @@
+{
+  "mode": "train",
+  "device": "cuda",
+  "environments": 8,
+  "updates": 512,
+  "rollout_steps": 256,
+  "learning_rate": 0.0001,
+  "resume": "/root/autodl-tmp/results/3d-to-2d-stage1-512-dpInSPtm/train/final.zip",
+  "stage": 2,
+  "seed": 17,
+  "output": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train"
+}

@@ -34,3 +34,7 @@ py=/opt/gazebo-visual-tracking/venv/bin/python
 ~~~
 
 预览用真值构造动作，只用于检查场景、动作、遮挡和几何净空。归档的 3D 追 3D 版本见 [3D 追 3D 归档](../3d-to-3d/)。
+
+## 训练归档
+
+[阶段 1 和阶段 2 的模型、训练配置、评估及俯视视频](artifacts/2026-12-12/README.md)。

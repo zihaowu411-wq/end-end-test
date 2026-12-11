@@ -1,0 +1,23 @@
+{
+  "stage1_code": "b6ac2b4f89b61717018959d87b622a53aa471d21",
+  "stage2_code": "34eb74feaea7ce118c51242b52595f57b6071c7d",
+  "checkpoints": {
+    "stage-1/final.zip": "cf2d3a6b6a257a8e0308fe515d870ac29ff4f1a3e0730ebb6b881797a2fb8aa8",
+    "stage-2/final.zip": "49f9d0419d0df7c5d8c829006f3798012fee14bcc91c5c5188efc8c7cea0b545",
+    "stage-2/best.zip": "31629319416740e448fc5833a1e1023c38b8d62e5fc9f63195278a69f63ee6e5"
+  },
+  "stage1_horizon_s": 14,
+  "stage2_horizon_s": 30,
+  "observation": "RGB 256x144, angled 55 degrees down",
+  "algorithm": {
+    "name": "RecurrentPPO",
+    "batch_size": 64,
+    "n_epochs": 5,
+    "gamma": 0.9969894400953795,
+    "gae_lambda": 0.9847298018175751,
+    "clip_range": 0.2,
+    "ent_coef": 0.005,
+    "target_kl": 0.035,
+    "lstm_hidden_size": 96
+  }
+}
