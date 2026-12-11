@@ -2,3 +2,7 @@
 *.sdf text eol=lf
 *.mp4 binary
 *.zip binary
+
+# Preserve the archived artifact bytes used by SHA256SUMS.
+projects/3d-to-3d/** -text whitespace=cr-at-eol,-blank-at-eof
+projects/3d-to-3d/**/*.sh text eol=lf

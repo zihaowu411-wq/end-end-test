@@ -1,0 +1,163 @@
+{
+  "model": "/root/autodl-tmp/results/c1-vertical-centering-3jgAP9Gb/train/final.zip",
+  "model_sha256": "2e0ca38a6342159fda06ab2f3b51fbf03a745a435de597dd1b67223e3243d302",
+  "stage": "C1",
+  "deterministic": true,
+  "reward": {
+    "valid_tracking_weight": 0.8,
+    "smooth_tracking_weight": 0.19999999999999996,
+    "distance_weight": 0.4,
+    "center_weight": 0.3,
+    "gap_band_m": [
+      1.5,
+      2.5
+    ],
+    "gap_scale_m": 0.95,
+    "bearing_scale_deg": 35.0,
+    "step_scale": 0.3,
+    "lost": 0.0,
+    "collision": -5.0,
+    "clearance_factor_knots": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.3,
+        0.83
+      ],
+      [
+        2.0,
+        1.0
+      ]
+    ],
+    "vertical_center_weight": 0.3,
+    "vertical_center_reference": "normalized_camera_row",
+    "transverse_clearance_shaping": {
+      "gain": 1.0,
+      "lookahead_m": 4.5,
+      "side_confirmation_m": 0.2,
+      "safety_margin_m": 0.1,
+      "reference_frame": "initial_pursuer_heading",
+      "terminal_potential": 0.0,
+      "time_limit_is_terminal": true
+    }
+  },
+  "successes": 3,
+  "results": [
+    {
+      "seed": 28800,
+      "return_": 125.3942826742406,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.06813929215784285,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.01940315328981457,
+      "steps": 440,
+      "horizon_steps": 440,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 9.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5989431868109385
+        }
+      ],
+      "side": "right",
+      "passed_pillar": true,
+      "post_pillar_valid_rate": 1.0,
+      "pillar_center_m": [
+        -0.28735083906265646,
+        -1.188782973977147
+      ],
+      "completed": true,
+      "passed": true,
+      "min_pursuer_clearance_m": 0.35198157012587533,
+      "max_altitude_m": 4.022207543626432,
+      "min_altitude_m": 2.0220110579952575,
+      "altitude_breach": false,
+      "end_time_s": 22.0
+    },
+    {
+      "seed": 28801,
+      "return_": 124.79487606056823,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.2090164325696278,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.023027284637129806,
+      "steps": 440,
+      "horizon_steps": 440,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4943047559043645
+        }
+      ],
+      "side": "left",
+      "passed_pillar": true,
+      "post_pillar_valid_rate": 1.0,
+      "pillar_center_m": [
+        -0.3711925903826714,
+        -1.7208334516717665
+      ],
+      "completed": true,
+      "passed": true,
+      "min_pursuer_clearance_m": 0.45001974526934857,
+      "max_altitude_m": 3.9945133331045497,
+      "min_altitude_m": 2.0122286419197914,
+      "altitude_breach": false,
+      "end_time_s": 22.0
+    },
+    {
+      "seed": 28802,
+      "return_": 125.08763356835824,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.036189002895688514,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.0427155458630993,
+      "steps": 440,
+      "horizon_steps": 440,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 9.850000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5844182651431495
+        }
+      ],
+      "side": "left",
+      "passed_pillar": true,
+      "post_pillar_valid_rate": 1.0,
+      "pillar_center_m": [
+        0.029761783175077605,
+        -1.2780167571417542
+      ],
+      "completed": true,
+      "passed": true,
+      "min_pursuer_clearance_m": 0.36024954716773344,
+      "max_altitude_m": 3.9977782652899614,
+      "min_altitude_m": 1.9833190692216156,
+      "altitude_breach": false,
+      "end_time_s": 22.0
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+Figure-eight replay matches original trace; maximum difference 3.552713678800501e-15
+cb40abc5f951bd83a6072ce08b7eb8ad777d46817718f239ab56547a310a8bca  /root/autodl-tmp/results/c2-round173-figure-eight-4x-k0h3wpVp/c2-round-173-figure-eight-seed-28400-oblique-4x.mp4

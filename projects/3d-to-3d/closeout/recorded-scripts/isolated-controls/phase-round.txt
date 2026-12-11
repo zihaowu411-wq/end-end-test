@@ -1,0 +1,6 @@
+lateral-early 28481 6.2,9.2
+lateral-late 28481 9.2,14.2
+lateral-early 28451 28.05,31.05
+lateral-late 28451 31.05,36.05
+lateral-early 28496 88.45,91.45
+lateral-late 28496 91.45,96.45

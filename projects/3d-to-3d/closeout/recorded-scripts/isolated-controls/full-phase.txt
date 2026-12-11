@@ -1,0 +1,5 @@
+lateral 28485 0,200
+lateral 28447 0,200
+lateral-all 28481 0,200
+lateral-all 28451 0,200
+lateral-all 28496 0,200

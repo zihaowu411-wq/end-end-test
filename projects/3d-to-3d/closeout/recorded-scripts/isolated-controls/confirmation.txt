@@ -1,0 +1,5 @@
+forward 28451 28.05,36.05
+forward 28496 88.45,96.45
+reverse-lateral 28481 6.2,14.2
+reverse-lateral 28451 28.05,36.05
+reverse-lateral 28496 88.45,96.45

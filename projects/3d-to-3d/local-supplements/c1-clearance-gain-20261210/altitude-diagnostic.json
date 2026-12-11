@@ -1,0 +1,237 @@
+{
+  "vertical_fov_half_deg": 21.49783070938183,
+  "altitude_limit_m": 4.7,
+  "intervention": "During descent after five seconds where target vz is below -0.05 m/s, use the vertical velocity from the passing replay for the same seed and time. Other action channels use gain-1.5 policy in closed loop.",
+  "cases": {
+    "28639": {
+      "gain_1_5": {
+        "end_s": 14.0,
+        "end_z_m": 4.708286279588937,
+        "end_target_z_m": 1.9727770817517407,
+        "collision": false,
+        "safe_pass": false,
+        "effective_tracking": 0.4659090909090909,
+        "steps": 280,
+        "minimum_pillar_clearance_m": 0.3499896659691222,
+        "first_loss": {
+          "time_s": 10.3,
+          "camera_depth_m": 1.5920835077099569,
+          "pursuer_above_target_m": 0.6301146511797282,
+          "elevation_deg": -21.592663597320865,
+          "lower_edge_margin_m": -0.003045909803427338,
+          "visible": false,
+          "occluded": false,
+          "horizontal_bearing_deg": 12.316590326080513,
+          "pursuer_vz_mps": -0.02937353551387787,
+          "target_vz_mps": -0.4668675842332881
+        },
+        "vz_mean_pursuer_and_target_one_second_before": [
+          -0.3512113851308823,
+          -0.5464696073535191
+        ],
+        "vz_mean_pursuer_and_target_one_second_after": [
+          0.5174995179474354,
+          -0.3530876434841401
+        ],
+        "reacquired": false
+      },
+      "successful_model": "low-08",
+      "successful_model_summary": {
+        "end_s": 22.0,
+        "end_z_m": 2.930810809712858,
+        "end_target_z_m": 2.9999999999999996,
+        "collision": false,
+        "safe_pass": true,
+        "effective_tracking": 1.0,
+        "steps": 440,
+        "minimum_pillar_clearance_m": 0.2212404265159973,
+        "first_loss": null,
+        "view_at_failed_model_first_loss_time": {
+          "camera_depth_m": 1.6326493035744742,
+          "pursuer_above_target_m": 0.3831325423036245,
+          "elevation_deg": -13.206589559691619,
+          "lower_edge_margin_m": 0.25991371685519526,
+          "visible": true,
+          "occluded": false,
+          "horizontal_bearing_deg": 5.21118269564167,
+          "pursuer_vz_mps": -0.3755098342895508,
+          "target_vz_mps": -0.4668675842332881
+        }
+      },
+      "vertical_only_replay": {
+        "end_s": 22.0,
+        "end_z_m": 2.938352554310114,
+        "end_target_z_m": 2.9999999999999996,
+        "collision": false,
+        "safe_pass": true,
+        "effective_tracking": 1.0,
+        "steps": 440,
+        "minimum_pillar_clearance_m": 0.19493183918528223,
+        "first_loss": null,
+        "steps_with_replaced_action": 137
+      },
+      "elevation_deg_if_only_height_is_replaced_at_loss": -13.530861944830123,
+      "elevation_deg_if_only_depth_is_replaced_at_loss": -21.10390106929209
+    },
+    "28672": {
+      "gain_1_5": {
+        "end_s": 13.950000000000001,
+        "end_z_m": 4.7022409810870816,
+        "end_target_z_m": 2.050223731077954,
+        "collision": false,
+        "safe_pass": false,
+        "effective_tracking": 0.47045454545454546,
+        "steps": 279,
+        "minimum_pillar_clearance_m": 0.32365533410916464,
+        "first_loss": {
+          "time_s": 10.4,
+          "camera_depth_m": 1.5617507956116015,
+          "pursuer_above_target_m": 0.6224811405279653,
+          "elevation_deg": -21.7311900041765,
+          "lower_edge_margin_m": -0.007359445588571933,
+          "visible": false,
+          "occluded": false,
+          "horizontal_bearing_deg": 11.985726836952136,
+          "pursuer_vz_mps": -0.020049533247947695,
+          "target_vz_mps": -0.45164163239457267
+        },
+        "vz_mean_pursuer_and_target_one_second_before": [
+          -0.34229567706584935,
+          -0.5437125815715764
+        ],
+        "vz_mean_pursuer_and_target_one_second_after": [
+          0.5179585398733616,
+          -0.3279683717786752
+        ],
+        "reacquired": false
+      },
+      "successful_model": "high-08",
+      "successful_model_summary": {
+        "end_s": 22.0,
+        "end_z_m": 2.9286708040535436,
+        "end_target_z_m": 2.9999999999999996,
+        "collision": false,
+        "safe_pass": true,
+        "effective_tracking": 1.0,
+        "steps": 440,
+        "minimum_pillar_clearance_m": 0.18564711720533258,
+        "first_loss": null,
+        "view_at_failed_model_first_loss_time": {
+          "camera_depth_m": 1.8508473460113932,
+          "pursuer_above_target_m": 0.4907152279802638,
+          "elevation_deg": -14.849188597223787,
+          "lower_edge_margin_m": 0.2382719828805807,
+          "visible": true,
+          "occluded": false,
+          "horizontal_bearing_deg": 6.697298852254289,
+          "pursuer_vz_mps": -0.305444073677063,
+          "target_vz_mps": -0.45164163239457267
+        }
+      },
+      "vertical_only_replay": {
+        "end_s": 22.0,
+        "end_z_m": 2.939603151697659,
+        "end_target_z_m": 2.9999999999999996,
+        "collision": false,
+        "safe_pass": true,
+        "effective_tracking": 1.0,
+        "steps": 440,
+        "minimum_pillar_clearance_m": 0.21637601337491286,
+        "first_loss": null,
+        "steps_with_replaced_action": 127
+      },
+      "elevation_deg_if_only_height_is_replaced_at_loss": -17.44315708179493,
+      "elevation_deg_if_only_depth_is_replaced_at_loss": -18.58893736187956
+    },
+    "28675": {
+      "gain_1_5": {
+        "end_s": 14.15,
+        "end_z_m": 4.713105159774421,
+        "end_target_z_m": 1.9960991569807605,
+        "collision": false,
+        "safe_pass": false,
+        "effective_tracking": 0.4727272727272727,
+        "steps": 283,
+        "minimum_pillar_clearance_m": 0.2956371393349328,
+        "first_loss": {
+          "time_s": 10.450000000000001,
+          "camera_depth_m": 1.5243712941586312,
+          "pursuer_above_target_m": 0.6131324661555633,
+          "elevation_deg": -21.910972704084486,
+          "lower_edge_margin_m": -0.012733313605358343,
+          "visible": false,
+          "occluded": false,
+          "horizontal_bearing_deg": 11.957515558730131,
+          "pursuer_vz_mps": -0.023154112696647647,
+          "target_vz_mps": -0.45104726360094993
+        },
+        "vz_mean_pursuer_and_target_one_second_before": [
+          -0.35750447094440463,
+          -0.5419514961249621
+        ],
+        "vz_mean_pursuer_and_target_one_second_after": [
+          0.5156437291204929,
+          -0.333445657569567
+        ],
+        "reacquired": false
+      },
+      "successful_model": "high-08",
+      "successful_model_summary": {
+        "end_s": 22.0,
+        "end_z_m": 2.9281979555636624,
+        "end_target_z_m": 2.9999999999999996,
+        "collision": false,
+        "safe_pass": true,
+        "effective_tracking": 1.0,
+        "steps": 440,
+        "minimum_pillar_clearance_m": 0.17447861610792761,
+        "first_loss": null,
+        "view_at_failed_model_first_loss_time": {
+          "camera_depth_m": 1.8165169219208748,
+          "pursuer_above_target_m": 0.48873446651128294,
+          "elevation_deg": -15.058847733082935,
+          "lower_edge_margin_m": 0.22673113212187057,
+          "visible": true,
+          "occluded": false,
+          "horizontal_bearing_deg": 6.43125382256953,
+          "pursuer_vz_mps": -0.32536904811859135,
+          "target_vz_mps": -0.45104726360094993
+        }
+      },
+      "vertical_only_replay": {
+        "end_s": 22.0,
+        "end_z_m": 2.9434915678761855,
+        "end_target_z_m": 2.9999999999999996,
+        "collision": false,
+        "safe_pass": true,
+        "effective_tracking": 0.990909090909091,
+        "steps": 440,
+        "minimum_pillar_clearance_m": 0.275760874960081,
+        "first_loss": {
+          "time_s": 10.9,
+          "camera_depth_m": 1.4815790720382003,
+          "pursuer_above_target_m": 0.5851778947160806,
+          "elevation_deg": -21.55248647681793,
+          "lower_edge_margin_m": -0.0016331752002025635,
+          "visible": false,
+          "occluded": false,
+          "horizontal_bearing_deg": 16.016769939818836,
+          "pursuer_vz_mps": -0.36315784454345706,
+          "target_vz_mps": -0.3369922857006902
+        },
+        "vz_mean_pursuer_and_target_one_second_before": [
+          -0.3058462154865265,
+          -0.46362122023204133
+        ],
+        "vz_mean_pursuer_and_target_one_second_after": [
+          -0.4469719183444977,
+          -0.23430345253676732
+        ],
+        "reacquired": true,
+        "steps_with_replaced_action": 134
+      },
+      "elevation_deg_if_only_height_is_replaced_at_loss": -17.776567151644898,
+      "elevation_deg_if_only_depth_is_replaced_at_loss": -18.6511812179306
+    }
+  }
+}

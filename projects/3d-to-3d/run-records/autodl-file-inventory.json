@@ -1,0 +1,562 @@
+{
+  "server": "autodl-container-f9074882c7-7718040c",
+  "captured_20261211": [
+    {
+      "original_directory": "/root/autodl-tmp/results/3d-avoidance-20261126-163712-Th4mj4",
+      "file_counts": {
+        "other": 61,
+        "metrics_or_metadata": 73,
+        "simulator_runtime": 124,
+        "logs": 30,
+        "saved_policy": 1289,
+        "tensorboard": 2,
+        "video": 7
+      },
+      "bytes_by_category": {
+        "other": 1638623,
+        "metrics_or_metadata": 47516763,
+        "simulator_runtime": 3420623,
+        "logs": 2220666,
+        "saved_policy": 6562822789,
+        "tensorboard": 947026,
+        "video": 3544741
+      },
+      "selected_records_copied": [
+        "c1-512/train/config.json",
+        "c1-512/train/training-summary.json",
+        "c1-768/train/config.json",
+        "c1-768/train/training-summary.json",
+        "status"
+      ],
+      "final_checkpoint_references": [
+        {
+          "path": "c1-512/train/final.zip",
+          "sha256": "6fcb72b405d67a1cd7d7d43a88bf27f3f11b31407bdc3d4639ba4d3c77fab919",
+          "known_historical_checkpoint": "2026-11-27/3d-c1-c2/c1-512/final.zip"
+        },
+        {
+          "path": "c1-768/train/final.zip",
+          "sha256": "b61c2c58777473d62082d55aade0b1a87c96e275ea9e9cf6788beaa87b444363",
+          "known_historical_checkpoint": "2026-11-27/3d-c1-c2/c1-768/final.zip"
+        }
+      ]
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/3d-avoidance-896-20261126-211834-zrKbzR",
+      "file_counts": {
+        "other": 57,
+        "metrics_or_metadata": 62,
+        "simulator_runtime": 86,
+        "logs": 24,
+        "saved_policy": 136,
+        "tensorboard": 1,
+        "video": 7
+      },
+      "bytes_by_category": {
+        "other": 1458650,
+        "metrics_or_metadata": 12146383,
+        "simulator_runtime": 2098505,
+        "logs": 254710,
+        "saved_policy": 689672075,
+        "tensorboard": 95634,
+        "video": 3544741
+      },
+      "selected_records_copied": [
+        "c1-896/train/config.json",
+        "c1-896/train/training-summary.json",
+        "probe-updates-sxewbD/status",
+        "status",
+        "verify-start-ZRy1YC/status"
+      ],
+      "final_checkpoint_references": [
+        {
+          "path": "c1-896/train/final.zip",
+          "sha256": "12a6862b3d30d5f7038a1452c1a9338d25d66f0aab84ba55282d5e2e3b8b34bf",
+          "known_historical_checkpoint": "2026-11-27/3d-c1-c2/c1-896/final.zip"
+        }
+      ]
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/3d-c2-768-20261126-220149-7Rn8wf",
+      "file_counts": {
+        "other": 49,
+        "metrics_or_metadata": 28,
+        "saved_policy": 213,
+        "video": 7,
+        "logs": 3,
+        "simulator_runtime": 32,
+        "tensorboard": 1
+      },
+      "bytes_by_category": {
+        "other": 1452317,
+        "metrics_or_metadata": 2372333,
+        "saved_policy": 1082139000,
+        "video": 3544741,
+        "logs": 338165,
+        "simulator_runtime": 684524,
+        "tensorboard": 154212
+      },
+      "selected_records_copied": [
+        "status",
+        "train/config.json"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/3d-c2-768-resumed-20261126-233352-AOPMPj",
+      "file_counts": {
+        "other": 56,
+        "metrics_or_metadata": 29,
+        "saved_policy": 303,
+        "video": 7,
+        "logs": 6,
+        "simulator_runtime": 32,
+        "tensorboard": 1
+      },
+      "bytes_by_category": {
+        "other": 19889872,
+        "metrics_or_metadata": 2375027,
+        "saved_policy": 1540825246,
+        "video": 3544741,
+        "logs": 963837,
+        "simulator_runtime": 693902,
+        "tensorboard": 221051
+      },
+      "selected_records_copied": [
+        "status",
+        "stopped/config.json",
+        "train/config.json"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/c1-768-visible-eval-mis3OZr2",
+      "file_counts": {
+        "other": 61,
+        "metrics_or_metadata": 74,
+        "saved_policy": 14,
+        "video": 10,
+        "simulator_runtime": 42,
+        "logs": 17
+      },
+      "bytes_by_category": {
+        "other": 12898762,
+        "metrics_or_metadata": 25945287,
+        "saved_policy": 68199215,
+        "video": 5433896,
+        "simulator_runtime": 1073610,
+        "logs": 28842
+      },
+      "selected_records_copied": [
+        "side-control-Fr6QlaX3/status",
+        "status"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/c1-clearance-continue-bUSp1LhN",
+      "file_counts": {
+        "other": 65,
+        "metrics_or_metadata": 126,
+        "saved_policy": 80,
+        "video": 10,
+        "logs": 59,
+        "simulator_runtime": 185,
+        "tensorboard": 1
+      },
+      "bytes_by_category": {
+        "other": 22223403,
+        "metrics_or_metadata": 78397411,
+        "saved_policy": 399349392,
+        "video": 5433896,
+        "logs": 203090,
+        "simulator_runtime": 4559152,
+        "tensorboard": 47570
+      },
+      "selected_records_copied": [
+        "status",
+        "train/config.json",
+        "train/training-summary.json"
+      ],
+      "final_checkpoint_references": [
+        {
+          "path": "train/final.zip",
+          "sha256": "7f2f12b304ae70a48e4bf8c2b20b2afc9e7c13e453404f24b6b51d851b36ac18",
+          "known_historical_checkpoint": "2026-12-09/3d-c1-clearance/round-64/final.zip"
+        }
+      ]
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/c2-degradation-analysis-LHvcou95",
+      "file_counts": {
+        "logs": 1,
+        "other": 1,
+        "metrics_or_metadata": 1
+      },
+      "bytes_by_category": {
+        "logs": 5919,
+        "other": 14605,
+        "metrics_or_metadata": 450829
+      },
+      "selected_records_copied": [],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/c2-degradation-isolation-cVAgsuLl",
+      "file_counts": {
+        "logs": 7,
+        "other": 83,
+        "metrics_or_metadata": 75,
+        "simulator_runtime": 108
+      },
+      "bytes_by_category": {
+        "logs": 6125,
+        "other": 136949,
+        "metrics_or_metadata": 44182175,
+        "simulator_runtime": 3056451
+      },
+      "selected_records_copied": [],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/c2-degradation-replay-ppfralNP",
+      "file_counts": {
+        "video": 3,
+        "metrics_or_metadata": 6,
+        "simulator_runtime": 6,
+        "logs": 3,
+        "other": 2
+      },
+      "bytes_by_category": {
+        "video": 3370788,
+        "metrics_or_metadata": 1333253,
+        "simulator_runtime": 170144,
+        "logs": 5068,
+        "other": 3013
+      },
+      "selected_records_copied": [],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/c2-round-173-eval-Mnyprz6s",
+      "file_counts": {
+        "other": 4,
+        "metrics_or_metadata": 41,
+        "simulator_runtime": 60,
+        "logs": 21
+      },
+      "bytes_by_category": {
+        "other": 17150,
+        "metrics_or_metadata": 127424962,
+        "simulator_runtime": 1715325,
+        "logs": 53192
+      },
+      "selected_records_copied": [],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/c2-round173-figure-eight-4x-k0h3wpVp",
+      "file_counts": {
+        "video": 2,
+        "metrics_or_metadata": 4,
+        "logs": 2,
+        "other": 7,
+        "simulator_runtime": 3
+      },
+      "bytes_by_category": {
+        "video": 6441326,
+        "metrics_or_metadata": 1664982,
+        "logs": 2769,
+        "other": 138267,
+        "simulator_runtime": 85042
+      },
+      "selected_records_copied": [
+        "status"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/c2-round173-lr-comparison-hsBh62hZ",
+      "file_counts": {
+        "metrics_or_metadata": 236,
+        "other": 21,
+        "simulator_runtime": 376,
+        "logs": 110,
+        "saved_policy": 74,
+        "tensorboard": 2
+      },
+      "bytes_by_category": {
+        "metrics_or_metadata": 259634740,
+        "other": 89432300,
+        "simulator_runtime": 10339551,
+        "logs": 373374,
+        "saved_policy": 377068350,
+        "tensorboard": 47076
+      },
+      "selected_records_copied": [
+        "evaluation.status",
+        "lr-1e-4/config.json",
+        "lr-1e-4/training-summary.json",
+        "lr-5e-5/config.json",
+        "lr-5e-5/training-summary.json",
+        "training.status"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/c2-round173-oblique4x-Qk1EPzmL",
+      "file_counts": {
+        "video": 2,
+        "metrics_or_metadata": 4,
+        "logs": 2,
+        "other": 6,
+        "simulator_runtime": 3
+      },
+      "bytes_by_category": {
+        "video": 4136312,
+        "metrics_or_metadata": 1062446,
+        "logs": 2726,
+        "other": 159251,
+        "simulator_runtime": 84753
+      },
+      "selected_records_copied": [
+        "status"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/c2-round173-side-view-80tV3sDC",
+      "file_counts": {
+        "video": 2,
+        "logs": 2,
+        "metrics_or_metadata": 4,
+        "other": 6,
+        "simulator_runtime": 3
+      },
+      "bytes_by_category": {
+        "video": 5242439,
+        "logs": 2725,
+        "metrics_or_metadata": 1108687,
+        "other": 144849,
+        "simulator_runtime": 84719
+      },
+      "selected_records_copied": [
+        "status"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/rgb-3d-256eval-20261126-012656-IxRgFK",
+      "file_counts": {
+        "other": 4,
+        "metrics_or_metadata": 9,
+        "simulator_runtime": 12,
+        "logs": 5
+      },
+      "bytes_by_category": {
+        "other": 5371,
+        "metrics_or_metadata": 1698279,
+        "simulator_runtime": 303232,
+        "logs": 6937
+      },
+      "selected_records_copied": [
+        "status"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/rgb-3d-256rounds-20261126-002312-2AkGYP",
+      "file_counts": {
+        "other": 8,
+        "logs": 2,
+        "saved_policy": 257,
+        "metrics_or_metadata": 2,
+        "simulator_runtime": 32,
+        "tensorboard": 1
+      },
+      "bytes_by_category": {
+        "other": 18185,
+        "logs": 415385,
+        "saved_policy": 1303916564,
+        "metrics_or_metadata": 2354,
+        "simulator_runtime": 666417,
+        "tensorboard": 188363
+      },
+      "selected_records_copied": [
+        "status",
+        "train/config.json",
+        "train/training-summary.json"
+      ],
+      "final_checkpoint_references": [
+        {
+          "path": "train/final.zip",
+          "sha256": "ce0b29b45f13937e111cfec21614ca43f0c4af1b767e99cf250c435cb39938b5",
+          "known_historical_checkpoint": "2026-11-26/free-flight-3d/round-256/final.zip"
+        }
+      ]
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/rgb-3d-512eval-20261126-161502-L8XLti",
+      "file_counts": {
+        "other": 4,
+        "metrics_or_metadata": 9,
+        "simulator_runtime": 12,
+        "logs": 5
+      },
+      "bytes_by_category": {
+        "other": 5359,
+        "metrics_or_metadata": 1726223,
+        "simulator_runtime": 302032,
+        "logs": 6770
+      },
+      "selected_records_copied": [
+        "status"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/rgb-3d-512rounds-20261126-142210-XTmulu",
+      "file_counts": {
+        "other": 6,
+        "logs": 2,
+        "saved_policy": 513,
+        "metrics_or_metadata": 2,
+        "simulator_runtime": 32,
+        "tensorboard": 1
+      },
+      "bytes_by_category": {
+        "other": 1813,
+        "logs": 835478,
+        "saved_policy": 2604958621,
+        "metrics_or_metadata": 2326,
+        "simulator_runtime": 723316,
+        "tensorboard": 377291
+      },
+      "selected_records_copied": [
+        "status",
+        "train/config.json",
+        "train/training-summary.json"
+      ],
+      "final_checkpoint_references": [
+        {
+          "path": "train/final.zip",
+          "sha256": "d5cbb22e49c20482f6a9fb9e04cec4273bd50df77befb55cfc28994142422b53",
+          "known_historical_checkpoint": "2026-11-27/3d-c1-c2/stage-b-512/final.zip"
+        }
+      ]
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/rgb-3d-512video-20261126-161807-lzcPZh",
+      "file_counts": {
+        "metrics_or_metadata": 4,
+        "video": 2,
+        "other": 5,
+        "logs": 2,
+        "simulator_runtime": 3
+      },
+      "bytes_by_category": {
+        "metrics_or_metadata": 87760,
+        "video": 498322,
+        "other": 6699,
+        "logs": 1649,
+        "simulator_runtime": 76599
+      },
+      "selected_records_copied": [
+        "status"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/rgb-3d-eval-20261126-000847-Rqeq3Q",
+      "file_counts": {
+        "metrics_or_metadata": 9,
+        "simulator_runtime": 12,
+        "logs": 5,
+        "other": 3
+      },
+      "bytes_by_category": {
+        "metrics_or_metadata": 1707892,
+        "simulator_runtime": 302644,
+        "logs": 6962,
+        "other": 5297
+      },
+      "selected_records_copied": [
+        "status"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/rgb-3d-replay-20261126-001223-mQPlCF",
+      "file_counts": {
+        "video": 6,
+        "metrics_or_metadata": 7,
+        "other": 4,
+        "logs": 4,
+        "simulator_runtime": 9
+      },
+      "bytes_by_category": {
+        "video": 1323728,
+        "metrics_or_metadata": 259220,
+        "other": 6311,
+        "logs": 4880,
+        "simulator_runtime": 230352
+      },
+      "selected_records_copied": [
+        "status"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/rgb-3d-side-20261126-001740-0sciRb",
+      "file_counts": {
+        "metrics_or_metadata": 8,
+        "video": 6,
+        "other": 5,
+        "logs": 4,
+        "simulator_runtime": 9
+      },
+      "bytes_by_category": {
+        "metrics_or_metadata": 259769,
+        "video": 1361408,
+        "other": 7257,
+        "logs": 4895,
+        "simulator_runtime": 230253
+      },
+      "selected_records_copied": [
+        "status"
+      ],
+      "final_checkpoint_references": []
+    },
+    {
+      "original_directory": "/root/autodl-tmp/results/rgb-free-flight-3d-20261125-233636-6Zj3vM",
+      "file_counts": {
+        "other": 7,
+        "logs": 2,
+        "saved_policy": 129,
+        "metrics_or_metadata": 2,
+        "simulator_runtime": 32,
+        "tensorboard": 1
+      },
+      "bytes_by_category": {
+        "other": 18118,
+        "logs": 206002,
+        "saved_policy": 653391126,
+        "metrics_or_metadata": 2347,
+        "simulator_runtime": 637747,
+        "tensorboard": 93899
+      },
+      "selected_records_copied": [
+        "status",
+        "train/config.json",
+        "train/training-summary.json"
+      ],
+      "final_checkpoint_references": [
+        {
+          "path": "train/final.zip",
+          "sha256": "3a90000ba0cebbe0581bd82415783d425a839be3f9181230c4acf74de96a79dc",
+          "known_historical_checkpoint": "2026-11-26/free-flight-3d/round-128/final.zip"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,357 @@
+[
+  {
+    "experiment": "3d-avoidance-20261126-163712-Th4mj4",
+    "files": [
+      {
+        "source_original_relative": "outputs/3d-avoidance-20261126-163712-Th4mj4/c1-512-evaluation.json",
+        "archived_relative": "local-supplements/3d-avoidance-20261126-163712-Th4mj4/c1-512-evaluation.json",
+        "sha256": "652af0b3c90a1967df0e2372b891e56500dbc5077d7a079fd84cd18b1bec08d2"
+      },
+      {
+        "source_original_relative": "outputs/3d-avoidance-20261126-163712-Th4mj4/c1-768-evaluation.json",
+        "archived_relative": "local-supplements/3d-avoidance-20261126-163712-Th4mj4/c1-768-evaluation.json",
+        "sha256": "a0b2b4d5b1ee65d915dddc9b833e6ae325c9c75e2131edb69ffa240b4133031a"
+      },
+      {
+        "source_original_relative": "outputs/3d-avoidance-20261126-163712-Th4mj4/c1-768-success-seed-28402.mp4",
+        "archived_relative": "local-supplements/3d-avoidance-20261126-163712-Th4mj4/c1-768-success-seed-28402.mp4",
+        "sha256": "d6c9cb91b11a14a897e02bb5271b873241d3c723b9d2eb839f61a66083413903"
+      }
+    ]
+  },
+  {
+    "experiment": "3d-avoidance-896-20261126-211834-zrKbzR",
+    "files": [
+      {
+        "source_original_relative": "outputs/3d-avoidance-896-20261126-211834-zrKbzR/c1-896-evaluation.json",
+        "archived_relative": "local-supplements/3d-avoidance-896-20261126-211834-zrKbzR/c1-896-evaluation.json",
+        "sha256": "b7b39d004c3be7a48cb4e06c80f1310057b2b09c7d51c4fdadeb2d975951ce9d"
+      }
+    ]
+  },
+  {
+    "experiment": "c1-768-video-28402-f0Nb8n",
+    "files": [
+      {
+        "source_original_relative": "outputs/c1-768-video-28402-f0Nb8n/c1-768-gazebo-side-seed-28402.mp4",
+        "archived_relative": "local-supplements/c1-768-video-28402-f0Nb8n/c1-768-gazebo-side-seed-28402.mp4",
+        "sha256": "31c6aeac69eb17e3e3ca78f5da3bef01dee8141eac0be91feabd34aecac9347f"
+      }
+    ]
+  },
+  {
+    "experiment": "c1-768-visible-reevaluation-20261209",
+    "files": [
+      {
+        "source_original_relative": "outputs/c1-768-visible-reevaluation-20261209/action-channel-replay.json",
+        "archived_relative": "local-supplements/c1-768-visible-reevaluation-20261209/action-channel-replay.json",
+        "sha256": "6deb7c822b55cfb9c11aa6e067889893535d1a4bd13831de0a45f9d1e5edc553"
+      },
+      {
+        "source_original_relative": "outputs/c1-768-visible-reevaluation-20261209/c1-768-evaluation.json",
+        "archived_relative": "local-supplements/c1-768-visible-reevaluation-20261209/c1-768-evaluation.json",
+        "sha256": "232ae21168653de1e8dea5966ecc15392ea6c2e8f92dd4b94208a04d07a777d7"
+      },
+      {
+        "source_original_relative": "outputs/c1-768-visible-reevaluation-20261209/right-down-clearance-diagnostic.json",
+        "archived_relative": "local-supplements/c1-768-visible-reevaluation-20261209/right-down-clearance-diagnostic.json",
+        "sha256": "33870a3edb943aa3da42d4f06cfa2b6e6cee146ca7ff2dba677cb108492735dc"
+      }
+    ]
+  },
+  {
+    "experiment": "c1-clearance-continue-bUSp1LhN",
+    "files": [
+      {
+        "source_original_relative": "outputs/c1-clearance-continue-bUSp1LhN/evaluation-reports.zip",
+        "archived_relative": "local-supplements/c1-clearance-continue-bUSp1LhN/evaluation-reports.zip",
+        "sha256": "e2583e90699697a34f1394dbe6df6db8f315f5f37a1a7f3d252a201df2b344d3"
+      }
+    ]
+  },
+  {
+    "experiment": "c1-clearance-gain-20261210",
+    "files": [
+      {
+        "source_original_relative": "outputs/c1-clearance-gain-20261210/altitude-diagnostic.json",
+        "archived_relative": "local-supplements/c1-clearance-gain-20261210/altitude-diagnostic.json",
+        "sha256": "4b6be2e2523bc334bf3a56d3013702a8fac804c9857348a633bb7abe22612d76"
+      },
+      {
+        "source_original_relative": "outputs/c1-clearance-gain-20261210/gain-comparison.json",
+        "archived_relative": "local-supplements/c1-clearance-gain-20261210/gain-comparison.json",
+        "sha256": "ad0000418f3db759396664d658aef27c29a82adb8ca660048fb3cfc4cc4cd69d"
+      }
+    ]
+  },
+  {
+    "experiment": "c1-clearance-heldout-20261210",
+    "files": [
+      {
+        "source_original_relative": "outputs/c1-clearance-heldout-20261210/c1-heldout-report.json",
+        "archived_relative": "local-supplements/c1-clearance-heldout-20261210/c1-heldout-report.json",
+        "sha256": "665d18da38e6a238719258882a601a7032c6ddd64c864350d9338225bbac855a"
+      }
+    ]
+  },
+  {
+    "experiment": "c1-fast-descent-20261210",
+    "files": [
+      {
+        "source_original_relative": "outputs/c1-fast-descent-20261210/fast-descent-comparison.json",
+        "archived_relative": "local-supplements/c1-fast-descent-20261210/fast-descent-comparison.json",
+        "sha256": "f1333d315c6fe7492a905872f52e572db59f506a9a70877e3d2d5205db2a8f9b"
+      }
+    ]
+  },
+  {
+    "experiment": "c1-independent-model-selection-20261210",
+    "files": [
+      {
+        "source_original_relative": "outputs/c1-independent-model-selection-20261210/c1-model-selection.json",
+        "archived_relative": "local-supplements/c1-independent-model-selection-20261210/c1-model-selection.json",
+        "sha256": "0f2dff2c21f206b4aec0c654379235cced2cfbbb704ddbed6cfa03a99bed34c0"
+      },
+      {
+        "source_original_relative": "outputs/c1-independent-model-selection-20261210/selected-config.json",
+        "archived_relative": "local-supplements/c1-independent-model-selection-20261210/selected-config.json",
+        "sha256": "1980a4f82eaba23508be9af4212a15fa8ec6f7ba970ca373642a055bbfbbd6d1"
+      }
+    ]
+  },
+  {
+    "experiment": "c1-reward-no-gate-20261209-191133-QBIE8r",
+    "files": [
+      {
+        "source_original_relative": "outputs/c1-reward-no-gate-20261209-191133-QBIE8r/c1-768-evaluation.json",
+        "archived_relative": "local-supplements/c1-reward-no-gate-20261209-191133-QBIE8r/c1-768-evaluation.json",
+        "sha256": "1147014912329e5766523b5e997b5ae67ec7a087c88deced310123d1cc296229"
+      }
+    ]
+  },
+  {
+    "experiment": "c1-stability-lr-control-20261210",
+    "files": [
+      {
+        "source_original_relative": "outputs/c1-stability-lr-control-20261210/stability-report.json",
+        "archived_relative": "local-supplements/c1-stability-lr-control-20261210/stability-report.json",
+        "sha256": "d7406939873dfa34e176b5b052e5ad517396b937e1ebee892351374247c56fc7"
+      }
+    ]
+  },
+  {
+    "experiment": "c1-vertical-centering-20261210",
+    "files": [
+      {
+        "source_original_relative": "outputs/c1-vertical-centering-20261210/vertical-centering-comparison.json",
+        "archived_relative": "local-supplements/c1-vertical-centering-20261210/vertical-centering-comparison.json",
+        "sha256": "77ab6a9fcca43502532415cf00062ca2f28fe9a5cbddc70fc02d1e620ed052da"
+      }
+    ]
+  },
+  {
+    "experiment": "c1-vertical-centering-heldout-20261210",
+    "files": [
+      {
+        "source_original_relative": "outputs/c1-vertical-centering-heldout-20261210/heldout-comparison.json",
+        "archived_relative": "local-supplements/c1-vertical-centering-heldout-20261210/heldout-comparison.json",
+        "sha256": "39449e229859ec8ecb12663b6855734879ede78a0d8ba5e5ddd1c92d48f13cda"
+      },
+      {
+        "source_original_relative": "outputs/c1-vertical-centering-heldout-20261210/three-evaluations.json",
+        "archived_relative": "local-supplements/c1-vertical-centering-heldout-20261210/three-evaluations.json",
+        "sha256": "05e85f49918bc717deda2d4e3b6cd681d6a9450679db49aab65cc185ba7e7049"
+      },
+      {
+        "source_original_relative": "outputs/c1-vertical-centering-heldout-20261210/three-seeds-evaluation.json",
+        "archived_relative": "local-supplements/c1-vertical-centering-heldout-20261210/three-seeds-evaluation.json",
+        "sha256": "b213dbc90abb41c44b29c793821305fe0571cc49764a640c4bae34c6e5dafefc"
+      }
+    ]
+  },
+  {
+    "experiment": "c1-vertical-view-20261210",
+    "files": [
+      {
+        "source_original_relative": "outputs/c1-vertical-view-20261210/vertical-view-comparison.json",
+        "archived_relative": "local-supplements/c1-vertical-view-20261210/vertical-view-comparison.json",
+        "sha256": "70e7e752632dd9df885c0dc37878f43a7448ed04b88b690555f96f66927962a9"
+      }
+    ]
+  },
+  {
+    "experiment": "c2-499-to-768-20261127-135039-wGoGuZ",
+    "files": [
+      {
+        "source_original_relative": "outputs/c2-499-to-768-20261127-135039-wGoGuZ/c2-12-seed-diagnostic.json",
+        "archived_relative": "local-supplements/c2-499-to-768-20261127-135039-wGoGuZ/c2-12-seed-diagnostic.json",
+        "sha256": "7258799d76e2e6e23ca792ca72dd57a7b093dd81006f5cd3ae5ed16a5ffd2654"
+      },
+      {
+        "source_original_relative": "outputs/c2-499-to-768-20261127-135039-wGoGuZ/c2-768-evaluation.json",
+        "archived_relative": "local-supplements/c2-499-to-768-20261127-135039-wGoGuZ/c2-768-evaluation.json",
+        "sha256": "f6d3c54f265922f3eb69946978328a2166d34863d644cc84b936f4d8ca82248a"
+      }
+    ]
+  },
+  {
+    "experiment": "c2-vertical-centering-20261210",
+    "files": [
+      {
+        "source_original_relative": "outputs/c2-vertical-centering-20261210/train-config.json",
+        "archived_relative": "local-supplements/c2-vertical-centering-20261210/train-config.json",
+        "sha256": "10aa05bb9ade8b0adbb51a4c29b5ab094077f7e3436f3871cd8eee5f3c89217d"
+      }
+    ]
+  },
+  {
+    "experiment": "c2-vertical-centering-512-20261210",
+    "files": [
+      {
+        "source_original_relative": "outputs/c2-vertical-centering-512-20261210/c2-degradation-diagnostic.json",
+        "archived_relative": "closeout/evaluations/c2-degradation-diagnostic.json",
+        "sha256": "e6ece17c8a3c079b9237c6e80bbbc72a0537f64d826f026a78f0bdb6a19ad0c9"
+      },
+      {
+        "source_original_relative": "outputs/c2-vertical-centering-512-20261210/c2-degradation-isolated-causes.json",
+        "archived_relative": "closeout/evaluations/c2-degradation-isolated-causes.json",
+        "sha256": "acd8e28b22991b27fb141483539b0e55e3d27862b55134d6cad384cb234bd637"
+      },
+      {
+        "source_original_relative": "outputs/c2-vertical-centering-512-20261210/c2-final-evaluation.json",
+        "archived_relative": "history/2026-12-11/3d-vertical-centering-c1-c2/c2/evaluation-512.json",
+        "sha256": "6011960967121dbf81b58ef87967d9b479878080a839b5ddbd9d0109a4ce98ab"
+      },
+      {
+        "source_original_relative": "outputs/c2-vertical-centering-512-20261210/c2-round-173-evaluation.json",
+        "archived_relative": "closeout/evaluations/c2-round-173-evaluation.json",
+        "sha256": "1e3fa1b5f12fff8030318b64549fd91d3eed558d928268e064ad4b117fe9f32b"
+      },
+      {
+        "source_original_relative": "outputs/c2-vertical-centering-512-20261210/c2-round-173-figure-eight-seed-28400-oblique-4x.mp4",
+        "archived_relative": "closeout/videos/c2-round-173-figure-eight-seed-28400-oblique-4x.mp4",
+        "sha256": "cb40abc5f951bd83a6072ce08b7eb8ad777d46817718f239ab56547a310a8bca"
+      },
+      {
+        "source_original_relative": "outputs/c2-vertical-centering-512-20261210/c2-round-173-seed-28451-oblique-4x.mp4",
+        "archived_relative": "closeout/videos/c2-round-173-seed-28451-oblique-4x.mp4",
+        "sha256": "75007fccfad3db56d2ebcbb05e41ff40a1f737f16af766c6dbc26f41b47fdf3a"
+      },
+      {
+        "source_original_relative": "outputs/c2-vertical-centering-512-20261210/c2-round-173-seed-28451-side-view.mp4",
+        "archived_relative": "closeout/videos/c2-round-173-seed-28451-side-view.mp4",
+        "sha256": "cd08ee762dcade61ce5153101636bab05efb05b91a417c4db974636a17e9a570"
+      },
+      {
+        "source_original_relative": "outputs/c2-vertical-centering-512-20261210/c2-round-173-seed-28451.mp4",
+        "archived_relative": "closeout/videos/c2-round-173-seed-28451.mp4",
+        "sha256": "f85261ae2abe8e551510ff14ff4285bee5bdd31ecc8b8d602d729cd6c7a2894a"
+      },
+      {
+        "source_original_relative": "outputs/c2-vertical-centering-512-20261210/c2-round173-continuation-lr-comparison.json",
+        "archived_relative": "closeout/evaluations/c2-round173-continuation-lr-comparison.json",
+        "sha256": "493d7501f33b02359116906576fa5301f4ce4e627dcc757baa2d2f724e2a0738"
+      },
+      {
+        "source_original_relative": "outputs/c2-vertical-centering-512-20261210/train-config.json",
+        "archived_relative": "history/2026-12-11/3d-vertical-centering-c1-c2/c2/train-config.json",
+        "sha256": "4cc714db0145fdecf687e86465dea8c87a8c0ac841a861210013d5ef6ee77e98"
+      },
+      {
+        "source_original_relative": "outputs/c2-vertical-centering-512-20261210/training-candidates.json",
+        "archived_relative": "history/2026-12-11/3d-vertical-centering-c1-c2/c2/training-candidates.json",
+        "sha256": "41679c74c6352f28a607111a05963f37d21f0fd9fcc4fdb0212da92fb5f1fdda"
+      }
+    ]
+  },
+  {
+    "experiment": "rgb-3d-256eval-20261126-012656-IxRgFK",
+    "files": [
+      {
+        "source_original_relative": "outputs/rgb-3d-256eval-20261126-012656-IxRgFK/evaluation.json",
+        "archived_relative": "local-supplements/rgb-3d-256eval-20261126-012656-IxRgFK/evaluation.json",
+        "sha256": "5415b130901500183df3cacb33eb16c39a1b441831e1ef0f21a772845c3ca04f"
+      }
+    ]
+  },
+  {
+    "experiment": "rgb-3d-512eval-20261126-161502-L8XLti",
+    "files": [
+      {
+        "source_original_relative": "outputs/rgb-3d-512eval-20261126-161502-L8XLti/evaluation.json",
+        "archived_relative": "local-supplements/rgb-3d-512eval-20261126-161502-L8XLti/evaluation.json",
+        "sha256": "c92097b006d4678c5354eebe8966d5b88420543b210d66406cb5fd55959cd899"
+      }
+    ]
+  },
+  {
+    "experiment": "rgb-3d-512video-20261126-161807-lzcPZh",
+    "files": [
+      {
+        "source_original_relative": "outputs/rgb-3d-512video-20261126-161807-lzcPZh/rgb-3d-512-side-seed-28405.mp4",
+        "archived_relative": "local-supplements/rgb-3d-512video-20261126-161807-lzcPZh/rgb-3d-512-side-seed-28405.mp4",
+        "sha256": "0f1b685b236493c4180659b14ecdc1ad4f9f6aeac11741867b8df926b6cdfefa"
+      }
+    ]
+  },
+  {
+    "experiment": "rgb-3d-eval-20261126-000847-Rqeq3Q",
+    "files": [
+      {
+        "source_original_relative": "outputs/rgb-3d-eval-20261126-000847-Rqeq3Q/evaluation.json",
+        "archived_relative": "local-supplements/rgb-3d-eval-20261126-000847-Rqeq3Q/evaluation.json",
+        "sha256": "11629f30e8d13099adfe34969dd40de61b39c66b2de001462a544af7a730ce7c"
+      }
+    ]
+  },
+  {
+    "experiment": "rgb-3d-replay-20261126-001223-mQPlCF",
+    "files": [
+      {
+        "source_original_relative": "outputs/rgb-3d-replay-20261126-001223-mQPlCF/3d-good-tracking-seed-28409.mp4",
+        "archived_relative": "local-supplements/rgb-3d-replay-20261126-001223-mQPlCF/3d-good-tracking-seed-28409.mp4",
+        "sha256": "2c34778cb16c2e6700d1c85bf26850385494dbb9bdad984947bb8435be943914"
+      },
+      {
+        "source_original_relative": "outputs/rgb-3d-replay-20261126-001223-mQPlCF/3d-target-lost-seed-28400.mp4",
+        "archived_relative": "local-supplements/rgb-3d-replay-20261126-001223-mQPlCF/3d-target-lost-seed-28400.mp4",
+        "sha256": "a0b6d3fb8901df14c915ae7357ad924bbe3112d749f66593411d58f357ff2939"
+      },
+      {
+        "source_original_relative": "outputs/rgb-3d-replay-20261126-001223-mQPlCF/3d-visible-gap-too-far-seed-28413.mp4",
+        "archived_relative": "local-supplements/rgb-3d-replay-20261126-001223-mQPlCF/3d-visible-gap-too-far-seed-28413.mp4",
+        "sha256": "7f2cc45d58d40359e973d964b7e1856a3f3e6cf82c3dc2e8ee569943484af9d9"
+      },
+      {
+        "source_original_relative": "outputs/rgb-3d-replay-20261126-001223-mQPlCF/videos.json",
+        "archived_relative": "local-supplements/rgb-3d-replay-20261126-001223-mQPlCF/videos.json",
+        "sha256": "7e01728b97b29ac78205592b69237642c7428cfc0123e69c123b1eb77e69f66f"
+      }
+    ]
+  },
+  {
+    "experiment": "rgb-3d-side-20261126-001740-0sciRb",
+    "files": [
+      {
+        "source_original_relative": "outputs/rgb-3d-side-20261126-001740-0sciRb/3d-side-good-tracking-seed-28409.mp4",
+        "archived_relative": "local-supplements/rgb-3d-side-20261126-001740-0sciRb/3d-side-good-tracking-seed-28409.mp4",
+        "sha256": "e17886fdfaebcb80076881bf0fc49d4976f0ac655350d006ccc517f447859e77"
+      },
+      {
+        "source_original_relative": "outputs/rgb-3d-side-20261126-001740-0sciRb/3d-side-target-lost-seed-28400.mp4",
+        "archived_relative": "local-supplements/rgb-3d-side-20261126-001740-0sciRb/3d-side-target-lost-seed-28400.mp4",
+        "sha256": "1e3af0faeba3adb20f2804f8a7a028bb357cc5d716afcfbf9766ced77ab8e6ce"
+      },
+      {
+        "source_original_relative": "outputs/rgb-3d-side-20261126-001740-0sciRb/3d-side-visible-gap-too-far-seed-28413.mp4",
+        "archived_relative": "local-supplements/rgb-3d-side-20261126-001740-0sciRb/3d-side-visible-gap-too-far-seed-28413.mp4",
+        "sha256": "aa06a1e11a3341c85b409dfe8a546908ea2abbd0ba9cea7111655d542063c0e9"
+      },
+      {
+        "source_original_relative": "outputs/rgb-3d-side-20261126-001740-0sciRb/videos.json",
+        "archived_relative": "local-supplements/rgb-3d-side-20261126-001740-0sciRb/videos.json",
+        "sha256": "fe6effd562d086ed47b442287fc57dcf5d83d62ebc3d76c7b4ff9f90016fe319"
+      }
+    ]
+  }
+]

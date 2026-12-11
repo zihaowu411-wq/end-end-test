@@ -1,0 +1,8 @@
+{
+  "completed_rounds": 8,
+  "environment_steps_added": 16384,
+  "model_steps": 3010560,
+  "learning_rates": [
+    0.0001
+  ]
+}

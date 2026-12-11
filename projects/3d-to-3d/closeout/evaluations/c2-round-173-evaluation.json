@@ -1,0 +1,5266 @@
+{
+  "episodes": 100,
+  "successes": 99,
+  "success_rate": 0.99,
+  "valid_rate": 0.9961054166666666,
+  "collisions": 1,
+  "altitude_boundaries": 0,
+  "above_altitude_limit": 0,
+  "below_altitude_limit": 0,
+  "safe_full_routes": 99,
+  "all_checkpoints": 99,
+  "visible_rate": 0.996140625,
+  "end_reasons": {
+    "completed": 99,
+    "collision": 1
+  },
+  "stage": "C2",
+  "rounds": 173,
+  "new_environment_steps": 354304,
+  "deterministic": true,
+  "first_seed": 28400,
+  "last_seed": 28499,
+  "paired_vs_final_512": {
+    "gained": [
+      28402,
+      28411,
+      28421,
+      28426,
+      28428,
+      28434,
+      28436,
+      28438,
+      28447,
+      28449,
+      28451,
+      28453,
+      28481,
+      28482,
+      28485,
+      28486,
+      28487,
+      28492,
+      28493,
+      28496,
+      28497,
+      28498
+    ],
+    "lost": []
+  },
+  "prior_final_512": {
+    "successes": 77,
+    "valid_rate": 0.870685625,
+    "collisions": 23,
+    "altitude_boundaries": 0,
+    "routes": {
+      "weave": {
+        "episodes": 46,
+        "successes": 28,
+        "success_rate": 0.6086956521739131,
+        "valid_rate": 0.7639832427536232,
+        "collisions": 18,
+        "altitude_boundaries": 0,
+        "above_altitude_limit": 0,
+        "below_altitude_limit": 0,
+        "safe_full_routes": 28,
+        "all_checkpoints": 31,
+        "visible_rate": 0.7641870471014492,
+        "end_reasons": {
+          "collision": 18,
+          "completed": 28
+        }
+      },
+      "figure-eight": {
+        "episodes": 54,
+        "successes": 49,
+        "success_rate": 0.9074074074074074,
+        "valid_rate": 0.9615802469135802,
+        "collisions": 5,
+        "altitude_boundaries": 0,
+        "above_altitude_limit": 0,
+        "below_altitude_limit": 0,
+        "safe_full_routes": 49,
+        "all_checkpoints": 50,
+        "visible_rate": 0.9616111111111111,
+        "end_reasons": {
+          "completed": 49,
+          "collision": 5
+        }
+      }
+    }
+  },
+  "model": "/root/autodl-tmp/repos/end-end-test/artifacts/2026-12-11/3d-vertical-centering-c1-c2/c2/round-173.zip",
+  "model_sha256": "315180ffd6ddda09c1f188b36b1a8b24b5bb8ddb039a9dbcca83ca945896e6fb",
+  "source_training_config": {
+    "world": "../one_pillar.sdf",
+    "output": "/root/autodl-tmp/results/c2-vertical-centering-512-Ks0k9blv/train",
+    "stage": "C2",
+    "vehicle": "quad",
+    "cube_target": false,
+    "target_visual_scale": 1.0,
+    "ideal_velocity": true,
+    "free_flight_3d": true,
+    "tracking_reward": "safe-effective-tracking",
+    "luo_position_scale": 3.0,
+    "horizontal_fov_penalty": false,
+    "camera_resolution": [
+      256,
+      144
+    ],
+    "observation": "rgb",
+    "observe_target_motion": false,
+    "feedforward": false,
+    "seed": 17,
+    "steps": 1048576,
+    "rtf": 30.0,
+    "device": "cuda",
+    "environments": 8,
+    "rollout_steps": 256,
+    "learning_rate": 0.0001,
+    "resume": "/root/autodl-tmp/results/c1-vertical-centering-3jgAP9Gb/train/final.zip",
+    "clearance_penalty": false,
+    "clearance_threshold": 2.0,
+    "max_clearance_penalty": 0.0,
+    "mirrored_pillar": null,
+    "randomized_c1": false,
+    "target_gap_m": 2.0,
+    "c2_route": "mixed",
+    "smooth_c1_route": false,
+    "transverse_clearance_shaping": true,
+    "c1_pillar_count": 1,
+    "algorithm": "RecurrentPPO",
+    "n_steps": 256,
+    "batch_size": 64,
+    "n_epochs": 5,
+    "gamma": 0.9969894400953795,
+    "gae_lambda": 0.9847298018175751,
+    "clip_range": 0.2,
+    "ent_coef": 0.005,
+    "target_kl": 0.035,
+    "lstm_hidden_size": 96,
+    "control_hz": 20,
+    "camera_hz": 20,
+    "gap_metres": 2.0,
+    "reward": {
+      "valid_tracking_weight": 0.8,
+      "smooth_tracking_weight": 0.19999999999999996,
+      "distance_weight": 0.4,
+      "center_weight": 0.3,
+      "gap_band_m": [
+        1.5,
+        2.5
+      ],
+      "gap_scale_m": 0.95,
+      "bearing_scale_deg": 35.0,
+      "step_scale": 0.3,
+      "lost": 0.0,
+      "collision": -5.0,
+      "clearance_factor_knots": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.3,
+          0.83
+        ],
+        [
+          2.0,
+          1.0
+        ]
+      ],
+      "vertical_center_weight": 0.3,
+      "vertical_center_reference": "normalized_camera_row",
+      "transverse_clearance_shaping": {
+        "gain": 1.0,
+        "lookahead_m": 4.5,
+        "side_confirmation_m": 0.2,
+        "safety_margin_m": 0.1,
+        "reference_frame": "local_route_tangent_at_encounter",
+        "terminal_potential": 0.0,
+        "time_limit_is_terminal": true,
+        "obstacle_sequence": "planned_encounters",
+        "obstacle_extent": "rotated_footprint",
+        "end_encounter": "pursuer_cleared_or_target_left_local_range"
+      }
+    },
+    "flight": {
+      "action_order": [
+        "forward_mps",
+        "lateral_mps",
+        "yaw_rate_radps",
+        "vertical_mps"
+      ],
+      "distance_metric": "euclidean_3d",
+      "spawn_altitude_m": 3.0,
+      "altitude_limits_m": [
+        1.3,
+        4.7
+      ],
+      "max_vertical_speed_mps": 0.8,
+      "target_altitude_amplitude_m": [
+        0.9,
+        1.1
+      ],
+      "target_altitude_profile": "smooth_obstacle_crossings",
+      "target_crossing_vertical_speed_mps": [
+        0.45,
+        0.6
+      ],
+      "target_crossing_direction": "random_first_then_alternating"
+    },
+    "target_route": {
+      "field_size_m": [
+        42.0,
+        84.0
+      ],
+      "pillars": 16,
+      "durations_s": {
+        "weave": 96,
+        "figure-eight": 150
+      },
+      "route_obstacles": 4,
+      "route_selection": "mixed",
+      "target_speed_mps": [
+        0.7,
+        0.8
+      ],
+      "minimum_pillar_surface_separation_m": 6.0,
+      "minimum_target_clearance_m": 0.45,
+      "minimum_turn_radius_m": 2.5
+    }
+  },
+  "success_definition": "complete entire route, pass all four checkpoints, no terminal collision or boundary, effective tracking >= 95%",
+  "routes": {
+    "weave": {
+      "episodes": 46,
+      "successes": 45,
+      "success_rate": 0.9782608695652174,
+      "valid_rate": 0.991598731884058,
+      "collisions": 1,
+      "altitude_boundaries": 0,
+      "above_altitude_limit": 0,
+      "below_altitude_limit": 0,
+      "safe_full_routes": 45,
+      "all_checkpoints": 45,
+      "visible_rate": 0.9916100543478261,
+      "end_reasons": {
+        "completed": 45,
+        "collision": 1
+      }
+    },
+    "figure-eight": {
+      "episodes": 54,
+      "successes": 54,
+      "success_rate": 1.0,
+      "valid_rate": 0.9999444444444444,
+      "collisions": 0,
+      "altitude_boundaries": 0,
+      "above_altitude_limit": 0,
+      "below_altitude_limit": 0,
+      "safe_full_routes": 54,
+      "all_checkpoints": 54,
+      "visible_rate": 1.0,
+      "end_reasons": {
+        "completed": 54
+      }
+    }
+  },
+  "results": [
+    {
+      "seed": 28400,
+      "return_": 879.4185578586206,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.19334374407068242,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06825174231742727,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 26.450000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5056559942990901
+        },
+        {
+          "time_s": 67.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5056577349460678
+        },
+        {
+          "time_s": 93.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.505655818352766
+        },
+        {
+          "time_s": 132.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.505657626465501
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.9160962546447449,
+      "final_altitude_m": 3.0794667450524873,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.40726038050077085,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28401,
+      "return_": 873.581516080507,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.22969502464861383,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06978088776479001,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 25.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5956130093581979
+        },
+        {
+          "time_s": 64.7,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5956152757081412
+        },
+        {
+          "time_s": 88.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5956125812780044
+        },
+        {
+          "time_s": 129.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5956153923749863
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.7975000922747377,
+      "final_altitude_m": 3.0602235272899225,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.12320034446251044,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28402,
+      "return_": 550.083349774641,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.13933711289168688,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07538626231688215,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 10.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5240309678435207
+        },
+        {
+          "time_s": 29.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5240446928855125
+        },
+        {
+          "time_s": 53.85,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5240467971384621
+        },
+        {
+          "time_s": 73.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5240451741372976
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.663456352217817,
+      "final_altitude_m": 3.021576781999325,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.2083310736869506,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28403,
+      "return_": 555.6685145854473,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.19688690626694935,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07244934111037674,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 11.850000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.47407266827645955
+        },
+        {
+          "time_s": 35.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.47408290950424536
+        },
+        {
+          "time_s": 58.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.474083001945651
+        },
+        {
+          "time_s": 82.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4740832181950516
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6738834499844313,
+      "final_altitude_m": 3.0691544791869867,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.5052207148336397,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28404,
+      "return_": 884.115494774263,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1575238566696107,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.0713966708398219,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 23.6,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.45619648813480573
+        },
+        {
+          "time_s": 65.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.45619878181307527
+        },
+        {
+          "time_s": 88.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4561964738226898
+        },
+        {
+          "time_s": 132.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4561988432350361
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.3893786688243066,
+      "final_altitude_m": 3.0706181233748793,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.7429994246426032,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28405,
+      "return_": 879.2770738758967,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.19246108113842797,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07066477879235555,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 25.85,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4862097028828227
+        },
+        {
+          "time_s": 68.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4862115716156534
+        },
+        {
+          "time_s": 92.35000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.48620930913719107
+        },
+        {
+          "time_s": 132.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4862114540801965
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.7391883704503581,
+      "final_altitude_m": 3.1157705788873153,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.6827500724906697,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28406,
+      "return_": 879.2108733955862,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.19006438117851795,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07260740160652786,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 23.400000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.49011302217707886
+        },
+        {
+          "time_s": 67.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.49011566320613653
+        },
+        {
+          "time_s": 92.05000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.49011337237582886
+        },
+        {
+          "time_s": 132.85,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.490115491210128
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.8019797958907187,
+      "final_altitude_m": 3.1807954488135874,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.46618044618335597,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28407,
+      "return_": 555.2267226353157,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.16740116489528487,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07795885120794661,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.950000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4953810084646193
+        },
+        {
+          "time_s": 35.7,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4953916587702967
+        },
+        {
+          "time_s": 58.550000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4953913687646949
+        },
+        {
+          "time_s": 80.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.49539113702132376
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6675785314109732,
+      "final_altitude_m": 3.031282697711143,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.38845220238865197,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28408,
+      "return_": 877.3435345606462,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1967411404068893,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07363628369069693,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 25.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5188535723906185
+        },
+        {
+          "time_s": 66.9,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5188555295314945
+        },
+        {
+          "time_s": 89.85000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5188527395999909
+        },
+        {
+          "time_s": 131.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5188555684008822
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.6999568957924327,
+      "final_altitude_m": 3.0672649323753878,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.502157915585374,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28409,
+      "return_": 884.2496561285234,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.181655510148953,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07472052991554917,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 23.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5033293394602989
+        },
+        {
+          "time_s": 67.60000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.503331931321851
+        },
+        {
+          "time_s": 89.60000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5033287327362412
+        },
+        {
+          "time_s": 133.20000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5033319189475272
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.32018722675231,
+      "final_altitude_m": 3.053945268224925,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.895946986228607,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28410,
+      "return_": 552.0546362133258,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.15724963670040845,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08168095605494405,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5369770806441032
+        },
+        {
+          "time_s": 31.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.536989639490697
+        },
+        {
+          "time_s": 57.150000000000006,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5369919174345306
+        },
+        {
+          "time_s": 79.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5369907388994744
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6737584036103159,
+      "final_altitude_m": 3.0270108190365157,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.28382806508418684,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28411,
+      "return_": 554.2325963988523,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.12417960527128889,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07857287247627438,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.8,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5805886937070515
+        },
+        {
+          "time_s": 35.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5806051924678002
+        },
+        {
+          "time_s": 55.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5806031260006073
+        },
+        {
+          "time_s": 76.10000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5806036625942657
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6637641490777637,
+      "final_altitude_m": 3.0843455307371843,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.28475348820993407,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28412,
+      "return_": 556.4780346553802,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.15328022004869782,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07669706118400124,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 11.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5244870520270251
+        },
+        {
+          "time_s": 32.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5244995499281035
+        },
+        {
+          "time_s": 54.150000000000006,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5244998972301929
+        },
+        {
+          "time_s": 75.9,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5244998350186769
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.742156404997738,
+      "final_altitude_m": 3.0734656947664996,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.45332088068848575,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28413,
+      "return_": 555.0543382691095,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.15767277446394198,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07831825046888845,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 11.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.49639926354863917
+        },
+        {
+          "time_s": 32.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.49640914090112176
+        },
+        {
+          "time_s": 56.150000000000006,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.49641050167242184
+        },
+        {
+          "time_s": 83.05000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.49641122439523677
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7031021562638629,
+      "final_altitude_m": 3.07411937061696,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.3343977465391168,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28414,
+      "return_": 551.8116518751934,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1526241145247538,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07778007798460554,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.950000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5407397061487274
+        },
+        {
+          "time_s": 39.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5407555177348922
+        },
+        {
+          "time_s": 59.900000000000006,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5407529034852132
+        },
+        {
+          "time_s": 79.2,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.540752277279859
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6638487241157527,
+      "final_altitude_m": 3.0747321017831557,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.28228798349599377,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28415,
+      "return_": 878.5314449379647,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.20425614991368835,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06920038639689621,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 24.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5769093293640726
+        },
+        {
+          "time_s": 64.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5769118317497579
+        },
+        {
+          "time_s": 88.85000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5769094419043252
+        },
+        {
+          "time_s": 132.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5769120551723628
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.8950817872137073,
+      "final_altitude_m": 3.136351283788677,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.5589863621303617,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28416,
+      "return_": 881.8261487468812,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1605942333501611,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07688119957440864,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 23.85,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.47328165224247876
+        },
+        {
+          "time_s": 67.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.47328406317737937
+        },
+        {
+          "time_s": 89.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.47328105278865884
+        },
+        {
+          "time_s": 132.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4732840106163483
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.1174637886999015,
+      "final_altitude_m": 3.168110970910633,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.5079390687213119,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28417,
+      "return_": 883.0968147295257,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.17237955391312634,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07017632840280524,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 22.650000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5229456434132818
+        },
+        {
+          "time_s": 66.35000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.522948707972759
+        },
+        {
+          "time_s": 89.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5229457875821453
+        },
+        {
+          "time_s": 132.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.522948662870677
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.1906673147760487,
+      "final_altitude_m": 3.135674901679169,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.6296323382191804,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28418,
+      "return_": 559.0508976612451,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1415315500069372,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07858174490611577,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 11.3,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5737694031645102
+        },
+        {
+          "time_s": 31.700000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5737822054581976
+        },
+        {
+          "time_s": 61.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5737852077728878
+        },
+        {
+          "time_s": 82.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.573782674235348
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6674409453002512,
+      "final_altitude_m": 3.082355377674095,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.45211569181504807,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28419,
+      "return_": 884.9978924893833,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.14453033783797653,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07718503826135828,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 22.6,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.525239830091504
+        },
+        {
+          "time_s": 65.9,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.525242905505312
+        },
+        {
+          "time_s": 88.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5252399220780912
+        },
+        {
+          "time_s": 132.45000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5252429264890601
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.3610476257345834,
+      "final_altitude_m": 3.0664589482173277,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.9552497410897549,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28420,
+      "return_": 883.2515325880471,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.18145087915712743,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07475189285777004,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 24.400000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5325752244930282
+        },
+        {
+          "time_s": 65.85000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.532577627314641
+        },
+        {
+          "time_s": 89.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5325750367627968
+        },
+        {
+          "time_s": 131.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5325776211443678
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.1890609926929854,
+      "final_altitude_m": 3.068698753714564,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.7808373342394742,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28421,
+      "return_": 545.0650154848037,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1428339931226514,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07799707635372183,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5161595145217213
+        },
+        {
+          "time_s": 30.900000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.516172649689759
+        },
+        {
+          "time_s": 52.800000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5161734515257788
+        },
+        {
+          "time_s": 73.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5161728755164408
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7453846421424106,
+      "final_altitude_m": 3.0725639494881007,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.09839371534708376,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28422,
+      "return_": 553.6827976322121,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.12112193704907141,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07469952682627622,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.350000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.48748063981384426
+        },
+        {
+          "time_s": 35.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4874960490343305
+        },
+        {
+          "time_s": 54.1,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4874938538796769
+        },
+        {
+          "time_s": 75.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48749503191888977
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6967232406961366,
+      "final_altitude_m": 3.0699507948942446,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.4148475857995464,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28423,
+      "return_": 879.5988699678616,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1662585673339081,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.0698466913294973,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 23.150000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5008172774437991
+        },
+        {
+          "time_s": 66.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.500820005508853
+        },
+        {
+          "time_s": 89.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5008172271739308
+        },
+        {
+          "time_s": 131.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5008199791561196
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.852477555649853,
+      "final_altitude_m": 3.1317562816478124,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.3821743030897935,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28424,
+      "return_": 335.33733961372866,
+      "valid": 0.6135416666666667,
+      "visible": 0.6140625,
+      "gap_mae": 0.07677290979917156,
+      "collision": true,
+      "ended_early": true,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.09290590454407366,
+      "steps": 1179,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 10.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5880674209808756
+        },
+        {
+          "time_s": 29.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5880824050647782
+        },
+        {
+          "time_s": 57.2,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5880859855186316
+        }
+      ],
+      "route_checkpoints_reached": 3,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6699180770889643,
+      "final_altitude_m": 3.8312002515869144,
+      "end_time_s": 58.95,
+      "min_pursuer_clearance_m": 0.0,
+      "altitude_breach": false,
+      "safe_full_route": false,
+      "success_at_95_percent": false,
+      "end_reason": "collision"
+    },
+    {
+      "seed": 28425,
+      "return_": 556.5979508429022,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.11225134192295042,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08428326231317532,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.700000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.47885813739712013
+        },
+        {
+          "time_s": 39.050000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4788728811930465
+        },
+        {
+          "time_s": 58.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4788703596736621
+        },
+        {
+          "time_s": 83.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4788720643263744
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.660830575300779,
+      "final_altitude_m": 3.0711093487590504,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.1663745476873779,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28426,
+      "return_": 555.2401299474195,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.11685623831735188,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08089478252235946,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 10.8,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4934611892058349
+        },
+        {
+          "time_s": 30.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.49347310545286405
+        },
+        {
+          "time_s": 51.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.49347415007855666
+        },
+        {
+          "time_s": 75.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4934751441677321
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.688513728728003,
+      "final_altitude_m": 3.027351487558343,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.238056598485639,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28427,
+      "return_": 877.7434639852424,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.21506958518751276,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06945677352655492,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 24.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4526164337580241
+        },
+        {
+          "time_s": 65.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.45261847040604763
+        },
+        {
+          "time_s": 90.60000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4526166302269363
+        },
+        {
+          "time_s": 130.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.45261840607699
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.7121088491247949,
+      "final_altitude_m": 3.055528380554177,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.33268773865784457,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28428,
+      "return_": 875.0633341070884,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.20028445651039953,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.0710765676644241,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 24.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4551017398451318
+        },
+        {
+          "time_s": 65.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.45510390860391325
+        },
+        {
+          "time_s": 89.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.45510172635465196
+        },
+        {
+          "time_s": 130.95000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4551038613086167
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.7742281840685787,
+      "final_altitude_m": 3.1763385592401088,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.21687025880067218,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28429,
+      "return_": 876.728364823925,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.22923576868112838,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07276964352662865,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 27.200000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5061682451078475
+        },
+        {
+          "time_s": 66.3,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5061696965274631
+        },
+        {
+          "time_s": 91.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5061677679302079
+        },
+        {
+          "time_s": 128.20000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5061695168972236
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.043970946448204,
+      "final_altitude_m": 3.1551874585822164,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.2974135993839595,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28430,
+      "return_": 557.2733322349873,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.14779769244814087,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07943968884873306,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5238146079636241
+        },
+        {
+          "time_s": 31.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5238288287076998
+        },
+        {
+          "time_s": 51.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5238287272595876
+        },
+        {
+          "time_s": 76.10000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5238304371429958
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7143811495972885,
+      "final_altitude_m": 3.076152730509642,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.3810652886750232,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28431,
+      "return_": 883.337559236765,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.17021292317527947,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07431524696920268,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 23.450000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5093480158179364
+        },
+        {
+          "time_s": 67.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5093507443515488
+        },
+        {
+          "time_s": 89.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5093472938188448
+        },
+        {
+          "time_s": 133.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5093507418977694
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.3257083942716947,
+      "final_altitude_m": 3.092465856224285,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.8204875128419469,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28432,
+      "return_": 876.8511001279693,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.23829087891098671,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.0726175670757331,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 26.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5036352322301951
+        },
+        {
+          "time_s": 66.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5036368534889224
+        },
+        {
+          "time_s": 91.60000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5036350212901297
+        },
+        {
+          "time_s": 130.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5036368051771056
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.9263861789338315,
+      "final_altitude_m": 3.058834656905384,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.23823317683359593,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28433,
+      "return_": 880.0136075758925,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.18366278266157307,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07083555297432463,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 23.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.559681725176846
+        },
+        {
+          "time_s": 66.35000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5596846378879317
+        },
+        {
+          "time_s": 90.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5596818295298345
+        },
+        {
+          "time_s": 134.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.55968469438052
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.8203690098827934,
+      "final_altitude_m": 3.035206740256406,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.4768484180654551,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28434,
+      "return_": 877.6425582514344,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1892428481617142,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07133113988663556,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 24.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5699609775570291
+        },
+        {
+          "time_s": 65.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5699634976762624
+        },
+        {
+          "time_s": 90.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5699608971676895
+        },
+        {
+          "time_s": 132.3,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.569963539605487
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.7621527556716856,
+      "final_altitude_m": 3.0383148480579214,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.14902510309443573,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28435,
+      "return_": 880.4516813424844,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.18500479251239152,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06957608404807325,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 22.650000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4771866848692685
+        },
+        {
+          "time_s": 67.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.47718951130052645
+        },
+        {
+          "time_s": 88.60000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4771863040794244
+        },
+        {
+          "time_s": 131.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.47718945505743626
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.7366914352241993,
+      "final_altitude_m": 3.039083897490027,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.4424483237441758,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28436,
+      "return_": 548.2640182011124,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1543437164602692,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08079793417837348,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5649437709790295
+        },
+        {
+          "time_s": 33.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5649578002485001
+        },
+        {
+          "time_s": 59.300000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.56495896036453
+        },
+        {
+          "time_s": 79.35000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5649566725581234
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7662841441405119,
+      "final_altitude_m": 3.0199869690090515,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.1047932936591597,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28437,
+      "return_": 877.7057645052852,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.16024242438559402,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07649970144001896,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 24.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.45042091200545364
+        },
+        {
+          "time_s": 67.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4504230160995437
+        },
+        {
+          "time_s": 89.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.45042000959885975
+        },
+        {
+          "time_s": 132.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.45042297416798327
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.7771717745404687,
+      "final_altitude_m": 3.1859126740694,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.15499575688654285,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28438,
+      "return_": 553.5580732453424,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.12935952474554174,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08238538551671647,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48858216295327495
+        },
+        {
+          "time_s": 31.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4885931586771086
+        },
+        {
+          "time_s": 53.300000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48859378687937216
+        },
+        {
+          "time_s": 72.8,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4885927505573573
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6911524546064236,
+      "final_altitude_m": 3.0283859341032766,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.16425876222089153,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28439,
+      "return_": 882.5446652360431,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.15638727149234247,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07798658209183616,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 22.700000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5140030469178836
+        },
+        {
+          "time_s": 67.2,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.514006080060101
+        },
+        {
+          "time_s": 89.7,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5140029737046081
+        },
+        {
+          "time_s": 134.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5140060704050242
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.1514664329720794,
+      "final_altitude_m": 3.1473164382204475,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.5508440477174202,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28440,
+      "return_": 880.3448288004909,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1864042907979749,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06967849868217833,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 23.900000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5550220713422416
+        },
+        {
+          "time_s": 65.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5550247564812771
+        },
+        {
+          "time_s": 89.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5550219342197504
+        },
+        {
+          "time_s": 132.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.55502483719021
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.9831678836183677,
+      "final_altitude_m": 3.111357145700589,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.636002740895285,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28441,
+      "return_": 552.8476405183566,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.17338164006451878,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06888032047048841,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 11.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5811064983255321
+        },
+        {
+          "time_s": 36.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5811223721390935
+        },
+        {
+          "time_s": 62.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5811224853818597
+        },
+        {
+          "time_s": 83.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.581120694889572
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6807216754938683,
+      "final_altitude_m": 3.082436658833172,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.39261217807488424,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28442,
+      "return_": 555.909738672516,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.11650315954238141,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08672515844271476,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 10.700000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4564614317186333
+        },
+        {
+          "time_s": 29.3,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4564723976473761
+        },
+        {
+          "time_s": 58.300000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.45647559040972396
+        },
+        {
+          "time_s": 82.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4564746042129908
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6953615969535014,
+      "final_altitude_m": 3.040982803236696,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.2269376896666104,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28443,
+      "return_": 882.204814590656,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1966759836374221,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07515315397759745,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 25.6,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5666514141713375
+        },
+        {
+          "time_s": 66.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5666535443699594
+        },
+        {
+          "time_s": 90.05000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5666509245769014
+        },
+        {
+          "time_s": 129.45000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5666534674971224
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.3271373600819445,
+      "final_altitude_m": 3.1901766399107743,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.7933393864067635,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28444,
+      "return_": 884.4418022002976,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.15900385265552894,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06989199932942868,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 23.6,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5387593357231069
+        },
+        {
+          "time_s": 67.7,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5387621733017056
+        },
+        {
+          "time_s": 90.05000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5387588785062825
+        },
+        {
+          "time_s": 132.95000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5387621087042138
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.286806124687828,
+      "final_altitude_m": 3.087384494487213,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.88194715866207,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28445,
+      "return_": 881.4829003814608,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1603635201376763,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.0692373045181852,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 22.700000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5550781981133301
+        },
+        {
+          "time_s": 66.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5550814224395406
+        },
+        {
+          "time_s": 88.55000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5550780378680464
+        },
+        {
+          "time_s": 132.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5550814251967573
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.8087570086625584,
+      "final_altitude_m": 3.1017085929214843,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.4618971233843502,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28446,
+      "return_": 883.8787175925189,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1639080334486916,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07610847720966943,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 22.8,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4935224577721975
+        },
+        {
+          "time_s": 66.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4935252756742603
+        },
+        {
+          "time_s": 88.55000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.49352235301455494
+        },
+        {
+          "time_s": 132.95000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4935253311257526
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.3642591524580767,
+      "final_altitude_m": 3.0519258943572667,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.7809807650240673,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28447,
+      "return_": 869.3856064368563,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.22933657388818487,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06817033473184143,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 24.85,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5061359545130895
+        },
+        {
+          "time_s": 67.2,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5061381637539775
+        },
+        {
+          "time_s": 92.30000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5061360212967436
+        },
+        {
+          "time_s": 131.85,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5061379936799071
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.662962691533169,
+      "final_altitude_m": 3.0870925743505313,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.0,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28448,
+      "return_": 876.685975404565,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.20087018193794098,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07380138269459745,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 24.85,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5290410955181901
+        },
+        {
+          "time_s": 64.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.529043230219477
+        },
+        {
+          "time_s": 88.7,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5290409191089918
+        },
+        {
+          "time_s": 131.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5290434101660235
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.9057507885560112,
+      "final_altitude_m": 3.0618178175017214,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.5330413012585068,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28449,
+      "return_": 553.7574367378955,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1404125663246558,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08195931476735811,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.48747239443548196
+        },
+        {
+          "time_s": 35.050000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48748634149450076
+        },
+        {
+          "time_s": 55.1,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.48748475027771576
+        },
+        {
+          "time_s": 79.80000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4874864505225318
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6833024057829127,
+      "final_altitude_m": 3.0702888529561534,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.22713704562264328,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28450,
+      "return_": 879.0806088118019,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.20819732949322028,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07316805364909662,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 24.400000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5289146004319356
+        },
+        {
+          "time_s": 66.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5289170283994338
+        },
+        {
+          "time_s": 91.10000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5289146449188031
+        },
+        {
+          "time_s": 131.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5289169299257424
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.0291966034746358,
+      "final_altitude_m": 3.0982329354248823,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.3535980036171403,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28451,
+      "return_": 548.1875261482852,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.12244228034331597,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08147695795182427,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.9,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4797332745950911
+        },
+        {
+          "time_s": 31.700000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4797453148778974
+        },
+        {
+          "time_s": 50.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4797442636520888
+        },
+        {
+          "time_s": 75.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4797466143533047
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7031153803982388,
+      "final_altitude_m": 3.068261493351317,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.04149579950666449,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28452,
+      "return_": 882.8857496402237,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.16994993020520868,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07456868693463696,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 22.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5150582856677044
+        },
+        {
+          "time_s": 66.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5150613503274659
+        },
+        {
+          "time_s": 87.7,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.515057760718669
+        },
+        {
+          "time_s": 132.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5150613700745676
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.183676552119316,
+      "final_altitude_m": 3.061301854774346,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.8439727328409566,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28453,
+      "return_": 550.9023425701627,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1625204448207186,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07516503486251833,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48672505803927457
+        },
+        {
+          "time_s": 40.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.48673848723534974
+        },
+        {
+          "time_s": 61.150000000000006,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48673628589697593
+        },
+        {
+          "time_s": 80.7,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.48673563147893617
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6671682679380933,
+      "final_altitude_m": 3.0299874878302213,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.2231563135052729,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28454,
+      "return_": 883.9407446533066,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.2018204706513613,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.0708068189831797,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 23.900000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5437286163650068
+        },
+        {
+          "time_s": 67.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5437313284641565
+        },
+        {
+          "time_s": 89.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5437280748467899
+        },
+        {
+          "time_s": 131.1,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5437312404546635
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.3684424902645165,
+      "final_altitude_m": 3.024319113381202,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.9770982446555075,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28455,
+      "return_": 885.0955614945028,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.18707774621894685,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07291038327476279,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 24.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5089330550907523
+        },
+        {
+          "time_s": 66.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5089354209592756
+        },
+        {
+          "time_s": 89.7,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5089328404621973
+        },
+        {
+          "time_s": 134.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5089355585077815
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.4858739494056399,
+      "final_altitude_m": 3.1482998727634492,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.8299023927279007,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28456,
+      "return_": 886.6490808818464,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.17705517753755434,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07038393098309373,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 22.650000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.47187619617644394
+        },
+        {
+          "time_s": 66.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4718789799819145
+        },
+        {
+          "time_s": 88.05000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4718757016722197
+        },
+        {
+          "time_s": 131.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.47187894278356346
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.4739924284800698,
+      "final_altitude_m": 3.070474197603758,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 1.2824829962311584,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28457,
+      "return_": 884.599334233167,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.16040993765713257,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07435217226797022,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 22.950000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.45831922595407804
+        },
+        {
+          "time_s": 66.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.458321793497829
+        },
+        {
+          "time_s": 89.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4583194202835905
+        },
+        {
+          "time_s": 132.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4583217550420571
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.4433282242279555,
+      "final_altitude_m": 3.0608543047867536,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.7928467052774585,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28458,
+      "return_": 555.7147383886505,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.13112904854464055,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08115746029183701,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 10.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5032519682162473
+        },
+        {
+          "time_s": 35.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5032668166873933
+        },
+        {
+          "time_s": 56.550000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.503265604617269
+        },
+        {
+          "time_s": 76.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5032649572267012
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6951291434233824,
+      "final_altitude_m": 3.026190023981032,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.43135335200448854,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28459,
+      "return_": 876.1829745427991,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.20873907873059083,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06926862063205909,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 25.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.474627699929302
+        },
+        {
+          "time_s": 66.8,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4746295566950476
+        },
+        {
+          "time_s": 91.60000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.47462752814406706
+        },
+        {
+          "time_s": 131.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.474629468843375
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.8126666414294474,
+      "final_altitude_m": 3.1009436160139754,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.21856203803304838,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28460,
+      "return_": 884.5729307144898,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.17390472268501436,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07657618192992532,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 22.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.48969011958025277
+        },
+        {
+          "time_s": 66.60000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4896929620366386
+        },
+        {
+          "time_s": 88.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4896896133916151
+        },
+        {
+          "time_s": 130.9,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48969291515762237
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.4582270955926957,
+      "final_altitude_m": 3.188738931752733,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.8015864245261,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28461,
+      "return_": 555.3070868103515,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.20913318215555396,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07910307005172744,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.450000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5455598417797347
+        },
+        {
+          "time_s": 33.050000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5455721395675805
+        },
+        {
+          "time_s": 60.150000000000006,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5455738924665532
+        },
+        {
+          "time_s": 83.7,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5455729025493206
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6841322470013464,
+      "final_altitude_m": 3.032910916190582,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.6409298730793268,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28462,
+      "return_": 553.5628812059181,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1710837536948904,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07748737774928172,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 11.9,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5937603588418039
+        },
+        {
+          "time_s": 32.85,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.593772032344404
+        },
+        {
+          "time_s": 55.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5937728357094052
+        },
+        {
+          "time_s": 83.35000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5937744463193706
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6801744120912885,
+      "final_altitude_m": 3.083564461600047,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.32649264672926503,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28463,
+      "return_": 556.1802667057523,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1488373306963278,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07897118009565236,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.350000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5194890022645637
+        },
+        {
+          "time_s": 33.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5195011863594701
+        },
+        {
+          "time_s": 53.300000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5195001860789272
+        },
+        {
+          "time_s": 74.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.519500827114241
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7409472613724186,
+      "final_altitude_m": 3.027196982223531,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.30315093741919036,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28464,
+      "return_": 876.1584111995326,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1932107551705548,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07436206845775649,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 22.650000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.48777607549638446
+        },
+        {
+          "time_s": 66.3,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4877789317437031
+        },
+        {
+          "time_s": 90.30000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.48777650285627416
+        },
+        {
+          "time_s": 131.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48777878252240114
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.8541634078466644,
+      "final_altitude_m": 3.0867965740896706,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.22407209798492986,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28465,
+      "return_": 556.7516258745213,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1808139478197804,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.0785825799851612,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 11.8,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5383291572609927
+        },
+        {
+          "time_s": 33.1,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5383401706713542
+        },
+        {
+          "time_s": 56.6,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5383410410376488
+        },
+        {
+          "time_s": 80.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5383411740228539
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6601544591790658,
+      "final_altitude_m": 3.0727645343914634,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.6494858922541002,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28466,
+      "return_": 883.1531606810337,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1829978220289451,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07354370075289844,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 23.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5236334440359958
+        },
+        {
+          "time_s": 67.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5236362950700535
+        },
+        {
+          "time_s": 89.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5236330635159625
+        },
+        {
+          "time_s": 132.20000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.52363618605348
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.1446905545853017,
+      "final_altitude_m": 3.059846106320605,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.550900204611284,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28467,
+      "return_": 555.5277059528897,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.11356930804504485,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08404676670805399,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 10.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4843854113874446
+        },
+        {
+          "time_s": 29.6,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.48439742187319723
+        },
+        {
+          "time_s": 51.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48439890828091414
+        },
+        {
+          "time_s": 75.85000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.484399538479483
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6935234474157355,
+      "final_altitude_m": 3.0275577938184237,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.29773473207319356,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28468,
+      "return_": 556.1337481586443,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.17390979694191255,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08311155740745695,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 12.100000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5838884778504116
+        },
+        {
+          "time_s": 35.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5839005421995491
+        },
+        {
+          "time_s": 62.400000000000006,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5839015155806404
+        },
+        {
+          "time_s": 83.10000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5838992686100486
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.677620357378671,
+      "final_altitude_m": 3.037796738203631,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.2310622316792052,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28469,
+      "return_": 879.4951955662655,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.16142667958738927,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06977214251316441,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 23.6,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.487255198762897
+        },
+        {
+          "time_s": 67.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4872577340501305
+        },
+        {
+          "time_s": 87.85000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4872541653811435
+        },
+        {
+          "time_s": 132.20000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48725777667295134
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.8920686258882637,
+      "final_altitude_m": 3.121588842719804,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.5608682869210234,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28470,
+      "return_": 882.2161627810864,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.17695594049305685,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06920272604931424,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 24.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48780833100297016
+        },
+        {
+          "time_s": 68.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4878107998088588
+        },
+        {
+          "time_s": 90.05000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4878074943958399
+        },
+        {
+          "time_s": 133.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4878107379444341
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.9761490727107518,
+      "final_altitude_m": 3.049588034674508,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.6122060620304217,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28471,
+      "return_": 554.6630707951413,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1545810495275563,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07354738109084016,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.8,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5514799925878933
+        },
+        {
+          "time_s": 31.700000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5514942374671605
+        },
+        {
+          "time_s": 50.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.551492909766953
+        },
+        {
+          "time_s": 79.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5514968044434543
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7762479320147766,
+      "final_altitude_m": 3.078580395299933,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.39720519257030157,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28472,
+      "return_": 552.945892318079,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.15971977351580105,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08075724326168814,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.9,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5965458944953816
+        },
+        {
+          "time_s": 36.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5965627444323296
+        },
+        {
+          "time_s": 57.800000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5965612010787424
+        },
+        {
+          "time_s": 83.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5965627886600977
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7205273532364269,
+      "final_altitude_m": 3.0868411417677923,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.2803578159390839,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28473,
+      "return_": 875.3004761830489,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.2437819867617596,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.06892832754569483,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 26.700000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.45057093206902543
+        },
+        {
+          "time_s": 66.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4505723550711771
+        },
+        {
+          "time_s": 92.80000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4505708726832047
+        },
+        {
+          "time_s": 132.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4505723550711771
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.9493178548501353,
+      "final_altitude_m": 3.08011614806949,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.3556293398090889,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28474,
+      "return_": 879.6015012021996,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.21220546954890257,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07241553115995027,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 23.8,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.47553134169270983
+        },
+        {
+          "time_s": 65.8,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.47553368467084134
+        },
+        {
+          "time_s": 91.05000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.47553172668608035
+        },
+        {
+          "time_s": 130.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4755335303802344
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.9225836590115655,
+      "final_altitude_m": 3.0601074871234637,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.6132153181984163,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28475,
+      "return_": 873.2872438456528,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.21097283173620252,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07058241160943458,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 25.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4537535245417601
+        },
+        {
+          "time_s": 67.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.45375545172364085
+        },
+        {
+          "time_s": 92.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4537535245417601
+        },
+        {
+          "time_s": 132.1,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.45375534913777216
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.7172986454319106,
+      "final_altitude_m": 3.1003812133334505,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.13955847163978083,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28476,
+      "return_": 557.1458965787897,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1869762189992433,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07557567829052064,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5252530579598069
+        },
+        {
+          "time_s": 32.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5252656659079769
+        },
+        {
+          "time_s": 53.800000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5252656881722917
+        },
+        {
+          "time_s": 79.80000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5252672309615303
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7459876626899635,
+      "final_altitude_m": 3.028094574790442,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.4573505351152518,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28477,
+      "return_": 877.2951422016289,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1972797288935262,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07132916407547658,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 24.900000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5237453068799347
+        },
+        {
+          "time_s": 64.2,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5237473853198082
+        },
+        {
+          "time_s": 88.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5237451778868518
+        },
+        {
+          "time_s": 132.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5237476414969588
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.8083371436325286,
+      "final_altitude_m": 3.059209126606587,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.332725813143712,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28478,
+      "return_": 554.055057080993,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.11252913871955204,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08573197844435491,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4904243089535232
+        },
+        {
+          "time_s": 32.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4904365472247285
+        },
+        {
+          "time_s": 56.300000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4904374553689461
+        },
+        {
+          "time_s": 76.85000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4904361961704229
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7053458363025507,
+      "final_altitude_m": 3.026446803901341,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.1470206125163175,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28479,
+      "return_": 880.3423962669225,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.15392611153514155,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07251818938718727,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 24.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.459262240193139
+        },
+        {
+          "time_s": 68.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.45926456450817277
+        },
+        {
+          "time_s": 90.60000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.45926165237940353
+        },
+        {
+          "time_s": 133.9,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.45926451093170506
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.8301935455905378,
+      "final_altitude_m": 3.1373252300359398,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.19890419163256506,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28480,
+      "return_": 554.3500308015215,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.16853775157868575,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07865887830167008,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.100000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4973764824052562
+        },
+        {
+          "time_s": 33.300000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4973889274357113
+        },
+        {
+          "time_s": 53.050000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.497387834381966
+        },
+        {
+          "time_s": 83.05000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4973908041624586
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6941350821632681,
+      "final_altitude_m": 3.0428346490487383,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.35389993573832285,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28481,
+      "return_": 556.7161366397909,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.09430796262565408,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.09260947949389133,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 10.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48108034066392413
+        },
+        {
+          "time_s": 31.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4810928597349218
+        },
+        {
+          "time_s": 56.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4810942885704961
+        },
+        {
+          "time_s": 75.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4810920034393895
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.662123613011645,
+      "final_altitude_m": 3.0273455778695775,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.1424540834472527,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28482,
+      "return_": 875.2782369147421,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.15131310012288618,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.0799188997417194,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 24.3,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5255407929045486
+        },
+        {
+          "time_s": 67.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5255432910166835
+        },
+        {
+          "time_s": 90.10000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5255402404931964
+        },
+        {
+          "time_s": 131.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5255431938982724
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.6683587133832078,
+      "final_altitude_m": 3.0698878711834507,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.031039498568612107,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28483,
+      "return_": 875.8337439317024,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.21657624286181879,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07076990077623183,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 25.450000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5870455955278864
+        },
+        {
+          "time_s": 65.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5870478203045604
+        },
+        {
+          "time_s": 90.9,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5870455660787766
+        },
+        {
+          "time_s": 132.8,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5870479464612632
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.7568988982148197,
+      "final_altitude_m": 3.0510414460673934,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.4318336848119594,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28484,
+      "return_": 876.1832189137132,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.18871328986345648,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07281488344023095,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 24.85,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.49069462350653126
+        },
+        {
+          "time_s": 68.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.49069680900731605
+        },
+        {
+          "time_s": 90.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4906940435565499
+        },
+        {
+          "time_s": 132.70000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4906967326310063
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.7242151707594326,
+      "final_altitude_m": 3.08959132067859,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.23335803889565337,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28485,
+      "return_": 552.8015054889236,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.14423670144412828,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07622151529939596,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 10.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5667083366501835
+        },
+        {
+          "time_s": 35.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5667246756426447
+        },
+        {
+          "time_s": 55.7,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.566722813149303
+        },
+        {
+          "time_s": 83.85000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5667255541855987
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.730639252872118,
+      "final_altitude_m": 3.0307140969485125,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.2557830365057734,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28486,
+      "return_": 554.3735487699079,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1203212370228297,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08321600742183591,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.45350443809451413
+        },
+        {
+          "time_s": 31.1,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4535169556121321
+        },
+        {
+          "time_s": 51.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.45351686904118615
+        },
+        {
+          "time_s": 75.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4535182303380303
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6644857626750251,
+      "final_altitude_m": 3.065913466904311,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.3151721580977978,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28487,
+      "return_": 546.2923457158824,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1786637196715499,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07885064446555316,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5995232079847312
+        },
+        {
+          "time_s": 34.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5995374882652271
+        },
+        {
+          "time_s": 56.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5995372557321765
+        },
+        {
+          "time_s": 76.80000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5995360372291803
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6647141369559,
+      "final_altitude_m": 3.0173114774003618,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.08460980778212637,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28488,
+      "return_": 551.872069610834,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.18284295014502294,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07352922437105182,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 11.350000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4774973220633427
+        },
+        {
+          "time_s": 37.35,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.47750965632156195
+        },
+        {
+          "time_s": 58.2,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.47750804462173946
+        },
+        {
+          "time_s": 80.55000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.47750863040062264
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7432100276929532,
+      "final_altitude_m": 3.0657399165816424,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.31490603341821993,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28489,
+      "return_": 881.133091632459,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.16086912484745353,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07473180426601761,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 23.950000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5615391314090079
+        },
+        {
+          "time_s": 67.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5615419409257072
+        },
+        {
+          "time_s": 88.65,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5615379710549551
+        },
+        {
+          "time_s": 131.20000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5615418802659633
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.1095114933093608,
+      "final_altitude_m": 3.056893599499017,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.4060444916774708,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28490,
+      "return_": 874.1863023712614,
+      "valid": 0.997,
+      "visible": 1.0,
+      "gap_mae": 0.24699314346553305,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07120473210708168,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 25.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5775691279552131
+        },
+        {
+          "time_s": 64.9,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5775712313415315
+        },
+        {
+          "time_s": 91.55000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5775694219591276
+        },
+        {
+          "time_s": 130.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5775711794087712
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.9967267432537745,
+      "final_altitude_m": 3.027242696527387,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.4060580574266962,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28491,
+      "return_": 882.6169324226754,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1778664482608718,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07508404200000797,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 21.700000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5722362428978478
+        },
+        {
+          "time_s": 65.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5722399919623822
+        },
+        {
+          "time_s": 89.05000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5722371201407572
+        },
+        {
+          "time_s": 131.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.572239935642509
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 1.1629848300087395,
+      "final_altitude_m": 3.0623815453425096,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.6637560911356379,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28492,
+      "return_": 550.9481421382045,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.10873601721361063,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08286109413275076,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 10.600000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.566444679351088
+        },
+        {
+          "time_s": 29.400000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5664588143474525
+        },
+        {
+          "time_s": 52.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5664612038926276
+        },
+        {
+          "time_s": 74.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.566460388444634
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6891310164425328,
+      "final_altitude_m": 3.01919277684763,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.12849235031106604,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28493,
+      "return_": 554.7917293795398,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.16076681474868426,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07756507527871825,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 11.700000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4701043028623797
+        },
+        {
+          "time_s": 33.300000000000004,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4701142785134671
+        },
+        {
+          "time_s": 56.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.47011475150412707
+        },
+        {
+          "time_s": 82.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.47011556187672277
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7089361765610995,
+      "final_altitude_m": 3.0723368149436867,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.1893769629017552,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28494,
+      "return_": 554.5698316979955,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.13936880890270417,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07491953534422947,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.55,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.48806511891228865
+        },
+        {
+          "time_s": 30.700000000000003,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.48807820256132395
+        },
+        {
+          "time_s": 55.1,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.48807977395531665
+        },
+        {
+          "time_s": 75.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4880782992073218
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.7353295883560564,
+      "final_altitude_m": 3.070429515130822,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.18311575938406827,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28495,
+      "return_": 557.2140810966082,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.14255487200588832,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.08244509537449705,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5332039366713293
+        },
+        {
+          "time_s": 35.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5332157561891826
+        },
+        {
+          "time_s": 55.5,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5332145955018586
+        },
+        {
+          "time_s": 82.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5332167477131478
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6715636070215796,
+      "final_altitude_m": 3.038004216812548,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.28404465179381316,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28496,
+      "return_": 869.4458178581954,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.21679462327801988,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07300878652116842,
+      "steps": 3000,
+      "horizon_steps": 3000,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 24.900000000000002,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5186116135036745
+        },
+        {
+          "time_s": 66.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5186138138334062
+        },
+        {
+          "time_s": 92.2,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5186118491812941
+        },
+        {
+          "time_s": 132.25,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5186137225907927
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "figure-eight",
+      "episode_duration_steps": 3000,
+      "min_target_clearance_m": 0.7482188986881475,
+      "final_altitude_m": 3.063491225745537,
+      "end_time_s": 150.0,
+      "min_pursuer_clearance_m": 0.0031221722838969956,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28497,
+      "return_": 548.3012992018469,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.1405030821966783,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07778680799454633,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 10.700000000000001,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.46876994410395945
+        },
+        {
+          "time_s": 31.3,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4687822354852855
+        },
+        {
+          "time_s": 55.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.4687836052067951
+        },
+        {
+          "time_s": 76.05,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.4687820067335924
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6620545742478843,
+      "final_altitude_m": 3.0665077380649826,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.08073772266643242,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28498,
+      "return_": 554.5981860422571,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.11220640197327206,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07958799392719104,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": 1,
+      "target_crossings": [
+        {
+          "time_s": 11.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5704960173990159
+        },
+        {
+          "time_s": 32.4,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5705102746571011
+        },
+        {
+          "time_s": 51.75,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5705091323955713
+        },
+        {
+          "time_s": 75.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5705113908485071
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6802502400834041,
+      "final_altitude_m": 3.019190810564911,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.2416344684393437,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    },
+    {
+      "seed": 28499,
+      "return_": 557.267326243535,
+      "valid": 1.0,
+      "visible": 1.0,
+      "gap_mae": 0.14232584482477967,
+      "collision": false,
+      "ended_early": false,
+      "occlusion_events": 0,
+      "reacquired": 0,
+      "recovery_times_s": [],
+      "gap_recovery_times_s": [],
+      "altitude_mae_m": 0.07982230705855944,
+      "steps": 1920,
+      "horizon_steps": 1920,
+      "target_first_crossing_direction": -1,
+      "target_crossings": [
+        {
+          "time_s": 11.0,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.5925238870234839
+        },
+        {
+          "time_s": 36.15,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5925401612172099
+        },
+        {
+          "time_s": 55.45,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": -0.592537473793735
+        },
+        {
+          "time_s": 76.95,
+          "altitude_m": 3.0,
+          "vertical_speed_mps": 0.5925387431690865
+        }
+      ],
+      "route_checkpoints_reached": 4,
+      "route_mode": "weave",
+      "episode_duration_steps": 1920,
+      "min_target_clearance_m": 0.6814099541530372,
+      "final_altitude_m": 3.084830077309168,
+      "end_time_s": 96.0,
+      "min_pursuer_clearance_m": 0.21320104313939883,
+      "altitude_breach": false,
+      "safe_full_route": true,
+      "success_at_95_percent": true,
+      "end_reason": "completed"
+    }
+  ]
+}

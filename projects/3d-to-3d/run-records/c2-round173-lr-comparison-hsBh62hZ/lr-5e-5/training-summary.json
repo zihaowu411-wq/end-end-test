@@ -1,0 +1,9 @@
+{
+  "steps": 3059712,
+  "episodes": 20,
+  "mean_return": 706.3641008499999,
+  "valid_rate": 0.9882395833333334,
+  "visible_rate": 0.9939322916666666,
+  "collisions": 1,
+  "passed_episodes": 19
+}
