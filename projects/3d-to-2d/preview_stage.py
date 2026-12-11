@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 from ground_tracking_env import GroundVehicleTracking, ground_tracking_reward
 from run_ground import new_model
-from scene import ARENA_SIZE_M, DRONE_ALTITUDE_M, DRONE_HORIZONTAL_SPEED_MPS, DT, LOW_BLOCKS, NOMINAL_LEAD_M
+from scene import ARENA_SIZE_M, DRONE_ALTITUDE_M, DRONE_HORIZONTAL_SPEED_MPS, DT, NOMINAL_LEAD_M
 from tracking_env import PHYSICS_STEPS, Pose, Pose_V
 
 
@@ -63,7 +63,7 @@ def render_card(env, info, views, destination):
     def box(x,y,wx,wy):
         return (*coord(x-wx/2,y+wy/2),*coord(x+wx/2,y-wy/2))
     if stage==2:
-        for obstacle in LOW_BLOCKS:
+        for obstacle in env.solids:
             d.rectangle(box(obstacle.x,obstacle.y,obstacle.width,obstacle.length),
                         fill="#6b8290",outline="#446371")
         for tunnel in env.tunnels:
@@ -98,9 +98,15 @@ def check_motion_and_capture(stage, seed, output):
         assert np.allclose([info["x"]-start["x"],info["y"]-start["y"]],
                            action*DRONE_HORIZONTAL_SPEED_MPS*DT,atol=1e-4)
         _,info=env.reset(seed=seed)
-        capture_x=-4.0 if stage==1 else -1.27
+        if stage == 1:
+            capture_x = -4.0
+        else:
+            through = [t for t, mode in zip(env.tunnels, env.route.tunnel_modes) if mode == "through"]
+            first = through[0] if through else env.tunnels[0]
+            capture_x = first.x - first.width / 2 - .90
         capture_index=int(np.argmin(abs(env.route.xy[:,0]-capture_x)))
         occluded_inside=visible_after_tunnel=inside=0
+        visited_tunnels=set()
         after=False
         image_written=False
         error_sum=0.0
@@ -121,6 +127,8 @@ def check_motion_and_capture(stage, seed, output):
             min_vertical_clearance=min(min_vertical_clearance,info["obstacle_clearance_vertical_m"])
             if info["target_in_tunnel"]:
                 inside+=1
+                visited_tunnels.update(i for i,tunnel in enumerate(env.tunnels)
+                                       if tunnel.contains_ground_center(info["target_x"], info["target_y"]))
                 occluded_inside+=info["occluded"]
                 after=True
             if after and not info["target_in_tunnel"] and info["visible"]:
@@ -137,20 +145,28 @@ def check_motion_and_capture(stage, seed, output):
         clearance=env.route.minimum_clearance
         assert max_height_error<1e-4
         if stage==2:
-            assert inside and occluded_inside and visible_after_tunnel
-            assert clearance>=.12
-            _,_=env.reset(seed=seed)
-            env._teleport(Pose(-5.35,0.,0.,DRONE_ALTITUDE_M),env.target_pose(0),use_pose_altitude=True)
-            env.advance(3*PHYSICS_STEPS)
-            for _ in range(43):
-                _,_,ended,_,over=env.step([1.,0.])
-                assert not ended and not over["collision"] and over["obstacle_clearance_vertical_m"]>1.79
-            assert over["x"]>-3.5
+            assert visited_tunnels == {i for i, mode in enumerate(env.route.tunnel_modes) if mode == "through"}
+            if "through" in env.route.tunnel_modes:
+                assert inside and occluded_inside and visible_after_tunnel
+            else:
+                assert inside == 0
+            assert clearance >= .12
+            env.reset(seed=seed)
+            block = env.solids[0]
+            start = Pose(block.x - block.width / 2 - .65, block.y, 0., DRONE_ALTITUDE_M)
+            env._teleport(start, env.target_pose(0), use_pose_altitude=True)
+            env.advance(3 * PHYSICS_STEPS)
+            count = math.ceil((block.width + 1.3) / (DRONE_HORIZONTAL_SPEED_MPS * DT))
+            for _ in range(count):
+                _, _, ended, _, over = env.step([1., 0.])
+                assert not ended and not over["collision"] and over["obstacle_clearance_vertical_m"] > 1.79
+            assert over["x"] > block.x + block.width / 2
         return dict(stage=stage,seed=seed,steps=env.duration,altitude_max_error=max_height_error,
                     min_vertical_clearance=min_vertical_clearance,target_minimum_ground_clearance=clearance,
                     tunnel_steps=inside,tunnel_occlusion_steps=occluded_inside,
                     visible_steps_after_tunnel=visible_after_tunnel,
-                    mean_error=error_sum/env.duration,red_pixels_in_preview=red_pixels)
+                    mean_error=error_sum/env.duration,red_pixels_in_preview=red_pixels,
+                    tunnel_modes=list(env.route.tunnel_modes), visited_tunnels=sorted(visited_tunnels))
     finally:
         env.close()
 

@@ -10,10 +10,9 @@ import gymnasium as gym
 import numpy as np
 
 from scene import (
-    ARENA_SIZE_M, CAMERA_HFOV_RAD, CAMERA_PITCH_RAD, CAMERA_Z_OFFSET_M, CAR_BOUND_RADIUS_M,
+    ARENA_SIZE_M, CAMERA_HFOV_RAD, CAMERA_PITCH_RAD, CAMERA_Z_OFFSET_M, CAR_BOUND_RADIUS_M, CAR_ROOF_Z_M,
     CAR_CHASSIS_Z_M, CAR_ROOF_OFFSET_M, DRONE_ALTITUDE_M, DRONE_BOTTOM_OFFSET_M,
-    DRONE_HORIZONTAL_SPEED_MPS, DT, NOMINAL_LEAD_M, RGB_SIZE, STAGE2_GROUND_OBSTACLES,
-    STAGE2_OBSTACLES, STAGE_DURATION_S, TUNNELS, make_ground_route,
+    DRONE_HORIZONTAL_SPEED_MPS, DT, NOMINAL_LEAD_M, RGB_SIZE, STAGE_DURATION_S, make_ground_route,
 )
 
 SHARED = Path(__file__).resolve().parents[2] / "gazebo-occlusion-one-pillar"
@@ -62,14 +61,18 @@ class GroundVehicleTracking(GazeboTracking):
         if stage not in STAGE_DURATION_S:
             raise ValueError("Stage must be 1 or 2")
         self.task_stage = stage
-        self.obstacles = STAGE2_OBSTACLES if stage == 2 else ()
-        self.ground_obstacles = STAGE2_GROUND_OBSTACLES if stage == 2 else ()
-        self.tunnels = TUNNELS if stage == 2 else ()
-        self.maximum_obstacle_height = max((b.top for b in self.obstacles), default=0.0)
-        if self.maximum_obstacle_height >= self.spawn_z - DRONE_BOTTOM_OFFSET_M:
-            raise ValueError("An obstacle reaches the drone's flight envelope")
+        self.set_obstacles(make_ground_route(stage, np.random.default_rng(0)))
         super().__init__(SHARED / "one_pillar.sdf", directory, stage="A", record=record,
                          rtf=rtf, remove_pillar=True, camera_resolution=RGB_SIZE)
+
+    def set_obstacles(self, route):
+        self.solids = route.solids
+        self.tunnels = route.tunnels
+        self.obstacles = (*self.solids, *(part for tunnel in self.tunnels for part in tunnel.components()))
+        self.ground_obstacles = tuple(block for block in self.obstacles if block.base_z <= CAR_ROOF_Z_M)
+        self.maximum_obstacle_height = max((block.top for block in self.obstacles), default=0.0)
+        if self.maximum_obstacle_height >= self.spawn_z - DRONE_BOTTOM_OFFSET_M:
+            raise ValueError("An obstacle reaches the drone's flight envelope")
 
     def build_world(self, template, output, rtf):
         tree = ET.parse(template)
@@ -131,6 +134,11 @@ class GroundVehicleTracking(GazeboTracking):
         self.elapsed = 0
         self.valid_steps = 0
         self.route = make_ground_route(self.task_stage, self.np_random)
+        self.set_obstacles(self.route)
+        obstacle_poses = tuple(
+            (f"low_block_{index:02d}", Pose(block.x, block.y, z=block.base_z + block.height / 2))
+            for index, block in enumerate(self.obstacles, 1)
+        )
         self.duration = len(self.route.xy) - 1
         target = self.target_pose(0)
         direction = self.np_random.uniform(-math.pi, math.pi)
@@ -138,7 +146,7 @@ class GroundVehicleTracking(GazeboTracking):
         start = Pose(target.x - NOMINAL_LEAD_M + gap * math.cos(direction), target.y + gap * math.sin(direction),
                      0.0, self.spawn_z)
         for _ in range(self.reset_attempts):
-            self._teleport(start, target, use_pose_altitude=True)
+            self._teleport(start, target, pillars=obstacle_poses, use_pose_altitude=True)
             pursuer, observed_target, collided = self.advance(4 * PHYSICS_STEPS)
             if (not collided and math.dist((pursuer.x,pursuer.y,pursuer.z),(start.x,start.y,start.z)) < .025
                     and math.dist((observed_target.x,observed_target.y,observed_target.z),
@@ -175,6 +183,7 @@ class GroundVehicleTracking(GazeboTracking):
                     camera_u=u, camera_v=v, visible=visible, occluded=occluded,
                     valid=visible and error <= TRACK_RADIUS_M and not failed, collision=bool(collided),
                     target_in_tunnel=any(t.contains_ground_center(target.x, target.y) for t in self.tunnels),
+                    tunnel_itinerary="/".join(self.route.tunnel_modes),
                     outside=outside, altitude_allowed=altitude_allowed, failed=bool(failed),
                     obstacle_clearance_vertical_m=margin, target_clearance_m=clearance,
                     episode_duration_steps=self.duration, image_stamp_ns=self.image_stamp, sim_stamp_ns=self.sim_stamp)
