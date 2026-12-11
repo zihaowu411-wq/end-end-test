@@ -18,7 +18,7 @@ import torch
 
 from ground_tracking_env import GroundVehicleTracking
 from tracking_env import GAMMA
-from train import FollowingCNN, GAE_LAMBDA
+from train import FollowingCNN, GAE_LAMBDA, Progress
 
 
 def create_environment(directory, stage):
@@ -47,7 +47,8 @@ def train_model(args):
                                       n_steps=args.rollout_steps, learning_rate=args.learning_rate)
         else:
             model = new_model(env, args.seed, args.device, args.rollout_steps, args.learning_rate)
-        model.learn(args.updates*args.environments*args.rollout_steps, reset_num_timesteps=not args.resume)
+        steps = args.updates * args.environments * args.rollout_steps
+        model.learn(steps, callback=Progress(args.output), reset_num_timesteps=not args.resume)
         model.save(args.output/"final.zip")
     finally:
         env.close()
