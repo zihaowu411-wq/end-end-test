@@ -1,0 +1,202 @@
+"""Fixed-altitude X3 following a red differential-drive vehicle with RGB."""
+
+from copy import deepcopy
+import math
+from pathlib import Path
+import sys
+import xml.etree.ElementTree as ET
+
+import gymnasium as gym
+import numpy as np
+
+from scene import (
+    ARENA_SIZE_M, CAMERA_HFOV_RAD, CAMERA_PITCH_RAD, CAMERA_Z_OFFSET_M, CAR_BOUND_RADIUS_M,
+    CAR_CHASSIS_Z_M, CAR_ROOF_OFFSET_M, DRONE_ALTITUDE_M, DRONE_BOTTOM_OFFSET_M,
+    DRONE_HORIZONTAL_SPEED_MPS, DT, NOMINAL_LEAD_M, RGB_SIZE, STAGE2_GROUND_OBSTACLES,
+    STAGE2_OBSTACLES, STAGE_DURATION_S, TUNNELS, make_ground_route,
+)
+
+SHARED = Path(__file__).resolve().parents[2] / "gazebo-occlusion-one-pillar"
+sys.path.insert(0, str(SHARED / "visual-tracking"))
+
+from quad_tracking_env import X3_ASSETS, X3_DEMO, set_visual_color, x3_model
+from tracking_env import GazeboTracking, PHYSICS_STEPS, Pose, write_world
+
+
+TRACK_RADIUS_M = 0.70
+DISTANCE_SCALE_M = 0.85
+SMOOTH_WEIGHT = 0.65
+VALID_WEIGHT = 0.35
+LOST_PENALTY = 0.15
+FAILURE_REWARD = -5.0
+CAMERA_TAN = math.tan(CAMERA_HFOV_RAD / 2)
+
+
+def ground_tracking_reward(error, visible, failed=False):
+    if failed:
+        return FAILURE_REWARD
+    distance_score = 1 / (1 + (error / DISTANCE_SCALE_M) ** 2)
+    valid = visible and error <= TRACK_RADIUS_M
+    return SMOOTH_WEIGHT * distance_score + VALID_WEIGHT * valid - LOST_PENALTY * (not visible)
+
+
+def hold_kinematic_pose(model):
+    for plugin in model.findall("plugin"):
+        model.remove(plugin)
+    for link in model.findall("link"):
+        gravity = link.find("gravity")
+        if gravity is None:
+            gravity = ET.SubElement(link, "gravity")
+        gravity.text = "false"
+    ET.SubElement(model, "plugin", filename="gz-sim-velocity-control-system",
+                  name="gz::sim::systems::VelocityControl")
+
+
+class GroundVehicleTracking(GazeboTracking):
+    """Use synchronized Gazebo rendering with ideal horizontal velocity control."""
+
+    neutral_action = (0.0, 0.0)
+    spawn_z = DRONE_ALTITUDE_M
+
+    def __init__(self, directory, stage=1, *, record=False, rtf=30):
+        if stage not in STAGE_DURATION_S:
+            raise ValueError("Stage must be 1 or 2")
+        self.task_stage = stage
+        self.obstacles = STAGE2_OBSTACLES if stage == 2 else ()
+        self.ground_obstacles = STAGE2_GROUND_OBSTACLES if stage == 2 else ()
+        self.tunnels = TUNNELS if stage == 2 else ()
+        self.maximum_obstacle_height = max((b.top for b in self.obstacles), default=0.0)
+        if self.maximum_obstacle_height >= self.spawn_z - DRONE_BOTTOM_OFFSET_M:
+            raise ValueError("An obstacle reaches the drone's flight envelope")
+        super().__init__(SHARED / "one_pillar.sdf", directory, stage="A", record=record,
+                         rtf=rtf, remove_pillar=True, camera_resolution=RGB_SIZE)
+
+    def build_world(self, template, output, rtf):
+        tree = ET.parse(template)
+        world = tree.getroot().find("world")
+        for size in world.findall("model[@name='floor']//box/size"):
+            size.text = f"{ARENA_SIZE_M[0]} {ARENA_SIZE_M[1]} 0.12"
+        old_pursuer = world.find("model[@name='pursuer']")
+        camera = deepcopy(old_pursuer.find("link/sensor[@name='front_rgb']"))
+        camera.find("pose").text = f"0 0 {CAMERA_Z_OFFSET_M} 0 {CAMERA_PITCH_RAD} 0"
+        camera.find("camera/horizontal_fov").text = str(CAMERA_HFOV_RAD)
+        source = ET.parse(X3_ASSETS / "model.sdf").getroot().find("model")
+        demo = ET.parse(X3_DEMO).getroot().find("world/include")
+        pursuer = x3_model("pursuer", f"-7 -0.65 {self.spawn_z} 0 0 0", "0.03 0.27 0.95 1",
+                           source, demo)
+        pursuer.find("link[@name='chassis']").append(camera)
+        hold_kinematic_pose(pursuer)
+        world.remove(old_pursuer)
+        world.append(pursuer)
+        car = world.find("model[@name='target']")
+        car.find("pose").text = f"-7 0 {CAR_CHASSIS_Z_M} 0 0 0"
+        hold_kinematic_pose(car)
+        for wheel_joint in car.findall("joint"):
+            wheel_joint.set("type", "fixed")
+            axis = wheel_joint.find("axis")
+            if axis is not None:
+                wheel_joint.remove(axis)
+        for name in ("body", "top"):
+            set_visual_color(car.find(f"link[@name='chassis']/visual[@name='{name}']"), "0.99 0.055 0.035 1")
+        block_template = world.find("model[@name='pillar']")
+        for index, block in enumerate(self.obstacles, 1):
+            item = deepcopy(block_template)
+            item.set("name", f"low_block_{index:02d}")
+            item.find("pose").text = f"{block.x} {block.y} {block.base_z + block.height / 2} 0 0 0"
+            for size in item.findall(".//box/size"):
+                size.text = f"{block.width} {block.length} {block.height}"
+            for visual in item.findall(".//visual"):
+                set_visual_color(visual, "0.66 0.77 0.86 1")
+            world.append(item)
+        modified = output.with_name("ground-tracking-template.sdf")
+        tree.write(modified, encoding="utf-8", xml_declaration=True)
+        write_world(modified, output, "A", self.record, rtf, remove_pillar=True,
+                    camera_resolution=self.camera_resolution)
+        if self.record:
+            rendered = ET.parse(output)
+            observer = rendered.getroot().find("world/model[@name='overview']")
+            observer.find("pose").text = f"-10 -13 14 0 {0.64} {0.92}"
+            sensor = observer.find("link/sensor")
+            sensor.find("camera/horizontal_fov").text = "1.22"
+            sensor.find("camera/image/width").text = "1000"
+            sensor.find("camera/image/height").text = "690"
+            rendered.write(output, encoding="utf-8", xml_declaration=True)
+
+    def target_pose(self, step):
+        x, y = self.route.xy[step]
+        return Pose(float(x), float(y), float(self.route.yaw[step]), CAR_CHASSIS_Z_M)
+
+    def reset(self, *, seed=None, options=None):
+        gym.Env.reset(self, seed=seed)
+        self.elapsed = 0
+        self.valid_steps = 0
+        self.route = make_ground_route(self.task_stage, self.np_random)
+        self.duration = len(self.route.xy) - 1
+        target = self.target_pose(0)
+        direction = self.np_random.uniform(-math.pi, math.pi)
+        gap = self.np_random.uniform(0.38, 0.82)
+        start = Pose(target.x - NOMINAL_LEAD_M + gap * math.cos(direction), target.y + gap * math.sin(direction),
+                     0.0, self.spawn_z)
+        for _ in range(self.reset_attempts):
+            self._teleport(start, target, use_pose_altitude=True)
+            pursuer, observed_target, collided = self.advance(4 * PHYSICS_STEPS)
+            if (not collided and math.dist((pursuer.x,pursuer.y,pursuer.z),(start.x,start.y,start.z)) < .025
+                    and math.dist((observed_target.x,observed_target.y,observed_target.z),
+                                  (target.x,target.y,target.z)) < .025):
+                return self.observation(), self.measure_ground(pursuer, observed_target, collided)
+        raise RuntimeError("The fixed-height drone and ground target did not settle at reset")
+
+    def measure_ground(self, pursuer, target, collided):
+        distance = math.hypot(target.x - pursuer.x, target.y - pursuer.y)
+        camera = (pursuer.x, pursuer.y, pursuer.z + CAMERA_Z_OFFSET_M)
+        roof = (target.x - 0.11 * math.cos(target.yaw), target.y - 0.11 * math.sin(target.yaw),
+                target.z + CAR_ROOF_OFFSET_M)
+        dx, dy, dz = (b - a for a, b in zip(camera, roof))
+        sin_pitch, cos_pitch = math.sin(CAMERA_PITCH_RAD), math.cos(CAMERA_PITCH_RAD)
+        depth = dx * cos_pitch - dz * sin_pitch
+        up = dx * sin_pitch + dz * cos_pitch
+        if depth > 0:
+            u = -dy / (depth * CAMERA_TAN)
+            v = -up / (depth * CAMERA_TAN * RGB_SIZE[1] / RGB_SIZE[0])
+        else:
+            u = v = math.inf
+        in_view = depth > 0 and abs(u) <= 1 and abs(v) <= 1
+        error = math.hypot(dx - NOMINAL_LEAD_M, dy)
+        occluded = in_view and any(block.blocks_ray(camera, roof) for block in self.obstacles)
+        visible = in_view and not occluded
+        clearance = min((float(b.planar_distance(target.x, target.y)) - CAR_BOUND_RADIUS_M
+                         for b in self.ground_obstacles), default=None)
+        margin = pursuer.z - DRONE_BOTTOM_OFFSET_M - self.maximum_obstacle_height
+        outside = abs(pursuer.x) > ARENA_SIZE_M[0] / 2 - .45 or abs(pursuer.y) > ARENA_SIZE_M[1] / 2 - .45
+        altitude_allowed = abs(pursuer.z - self.spawn_z) <= .08 and margin > 0
+        failed = collided or outside or not altitude_allowed or (clearance is not None and clearance <= 0)
+        return dict(time=self.elapsed * DT, distance=distance, tracking_error_m=error, x=pursuer.x, y=pursuer.y, z=pursuer.z,
+                    target_x=target.x, target_y=target.y, target_z=target.z, target_yaw=target.yaw,
+                    camera_u=u, camera_v=v, visible=visible, occluded=occluded,
+                    valid=visible and error <= TRACK_RADIUS_M and not failed, collision=bool(collided),
+                    target_in_tunnel=any(t.contains_ground_center(target.x, target.y) for t in self.tunnels),
+                    outside=outside, altitude_allowed=altitude_allowed, failed=bool(failed),
+                    obstacle_clearance_vertical_m=margin, target_clearance_m=clearance,
+                    episode_duration_steps=self.duration, image_stamp_ns=self.image_stamp, sim_stamp_ns=self.sim_stamp)
+
+    def step(self, action):
+        vel = np.asarray(action, dtype=np.float32).clip(-1, 1)
+        vel = DRONE_HORIZONTAL_SPEED_MPS * vel / max(1.0, float(np.linalg.norm(vel)))
+        with self.condition:
+            _, current, _ = self.poses[-1]
+        dest = Pose(current.x + float(vel[0]) * DT, current.y + float(vel[1]) * DT, 0.0, self.spawn_z)
+        target = self.target_pose(self.elapsed + 1)
+        self._teleport(dest, target, use_pose_altitude=True)
+        pursuer, observed_target, collided = self.advance()
+        index = self.elapsed
+        self.elapsed += 1
+        info = self.measure_ground(pursuer, observed_target, collided)
+        self.valid_steps += int(info["valid"])
+        info.update(vx_mps=float(vel[0]), vy_mps=float(vel[1]),
+                    target_v_mps=float(self.route.forward_speed[index]),
+                    target_yaw_rate_radps=float(self.route.yaw_rate[index]),
+                    episode_valid_rate=self.valid_steps / self.duration)
+        failed = info["failed"]
+        finished = self.elapsed == self.duration
+        reward = ground_tracking_reward(info["tracking_error_m"], info["visible"], failed)
+        return self.observation(), reward, failed, finished and not failed, info
