@@ -1,0 +1,17 @@
+{
+  "mode": "train",
+  "stage": "2R",
+  "model": "artifacts/2026-12-12/stage-1/final.zip",
+  "output": "artifacts/2026-12-13/raw/ground-curriculum-3htAfocF/stage2",
+  "seed": 17,
+  "episodes": 1,
+  "updates": 256,
+  "policy_lr": 3e-05,
+  "cnn_lr": 1e-05,
+  "batch": 256,
+  "envs": 8,
+  "n_steps": 256,
+  "track_min": 0.99,
+  "visibility_min": 0.96,
+  "device": "cuda"
+}

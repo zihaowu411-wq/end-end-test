@@ -1,0 +1,20 @@
+"""Line-of-sight metrics only. The simulator reward never reads these masks."""
+import math
+from scene import CAMERA_Z_OFFSET_M, CAMERA_PITCH_RAD, CAMERA_HFOV_RAD, RGB_SIZE
+
+# SDF chassis visual 'body' is centred at (0,0,0.095) in the target frame.
+BODY_Z = .095
+C,S=math.cos(CAMERA_PITCH_RAD),math.sin(CAMERA_PITCH_RAD)
+TAN=math.tan(CAMERA_HFOV_RAD/2)
+
+def sight(info,blocks):
+    start=(float(info['x']),float(info['y']),float(info['z'])+CAMERA_Z_OFFSET_M)
+    end=(float(info['target_x']),float(info['target_y']),float(info['target_z'])+BODY_Z)
+    # Deliberately no in-view, validity or portal-membership filter on the denominator.
+    if any(b.blocks_ray(start,end) for b in blocks):
+        return False,False,False
+    x,y,z=(b-a for a,b in zip(start,end))
+    depth=x*C-z*S
+    inside=depth>0 and abs(y)<=depth*TAN and abs(x*S+z*C)<=depth*TAN*RGB_SIZE[1]/RGB_SIZE[0]
+    failed=info['failed'] in ('True',True)
+    return True, bool(inside), bool(inside and not failed and float(info['tracking_error_m'])<=.70)

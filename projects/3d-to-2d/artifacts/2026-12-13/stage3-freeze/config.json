@@ -1,0 +1,14 @@
+{
+  "mode": "train",
+  "device": "cuda",
+  "environments": 8,
+  "updates": 512,
+  "rollout_steps": 256,
+  "learning_rate": 3e-05,
+  "batch_size": 256,
+  "freeze_cnn": true,
+  "resume": "artifacts/2026-12-13/raw/ground-stage3-r208-512-VbJXH0xt/train/best.zip",
+  "stage": 3,
+  "seed": 17,
+  "output": "artifacts/2026-12-13/raw/ground-s3-r18-freezeCNN-b256-lr3e5-512-3CF90J1G/train"
+}

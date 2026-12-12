@@ -21,7 +21,8 @@ CAMERA_HFOV_RAD = 1.22
 CAMERA_PITCH_RAD = math.radians(55.0)
 NOMINAL_LEAD_M = (DRONE_ALTITUDE_M + CAMERA_Z_OFFSET_M - CAR_CHASSIS_Z_M - CAR_ROOF_OFFSET_M) / math.tan(CAMERA_PITCH_RAD)
 RGB_SIZE = (256, 144)
-STAGE_DURATION_S = {1: 14, 2: 30}
+STAGE3_ARENA_M = (36.0, 24.0)
+STAGE_DURATION_S = {1: 14, 2: 30, 3: 120}
 
 
 @dataclass(frozen=True)
@@ -222,11 +223,139 @@ def sample_obstacle_route(rng):
     return GroundRoute(np.column_stack((x, y)), yaw, speed, yaw_rate, clearance, solids, tuple(tunnels), tuple(modes))
 
 
+STAGE3_SOLIDS = ((1.75, 1.35, 1.10), (1.75, 1.35, 1.10)) + SOLID_SIZES_M * 2
+LONG_TUNNEL_M = 5.60
+
+
+def stage3_solids(rng, tunnels, path, islands):
+    """Place two blocks inside the hairpins and scatter the remaining blocks."""
+    occupied = [t.envelope() for t in tunnels]
+    solids = []
+    for index, (width, length, height) in enumerate(STAGE3_SOLIDS):
+        for _ in range(100):
+            if index < len(islands):
+                x, y = islands[index] + rng.uniform(-0.45, 0.45, 2)
+            else:
+                x, y = rng.uniform((-15.4, -10.1), (15.4, 10.1))
+            block = LowBlock(float(x), float(y), width, length, height)
+            if any(footprint_gap(block, other) < 1.20 for other in occupied):
+                continue
+            if ground_route_clearance(block, *path.T) < CAR_MIN_CLEARANCE_M + 0.03:
+                continue
+            occupied.append(block)
+            solids.append(block)
+            break
+        else:
+            return None
+    return tuple(solids)
+
+
+def sample_stage3_route(rng):
+    """Connect three winding lanes with tangent semicircles and straight portals."""
+    half_lane = 10.8
+    lanes = np.array([-6.5, 0.0, 6.5]) + rng.uniform(-0.40, 0.40, 3)
+    reflection = rng.choice((-1, 1), size=2)
+    long_slots = set(rng.choice(5, 2, replace=False).tolist())
+    short_slots = sorted(set(range(5)) - long_slots)
+    # Each route uses both kinds of portal and bypasses at least one.
+    bypass = {int(rng.choice(short_slots))}
+    if rng.random() < 0.5:
+        bypass.add(int(rng.choice(sorted(long_slots))))
+    if rng.random() < 0.35:
+        bypass.add(int(rng.choice(sorted(set(short_slots) - bypass))))
+
+    portals = []
+    segments = []
+    islands = []
+    slot = 0
+    for lane_index, baseline in enumerate(lanes):
+        direction = 1 if lane_index != 1 else -1
+        centers = [-5.25, 5.25] if lane_index != 1 else [0.0]
+        # Lane coordinates always increase in the current direction of travel.
+        knots = [(-half_lane, baseline)]
+        for center in centers:
+            width = LONG_TUNNEL_M if slot in long_slots else TUNNEL_OUTER_SIZE_M[0]
+            u = center + rng.uniform(-0.48, 0.48)
+            straight = width / 2 + 0.55
+            lane_offset = rng.uniform(-1.65, 1.65)
+            if lane_index != 1 and width == LONG_TUNNEL_M:
+                lane_offset *= 0.43
+            y = baseline + lane_offset
+            mode = "bypass" if slot in bypass else "through"
+            if mode == "through":
+                portal_y = y + rng.uniform(-0.09, 0.09)
+            else:
+                portal_y = y + rng.choice((-1, 1)) * rng.uniform(2.75, 3.45)
+            px, py = reflection * (u * direction, portal_y)
+            tunnel = Tunnel(float(px), float(py), width=width)
+            if abs(py) + tunnel.outer_span / 2 > STAGE3_ARENA_M[1] / 2 - 0.35:
+                return None
+            if any(footprint_gap(tunnel.envelope(), t.envelope()) < 1.60 for t, _ in portals):
+                return None
+            portals.append((tunnel, mode))
+            if lane_index == 1:
+                knots.append((-7.0, baseline + rng.uniform(-1.70, 1.70)))
+            knots.extend(((u - straight, y), (u + straight, y)))
+            if lane_index == 1:
+                knots.append((7.0, baseline + rng.uniform(-1.70, 1.70)))
+            slot += 1
+        knots.append((half_lane, baseline))
+        for (x0, y0), (x1, y1) in zip(knots, knots[1:]):
+            u = np.linspace(0, 1, math.ceil((x1 - x0) / 0.02), endpoint=False)
+            x = direction * (x0 + (x1 - x0) * u)
+            y = y0 + (y1 - y0) * u**3 * (10 + u * (-15 + 6 * u))
+            segments.append(np.column_stack((x, y)))
+        if lane_index < 2:
+            radius = (lanes[lane_index + 1] - baseline) / 2
+            angle = np.linspace(0, math.pi, 600, endpoint=False)
+            arc_x = direction * (half_lane + radius * np.sin(angle))
+            arc_y = baseline + radius * (1 - np.cos(angle))
+            segments.append(np.column_stack((arc_x, arc_y)))
+            islands.append(reflection * (direction * half_lane, baseline + radius))
+
+    segments.append([[half_lane, lanes[-1]]])
+    path = np.vstack(segments) * reflection
+    arc = np.r_[0, np.cumsum(np.linalg.norm(np.diff(path, axis=0), axis=1))]
+    steps = STAGE_DURATION_S[3] * CONTROL_HZ
+    times = (np.arange(steps) + 0.5) * DT
+    speed = 1.0 + rng.uniform(0.07, 0.14) * np.sin(
+        rng.uniform(0.30, 0.72) * times + rng.uniform(-math.pi, math.pi))
+    speed *= arc[-1] / (speed.sum() * DT)
+    distances = np.r_[0.0, np.cumsum(speed * DT)]
+    xy = np.column_stack([np.interp(distances, arc, axis) for axis in path.T])
+    dx, dy = np.gradient(xy, axis=0).T
+    yaw = np.unwrap(np.arctan2(dy, dx))
+    yaw_rate = np.diff(yaw) / DT
+    if np.max(abs(yaw_rate)) > 1.55:
+        return None
+
+    # Gazebo moves existing shapes at reset, so each slot must keep its dimensions.
+    portals.sort(key=lambda item: item[0].width)
+    tunnels, modes = zip(*portals)
+    for tunnel, mode in portals:
+        inside = ((np.abs(xy[:, 0] - tunnel.x) <= tunnel.width / 2) &
+                  (np.abs(xy[:, 1] - tunnel.y) <= tunnel.inner_span / 2))
+        visits = np.count_nonzero(inside & ~np.roll(inside, 1))
+        if visits != int(mode == "through"):
+            return None
+    posts = [piece for tunnel in tunnels for piece in tunnel.components()
+             if piece.base_z <= CAR_ROOF_Z_M]
+    post_gap = min(ground_route_clearance(block, *path.T) for block in posts)
+    if post_gap < CAR_MIN_CLEARANCE_M + 0.03:
+        return None
+    solids = stage3_solids(rng, tunnels, path, islands)
+    if solids is None:
+        return None
+    clearance = min(post_gap, *(ground_route_clearance(block, *path.T) for block in solids))
+    return GroundRoute(xy, yaw, speed, yaw_rate, clearance, solids, tunnels, modes)
+
+
 def make_ground_route(stage: int, rng: np.random.Generator) -> GroundRoute:
-    """Parameterize y(x) by traveled distance to follow a differential-drive path."""
-    if stage == 2:
+    """Generate the seeded car motion and the corresponding obstacle layout."""
+    if stage in (2, 3):
+        sampler = sample_stage3_route if stage == 3 else sample_obstacle_route
         for _ in range(80):
-            route = sample_obstacle_route(rng)
+            route = sampler(rng)
             if route is not None:
                 return route
         raise RuntimeError("No feasible separated obstacle layout was sampled")

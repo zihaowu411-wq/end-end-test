@@ -1,0 +1,89 @@
+{
+  "stage": 3,
+  "checkpoint": 18,
+  "updates_completed": 17,
+  "sha256": "66b71f3ab0e86a95f52b0534040cb2c442868750cd9c29b83e5f5a04b96978bf",
+  "seeds": [
+    34500,
+    34599
+  ],
+  "overall": {
+    "passed": 13,
+    "completed": 14,
+    "collision": 0,
+    "outside": 86,
+    "height": 0,
+    "car_collision": 0,
+    "steps": 154628,
+    "occluded_steps": 12076,
+    "n": 100,
+    "valid": 0.34795,
+    "visible": 0.350125,
+    "avg_seconds": 77.314,
+    "mean_return": 783.0239820295201
+  },
+  "by_long_tunnels": {
+    "1": {
+      "passed": 4,
+      "completed": 5,
+      "collision": 0,
+      "outside": 34,
+      "height": 0,
+      "car_collision": 0,
+      "steps": 65741,
+      "occluded_steps": 3628,
+      "n": 39,
+      "valid": 0.4148717948717949,
+      "visible": 0.41530982905982905,
+      "avg_seconds": 84.28333333333333,
+      "mean_return": 933.6039353856805
+    },
+    "2": {
+      "passed": 9,
+      "completed": 9,
+      "collision": 0,
+      "outside": 52,
+      "height": 0,
+      "car_collision": 0,
+      "steps": 88887,
+      "occluded_steps": 8448,
+      "n": 61,
+      "valid": 0.3051639344262295,
+      "visible": 0.30844945355191256,
+      "avg_seconds": 72.85819672131147,
+      "mean_return": 686.7515528345979
+    }
+  },
+  "by_initial_direction": {
+    "left": {
+      "passed": 0,
+      "completed": 1,
+      "collision": 0,
+      "outside": 51,
+      "height": 0,
+      "car_collision": 0,
+      "steps": 52694,
+      "occluded_steps": 2026,
+      "n": 52,
+      "valid": 0.17205929487179486,
+      "visible": 0.17209935897435896,
+      "avg_seconds": 50.667307692307695,
+      "mean_return": 339.5114096766998
+    },
+    "right": {
+      "passed": 13,
+      "completed": 13,
+      "collision": 0,
+      "outside": 35,
+      "height": 0,
+      "car_collision": 0,
+      "steps": 101934,
+      "occluded_steps": 10050,
+      "n": 48,
+      "valid": 0.5384982638888889,
+      "visible": 0.5429861111111111,
+      "avg_seconds": 106.18125,
+      "mean_return": 1263.495935411742
+    }
+  }
+}

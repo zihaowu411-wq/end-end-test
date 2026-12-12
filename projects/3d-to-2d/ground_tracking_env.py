@@ -6,13 +6,15 @@ from pathlib import Path
 import sys
 import xml.etree.ElementTree as ET
 
+from corridors import STAGES, ARENAS, altitude_for, new_route
+from course_sight import sight
 import gymnasium as gym
 import numpy as np
 
 from scene import (
-    ARENA_SIZE_M, CAMERA_HFOV_RAD, CAMERA_PITCH_RAD, CAMERA_Z_OFFSET_M, CAR_BOUND_RADIUS_M, CAR_ROOF_Z_M,
+    ARENA_SIZE_M, STAGE3_ARENA_M, CAMERA_HFOV_RAD, CAMERA_PITCH_RAD, CAMERA_Z_OFFSET_M, CAR_BOUND_RADIUS_M, CAR_ROOF_Z_M,
     CAR_CHASSIS_Z_M, CAR_ROOF_OFFSET_M, DRONE_ALTITUDE_M, DRONE_BOTTOM_OFFSET_M,
-    DRONE_HORIZONTAL_SPEED_MPS, DT, NOMINAL_LEAD_M, RGB_SIZE, STAGE_DURATION_S, make_ground_route,
+    DRONE_HORIZONTAL_SPEED_MPS, DT, RGB_SIZE, STAGE_DURATION_S, make_ground_route,
 )
 
 SHARED = Path(__file__).resolve().parents[2] / "gazebo-occlusion-one-pillar"
@@ -58,10 +60,18 @@ class GroundVehicleTracking(GazeboTracking):
     spawn_z = DRONE_ALTITUDE_M
 
     def __init__(self, directory, stage=1, *, record=False, rtf=30):
-        if stage not in STAGE_DURATION_S:
-            raise ValueError("Stage must be 1 or 2")
+        if stage not in STAGE_DURATION_S and stage not in STAGES:
+            raise ValueError("Unknown ground stage")
         self.task_stage = stage
-        self.set_obstacles(make_ground_route(stage, np.random.default_rng(0)))
+        self.spawn_z = altitude_for(stage)
+        self.nominal_lead_m = ((self.spawn_z + CAMERA_Z_OFFSET_M - CAR_CHASSIS_Z_M - CAR_ROOF_OFFSET_M)
+                               / math.tan(CAMERA_PITCH_RAD))
+        self.arena_size = STAGE3_ARENA_M if stage == 3 else ARENA_SIZE_M
+        self.course = stage in STAGES
+        self.sampler = new_route if self.course else make_ground_route
+        if self.course:
+            self.arena_size = ARENAS[stage]
+        self.set_obstacles(self.sampler(stage, np.random.default_rng(0)))
         super().__init__(SHARED / "one_pillar.sdf", directory, stage="A", record=record,
                          rtf=rtf, remove_pillar=True, camera_resolution=RGB_SIZE)
 
@@ -78,7 +88,7 @@ class GroundVehicleTracking(GazeboTracking):
         tree = ET.parse(template)
         world = tree.getroot().find("world")
         for size in world.findall("model[@name='floor']//box/size"):
-            size.text = f"{ARENA_SIZE_M[0]} {ARENA_SIZE_M[1]} 0.12"
+            size.text = f"{self.arena_size[0]} {self.arena_size[1]} 0.12"
         old_pursuer = world.find("model[@name='pursuer']")
         camera = deepcopy(old_pursuer.find("link/sensor[@name='front_rgb']"))
         camera.find("pose").text = f"0 0 {CAMERA_Z_OFFSET_M} 0 {CAMERA_PITCH_RAD} 0"
@@ -105,7 +115,7 @@ class GroundVehicleTracking(GazeboTracking):
         for index, block in enumerate(self.obstacles, 1):
             item = deepcopy(block_template)
             item.set("name", f"low_block_{index:02d}")
-            item.find("pose").text = f"{block.x} {block.y} {block.base_z + block.height / 2} 0 0 0"
+            item.find("pose").text = f"{block.x} {block.y} {block.base_z + block.height / 2} 0 0 {getattr(block, 'yaw', 0.)}"
             for size in item.findall(".//box/size"):
                 size.text = f"{block.width} {block.length} {block.height}"
             for visual in item.findall(".//visual"):
@@ -133,17 +143,22 @@ class GroundVehicleTracking(GazeboTracking):
         gym.Env.reset(self, seed=seed)
         self.elapsed = 0
         self.valid_steps = 0
-        self.route = make_ground_route(self.task_stage, self.np_random)
+        self.previous_velocity = None
+        self.route = self.sampler(self.task_stage, self.np_random)
+        if self.course:
+            self.portal_ids = np.full(len(self.route.xy), -1, dtype=int)
+            for k, tunnel in enumerate(self.route.tunnels):
+                self.portal_ids[tunnel.membership(self.route.xy)] = k
         self.set_obstacles(self.route)
         obstacle_poses = tuple(
-            (f"low_block_{index:02d}", Pose(block.x, block.y, z=block.base_z + block.height / 2))
+            (f"low_block_{index:02d}", Pose(block.x, block.y, yaw=getattr(block,"yaw",0.), z=block.base_z + block.height / 2))
             for index, block in enumerate(self.obstacles, 1)
         )
         self.duration = len(self.route.xy) - 1
         target = self.target_pose(0)
         direction = self.np_random.uniform(-math.pi, math.pi)
         gap = self.np_random.uniform(0.38, 0.82)
-        start = Pose(target.x - NOMINAL_LEAD_M + gap * math.cos(direction), target.y + gap * math.sin(direction),
+        start = Pose(target.x - self.nominal_lead_m + gap * math.cos(direction), target.y + gap * math.sin(direction),
                      0.0, self.spawn_z)
         for _ in range(self.reset_attempts):
             self._teleport(start, target, pillars=obstacle_poses, use_pose_altitude=True)
@@ -169,13 +184,13 @@ class GroundVehicleTracking(GazeboTracking):
         else:
             u = v = math.inf
         in_view = depth > 0 and abs(u) <= 1 and abs(v) <= 1
-        error = math.hypot(dx - NOMINAL_LEAD_M, dy)
+        error = math.hypot(dx - self.nominal_lead_m, dy)
         occluded = in_view and any(block.blocks_ray(camera, roof) for block in self.obstacles)
         visible = in_view and not occluded
         clearance = min((float(b.planar_distance(target.x, target.y)) - CAR_BOUND_RADIUS_M
                          for b in self.ground_obstacles), default=None)
         margin = pursuer.z - DRONE_BOTTOM_OFFSET_M - self.maximum_obstacle_height
-        outside = abs(pursuer.x) > ARENA_SIZE_M[0] / 2 - .45 or abs(pursuer.y) > ARENA_SIZE_M[1] / 2 - .45
+        outside = abs(pursuer.x) > self.arena_size[0] / 2 - .45 or abs(pursuer.y) > self.arena_size[1] / 2 - .45
         altitude_allowed = abs(pursuer.z - self.spawn_z) <= .08 and margin > 0
         failed = collided or outside or not altitude_allowed or (clearance is not None and clearance <= 0)
         return dict(time=self.elapsed * DT, distance=distance, tracking_error_m=error, x=pursuer.x, y=pursuer.y, z=pursuer.z,
@@ -208,4 +223,37 @@ class GroundVehicleTracking(GazeboTracking):
         failed = info["failed"]
         finished = self.elapsed == self.duration
         reward = ground_tracking_reward(info["tracking_error_m"], info["visible"], failed)
+        if self.course:
+            reward = self.course_reward(info, vel, reward)
         return self.observation(), reward, failed, finished and not failed, info
+
+
+    def course_reward(self, info, vel, standard):
+        k = int(self.portal_ids[self.elapsed])
+        tunnel = self.tunnels[k] if k >= 0 else None
+        # The mask for evaluation refers to the car centre, not whether the drone can see it.
+        assert info["target_in_tunnel"] == (k >= 0)
+        geom = False
+        lateral = longitudinal = 0.
+        if tunnel and info["occluded"]:
+            roof_xy = (info["target_x"] - .11*math.cos(info["target_yaw"]),
+                       info["target_y"] - .11*math.sin(info["target_yaw"]))
+            eye = (info["x"],info["y"],info["z"]+CAMERA_Z_OFFSET_M)
+            roof = (*roof_xy,info["target_z"]+CAR_ROOF_OFFSET_M)
+            geom = any(b.blocks_ray(eye,roof) for b in tunnel.components())
+            if geom:
+                u, lateral = tunnel.project(info["x"]+self.nominal_lead_m, info["y"])
+                t, _ = tunnel.project(*roof_xy)
+                longitudinal = abs(u-t)
+                standard = .65*(.6*math.exp(-.5*(lateral/.5)**2)
+                                +.4*math.exp(-.5*(longitudinal/1.)**2))
+        change = 0. if self.previous_velocity is None else math.dist(vel,self.previous_velocity)
+        self.previous_velocity = tuple(vel)
+        penalty = .10*min((change/.30)**2,1.)
+        clear, seen, tracked = sight(info, self.obstacles)
+        info.update(clear_los=clear, visible_los=seen, tracked_los=tracked)
+        info.update(portal_id=k, portal_kind=tunnel.kind if tunnel else 'none',
+                    portal_length_m=tunnel.width if tunnel else 0.,
+                    geometric_reward_active=geom, lateral_m=lateral, longitudinal_m=longitudinal,
+                    delta_v_mps=change,smooth_penalty=penalty)
+        return FAILURE_REWARD if info['failed'] else standard-penalty

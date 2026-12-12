@@ -1,4 +1,4 @@
-"""Render the two Gazebo scenes and check the motion and tunnel geometry."""
+"""Render the Gazebo scenes and check the motion and tunnel geometry."""
 
 import argparse
 import json
@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 from ground_tracking_env import GroundVehicleTracking, ground_tracking_reward
 from run_ground import new_model
-from scene import ARENA_SIZE_M, DRONE_ALTITUDE_M, DRONE_HORIZONTAL_SPEED_MPS, DT, NOMINAL_LEAD_M
+from scene import STAGE_DURATION_S, LONG_TUNNEL_M, DRONE_ALTITUDE_M, DRONE_HORIZONTAL_SPEED_MPS, DT, NOMINAL_LEAD_M
 from tracking_env import PHYSICS_STEPS, Pose, Pose_V
 
 
@@ -23,7 +23,11 @@ def external_picture(env, info):
     focus_z = 1.45
     side = 1 if env.task_stage == 2 and info["target_y"] > 0 else -1
     position = (focus_x-5.3,focus_y+side*6.0,6.20)
-    dx,dy,dz=focus_x-position[0],focus_y-position[1],focus_z-position[2]
+    return camera_picture(env, position, (focus_x, focus_y, focus_z))
+
+
+def camera_picture(env, position, focus):
+    dx, dy, dz = np.subtract(focus, position)
     yaw=math.atan2(dy,dx)
     pitch=math.atan2(-dz, math.hypot(dx,dy))
     sy,cy=math.sin(yaw/2),math.cos(yaw/2)
@@ -56,7 +60,7 @@ def render_card(env, info, views, destination):
     d.text((1050,448),"Ground layout and target route",font=section,fill="#172e38")
     left,top,right,bottom=1066,482,1553,777
     d.rounded_rectangle((1050,477,1571,799),radius=8,fill="#e0eae8")
-    lim_x,lim_y=ARENA_SIZE_M[0]/2,ARENA_SIZE_M[1]/2
+    lim_x,lim_y=env.arena_size[0]/2,env.arena_size[1]/2
     def coord(x,y):
         return (left+(right-left)*(x+lim_x)/(2*lim_x),
                 bottom-(bottom-top)*(y+lim_y)/(2*lim_y))
@@ -80,6 +84,109 @@ def render_card(env, info, views, destination):
     canvas.save(destination)
 
 
+def render_stage3(route, seed, output):
+    """Plot the sampled ground path beside the two Gazebo entry views."""
+    canvas = Image.new("RGB", (1680, 910), "#f6f8fb")
+    draw = ImageDraw.Draw(canvas)
+    ink = "#162d42"
+    font_dir = Path("/usr/share/fonts/truetype/dejavu")
+    title = ImageFont.truetype(str(font_dir / "DejaVuSans-Bold.ttf"), 34)
+    bold = ImageFont.truetype(str(font_dir / "DejaVuSans-Bold.ttf"), 20)
+    small = ImageFont.truetype(str(font_dir / "DejaVuSans.ttf"), 19)
+    draw.text((40, 23), "Stage 3   /   Ground route and tunnel approaches", font=title, fill=ink)
+    draw.text((1640, 32), f"Seed {seed:03d}     |     36 x 24 m     |     120 s",
+              font=small, fill=ink, anchor="ra")
+
+    left, top = 40, 122
+    width, height = 1080, 720
+    def point(x, y):
+        return (round(left + width / 2 + 30 * x), round(top + height / 2 - 30 * y))
+
+    slate, teal, amber, red = "#455e78", "#108577", "#ac630f", "#cb3449"
+    legend = [(40, slate, "Solid block"), (270, teal, "Short tunnel"),
+              (510, amber, "Long tunnel"), (750, red, "Ground vehicle route")]
+    for x, color, text in legend:
+        draw.rounded_rectangle((x, 83, x + 24, 99), radius=3, fill=color)
+        draw.text((x + 34, 78), text, font=small, fill=ink)
+
+    draw.rectangle((left, top, left + width, top + height), fill="#ffffff")
+    for x in range(-18, 19, 3):
+        draw.line((point(x, -12), point(x, 12)), fill="#e4eaf0", width=2)
+    for y in range(-12, 13, 3):
+        draw.line((point(-18, y), point(18, y)), fill="#e4eaf0", width=2)
+    draw.rectangle((left, top, left + width, top + height), outline="#a2b0bc", width=2)
+    for block in route.solids:
+        a, b = block.width / 2, block.length / 2
+        draw.rectangle((point(block.x-a, block.y+b), point(block.x+a, block.y-b)), fill=slate)
+    for tunnel in route.tunnels:
+        long = tunnel.width == LONG_TUNNEL_M
+        color = amber if long else teal
+        x, y = tunnel.x, tunnel.y
+        a, b = tunnel.width / 2, tunnel.outer_span / 2
+        draw.rectangle((point(x-a, y+b), point(x+a, y-b)),
+                       fill="#ffe4b3" if long else "#b2e9dc", outline=color, width=2)
+        for sign in (-1, 1):
+            edge = y + sign * (b - tunnel.post_width / 2)
+            draw.line((point(x-a, edge), point(x+a, edge)), fill=color, width=7)
+    line = [point(x, y) for x, y in route.xy]
+    draw.line(line, fill="white", width=10)
+    draw.line(line, fill=red, width=6)
+    for index in range(110, len(line)-40, 210):
+        x, y = line[index]
+        angle = route.yaw[index]
+        dx, dy = math.cos(angle), -math.sin(angle)
+        draw.polygon([(x+11*dx, y+11*dy), (x-9*dx-9*dy, y-9*dy+9*dx),
+                      (x-9*dx+9*dy, y-9*dy-9*dx)], fill=red)
+    for index, name in ((0, "Start"), (-1, "Finish")):
+        x, y = line[index]
+        draw.ellipse((x-9, y-9, x+9, y+9), fill=red, outline="white", width=2)
+        draw.rounded_rectangle((x-43, y-46, x+43, y-16), radius=6, fill=ink)
+        draw.text((x, y-32), name, font=small, fill="white", anchor="mm")
+    draw.text((40, 860), "Grid spacing  3 m", font=small, fill=ink)
+    short_count = route.tunnel_modes[:3].count("through")
+    long_count = route.tunnel_modes[3:].count("through")
+    draw.text((1120, 860), f"Passages   /   {short_count} short     {long_count} long",
+              font=small, fill=ink, anchor="ra")
+    for y, kind, name in [(122, "short", "Short tunnel   /   1.2 m"),
+                          (509, "long", "Straight tunnel   /   5.6 m")]:
+        draw.text((1150, y-37), name, font=bold, fill=ink)
+        with Image.open(output / f"stage-3-{kind}.png") as picture:
+            canvas.paste(picture.resize((490, 338), getattr(Image, "Resampling", Image).LANCZOS),
+                         (1150, y))
+    draw.text((1150, 860), "Gazebo   /   Entrance views", font=small, fill=ink)
+    canvas.save(output / "stage-3.png")
+
+
+def stage3_views(env, output):
+    # Select actual approaches in travel order, including reverse-direction lanes.
+    captures = {}
+    for tunnel, mode in zip(env.tunnels, env.route.tunnel_modes):
+        if mode != "through":
+            continue
+        points = env.route.xy
+        inside = ((abs(points[:, 0] - tunnel.x) <= tunnel.width / 2) &
+                  (abs(points[:, 1] - tunnel.y) < tunnel.inner_span / 2))
+        entry = int(np.flatnonzero(inside)[0])
+        index = max(1, entry - 26)
+        sign = np.sign(np.cos(env.route.yaw[entry]))
+        kind = "long" if tunnel.width == LONG_TUNNEL_M else "short"
+        if kind not in captures or index < captures[kind][0]:
+            captures[kind] = (index, tunnel, sign)
+    assert set(captures) == {"short", "long"}
+    for kind, (index, tunnel, sign) in captures.items():
+        scale = 1.0 if kind == "long" else 0.75
+        side = 1 if tunnel.y < 0 else -1
+        focus = (tunnel.x - sign * 0.65, tunnel.y, 1.15)
+        eye = (focus[0] - sign * 6.7 * scale, focus[1] + side * 4.1 * scale, 3.9 * scale)
+        target = env.target_pose(index)
+        pursuer = Pose(target.x - NOMINAL_LEAD_M, target.y, 0., DRONE_ALTITUDE_M)
+        env._teleport(pursuer, target, use_pose_altitude=True)
+        env.advance(2 * PHYSICS_STEPS)
+        scene, rgb = camera_picture(env, eye, focus)
+        scene.save(output / f"stage-3-{kind}.png")
+        rgb.save(output / f"stage-3-{kind}-rgb.png")
+
+
 def check_motion_and_capture(stage, seed, output):
     env=GroundVehicleTracking(output/f"stage-{stage}-sim",stage,record=True)
     try:
@@ -98,17 +205,24 @@ def check_motion_and_capture(stage, seed, output):
         assert np.allclose([info["x"]-start["x"],info["y"]-start["y"]],
                            action*DRONE_HORIZONTAL_SPEED_MPS*DT,atol=1e-4)
         _,info=env.reset(seed=seed)
-        if stage == 1:
+        if stage == 3:
+            stage3_views(env, output)
+            render_stage3(env.route, seed, output)
+            _, info = env.reset(seed=seed)
+            capture_index = None
+        elif stage == 1:
             capture_x = -4.0
         else:
             through = [t for t, mode in zip(env.tunnels, env.route.tunnel_modes) if mode == "through"]
             first = through[0] if through else env.tunnels[0]
             capture_x = first.x - first.width / 2 - .90
-        capture_index=int(np.argmin(abs(env.route.xy[:,0]-capture_x)))
+        if stage != 3:
+            capture_index=int(np.argmin(abs(env.route.xy[:,0]-capture_x)))
         occluded_inside=visible_after_tunnel=inside=0
         visited_tunnels=set()
         after=False
-        image_written=False
+        image_written = stage == 3
+        red_pixels = None
         error_sum=0.0
         max_height_error=0.0
         min_vertical_clearance=math.inf
@@ -144,7 +258,7 @@ def check_motion_and_capture(stage, seed, output):
         assert image_written
         clearance=env.route.minimum_clearance
         assert max_height_error<1e-4
-        if stage==2:
+        if stage in (2, 3):
             assert visited_tunnels == {i for i, mode in enumerate(env.route.tunnel_modes) if mode == "through"}
             if "through" in env.route.tunnel_modes:
                 assert inside and occluded_inside and visible_after_tunnel
@@ -174,7 +288,7 @@ def check_motion_and_capture(stage, seed, output):
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("--output",type=Path,required=True)
-    p.add_argument("--stage",type=int,choices=(1,2),required=True)
+    p.add_argument("--stage",type=int,choices=tuple(STAGE_DURATION_S),required=True)
     p.add_argument("--seed",type=int,default=17)
     args=p.parse_args()
     args.output.mkdir(parents=True,exist_ok=True)

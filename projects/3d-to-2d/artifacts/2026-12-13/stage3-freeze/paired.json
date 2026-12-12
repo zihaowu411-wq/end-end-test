@@ -1,0 +1,210 @@
+{
+  "reference18": {
+    "n": 8,
+    "summary": {
+      "valid": 0.36802083333333335,
+      "seconds": 75.6625,
+      "passed": 2,
+      "complete": 2,
+      "outside": 6,
+      "collision": 0,
+      "occluded_steps": 103.375,
+      "vy_first_2s": 0.16351162275996103,
+      "error_2s": 0.08741283070545558
+    },
+    "scenes": {
+      "34335": {
+        "valid": 0.030833333333333334,
+        "seconds": 19.6,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 35,
+        "vy_first_2s": -0.12888143765740095,
+        "error_2s": 0.08991395715899522
+      },
+      "34336": {
+        "valid": 0.41291666666666665,
+        "seconds": 109.0,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 206,
+        "vy_first_2s": 0.46282528545707463,
+        "error_2s": 0.10228963837900659
+      },
+      "34337": {
+        "valid": 0.8833333333333333,
+        "seconds": 120.0,
+        "passed": true,
+        "complete": true,
+        "outside": false,
+        "collision": false,
+        "occluded_steps": 239,
+        "vy_first_2s": 0.15224379287392367,
+        "error_2s": 0.07635500642388321
+      },
+      "34338": {
+        "valid": 0.90375,
+        "seconds": 120.0,
+        "passed": true,
+        "complete": true,
+        "outside": false,
+        "collision": false,
+        "occluded_steps": 222,
+        "vy_first_2s": -0.027311407309025527,
+        "error_2s": 0.08438549374084486
+      },
+      "34339": {
+        "valid": 0.15291666666666667,
+        "seconds": 77.9,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 31,
+        "vy_first_2s": 0.22322876069229097,
+        "error_2s": 0.09291684665713486
+      },
+      "34340": {
+        "valid": 0.05291666666666667,
+        "seconds": 26.8,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 29,
+        "vy_first_2s": 0.43519005631096663,
+        "error_2s": 0.10540568615092988
+      },
+      "34341": {
+        "valid": 0.47833333333333333,
+        "seconds": 101.5,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 33,
+        "vy_first_2s": 0.3451722546655219,
+        "error_2s": 0.08835263109051285
+      },
+      "34342": {
+        "valid": 0.029166666666666667,
+        "seconds": 30.5,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 32,
+        "vy_first_2s": -0.15437432295366307,
+        "error_2s": 0.05968338604233721
+      }
+    }
+  },
+  "final": {
+    "n": 8,
+    "summary": {
+      "valid": 0.131875,
+      "seconds": 31.087500000000002,
+      "passed": 0,
+      "complete": 0,
+      "outside": 8,
+      "collision": 0,
+      "occluded_steps": 61.25,
+      "vy_first_2s": 0.16754844201495872,
+      "error_2s": 0.1617623320073364
+    },
+    "scenes": {
+      "34335": {
+        "valid": 0.030416666666666668,
+        "seconds": 9.75,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 54,
+        "vy_first_2s": -0.12729682493954897,
+        "error_2s": 0.16328938592686304
+      },
+      "34336": {
+        "valid": 0.03833333333333333,
+        "seconds": 28.3,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 75,
+        "vy_first_2s": 0.46826869882643224,
+        "error_2s": 0.19984640225492062
+      },
+      "34337": {
+        "valid": 0.035833333333333335,
+        "seconds": 11.5,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 63,
+        "vy_first_2s": 0.15702335438691079,
+        "error_2s": 0.15141034867428238
+      },
+      "34338": {
+        "valid": 0.15583333333333332,
+        "seconds": 25.35,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 66,
+        "vy_first_2s": -0.017204016167670488,
+        "error_2s": 0.18338442334241395
+      },
+      "34339": {
+        "valid": 0.1525,
+        "seconds": 43.7,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 54,
+        "vy_first_2s": 0.22527165359351783,
+        "error_2s": 0.1423865516038739
+      },
+      "34340": {
+        "valid": 0.135,
+        "seconds": 25.95,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 88,
+        "vy_first_2s": 0.44005798175930977,
+        "error_2s": 0.16816719419851323
+      },
+      "34341": {
+        "valid": 0.47833333333333333,
+        "seconds": 75.9,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 37,
+        "vy_first_2s": 0.34957231050357224,
+        "error_2s": 0.18219709145928817
+      },
+      "34342": {
+        "valid": 0.02875,
+        "seconds": 28.25,
+        "passed": false,
+        "complete": false,
+        "outside": true,
+        "collision": false,
+        "occluded_steps": 53,
+        "vy_first_2s": -0.15530562184285374,
+        "error_2s": 0.10341725859853584
+      }
+    }
+  }
+}

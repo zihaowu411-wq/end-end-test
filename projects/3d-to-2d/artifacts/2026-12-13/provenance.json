@@ -1,0 +1,465 @@
+{
+  "code_base": "6822c2f3088a06665d238b48fecd5ec56bca1ed5",
+  "branch": "develop/3d-to-2d",
+  "tag": "3d-to-2d-2026-12-13",
+  "roots": {
+    "stage2r": "ground-curriculum-3htAfocF",
+    "stage3": "ground-stage3-r208-512-VbJXH0xt",
+    "stage3-freeze": "ground-s3-r18-freezeCNN-b256-lr3e5-512-3CF90J1G",
+    "stage3-scenes": "ground-stage3-dlJzX2Pb",
+    "stage2-r208": "ground-r208-MbHPCoNS"
+  },
+  "evaluation_only": {
+    "stage": "2N",
+    "model": "stage2r/best.zip",
+    "trained_in": "2R",
+    "completed_updates": 224,
+    "opening_m": 2.0,
+    "altitude_m": 3.8,
+    "camera_pitch_deg": 55,
+    "seeds": [
+      40000,
+      40099
+    ],
+    "first_batch": [
+      40000,
+      40023
+    ],
+    "second_batch": [
+      40024,
+      40099
+    ]
+  },
+  "release_assets": [
+    {
+      "name": "stage2r-0001-0016.tar.xz",
+      "sha256": "0b9467adb6e6c0ebf7670249be43335685f0b645957c4797402dfb477ee51906",
+      "bytes": 49814872
+    },
+    {
+      "name": "stage2r-0017-0032.tar.xz",
+      "sha256": "778fc7f0b067f54bfa2ecbf41cc0ba525ce48f4e1ff3fdec3a08af1755643e3b",
+      "bytes": 49830976
+    },
+    {
+      "name": "stage2r-0033-0048.tar.xz",
+      "sha256": "47b4c65f5e4796f25341677e48b0ee3a79da71ff282ec27c3f7bf13fb1897cfb",
+      "bytes": 49888944
+    },
+    {
+      "name": "stage2r-0049-0064.tar.xz",
+      "sha256": "43b99aac1b30aa73b136f354f7860694c854505f28e704c77037adb892445f39",
+      "bytes": 49813012
+    },
+    {
+      "name": "stage2r-0065-0080.tar.xz",
+      "sha256": "8fa4288af0c1ea7bc7dd553f0b161b973636e7f7d44fe3c020e61eb0a85c4850",
+      "bytes": 49888352
+    },
+    {
+      "name": "stage2r-0081-0096.tar.xz",
+      "sha256": "7313c6389b3a37f13433e7a8576eb41aabbeaabf6faf3b118333e60f9c69a6a9",
+      "bytes": 49814536
+    },
+    {
+      "name": "stage2r-0097-0112.tar.xz",
+      "sha256": "acf2de7721848402704b7b73d9d84040858197cf8db358c6ec789bda0844926b",
+      "bytes": 49893548
+    },
+    {
+      "name": "stage2r-0113-0128.tar.xz",
+      "sha256": "833144db11f33fa069a7ff8174d914931c2b6e0bc2871d71fa6201eff6aa8335",
+      "bytes": 49890568
+    },
+    {
+      "name": "stage2r-0129-0144.tar.xz",
+      "sha256": "fe7666ef661c7cf1cdf8efbc8c095ce0bbe3986d9b30e3dde5ca63712c207acd",
+      "bytes": 49876984
+    },
+    {
+      "name": "stage2r-0145-0160.tar.xz",
+      "sha256": "8ae73ac4d2bf804441ee4edb4f9686d8e716ec954a660872fa905f8c8ff7485f",
+      "bytes": 49890556
+    },
+    {
+      "name": "stage2r-0161-0176.tar.xz",
+      "sha256": "3257607a31c85956b3820d93b541d11b0f54c2a83d9fca8eb839792ffd4c31a8",
+      "bytes": 49837280
+    },
+    {
+      "name": "stage2r-0177-0192.tar.xz",
+      "sha256": "e435d52811e50e6a3fb5e2d6193846a76b16dfc47cab045602c7967924b5a300",
+      "bytes": 49790252
+    },
+    {
+      "name": "stage2r-0193-0208.tar.xz",
+      "sha256": "3b99a1521ca651aa9ca06d96206505515feb3fb948673247ce37f29c819fd1ad",
+      "bytes": 49841580
+    },
+    {
+      "name": "stage2r-0209-0224.tar.xz",
+      "sha256": "d1c361b48c615db78fe02f82a68930c82ab847035d962efbac7fe5f8c26bb05c",
+      "bytes": 49884128
+    },
+    {
+      "name": "stage2r-0225-0240.tar.xz",
+      "sha256": "45c86154b60f11b789639522f3707f7bbeab414e57a3883bf4224b34f3062fd3",
+      "bytes": 49810752
+    },
+    {
+      "name": "stage2r-0241-0256.tar.xz",
+      "sha256": "951b76cafb2d8c5ca0701612e49fb2f7ef3de761e6bcd5c8b8eae9632dd642d7",
+      "bytes": 49763668
+    },
+    {
+      "name": "stage3-0001-0016.tar.xz",
+      "sha256": "3a5ec0a0a2f929c6657027695876bcb3afdbfd6a75693e2ce655e20f99cf1f8a",
+      "bytes": 46795884
+    },
+    {
+      "name": "stage3-0017-0032.tar.xz",
+      "sha256": "27097f4432d6187f80d56e40848041efe1d824f188a7213e7d9330c8d80d01e5",
+      "bytes": 47082108
+    },
+    {
+      "name": "stage3-0033-0048.tar.xz",
+      "sha256": "21f8bc7622f64122cd2c55383480e562bc06787fff5d5fb56b05659e1c56da16",
+      "bytes": 47136736
+    },
+    {
+      "name": "stage3-0049-0064.tar.xz",
+      "sha256": "7795d18632872179b69b3172647d80a1de13c346e1b6e3eecb720aa573db2d69",
+      "bytes": 47249160
+    },
+    {
+      "name": "stage3-0065-0080.tar.xz",
+      "sha256": "10ee5c9b78e641053e3afea84cdc68b13b2d072efad1255bc44f536a2b66b9c6",
+      "bytes": 46935960
+    },
+    {
+      "name": "stage3-0081-0096.tar.xz",
+      "sha256": "99c2c318fd36f9558459b57cfad09c269bb551cdb525db3d251498908877177a",
+      "bytes": 47055204
+    },
+    {
+      "name": "stage3-0097-0112.tar.xz",
+      "sha256": "faf4969940247e21f1b630cb1e67c49bea6ed302b289b566fb5864f5c8e4fa69",
+      "bytes": 46934304
+    },
+    {
+      "name": "stage3-0113-0128.tar.xz",
+      "sha256": "be981c11bdf928f36c77e4be6656b362246824c88450931e006d618e932b62c6",
+      "bytes": 46898540
+    },
+    {
+      "name": "stage3-0129-0144.tar.xz",
+      "sha256": "d9cc071d3de02e533f65575f48682aefb1f57dd1782e4aba8105ac1cfd63136f",
+      "bytes": 46991128
+    },
+    {
+      "name": "stage3-0145-0160.tar.xz",
+      "sha256": "771014fcc615f29a4c5551daa644df84e79a3b1d91823bd4123c0574d42b83e7",
+      "bytes": 47048920
+    },
+    {
+      "name": "stage3-0161-0176.tar.xz",
+      "sha256": "350b85053f3797cac872c16101fb29209955741ed83edb4ecc8c1d8d2e1af80b",
+      "bytes": 47048380
+    },
+    {
+      "name": "stage3-0177-0192.tar.xz",
+      "sha256": "a022fed9c89daad1d48701617299cc3676afd4c1a79bb901b03c77bd753f98d8",
+      "bytes": 47011280
+    },
+    {
+      "name": "stage3-0193-0208.tar.xz",
+      "sha256": "2a59fbf248d7e444244bee56b87c42c318f1ad3acf5d0675e864ba4ff8304730",
+      "bytes": 46915260
+    },
+    {
+      "name": "stage3-0209-0224.tar.xz",
+      "sha256": "cae9226aa60d533b3e5de7060c67e56980b7c7668669735af0a480a52a077b04",
+      "bytes": 46823592
+    },
+    {
+      "name": "stage3-0225-0240.tar.xz",
+      "sha256": "c538af856c71ef638b06612900a894a42bf897596c507b2a95178fc4c1584f06",
+      "bytes": 46165036
+    },
+    {
+      "name": "stage3-0241-0256.tar.xz",
+      "sha256": "592fab5026c8c9b059c51ab2e8a939ec080be7de523b167db8e747190ee79246",
+      "bytes": 44505744
+    },
+    {
+      "name": "stage3-0257-0272.tar.xz",
+      "sha256": "f13fb93acd06a37271308f9249ff72c8c71b422ca740792790cedbbf4a186b99",
+      "bytes": 44301284
+    },
+    {
+      "name": "stage3-0273-0288.tar.xz",
+      "sha256": "a6531385b6f1f2ce4057b5799832ed977fa7f54829108fd56661339de51a2ed9",
+      "bytes": 44443476
+    },
+    {
+      "name": "stage3-0289-0304.tar.xz",
+      "sha256": "b098fe364aec8d267fb22bbad238b003bb63910190c5a14940937fad98829f1e",
+      "bytes": 44740440
+    },
+    {
+      "name": "stage3-0305-0320.tar.xz",
+      "sha256": "fc198f35294164e695e7f2f03c2c885563dcdbe8db9f3626f5927037e3c414b2",
+      "bytes": 44587740
+    },
+    {
+      "name": "stage3-0321-0336.tar.xz",
+      "sha256": "4889878d29b698b0fb3a27a80c19d9bcfd186a7e88c2d6bf1327ecdfc543b4b2",
+      "bytes": 45122948
+    },
+    {
+      "name": "stage3-0337-0352.tar.xz",
+      "sha256": "1db877326a6ddb4610eee72a3974abb88ef1693ef6fdf87b2771c166e785ebfc",
+      "bytes": 45258816
+    },
+    {
+      "name": "stage3-0353-0368.tar.xz",
+      "sha256": "e50a6fceea46fae6f4a25075fe77d7f2d1a607563faea55a0357cc732c0aa6a4",
+      "bytes": 46107584
+    },
+    {
+      "name": "stage3-0369-0384.tar.xz",
+      "sha256": "d9fcc3caa067b00a18fe876b906be2921458ed3b89c9083693ce8c1a3bde1283",
+      "bytes": 45394624
+    },
+    {
+      "name": "stage3-0385-0400.tar.xz",
+      "sha256": "b3f0f2c1abefde891cc1466cfb5fb5a3eff2861511ef737fc895f024b69dc067",
+      "bytes": 45842376
+    },
+    {
+      "name": "stage3-0401-0416.tar.xz",
+      "sha256": "33b79ee9c9a5cf862c42ce46f8bf576167b11fc1c589c5c7c46181149e397bc8",
+      "bytes": 46333856
+    },
+    {
+      "name": "stage3-0417-0432.tar.xz",
+      "sha256": "8321c174d85d95e12f6055e36b6cb3f9fee9ab8f905f5ed39be7855fd96e7192",
+      "bytes": 45130748
+    },
+    {
+      "name": "stage3-0433-0448.tar.xz",
+      "sha256": "e6d85a7697d61d420cb57ce974a72699fa97b68145ea0c858bae2dd80b32dc84",
+      "bytes": 45214164
+    },
+    {
+      "name": "stage3-0449-0464.tar.xz",
+      "sha256": "b093490568f274d87dc22342966a37c3757aaa60d9647d71cf58b096d3c07e34",
+      "bytes": 47490340
+    },
+    {
+      "name": "stage3-0465-0480.tar.xz",
+      "sha256": "7242ecdd616fd957be192725153bb8af01a6baf90d9973feef75df7b84e342a1",
+      "bytes": 47515044
+    },
+    {
+      "name": "stage3-0481-0496.tar.xz",
+      "sha256": "31dcd856c0631714118ab1fbe2c897391f7506cdac3b5f3789266bc7f019764a",
+      "bytes": 46851260
+    },
+    {
+      "name": "stage3-0497-0512.tar.xz",
+      "sha256": "065cb4be602775236a0fe98e0409ab805e2978f6c53fbe703697db7a13f7e657",
+      "bytes": 46694844
+    },
+    {
+      "name": "stage3-freeze-0001-0016.tar.xz",
+      "sha256": "2a132edb18ef0941a25e74733646cfa2ca8e80cd87a9b23c7b7ab0576f9127e0",
+      "bytes": 47122844
+    },
+    {
+      "name": "stage3-freeze-0017-0032.tar.xz",
+      "sha256": "9696dacbe1f01cd7ecdf67a8bb0e7ee467630cddf851a3f0ec0e5539bc98ef5a",
+      "bytes": 47133948
+    },
+    {
+      "name": "stage3-freeze-0033-0048.tar.xz",
+      "sha256": "7be349748bf55b4ad5da91d626e35172a9ba483c3541a45d98c5201845105a88",
+      "bytes": 47071236
+    },
+    {
+      "name": "stage3-freeze-0049-0064.tar.xz",
+      "sha256": "724addcba4d04a74add496f027e78fd9e2d5575a0a7ecc397df1c153e8789335",
+      "bytes": 47115492
+    },
+    {
+      "name": "stage3-freeze-0065-0080.tar.xz",
+      "sha256": "7d4f267bf8a04e3cead15aaeeaeac4e9a51830c1ebfe89a416b635971dd5f4c8",
+      "bytes": 47131688
+    },
+    {
+      "name": "stage3-freeze-0081-0096.tar.xz",
+      "sha256": "2a3cce21f921f6ef86c0a3d0fb157912f0660fcefb5b8efa504564237e1fa736",
+      "bytes": 47182132
+    },
+    {
+      "name": "stage3-freeze-0097-0112.tar.xz",
+      "sha256": "fbec302844719046201faa35ce4b5e62f56f30abbdbbf4788d4fc0b73d13acce",
+      "bytes": 47384324
+    },
+    {
+      "name": "stage3-freeze-0113-0128.tar.xz",
+      "sha256": "1db7d593fe73c1c46731fc6161eeee77786baa5028e901ced032737cc7e5ba07",
+      "bytes": 47365228
+    },
+    {
+      "name": "stage3-freeze-0129-0144.tar.xz",
+      "sha256": "1736fed71e726fa14626bd0ba9f61ee3dc6136c17daecfdf7bbba25b6b67a3e4",
+      "bytes": 47283532
+    },
+    {
+      "name": "stage3-freeze-0145-0160.tar.xz",
+      "sha256": "e55b7dda32e6d20b28f3f5704804a0cad053bd82d40595ab8eef5678433be39c",
+      "bytes": 47343864
+    },
+    {
+      "name": "stage3-freeze-0161-0176.tar.xz",
+      "sha256": "f7b6728b6d250c0a3271d81619eeecfef079f2840c18a73505d938db1617e3f6",
+      "bytes": 47567200
+    },
+    {
+      "name": "stage3-freeze-0177-0192.tar.xz",
+      "sha256": "c1037d34eac0cf79a5d0716ecb903b9d6982b4bbf75a9836453d08824d1fa5d9",
+      "bytes": 47321512
+    },
+    {
+      "name": "stage3-freeze-0193-0208.tar.xz",
+      "sha256": "39a0807e127e6b2de1e16797c04eeeb9ccc4ac7743c5140256309fd75a9567fb",
+      "bytes": 47108404
+    },
+    {
+      "name": "stage3-freeze-0209-0224.tar.xz",
+      "sha256": "8ca2c9ebf06553ab4edbcc12413c19001931b3b0a31d3a36ee99a203e9822aa8",
+      "bytes": 47079176
+    },
+    {
+      "name": "stage3-freeze-0225-0240.tar.xz",
+      "sha256": "cd0b66fc084e6901c0f54b6b1344a2d338b8545e114a7a8215bcea531e5cda13",
+      "bytes": 47023536
+    },
+    {
+      "name": "stage3-freeze-0241-0256.tar.xz",
+      "sha256": "129d3bbc18e4bd4b1d0d0078dad36bf78e2dd1173111ec21933be94ff002b306",
+      "bytes": 47064300
+    },
+    {
+      "name": "stage3-freeze-0257-0272.tar.xz",
+      "sha256": "c085c04a2721d503daa7d54f61452e09d687241c06a74a5f86fb2b208076360f",
+      "bytes": 47024496
+    },
+    {
+      "name": "stage3-freeze-0273-0288.tar.xz",
+      "sha256": "93603dbc99f23dce8e538a11dcb136c1d044dc31814477a9e223355c0a84db12",
+      "bytes": 47036792
+    },
+    {
+      "name": "stage3-freeze-0289-0304.tar.xz",
+      "sha256": "5f95e182464f513d195e0c8f655ded1202ec8562f5df7193e4ecbea29e05aaad",
+      "bytes": 47054844
+    },
+    {
+      "name": "stage3-freeze-0305-0320.tar.xz",
+      "sha256": "9c19e268c5fb687a5a6cce689c5d137cddef21c45edce85ecefeef028ef54960",
+      "bytes": 47066296
+    },
+    {
+      "name": "stage3-freeze-0321-0336.tar.xz",
+      "sha256": "df623c7aa3d1c62a57b3c190e285aa6aee7c74a66ba631d30d3f5bf57f7fb2c7",
+      "bytes": 47094632
+    },
+    {
+      "name": "stage3-freeze-0337-0352.tar.xz",
+      "sha256": "e39a82ecd16571dcacb04122e907f6e1546d93bb4a35ea3fa8c8f010af5988a3",
+      "bytes": 47080756
+    },
+    {
+      "name": "stage3-freeze-0353-0368.tar.xz",
+      "sha256": "ccdf9c8e7818f7173db3d530fd49c1278682ccc18fcb923e796aadaa48cdb461",
+      "bytes": 47049928
+    },
+    {
+      "name": "stage3-freeze-0369-0384.tar.xz",
+      "sha256": "46e384ff898d304d5a6013b0f3e9beb308620523cfa84f315813ba4d6babf0fe",
+      "bytes": 47025572
+    },
+    {
+      "name": "stage3-freeze-0385-0400.tar.xz",
+      "sha256": "b921e8f5bce4736401765aa9fbe38ca6730b3bf97687334a4e3f5ad1eb5a6545",
+      "bytes": 47023440
+    },
+    {
+      "name": "stage3-freeze-0401-0416.tar.xz",
+      "sha256": "dbe60b03d0ae6193b2413cf01496df283efa7eb58ef568e557e985feb300bdc8",
+      "bytes": 47028200
+    },
+    {
+      "name": "stage3-freeze-0417-0432.tar.xz",
+      "sha256": "5be2328145a3595ad9d0fa24c87277d3853084288b41a1ef7c913272e16abc82",
+      "bytes": 47079972
+    },
+    {
+      "name": "stage3-freeze-0433-0448.tar.xz",
+      "sha256": "9b18665bf22c4eaf8c91a0e49b5de8387adc5bfb4f3fcc1b1df99f80fffa723e",
+      "bytes": 47071500
+    },
+    {
+      "name": "stage3-freeze-0449-0464.tar.xz",
+      "sha256": "9382acada0177a189f6117061c1aac6523eb05ef7b0c5eb1eb09292859c84e7d",
+      "bytes": 47044260
+    },
+    {
+      "name": "stage3-freeze-0465-0480.tar.xz",
+      "sha256": "cf0ac4aae38ad5cb47bfaf1566488b718caa97d30b3ab94665e0f4c5698c4663",
+      "bytes": 47063876
+    },
+    {
+      "name": "stage3-freeze-0481-0496.tar.xz",
+      "sha256": "cfb69c6b19138cf9a64e14934c2719e18782493ad9c72e2ece5c706e7f55beb0",
+      "bytes": 47078216
+    },
+    {
+      "name": "stage3-freeze-0497-0512.tar.xz",
+      "sha256": "187e497b36002e58cb8496a2da4d81ab1cd6ca161675fa93c7dd62f3a83a733a",
+      "bytes": 47056044
+    },
+    {
+      "name": "stage2r-research.tar.xz",
+      "sha256": "16fcfcd1deaa6e72177981e00fbd7589e2c8e7c117b17687395721ab7d0c21ef",
+      "bytes": 37689088,
+      "files": 413
+    },
+    {
+      "name": "stage3-research.tar.xz",
+      "sha256": "b0086aa36ebf04e50a94da2c39685b96fc37a8295717ed508bd75fbc35b0831c",
+      "bytes": 52886892,
+      "files": 359
+    },
+    {
+      "name": "stage3-freeze-research.tar.xz",
+      "sha256": "4045184ac90a5635760de3a778fe568c0d9073f7be0d60691ab3842a190a04bf",
+      "bytes": 25789640,
+      "files": 230
+    },
+    {
+      "name": "stage3-scenes-research.tar.xz",
+      "sha256": "880aa48a7552a74c7a4a65ebbecbb34f599460a4beba81d28abced629e946646",
+      "bytes": 516308,
+      "files": 30
+    },
+    {
+      "name": "stage2-r208-research.tar.xz",
+      "sha256": "b2f00abaa5dcbc749db9140a295846cac070ca352506c36302434471690de54b",
+      "bytes": 8485064,
+      "files": 55
+    }
+  ]
+}
