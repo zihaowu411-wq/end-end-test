@@ -10,6 +10,7 @@ from scene import CAR_ROOF_Z_M, DRONE_ALTITUDE_M, ground_route_clearance
 class CourseGeometryTest(unittest.TestCase):
     def test_altitudes(self):
         self.assertEqual(altitude_for("2N"), 3.80)
+        self.assertEqual(altitude_for("2N-rear"), 4.80)
         for stage in (1, 2, 3, "2R", "3A", "3B", "3C"):
             self.assertEqual(altitude_for(stage), DRONE_ALTITUDE_M)
 

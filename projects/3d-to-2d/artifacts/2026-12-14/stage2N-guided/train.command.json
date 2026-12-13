@@ -1,0 +1,16 @@
+[
+  "/opt/gazebo-visual-tracking/venv/bin/python",
+  "-u",
+  "run_course.py",
+  "train",
+  "--stage",
+  "2N-rear",
+  "--model",
+  "/root/autodl-tmp/results/ground-2N-guided-256-HVi8800w/base/stage1-final.zip",
+  "--output",
+  "/root/autodl-tmp/results/ground-2N-guided-256-HVi8800w/2N-rear/stage2",
+  "--updates",
+  "256",
+  "--seed",
+  "17"
+]

@@ -1,0 +1,16 @@
+[
+  "/opt/gazebo-visual-tracking/venv/bin/python",
+  "-u",
+  "run_course.py",
+  "train",
+  "--stage",
+  "2N-rear",
+  "--model",
+  "/root/autodl-tmp/results/ground-range-2N-256-x70DigUk/base/stage1-u0256.zip",
+  "--output",
+  "/root/autodl-tmp/results/ground-range-2N-256-x70DigUk/2N-rear/stage2",
+  "--updates",
+  "256",
+  "--seed",
+  "17"
+]

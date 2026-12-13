@@ -1,0 +1,19 @@
+{
+  "mode": "train",
+  "stage": "2N",
+  "model": "/root/autodl-tmp/repos/end-end-test/projects/3d-to-2d/artifacts/2026-12-12/stage-1/final.zip",
+  "output": "/root/autodl-tmp/results/ground-2N-HFWuOlrG/stage2",
+  "seed": 17,
+  "episodes": 1,
+  "updates": 256,
+  "altitude_m": 3.8,
+  "opening_m": 2.0,
+  "policy_lr": 3e-05,
+  "cnn_lr": 1e-05,
+  "batch": 256,
+  "envs": 8,
+  "n_steps": 256,
+  "track_min": 0.99,
+  "visibility_min": 0.96,
+  "device": "cuda"
+}

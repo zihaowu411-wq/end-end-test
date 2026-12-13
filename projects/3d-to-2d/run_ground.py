@@ -105,11 +105,13 @@ def evaluate_model(args):
                     tunnel_steps+=info["target_in_tunnel"]
                     if terminated or truncated:
                         break
+                denominator=info.get("episode_clear_steps",env.duration)
                 results.append(dict(seed=seed,return_=total_reward,valid=info["episode_valid_rate"],
-                                    visible=visible_steps/env.duration,collision=info["collision"],
+                                    visible=visible_steps/denominator if denominator else None,collision=info["collision"],
                                     terminated=terminated,tunnel_steps=tunnel_steps))
-        summary=dict(mean_valid=mean(row["valid"] for row in results),
-                     mean_visible=mean(row["visible"] for row in results),
+        scored=[row for row in results if row["valid"] is not None]
+        summary=dict(mean_valid=mean(row["valid"] for row in scored) if scored else None,
+                     mean_visible=mean(row["visible"] for row in scored) if scored else None,
                      collisions=sum(row["collision"] for row in results),results=results)
         (args.output/"evaluation.json").write_text(json.dumps(summary,indent=2)+"\n")
     finally:

@@ -3,8 +3,9 @@ import csv,itertools,json
 from pathlib import Path
 from statistics import mean
 import numpy as np
-from corridors import new_route
-from course_sight import sight
+from corridors import REAR_STAGES, altitude_for, new_route
+from course_sight import sight, RANGE_METRIC, TRACK_RADIUS_M
+from ground_tracking_env import optical_lead_m, ROOF_BACK_M
 from run_course import TRACK_MIN,OUT_VIS_MIN
 
 def ratio(a,b):
@@ -20,9 +21,25 @@ def episode(seed,rows,stage):
     plan=len(route.xy)-1
     assert n==plan or rows[-1]['failed']=='True'
     assert np.max(abs(route.xy[1:n+1,0]-nums('target_x')))<1e-5
+    if stage in REAR_STAGES:
+        assert np.isfinite(nums('yaw')).all()
+        nominal = optical_lead_m(altitude_for(stage)) + ROOF_BACK_M
+        measured = np.hypot(nums("target_x")-nums("x"), nums("target_y")-nums("y"))
+        expected = np.abs(measured - nominal)
+        np.testing.assert_allclose(nums("distance"), measured, atol=1e-6)
+        if "nominal_distance_m" in rows[0]:
+            np.testing.assert_allclose(nums("nominal_distance_m"), nominal, atol=1e-6)
+            np.testing.assert_allclose(nums("tracking_error_m"), expected, atol=1e-6)
+        else:
+            # Re-score archived yaw-enabled traces without mutating the source.
+            rows = [dict(r, tracking_error_m=e) for r,e in zip(rows,expected)]
     blocks=(*route.solids,*(b for t in route.tunnels for b in t.components()))
     clear,view,valid=np.array([sight(r,blocks) for r in rows],dtype=bool).T
     assert not np.any(valid&~view) and not np.any(view&~clear)
+    if stage in REAR_STAGES and "nominal_distance_m" in rows[0]:
+        assert np.array_equal(clear,flag("clear_los"))
+        assert np.array_equal(view,flag("visible_los"))
+        assert np.array_equal(valid,flag("tracked_los")) and np.array_equal(valid,flag("valid"))
     free=~flag('target_in_tunnel')
     occluded=~clear
     delta=nums('delta_v_mps')
@@ -49,7 +66,15 @@ def episode(seed,rows,stage):
     tr=ratio(valid.sum(),clear.sum())
     complete=n==plan and not flag('failed').any()
     passed=bool(complete and tr is not None and tr>=TRACK_MIN and vis>=OUT_VIS_MIN)
-    return dict(seed=seed,steps=n,complete=bool(complete),passed=passed,plan=plan,
+    rear = {}
+    if stage in REAR_STAGES:
+        rear = dict(behind_frames=int((nums('behind_m')>0).sum()),
+                    rear_ok_frames=int((nums('rear_error_m')<=TRACK_RADIUS_M).sum()),
+                    mean_range_error_m=float(expected.mean()),
+                    mean_rear_error_m=float(nums('rear_error_m').mean()),
+                    mean_view_error_m=float(nums('view_error_m').mean()),
+                    mean_abs_yaw_error_deg=float(np.degrees(abs(nums('yaw_error_rad'))).mean()))
+    return dict(**rear,seed=seed,steps=n,complete=bool(complete),passed=passed,plan=plan,
                 outside_tunnel=int(free.sum()),planned_out=int((~inside).sum()),clear=int(clear.sum()),
                 visible=int(view.sum()),tracked=int((valid&view).sum()),legacy=int(flag('valid').sum()),unobserved=plan-n,
                 visibility=vis,tracking=tr,collision=bool(flag('collision').any()),
@@ -85,4 +110,8 @@ def aggregate(files,stage='2R'):
                  recovery=ratio(len(delays),reached),recovery_of_plan=ratio(len(delays),len(events)),
                  delay_s=mean(delays) if delays else None,
                  missing_tracking=sum(x['tracking'] is None for x in rows))
+    if stage in REAR_STAGES:
+        summary.update(metric=RANGE_METRIC,
+                       behind_rate=ratio(total('behind_frames'),total('steps')),
+                       rear_position_rate=ratio(total('rear_ok_frames'),total('steps')))
     return dict(summary=summary,episodes=rows)

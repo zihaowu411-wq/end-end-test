@@ -1,0 +1,20 @@
+{
+  "seed": 40098,
+  "translation_m": 0.663,
+  "obstacle": [
+    0.6880275928538813,
+    1.9991916489030626,
+    1.2,
+    2.8,
+    1.959458681368793
+  ],
+  "new_min_gap_m": 0.12004147033994861,
+  "t_near_s": 13.565,
+  "min_object_sep_m": 1.35839621380716,
+  "straight_from_s": 9.5,
+  "initial_yaw_deg": 100.6820543839512,
+  "straight_contact_s": 12.647181747487942,
+  "straight_contact_m": 2.441,
+  "yaw_11_deg": 136.2551465274169,
+  "min_straight_sat_m": -1.3098132665432392
+}

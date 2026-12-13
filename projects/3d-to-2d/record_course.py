@@ -6,6 +6,7 @@ import numpy as np
 from PIL import Image,ImageDraw,ImageFont
 from course_sight import sight
 from corridors import altitude_for
+from scene import DT
 from run_ground import GroundVehicleTracking,RecurrentPPO,torch
 
 def font(sz,bold=False):
@@ -46,13 +47,14 @@ def record(report,out,seed,update):
     out.mkdir(exist_ok=False,parents=True)
     model=RecurrentPPO.load(weights,device='cpu')
     env=Overhead(out/'sim',stage=report['stage'],record=True)
-    output=out/f'stage2-update{update}-seed{seed}.mp4'
+    output=out/f"stage{report['stage']}-update{update}-seed{seed}.mp4"
     enc=subprocess.Popen(['ffmpeg','-nostdin','-loglevel','error','-f','rawvideo','-pix_fmt','rgb24','-s','1440x740','-r','20','-i','-','-c:v','libx264','-preset','fast','-threads','2','-pix_fmt','yuv420p','-crf','17','-movflags','+faststart',str(output)],stdin=subprocess.PIPE)
     rows=[];seen=0;good=0;outside=0;largest=0.
     try:
         obs,info=env.reset(seed=seed)
         state=None
-        for i in range(600):
+        duration_s = env.duration * DT
+        for i in range(env.duration):
             a,state=model.predict(obs,state=state,deterministic=True)
             obs,reward,done,tr,info=env.step(a)
             rows.append(info)
@@ -62,8 +64,8 @@ def record(report,out,seed,update):
                 largest=max(largest,max(abs(float(ref[i][k])-info[k]) for k in ('x','y','target_x','target_y','vx_mps','vy_mps')))
             canvas=Image.new('RGB',(1440,740),'#0e1926')
             g=ImageDraw.Draw(canvas)
-            g.text((24,20),'Stage 2   /   RGB ground tracking',font=title,fill=white)
-            g.text((1416,25),f"Update {update}    |    Seed {seed}    |    {info['time']:05.2f} / 30.00 s",font=body,fill=muted,anchor='ra')
+            g.text((24,20),f"Stage {report['stage']}   /   RGB ground tracking",font=title,fill=white)
+            g.text((1416,25),f"Update {update}    |    Seed {seed}    |    {info['time']:05.2f} / {duration_s:.2f} s",font=body,fill=muted,anchor='ra')
             g.text((24,71),'ONBOARD RGB',font=label,fill=cyan)
             g.text((696,71),'GAZEBO    /    TOP VIEW',font=label,fill=cyan)
             canvas.paste(Image.fromarray(env.front_frame).resize((640,360),getattr(Image,"Resampling",Image).BILINEAR),(24,100))
@@ -77,6 +79,10 @@ def record(report,out,seed,update):
             px,py=recent[-1]
             for radius,color,width in [(13,'#153d57',4),(12,'#80eeff',2)]:
                 g.ellipse((px-radius,py-radius,px+radius,py+radius),outline=color,width=width)
+            if 'yaw' in info:
+                yaw=info['yaw']
+                g.line((px,py,px+26*math.cos(yaw),py-26*math.sin(yaw)),fill='#064966',width=5)
+                g.line((px,py,px+26*math.cos(yaw),py-26*math.sin(yaw)),fill=cyan,width=2)
             g.text((1416,71),'UAV    /    1.5 s trail',font=body,fill=cyan,anchor='ra')
             status='Occluded' if not clear else 'Visible' if visible else 'Out of view'
             def rate(k,n):return f'{100*k/n:.1f}%' if n else '--'
@@ -89,9 +95,9 @@ def record(report,out,seed,update):
                 g.text((x+12,y+10),name,font=body,fill=muted)
                 g.text((x+12,y+39),val,font=num,fill=white if k else '#80e8bd' if visible else '#ffbe72')
             for event in episode['passages']:
-                g.rectangle((24+640*event['enter']/30,676,24+640*event['exit']/30,686),fill='#eaaf5e')
+                g.rectangle((24+640*event['enter']/duration_s,676,24+640*event['exit']/duration_s,686),fill='#eaaf5e')
             g.line((24,691,664,691),fill='#415772',width=3)
-            g.line((24,691,24+640*(i+1)/600,691),fill=cyan,width=4)
+            g.line((24,691,24+640*(i+1)/env.duration,691),fill=cyan,width=4)
             g.text((24,699),'Amber intervals indicate tunnel travel',font=body,fill=muted)
             if i==min(95,len(ref)-1):canvas.resize((864,444)).save(out/'preview.png')
             enc.stdin.write(canvas.tobytes())

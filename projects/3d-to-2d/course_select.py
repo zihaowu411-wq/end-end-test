@@ -3,7 +3,8 @@ import os,sys,time,subprocess,json,hashlib,shutil
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from course_metrics import aggregate
-from corridors import new_route
+from corridors import OPEN_REAR_STAGE, SHORT_STAGES, REAR_STAGES, new_route
+from course_sight import RANGE_METRIC
 import numpy as np
 
 project=Path(__file__).resolve().parent
@@ -18,7 +19,9 @@ def run(job,stage,model,dest,seed,n,workers):
             folder=dest/f'batch-{s}-try{i}'
             if (folder/'evaluation.json').is_file():
                 meta=json.loads((folder/'config.json').read_text())
-                assert Path(meta['model'])==model and meta['seed']==s and meta['episodes']==count
+                assert meta['stage']==stage and Path(meta['model'])==model and meta['seed']==s and meta['episodes']==count
+                if stage in REAR_STAGES and meta.get('tracking_metric')!=RANGE_METRIC:
+                    continue
                 return folder/'trace.csv'
             if folder.exists():continue
             cmd=[sys.executable,'-u','run_course.py','evaluate','--stage',stage,'--model',str(model),
@@ -40,14 +43,16 @@ def pick(s):
     return (s['passed'],s['complete'],s['recovery_of_plan'] or 0,s['coverage'],
             -1*(s['smooth_occ'] if s['smooth_occ'] is not None else 100))
 
-def main(job):
-    root=job/'stage2'
+def main(job, folder='stage2'):
+    if folder not in ('stage1', 'stage2'):
+        raise ValueError('Expected stage1 or stage2')
+    root=job/folder
     config=root/'config.json'
     while not config.exists() and (job/'status').read_text().strip()=='training':
         time.sleep(1)
     stage=json.loads(config.read_text())['stage']
-    if stage not in ('2R', '2N'):
-        raise ValueError('Expected a stage 2 checkpoint directory')
+    if stage not in SHORT_STAGES or (stage==OPEN_REAR_STAGE)!=(folder=='stage1'):
+        raise ValueError('Checkpoint stage does not match '+folder)
     def mark(message):
         print(time.strftime('%F %T'),message,flush=True)
         (job/'eval.status').write_text(message+'\n')
@@ -84,7 +89,7 @@ def main(job):
     mark('complete')
 if __name__=='__main__':
     job=Path(sys.argv[1]).resolve()
-    try:main(job)
+    try:main(job, *sys.argv[2:])
     except BaseException:
         (job/'eval.status').write_text('error\n')
         raise

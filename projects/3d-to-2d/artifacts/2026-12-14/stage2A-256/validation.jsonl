@@ -1,0 +1,8 @@
+{"add": 0, "total": 384, "episodes": 16, "passed": 0, "track": 0.8539982030548068, "vis": 1.0, "regained": 1, "planned": 28, "yaw_error_deg": 8.928509331425179}
+{"add": 32, "total": 416, "episodes": 16, "passed": 16, "track": 1.0, "vis": 1.0, "regained": 28, "planned": 28, "yaw_error_deg": 9.160044139931445}
+{"add": 64, "total": 448, "episodes": 16, "passed": 16, "track": 1.0, "vis": 1.0, "regained": 28, "planned": 28, "yaw_error_deg": 11.26389916217881}
+{"add": 96, "total": 480, "episodes": 16, "passed": 16, "track": 1.0, "vis": 1.0, "regained": 28, "planned": 28, "yaw_error_deg": 12.512013135274968}
+{"add": 128, "total": 512, "episodes": 16, "passed": 16, "track": 1.0, "vis": 1.0, "regained": 28, "planned": 28, "yaw_error_deg": 10.713634344939239}
+{"add": 160, "total": 544, "episodes": 16, "passed": 16, "track": 1.0, "vis": 1.0, "regained": 28, "planned": 28, "yaw_error_deg": 8.19409911879622}
+{"add": 192, "total": 576, "episodes": 16, "passed": 16, "track": 1.0, "vis": 1.0, "regained": 28, "planned": 28, "yaw_error_deg": 8.423335153261617}
+{"add": 224, "total": 608, "episodes": 16, "passed": 16, "track": 1.0, "vis": 1.0, "regained": 28, "planned": 28, "yaw_error_deg": 9.073039807143696}

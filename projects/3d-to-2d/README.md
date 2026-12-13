@@ -1,8 +1,28 @@
 # 三维无人机追踪红色地面差速车（3D→2D）
 
-最新进度见 [2026-12-13 实验归档](artifacts/2026-12-13/README.md)，包含 2R、2N 同路线评估、阶段 3和逐轮检查点。2N 目前只完成了评估。
+当前自由视角跟踪课程按 `1-rear` → `2N-rear` 的顺序进行。原 `2N` 保留固定航向，供旧检查点复现。此前的 [实验归档](artifacts/2026-12-13/README.md) 记录了用 2R 模型在 2N 的迁移评估。后续固定航向 2N 已训练 256 轮，选中第 192 轮。它仍为双输出模型。
 
-## 混合障碍课程（2R、2N、3A、3B、3C）
+## 车后起步，允许侧向跟踪（1-rear → 2N-rear）
+
+两阶段均为 30 m × 30 m、20 Hz、每局 25 s（500 步）。红车在原 30 s 路线上按 1.20 倍速度行驶。无人机机身水平合速度上限 1.60 m/s，角速度上限 1.50 rad/s。每阶段用 8 个环境，每环境每轮采样 256 步，更新 256 轮。每轮 5 个 epoch，batch 256，CNN 学习率 1e-5，其余网络 3e-5。只输入 256 × 144 RGB。
+
+- `1-rear` 不放障碍物。初始车头方向在整圆均匀抽样，每局有 5 段平滑转向，包含左转和右转，车速约 0.70–0.90 m/s。
+- `2N-rear` 包含实体和三条短隧道，红车穿过其中一至两条，从其余隧道旁绕过。使用 `1-rear` 选出的三输出模型继续训练，保留优化器状态。
+
+两个阶段定高 4.80 m。隧道净宽 1.00 m，外宽 1.36 m，净高 0.92 m。红车含轮毂宽 0.883 m，居中时单侧留出 0.0585 m。仅该环境的路线复核与逐帧碰撞判定使用随车身旋转的车体和车轮矩形包络，生成路线的最小平面净距要求为 0.025 m。地图、车道、穿洞安排、相机 55° 俯角沿用 2N。重置时无人机从车辆正后方起步，机头与车头同向，相机对准车顶中心，取消初始位置扰动。红车只向前行驶，车头方向就是路线切向。此后由 RGB 策略控制机身前向速度、机身左向速度和偏航角速度，左转为正，角速度限幅 1.5 rad/s。仿真按飞机自身位姿积分，控制器不读取车辆真值或未来路线。
+
+- 阶段 1 和 2N 均从车后起飞。相机光轴在车顶高度的水平前伸距离 L 约为 2.778 m，车顶中心比底盘原点靠后 0.11 m。期望水平间距 d₀ = L + 0.11 ≈ 2.888 m，从无人机到车辆底盘原点测量。飞行过程中允许从任意方向观察。
+- 可见时，距离分 D = 1 / (1 + ((d − d₀)/0.85)²)。用车顶中心在图像中的投影计算居中分 C = max(0, 1 − √(u² + v²))，u、v 以画面中心为原点，分别除以半幅图像宽度和半幅图像高度。阶段 1 续训使用航向分 H = (1 + cos(车头航向 − 无人机航向)) / 2。小车只前进，车头方向为轨迹切线。可见时跟踪分为 0.65 × (0.40 D + 0.30 C + 0.30 H) + 0.35 × 有效跟踪指示量。航向和居中程度不影响有效跟踪判定。策略仍只接收 RGB。
+- 阶段 1 目标不可见时基础分为 −0.15。阶段 2N 恢复最初的训练奖励。令 e 为无人机到理想车后点的水平距离与相机光轴在车顶高度的投影到车顶中心的距离两者中的较大值，V 表示车顶中心在视场内且未被遮挡。基础分为 0.65 / (1 + (e / 0.85)²) + 0.35 × I(V 且 e ≤ 0.70 m) − 0.15 × (1 − V)。车后位置和瞄准要求只用于训练奖励，评估仍按车体可见性和水平间距计算。
+- 阶段 2N 仅在车体中心仍在隧道内、车顶中心在视场内且被本隧道遮挡时，改用 0.65 × [0.6 exp(−0.5 (横向偏差/0.5)²) + 0.4 exp(−0.5 (纵向偏差/1.0)²)]。从无人机水平位置分别沿相机朝向和车头朝向前移 L，计算各点到隧道中线的横向距离以及与车顶中心沿中线的纵向距离，各取较大值。离开隧道后立即恢复基础分。
+- 两阶段每步再扣 0.10 × min((速度变化量/0.30)², 1)，失败时总分为 −5。
+- 有效跟踪要求相机到车体中心的连线无遮挡、车辆中心在视场内、|d − d₀| ≤ 0.70 m 且未失败。分母为无遮挡帧，主动转离车辆会丢分。单局需完整结束、有效跟踪率 ≥ 99%、无遮挡帧可见率 ≥ 96%。评估不要求机身位于车后。
+- 新配置标记为 horizontal_distance_clear_v2。对存档轨迹重新统计时，按位置重算距离误差，不改变已保存的轨迹、奖励或模型。要复现原随机起点和旧评分，请使用原训练目录的 source 快照。
+- 首次用旧版阶段 1 权重初始化时，在 run_course.py train 中指定 `--stage 1-rear --init-from-xy --model artifacts/2026-12-12/stage-1/final.zip` 并指定新的输出目录。继承 CNN、LSTM、价值网络和前两维输出，偏航均值初始为零，Adam 重新初始化。续训或评估三输出模型时不要再传 `--init-from-xy`。
+- 两阶段分别使用独立运行目录，输出子目录分别为 `stage1` 和 `stage2`。训练进程按原约定写入 `status`。配套选模使用 `course_select.py <运行目录> stage1` 或 `course_select.py <运行目录> stage2`，从 9 个检查点中筛选，再独立评估 100 局。
+- 无需训练即可用 `python -m unittest test_course_geometry test_rear_tracking` 检查几何和方向变化。
+
+## 旧版固定航向课程（2R、2N、3A、3B、3C）
 
 使用 `run_course.py` 训练或评估新版环境。下文的 `run_ground.py` 和数字编号仍可复现旧场景，旧阶段 2 的 208 轮模型与新 2R 的序号独立。机载观测只有 256 × 144 RGB。网络直接输出二维速度动作，速度上限 1.3 m/s，20 Hz，2N 定高 3.8 m，其他课程定高 3.2 m，镜头向下倾斜 55°。
 
@@ -65,3 +85,21 @@ py=/opt/gazebo-visual-tracking/venv/bin/python
 ## 训练归档
 
 [阶段 1 和阶段 2 的模型、训练配置、评估及俯视视频](artifacts/2026-12-12/README.md)。
+
+## Stage 2A | short straight tunnels
+
+Use run_course.py train --stage 2A with a three-action Stage 1 checkpoint.
+Each scene contains solid obstacles and three 1.00 m wide openings. The car
+traverses one or two of the 1.2, 1.4 and 1.6 m tunnels and bypasses the rest.
+The 4.80 m drone starts aligned behind the car. Only RGB reaches the policy.
+
+Stage 2A retains the Stage 1 heading reward (40% distance, 30% image centering,
+30% heading within the continuous 65%, plus 35% for in-range tracking). A
+blocked line of sight does not remove the reward if the body projects into
+the camera frustum. Leaving the frustum costs 0.15. The same velocity-change
+penalty applies in both cases. Failure overrides the score with -5. The tunnel
+coordinates and rear position do not contribute. Logs separate reward_in_fov,
+reward_center_score and reward_valid from actual visibility and valid tracking.
+Evaluation uses only unblocked frames in both denominators, including missed
+frames with a clear line of sight. A pass requires a completed episode, 99%
+valid tracking and 96% visibility or better, with no safety failure.

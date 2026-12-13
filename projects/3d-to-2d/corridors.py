@@ -6,17 +6,80 @@ import numpy as np
 from scene import (DRONE_ALTITUDE_M, LowBlock, GroundRoute, CAR_BOUND_RADIUS_M, CAR_ROOF_Z_M, DT,
                    SOLID_SIZES_M, ground_route_clearance, footprint_gap)
 
-SHORT_STAGES = ('2R', '2N')
+OPEN_REAR_STAGE = '1-rear'
+REAR_STAGE = '2N-rear'
+STAGE_2A = '2A'
+STAGE_2A_LENGTHS_M = (1.2, 1.4, 1.6)
+REAR_STAGES = (OPEN_REAR_STAGE, REAR_STAGE, STAGE_2A)
+NARROW_STAGES = ('2N', REAR_STAGE, STAGE_2A)
+SHORT_STAGES = (OPEN_REAR_STAGE, '2R', *NARROW_STAGES)
 STAGES = (*SHORT_STAGES, '3A', '3B', '3C')
 # One combined stage-2 variant. Keep 2R available for archived rollouts.
 NARROW_OPENING_M = 2.00
 NARROW_ALTITUDE_M = 3.80
+REAR_ALTITUDE_M = 4.80
+REAR_OPENING_M = 1.00
+# Gazebo target plan view. Cover the bumper and both outer hub faces.
+CAR_OUTER_WIDTH_M = 2 * .38 + .123
+CAR_PLAN_BOXES = ((.66, .315), (.22, CAR_OUTER_WIDTH_M/2))
+REAR_MIN_GAP_M = .025
+
+
+def opening_for(stage):
+    if stage == OPEN_REAR_STAGE:
+        return None
+    if stage in (REAR_STAGE, STAGE_2A):
+        return REAR_OPENING_M
+    return NARROW_OPENING_M if stage == '2N' else 2.44
+
+
+def car_block_gap(block, x, y, yaw):
+    '''Signed separating-axis margin for the oriented body and wheel envelopes.
+    Accept a single car pose or arrays along the trajectory. Positive means
+    separated on at least one axis for each box; a touch counts as contact.
+    '''
+    u, v = block.local(x, y)
+    angle = yaw - block.yaw
+    scalar = np.isscalar(angle)
+    if scalar:
+        c, s = math.cos(angle), math.sin(angle)
+        larger, smaller = max, min
+    else:
+        c, s = np.cos(angle), np.sin(angle)
+        larger, smaller = np.maximum, np.minimum
+    a, b = abs(c), abs(s)
+    bx, by = block.width/2, block.length/2
+    along = abs(u*c+v*s) - (bx*a+by*b)
+    across = abs(v*c-u*s) - (bx*b+by*a)
+    margin = math.inf
+    for hx, hy in CAR_PLAN_BOXES:
+        wall_axes = larger(abs(u)-bx-(hx*a+hy*b), abs(v)-by-(hx*b+hy*a))
+        car_axes = larger(along-hx, across-hy)
+        margin = smaller(margin, larger(wall_axes, car_axes))
+    return margin
+
 
 def altitude_for(stage):
+    if stage in REAR_STAGES:
+        return REAR_ALTITUDE_M
     return NARROW_ALTITUDE_M if stage == '2N' else DRONE_ALTITUDE_M
 
 ARENAS = {s: ((30.,30.) if s in SHORT_STAGES else (40.,40.)) for s in STAGES}
-SECONDS = {s: (30 if s in SHORT_STAGES else 120) for s in STAGES}
+# Generate layouts on the original clock so the same seed keeps the same map.
+ROUTE_SECONDS = {s: (30 if s in SHORT_STAGES else 120) for s in STAGES}
+SECONDS = {s: (25 if s in REAR_STAGES else ROUTE_SECONDS[s]) for s in STAGES}
+REAR_SPEED_FACTOR = ROUTE_SECONDS[REAR_STAGE] / SECONDS[REAR_STAGE]
+
+
+def rear_timing(stage, xy, yaw, speed):
+    # Resample the path and its continuous heading, keeping the simulator at 20 Hz.
+    old = np.arange(len(xy))
+    clock = np.linspace(0., old[-1], int(round(SECONDS[stage] / DT)) + 1)
+    pos = np.column_stack([np.interp(clock, old, axis) for axis in xy.T])
+    angles = np.interp(clock, old, yaw)
+    distance = np.interp(clock, old, np.r_[0., np.cumsum(speed * DT)])
+    return pos, angles, np.diff(distance) / DT, np.diff(angles) / DT
+
 
 @dataclass(frozen=True)
 class Box(LowBlock):
@@ -141,7 +204,36 @@ def join(p1,p2,m1,m2):
     y=p1[1]+(p2[1]-p1[1])*(3-2*t)*t*t+length*t*(1-t)*((1-t)*m1-t*m2)
     return np.c_[p1[0]+t*length,y]
 
+def sample_open_rear(rng):
+    """Forward-only car with unrestricted starting heading and five smooth turns."""
+    n = int(round(ROUTE_SECONDS[OPEN_REAR_STAGE] / DT))
+    t = np.arange(n + 1) * DT
+    yaw = np.full(n + 1, rng.uniform(-math.pi, math.pi))
+    signs = rng.choice([-1., 1.], 5)
+    if np.all(signs == signs[0]):
+        signs[-1] *= -1
+    for i, sign in enumerate(signs):
+        span = rng.uniform(4.2, 5.5)
+        start = i * 6. + rng.uniform(0., 6. - span)
+        u = np.clip((t - start) / span, 0., 1.)
+        # Peak angular speed keeps the desired rear point below 1.6 m/s at the faster clock.
+        turn = sign * rng.uniform(.10, .32) * span / 1.5
+        yaw += turn * u * u * (3. - 2. * u)
+    speed = rng.uniform(.63, .70) + .05 * np.sin(
+        t[:-1] * rng.uniform(.4, .9) + rng.uniform(0., 2. * math.pi))
+    mid = (yaw[:-1] + yaw[1:]) * .5
+    steps = np.column_stack((np.cos(mid), np.sin(mid))) * (speed * DT)[:, None]
+    xy = np.vstack((np.zeros(2), np.cumsum(steps, axis=0)))
+    xy -= (xy.max(axis=0) + xy.min(axis=0)) * .5
+    xy += rng.uniform(-.45, .45, 2)
+    if np.max(np.abs(xy)) > 10.75:
+        return None
+    return GroundRoute(*rear_timing(OPEN_REAR_STAGE, xy, yaw, speed), None)
+
+
 def sample(stage,rng):
+    if stage == OPEN_REAR_STAGE:
+        return sample_open_rear(rng)
     small=stage in SHORT_STAGES
     rows=1 if small else 3
     lanes=(np.array([0.]) if small else np.array([-7.4,0.,7.4]))+rng.uniform(-.35,.35,rows)
@@ -152,6 +244,8 @@ def sample(stage,rng):
     origin=rng.uniform(-.6,.6,2)
     reflect=rng.choice([-1,1])
     lens=[1.2,1.6,2.] if small else [1.2,1.6,2.,4.4,5.6]
+    if stage == STAGE_2A:
+        lens=list(STAGE_2A_LENGTHS_M)
     kinds=['line']*len(lens)
     if stage=='3B':kinds[4]='arc'
     if stage=='3C':
@@ -200,8 +294,8 @@ def sample(stage,rng):
     bound=ARENAS[stage][0]/2
     if np.any(abs(grid)>bound-3.):return
     arclen=np.r_[0,np.cumsum(np.linalg.norm(np.diff(grid,axis=0),axis=1))]
-    steps=SECONDS[stage]*20
-    vbar=arclen[-1]/SECONDS[stage]
+    steps=ROUTE_SECONDS[stage]*20
+    vbar=arclen[-1]/ROUTE_SECONDS[stage]
     amp=.048 if small else min(.048,.799-vbar,vbar-.651)
     if amp<.01:return
     speed=vbar+amp*np.sin(np.arange(steps)*2*np.pi*rng.integers(2,5 if small else 11)/steps+rng.uniform(-np.pi,np.pi))
@@ -246,13 +340,26 @@ def sample(stage,rng):
         else:return
     # Place solids using the original envelope first. For paired seeds this
     # preserves both the route and the random reset offset, even near a gate.
-    if stage == '2N':
+    if stage in NARROW_STAGES:
         for t in portals:
-            t.set_opening(NARROW_OPENING_M)
+            t.set_opening(opening_for(stage))
         ground = [*solids, *(b for t in portals for b in t.components() if b.base_z <= CAR_ROOF_Z_M)]
-        clearance = min(ground_route_clearance(b,*xy.T) for b in ground)
-        if clearance < .16:
-            return
+        if stage in (REAR_STAGE, STAGE_2A):
+            xy, yaw, speed, rate = rear_timing(stage, xy, yaw, speed)
+            if np.max(np.abs(rate)) > 1.55:
+                return
+            for k, t in enumerate(portals):
+                inside = t.membership(xy)
+                if np.count_nonzero(inside & ~np.roll(inside, 1)) != int(k in thru):
+                    return
+            # Check the entire footprint through the entrance and exit turns.
+            clearance = min(float(np.min(car_block_gap(b,*xy.T,yaw))) for b in ground)
+            if clearance < REAR_MIN_GAP_M:
+                return
+        else:
+            clearance = min(ground_route_clearance(b,*xy.T) for b in ground)
+            if clearance < .16:
+                return
     return GroundRoute(xy,yaw,speed,rate,clearance,tuple(solids),tuple(portals),modes)
 
 def new_route(stage,rng):

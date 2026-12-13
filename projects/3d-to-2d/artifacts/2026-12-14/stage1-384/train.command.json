@@ -1,0 +1,16 @@
+[
+  "/opt/gazebo-visual-tracking/venv/bin/python",
+  "-u",
+  "run_course.py",
+  "train",
+  "--stage",
+  "1-rear",
+  "--model",
+  "/root/autodl-tmp/results/ground-rear-1-2N-1fRoyBJe/1-rear/stage1/final.zip",
+  "--output",
+  "/root/autodl-tmp/results/ground-stage1-heading-128-1H6CfBK6/stage1",
+  "--updates",
+  "128",
+  "--seed",
+  "17"
+]
