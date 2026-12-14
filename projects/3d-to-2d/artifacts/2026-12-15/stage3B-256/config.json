@@ -1,0 +1,73 @@
+{
+  "mode": "train",
+  "stage": "3B-rgb",
+  "model": "/root/autodl-tmp/results/ground-stage3A-heading-256-MbWJ0Zzn/stage3/final.zip",
+  "output": "/root/autodl-tmp/results/ground-stage3B-rgb-arc-256-LO6S4vxO/stage3",
+  "seed": 17,
+  "episodes": 1,
+  "updates": 256,
+  "init_from_xy": false,
+  "altitude_m": 4.8,
+  "opening_m": 1.0,
+  "policy_lr": 3e-05,
+  "cnn_lr": 1e-05,
+  "batch": 256,
+  "envs": 8,
+  "n_steps": 256,
+  "track_min": 0.99,
+  "visibility_min": 0.96,
+  "device": "cuda",
+  "action_order": [
+    "forward",
+    "left",
+    "yaw_rate"
+  ],
+  "yaw_rate_max_radps": 1.5,
+  "episode_seconds": 25,
+  "car_speed_factor": 1.2,
+  "max_horizontal_mps": 1.6,
+  "tracking_metric": "horizontal_distance_clear_v2",
+  "initial_offset_m": 0.0,
+  "desired_range_m": 2.8877233040779187,
+  "range_tolerance_m": 0.7,
+  "tunnel_lengths_m": [
+    2.0,
+    3.0,
+    4.0
+  ],
+  "tunnels_traversed": [
+    1,
+    2
+  ],
+  "tunnel_kind": "arc",
+  "tunnel_angle_rad": [
+    0.65,
+    1.03
+  ],
+  "tunnel_bends": [
+    "left",
+    "right"
+  ],
+  "sections_per_arc": 8,
+  "joint_overlap_m": 0.1,
+  "solid_obstacles": 7,
+  "reward": {
+    "smooth": 0.65,
+    "valid": 0.35,
+    "distance_scale_m": 0.85,
+    "lost": -0.15,
+    "failure": -5.0,
+    "version": "stage2a_heading_433",
+    "distance": 0.4,
+    "center": 0.3,
+    "heading": 0.3,
+    "heading_formula": "(1+cos(target_yaw-yaw))/2",
+    "delta_velocity_max_penalty": 0.1,
+    "delta_velocity_scale_mps": 0.3,
+    "center_formula": "max(0,1-hypot(camera_u,camera_v))",
+    "tunnel": null,
+    "visibility_gate": "body_in_fov_ignore_occlusion",
+    "center_point": "roof",
+    "valid_condition": "in_fov_and_horizontal_range"
+  }
+}

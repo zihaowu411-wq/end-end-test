@@ -1,12 +1,13 @@
 """Fixed-altitude X3 following a red differential-drive vehicle with RGB."""
 
 from copy import deepcopy
+from contextlib import contextmanager
 import math
 from pathlib import Path
 import sys
 import xml.etree.ElementTree as ET
 
-from corridors import STAGES, STAGE_2A, ARENAS, REAR_STAGE, REAR_STAGES, altitude_for, car_block_gap, new_route
+from corridors import STAGES, STAGE_3B_RGB, STAGE_3C_RGB, PROJECTED_TUNNELS, ARENAS, REAR_STAGE, REAR_STAGES, altitude_for, car_block_gap, new_route
 from course_sight import BODY_Z, TRACK_RADIUS_M, body_xy, camera_visibility, sight
 import gymnasium as gym
 import numpy as np
@@ -68,7 +69,7 @@ def rear_motion(current, action):
 
 
 def ground_tracking_reward(error, visible, failed=False, *, center_score=None, yaw_error_rad=None):
-    """Stages 1 and 2A use range, image centering and car-heading alignment. Other stages use scalar error."""
+    """Stages 1, 2A and 2B use range, image centering and car-heading alignment. Other stages use scalar error."""
     if failed:
         return FAILURE_REWARD
     distance_score = 1 / (1 + (error / DISTANCE_SCALE_M) ** 2)
@@ -96,6 +97,23 @@ def hold_kinematic_pose(model):
                   name="gz::sim::systems::VelocityControl")
 
 
+@contextmanager
+def gazebo_startup(directory, stage):
+    """Serialize only the initial load of the multi-segment RGB worlds."""
+    if stage not in (STAGE_3B_RGB, STAGE_3C_RGB):
+        yield
+        return
+    import fcntl
+    root = Path(directory).resolve().parent
+    # Evaluation workers are nested in separate batches under one run.
+    if root.name.startswith("batch-"):
+        root = root.parent
+    root.mkdir(parents=True, exist_ok=True)
+    with (root / ".gazebo-start.lock").open("a") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        yield
+
+
 class GroundVehicleTracking(GazeboTracking):
     """Use synchronized Gazebo rendering with ideal horizontal velocity control."""
 
@@ -117,13 +135,19 @@ class GroundVehicleTracking(GazeboTracking):
         if self.course:
             self.arena_size = ARENAS[stage]
         self.set_obstacles(self.sampler(stage, np.random.default_rng(0)))
-        super().__init__(SHARED / "one_pillar.sdf", directory, stage="A", record=record,
-                         rtf=rtf, remove_pillar=True, camera_resolution=RGB_SIZE)
+        with gazebo_startup(directory, stage):
+            super().__init__(SHARED / "one_pillar.sdf", directory, stage="A", record=record,
+                             rtf=rtf, remove_pillar=True, camera_resolution=RGB_SIZE)
 
     def set_obstacles(self, route):
         self.solids = route.solids
         self.tunnels = route.tunnels
-        self.obstacles = (*self.solids, *(part for tunnel in self.tunnels for part in tunnel.components()))
+        parts = [part for tunnel in self.tunnels for part in tunnel.components()]
+        if self.task_stage == STAGE_3C_RGB:
+            # Gazebo resets change the poses only. Sort by physical dimensions
+            # to match the 10 end sections and 84 interior sections on every map.
+            parts.sort(key=lambda b: (b.width, b.length, b.height, b.base_z))
+        self.obstacles = (*self.solids, *parts)
         self.ground_obstacles = tuple(block for block in self.obstacles if block.base_z <= CAR_ROOF_Z_M)
         self.maximum_obstacle_height = max((block.top for block in self.obstacles), default=0.0)
         if self.maximum_obstacle_height >= self.spawn_z - DRONE_BOTTOM_OFFSET_M:
@@ -264,7 +288,7 @@ class GroundVehicleTracking(GazeboTracking):
             occluded = not clear and inside
             projected_center = max(0., 1. - math.hypot(u, v)) if inside else 0.
             center = projected_center if visible else 0.
-            if self.task_stage == STAGE_2A:
+            if self.task_stage in PROJECTED_TUNNELS:
                 # Oracle projection is used for training reward only. Keep the RGB,
                 # physical line of sight and evaluation flags unchanged.
                 rear_stats.update(reward_in_fov=inside, reward_center_score=projected_center)
@@ -283,7 +307,7 @@ class GroundVehicleTracking(GazeboTracking):
         outside = abs(pursuer.x) > self.arena_size[0] / 2 - .45 or abs(pursuer.y) > self.arena_size[1] / 2 - .45
         altitude_allowed = abs(pursuer.z - self.spawn_z) <= .08 and margin > 0
         failed = collided or outside or not altitude_allowed or (clearance is not None and clearance <= 0)
-        if self.task_stage == STAGE_2A:
+        if self.task_stage in PROJECTED_TUNNELS:
             rear_stats['reward_valid'] = inside and error <= TRACK_RADIUS_M and not failed
         return dict(**rear_stats, time=self.elapsed * DT, distance=distance, tracking_error_m=error, x=pursuer.x, y=pursuer.y, z=pursuer.z,
                     target_x=target.x, target_y=target.y, target_z=target.z, target_yaw=target.yaw,
@@ -333,7 +357,7 @@ class GroundVehicleTracking(GazeboTracking):
 
 
     def base_reward(self, info):
-        if self.task_stage == STAGE_2A:
+        if self.task_stage in PROJECTED_TUNNELS:
             return ground_tracking_reward(info["tracking_error_m"], info["reward_in_fov"], info["failed"],
                                           center_score=info["reward_center_score"],
                                           yaw_error_rad=info["yaw_error_rad"])
@@ -350,7 +374,7 @@ class GroundVehicleTracking(GazeboTracking):
         assert info["target_in_tunnel"] == (k >= 0)
         geom = False
         lateral = longitudinal = 0.
-        if self.task_stage != STAGE_2A and tunnel and info.get("reward_occluded", info["occluded"]):
+        if self.task_stage not in PROJECTED_TUNNELS and tunnel and info.get("reward_occluded", info["occluded"]):
             roof_xy = (info["target_x"] - ROOF_BACK_M*math.cos(info["target_yaw"]),
                        info["target_y"] - ROOF_BACK_M*math.sin(info["target_yaw"]))
             eye = (info["x"],info["y"],info["z"]+CAMERA_Z_OFFSET_M)

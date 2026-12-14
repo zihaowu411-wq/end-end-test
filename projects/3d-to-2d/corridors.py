@@ -10,8 +10,21 @@ OPEN_REAR_STAGE = '1-rear'
 REAR_STAGE = '2N-rear'
 STAGE_2A = '2A'
 STAGE_2A_LENGTHS_M = (1.2, 1.4, 1.6)
-REAR_STAGES = (OPEN_REAR_STAGE, REAR_STAGE, STAGE_2A)
-NARROW_STAGES = ('2N', REAR_STAGE, STAGE_2A)
+STAGE_2B = '2B'
+STAGE_2B_LENGTHS_M = (1.6, 1.8, 2.0)
+STAGE_3A_RGB = '3A-rgb'  # Keep fixed-yaw '3A' for archived experiments.
+STAGE_3A_LENGTHS_M = (2.0, 3.0, 4.0)
+STAGE_3B_RGB = '3B-rgb'
+STAGE_3C_RGB = '3C-rgb'
+ARC_SECTIONS = 8
+ARC_ANGLE_RAD = (.65, 1.03)
+ARC_JOINT_M = .10
+# These stages all use the same frustum-based tracking reward.
+PROJECTED_TUNNELS = {STAGE_2A: STAGE_2A_LENGTHS_M, STAGE_2B: STAGE_2B_LENGTHS_M,
+                     STAGE_3A_RGB: STAGE_3A_LENGTHS_M, STAGE_3B_RGB: STAGE_3A_LENGTHS_M,
+                     STAGE_3C_RGB: (2.,2.5,3.,3.5,4.,4.5,5.,5.5,6.,6.5,7.,7.5,8.)}
+REAR_STAGES = (OPEN_REAR_STAGE, REAR_STAGE, *PROJECTED_TUNNELS)
+NARROW_STAGES = ('2N', REAR_STAGE, *PROJECTED_TUNNELS)
 SHORT_STAGES = (OPEN_REAR_STAGE, '2R', *NARROW_STAGES)
 STAGES = (*SHORT_STAGES, '3A', '3B', '3C')
 # One combined stage-2 variant. Keep 2R available for archived rollouts.
@@ -28,7 +41,7 @@ REAR_MIN_GAP_M = .025
 def opening_for(stage):
     if stage == OPEN_REAR_STAGE:
         return None
-    if stage in (REAR_STAGE, STAGE_2A):
+    if stage in (REAR_STAGE, *PROJECTED_TUNNELS):
         return REAR_OPENING_M
     return NARROW_OPENING_M if stage == '2N' else 2.44
 
@@ -68,6 +81,9 @@ ARENAS = {s: ((30.,30.) if s in SHORT_STAGES else (40.,40.)) for s in STAGES}
 # Generate layouts on the original clock so the same seed keeps the same map.
 ROUTE_SECONDS = {s: (30 if s in SHORT_STAGES else 120) for s in STAGES}
 SECONDS = {s: (25 if s in REAR_STAGES else ROUTE_SECONDS[s]) for s in STAGES}
+ARENAS[STAGE_3C_RGB] = (40., 40.)
+SECONDS[STAGE_3C_RGB] = 100
+ROUTE_SECONDS[STAGE_3C_RGB] = 120
 REAR_SPEED_FACTOR = ROUTE_SECONDS[REAR_STAGE] / SECONDS[REAR_STAGE]
 
 
@@ -127,7 +143,8 @@ class Box(LowBlock):
 
 class Portal:
     """Polyline of oriented boxes. The number and dimensions of pieces are fixed per slot."""
-    def __init__(self, points, length, kind, count):
+    def __init__(self, points, length, kind, count, *, joint=None):
+        self.joint=joint
         self.kind,self.width=kind,length
         self.x,self.y=points[len(points)//2]
         self.line=points[::(len(points)-1)//count].copy()
@@ -145,9 +162,18 @@ class Portal:
         offset = (opening + wall) / 2
         self.pieces=[]
         self.centers=[]
-        for (x,y),(c,s) in zip((self.line[1:]+self.line[:-1])/2,self.u):
+        for i,((x,y),(c,s)) in enumerate(zip((self.line[1:]+self.line[:-1])/2,self.u)):
             angle=math.atan2(s,c)
-            w=length/count+(.48 if count>1 else 0.)
+            if self.joint is None:
+                w=length/count+(.48 if count>1 else 0.)
+            else:
+                # Overlap only on interior seams. The required overlap per side
+                # is the outer half-width times tan(half the joint angle).
+                before=self.joint/2 if i else 0.
+                after=self.joint/2 if i<count-1 else 0.
+                w=length/count+before+after
+                x+=c*(after-before)/2
+                y+=s*(after-before)/2
             for sign in (-1,1):
                 self.pieces.append(Box(x-sign*s*offset,y+sign*c*offset,w,wall,.92,0.,angle))
             self.pieces.append(Box(x,y,w,opening+2*wall,.18,.92,angle))
@@ -190,7 +216,7 @@ def channel(length,kind,rng):
     t=(np.arange(n)+.5)/n
     a=rng.uniform(-.13,.13)
     sign=rng.choice([-1,1])
-    if kind=='arc': theta=a+sign*rng.uniform(.65,1.03)*(t-.5)
+    if kind=='arc': theta=a+sign*rng.uniform(*ARC_ANGLE_RAD)*(t-.5)
     elif kind=='s': theta=a+sign*rng.uniform(.26,.42)*np.cos(2*np.pi*t)
     else: theta=np.full(n,a)
     p=np.vstack([[0.,0.],np.cumsum(np.c_[np.cos(theta),np.sin(theta)]*(length/n),0)])
@@ -232,6 +258,9 @@ def sample_open_rear(rng):
 
 
 def sample(stage,rng):
+    if stage == STAGE_3C_RGB:
+        from mixed_course import new_mixed_route
+        return new_mixed_route(rng)
     if stage == OPEN_REAR_STAGE:
         return sample_open_rear(rng)
     small=stage in SHORT_STAGES
@@ -244,9 +273,10 @@ def sample(stage,rng):
     origin=rng.uniform(-.6,.6,2)
     reflect=rng.choice([-1,1])
     lens=[1.2,1.6,2.] if small else [1.2,1.6,2.,4.4,5.6]
-    if stage == STAGE_2A:
-        lens=list(STAGE_2A_LENGTHS_M)
+    if stage in PROJECTED_TUNNELS:
+        lens=list(PROJECTED_TUNNELS[stage])
     kinds=['line']*len(lens)
+    if stage == STAGE_3B_RGB:kinds=['arc']*len(lens)
     if stage=='3B':kinds[4]='arc'
     if stage=='3C':
         kinds[4]='s'
@@ -255,7 +285,8 @@ def sample(stage,rng):
     if not small:
         thru.add(int(rng.choice([3,4])) if stage=='3A' else 4)
         if rng.random()<.38:thru.update([3,4])
-    order=iter(rng.permutation(len(lens)))
+    layout=rng.permutation(len(lens))
+    order=iter(layout)
     portals=[None]*len(lens)
     modes=tuple('through' if k in thru else 'bypass' for k in range(len(lens)))
     pieces=[]
@@ -267,6 +298,13 @@ def sample(stage,rng):
         u0=np.array([-half,y])
         slope=0.
         stations=[-4.9,0,4.9] if small else ([-5.15,5.15] if i!=1 else [0.])
+        if stage in (STAGE_3A_RGB, STAGE_3B_RGB):
+            # Keep the 2B clock and path span. Allocate space between tunnel ends
+            # in travel order, preserving the fixed shape of each Gazebo slot.
+            widths=np.asarray(lens)[layout]
+            gap=2.55
+            stations=np.cumsum(widths)-widths/2+np.arange(len(widths))*gap
+            stations-=(widths.sum()+(len(widths)-1)*gap)/2
         for sx in stations:
             idx=next(order)
             length=lens[idx]
@@ -276,7 +314,14 @@ def sample(stage,rng):
             path+=np.array([cx,cy])
             shift=0 if idx in thru else rng.choice([-1,1])*rng.uniform(3.12,3.45)
             count=10 if (idx==4 and stage in ('3B','3C')) or (idx==3 and stage=='3C') else 1
-            portals[idx]=Portal(world(path+[0.,shift]),length,kinds[idx],count)
+            if stage == STAGE_3B_RGB:
+                portals[idx]=Portal(world(path+[0.,shift]),length,kinds[idx],ARC_SECTIONS,joint=ARC_JOINT_M)
+                if idx not in thru:
+                    # The bypass is independent of the hidden turn of the unused tunnel.
+                    path,m0,m1=channel(length,'line',rng)
+                    path+=np.array([cx,cy])
+            else:
+                portals[idx]=Portal(world(path+[0.,shift]),length,kinds[idx],count)
             # Continue tangent to each entrance to keep the car clear of both posts.
             a=path[0]-np.array([.45,.45*m0])
             b=path[-1]+np.array([.45,.45*m1])
@@ -309,11 +354,17 @@ def sample(stage,rng):
     for k,t in enumerate(portals):
         inside=t.membership(xy)
         if np.count_nonzero(inside & ~np.roll(inside,1))!=int(k in thru):return
+        if stage in (STAGE_3A_RGB, STAGE_3B_RGB):
+            # Use the actual aperture when spacing the longer roofs. The final
+            # car-vs-wall check uses the full oriented footprint after retiming.
+            t.set_opening(opening_for(stage))
         boxes=[b.bounds() for b in t.components() if b.base_z>CAR_ROOF_Z_M]
         for b in boxes:
             if abs(b.x)+b.width/2>bound-.5 or abs(b.y)+b.length/2>bound-.5:return
             if any(footprint_gap(b,q)<1.0 for q in occupied):return
         occupied+=boxes
+        if stage in (STAGE_3A_RGB, STAGE_3B_RGB):
+            continue
         for b in t.components():
             if b.base_z<=CAR_ROOF_Z_M:
                 clearance=min(clearance,ground_route_clearance(b,*xy.T))
@@ -344,7 +395,7 @@ def sample(stage,rng):
         for t in portals:
             t.set_opening(opening_for(stage))
         ground = [*solids, *(b for t in portals for b in t.components() if b.base_z <= CAR_ROOF_Z_M)]
-        if stage in (REAR_STAGE, STAGE_2A):
+        if stage in (REAR_STAGE, *PROJECTED_TUNNELS):
             xy, yaw, speed, rate = rear_timing(stage, xy, yaw, speed)
             if np.max(np.abs(rate)) > 1.55:
                 return
@@ -363,7 +414,7 @@ def sample(stage,rng):
     return GroundRoute(xy,yaw,speed,rate,clearance,tuple(solids),tuple(portals),modes)
 
 def new_route(stage,rng):
-    for _ in range(150):
+    for _ in range(500 if stage == STAGE_3B_RGB else 150):
         a=sample(stage,rng)
         if a is not None:return a
     raise RuntimeError('no collision-free corridor layout for '+stage)

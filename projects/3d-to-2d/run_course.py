@@ -13,10 +13,11 @@ from ground_tracking_env import (MAX_YAW_RATE, REAR_DRONE_SPEED_MPS, ROOF_BACK_M
                                  DISTANCE_WEIGHT, CENTER_WEIGHT, HEADING_WEIGHT, DISTANCE_SCALE_M,
                                  SMOOTH_WEIGHT, VALID_WEIGHT, LOST_PENALTY, FAILURE_REWARD)
 from course_sight import TRACK_RADIUS_M, RANGE_METRIC
-from corridors import SECONDS, REAR_SPEED_FACTOR, STAGE_2A, STAGE_2A_LENGTHS_M
+from corridors import (SECONDS, REAR_SPEED_FACTOR, PROJECTED_TUNNELS, STAGE_3B_RGB, STAGE_3C_RGB,
+                       ARC_ANGLE_RAD, ARC_SECTIONS, ARC_JOINT_M)
 from run_ground import new_model
 
-UPDATES={OPEN_REAR_STAGE:256,STAGE_2A:256,'2R':256,'2N':256,REAR_STAGE:256,'3A':192,'3B':256,'3C':320}
+UPDATES={OPEN_REAR_STAGE:256,**dict.fromkeys(PROJECTED_TUNNELS,256),'2R':256,'2N':256,REAR_STAGE:256,'3A':192,'3B':256,'3C':320,STAGE_3C_RGB:512}
 ENV_COUNT=8
 N_STEPS=256
 CNN_LR=1e-5
@@ -184,8 +185,15 @@ if __name__=='__main__':
                           heading=HEADING_WEIGHT, heading_formula="(1+cos(target_yaw-yaw))/2",
                           delta_velocity_max_penalty=.10, delta_velocity_scale_mps=.30,
                           center_formula="max(0,1-hypot(camera_u,camera_v))", tunnel=None)
-        if a.stage == STAGE_2A:
-            config.update(tunnel_lengths_m=STAGE_2A_LENGTHS_M, tunnels_traversed=[1,2])
+        if a.stage in PROJECTED_TUNNELS:
+            config.update(tunnel_lengths_m=PROJECTED_TUNNELS[a.stage], tunnels_traversed=[1,2])
+            if a.stage == STAGE_3C_RGB:
+                from mixed_course import config as mixed_config
+                config.update(mixed_config())
+            if a.stage == STAGE_3B_RGB:
+                config.update(tunnel_kind='arc', tunnel_angle_rad=ARC_ANGLE_RAD,
+                              tunnel_bends=['left','right'], sections_per_arc=ARC_SECTIONS,
+                              joint_overlap_m=ARC_JOINT_M, solid_obstacles=7)
             reward.update(version="stage2a_heading_433", visibility_gate="body_in_fov_ignore_occlusion",
                           center_point="roof", valid_condition="in_fov_and_horizontal_range", tunnel=None)
         config.update(reward=reward)

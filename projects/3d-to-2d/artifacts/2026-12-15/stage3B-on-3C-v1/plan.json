@@ -1,0 +1,13 @@
+{
+  "stage": "3C-rgb",
+  "model": "/root/autodl-tmp/results/ground-stage3B-rgb-arc-256-LO6S4vxO/stage3/final.zip",
+  "hash": "89dff45f32fb92022f1b9994eeed83d067d2854d26c1cab4af9bd58aadf905b8",
+  "model_stage": "3B-rgb",
+  "updates": 256,
+  "steps": 2883584,
+  "seeds": [
+    46000,
+    46099
+  ],
+  "n": 100
+}

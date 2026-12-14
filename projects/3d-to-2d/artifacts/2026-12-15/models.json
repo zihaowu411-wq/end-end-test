@@ -1,0 +1,79 @@
+[
+  {
+    "stage": "2B",
+    "update": 256,
+    "steps": 1835008,
+    "path": "stage2B-256/final.zip",
+    "sha256": "38b6b2c3629d92ba26afc2267d2a9fd123f585124337bec5b4034b25cac000e4"
+  },
+  {
+    "stage": "3A-rgb",
+    "update": 256,
+    "steps": 2359296,
+    "path": "stage3A-256/final.zip",
+    "sha256": "dec7ec0c1eeb442fa15cbc48e1b454a885cde9d3c56756de8d4e48637b60898e"
+  },
+  {
+    "stage": "3B-rgb",
+    "update": 256,
+    "steps": 2883584,
+    "path": "stage3B-256/final.zip",
+    "sha256": "89dff45f32fb92022f1b9994eeed83d067d2854d26c1cab4af9bd58aadf905b8"
+  },
+  {
+    "stage": "3C-rgb",
+    "update": 512,
+    "steps": 3932160,
+    "path": "stage3C-512/final.zip",
+    "sha256": "434d126196b53dde53350a1f14a68cd0c8747339ed2520efb0645ddb2ac33c44"
+  },
+  {
+    "stage": "3C-rgb",
+    "update": 38,
+    "steps": 2961408,
+    "path": "stage3C-512/screened/update-0038.zip",
+    "sha256": "4a668b9db32b33a68ff30ca81a0d2a1f99c65bbd062296fe250ee098224adb31"
+  },
+  {
+    "stage": "3C-rgb",
+    "update": 16,
+    "steps": 2916352,
+    "path": "stage3C-512/screened/update-0016.zip",
+    "sha256": "b38d6c9ae57beb375ef18311ae8cc19e27beeee650c50c5bad0e85816117932f"
+  },
+  {
+    "stage": "3C-rgb",
+    "update": 30,
+    "steps": 2945024,
+    "path": "stage3C-512/screened/update-0030.zip",
+    "sha256": "0ed280e0a89179745fabd15f8061ee681278a1f97c29547b26806554ebf6e1e0"
+  },
+  {
+    "stage": "3C-rgb",
+    "update": 8,
+    "steps": 2899968,
+    "path": "stage3C-512/best.zip",
+    "sha256": "70fa62ba04f1e7addb1ce46c6fd5c28dc9f185692ea829859302d21624f5b06c"
+  },
+  {
+    "stage": "3C-rgb",
+    "update": 1,
+    "steps": 2885632,
+    "path": "stage3C-512/screened/update-0001.zip",
+    "sha256": "9002b068f78618c2ebaeeb18ccb075f92290f8a163aabdc44686003c0896d307"
+  },
+  {
+    "stage": "3C-rgb",
+    "update": 256,
+    "steps": 3407872,
+    "path": "stage3C-512/screened/update-0256.zip",
+    "sha256": "fc18c8f5dded6de8408fdcf54d47e39ae17b157578f9ac82dc4787b1ce503f56"
+  },
+  {
+    "stage": "3C-rgb",
+    "update": 320,
+    "steps": 3538944,
+    "path": "stage3C-512/screened/update-0320.zip",
+    "sha256": "39618615cf8d7a1dfbb3300a806f8c752eea41dd375f37edc845504575c80795"
+  }
+]

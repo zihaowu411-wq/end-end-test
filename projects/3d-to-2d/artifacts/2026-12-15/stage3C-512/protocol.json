@@ -1,0 +1,131 @@
+{
+  "stage": "3C-rgb",
+  "version": {
+    "arena_m": [
+      40.0,
+      40.0
+    ],
+    "solid_obstacles": 14,
+    "tunnels_traversed": [
+      2,
+      3,
+      4
+    ],
+    "tunnel_kinds": [
+      "line",
+      "arc",
+      "arc",
+      "s",
+      "s"
+    ],
+    "lengths_by_slot_m": [
+      [
+        2.0,
+        2.5,
+        3.0,
+        3.5,
+        4.0
+      ],
+      [
+        3.0,
+        3.5,
+        4.0
+      ],
+      [
+        4.0,
+        4.5,
+        5.0,
+        5.5,
+        6.0,
+        6.5,
+        7.0,
+        7.5,
+        8.0
+      ],
+      [
+        5.0,
+        5.5,
+        6.0
+      ],
+      [
+        5.0,
+        5.5,
+        6.0
+      ]
+    ],
+    "module_length_m": 0.25,
+    "tunnel_gap_m": 4.0,
+    "min_open_path_m": 5.0,
+    "min_open_seconds": 6.0,
+    "modules": 94,
+    "joint_overlap_m": 0.12,
+    "min_obstacle_gap_m": 1.0,
+    "bends_deg": [
+      0,
+      [
+        30,
+        60
+      ],
+      [
+        60,
+        90
+      ],
+      [
+        70.0,
+        90.0
+      ],
+      [
+        70.0,
+        90.0
+      ]
+    ],
+    "right_angle_radius_m": 1.5,
+    "right_angle_lengths_m": [
+      6.0,
+      6.5,
+      7.0,
+      7.5,
+      8.0
+    ],
+    "other_large_arc_lengths_m": [
+      4.0,
+      4.5,
+      5.0,
+      5.5,
+      6.0
+    ],
+    "geometry_version": "3c_tight_v2",
+    "right_angle_probability": 0.5,
+    "solid_detours": 2,
+    "open_loops": 2,
+    "loop_turn_deg": [
+      275,
+      310
+    ]
+  },
+  "updates": [
+    38,
+    16,
+    30,
+    8,
+    1,
+    256,
+    320,
+    512
+  ],
+  "screen": [
+    47000,
+    47007
+  ],
+  "extra": [
+    47008,
+    47023
+  ],
+  "finalists": 2,
+  "holdout": [
+    48000,
+    48099
+  ],
+  "deterministic": true,
+  "rank": "course_select.pick"
+}

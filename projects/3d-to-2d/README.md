@@ -1,6 +1,10 @@
 # 三维无人机追踪红色地面差速车（3D→2D）
 
-当前自由视角跟踪课程按 `1-rear` → `2N-rear` 的顺序进行。原 `2N` 保留固定航向，供旧检查点复现。此前的 [实验归档](artifacts/2026-12-13/README.md) 记录了用 2R 模型在 2N 的迁移评估。后续固定航向 2N 已训练 256 轮，选中第 192 轮。它仍为双输出模型。
+[2026-12-15 模型与评估归档](artifacts/2026-12-15/) · [新版 3C 选中模型（第 8 轮）](artifacts/2026-12-15/stage3C-512/best.zip) · [第 512 轮](artifacts/2026-12-15/stage3C-512/final.zip)
+
+[当前 RGB 课程与奖励方案](CURRICULUM.md) 覆盖 1、2A、2B、3A、3B、3C。
+
+历史自由视角跟踪课程按 `1-rear` → `2N-rear` 的顺序进行。原 `2N` 保留固定航向，供旧检查点复现。此前的 [实验归档](artifacts/2026-12-13/README.md) 记录了用 2R 模型在 2N 的迁移评估。后续固定航向 2N 已训练 256 轮，选中第 192 轮。它仍为双输出模型。
 
 ## 车后起步，允许侧向跟踪（1-rear → 2N-rear）
 
@@ -88,6 +92,10 @@ py=/opt/gazebo-visual-tracking/venv/bin/python
 
 ## Stage 2A | short straight tunnels
 
+The current RGB curriculum is 1-rear, 2A, 2B, 3A-rgb (2 to 4 m
+straight tunnels), 3B-rgb (curved tunnels) and 3C-rgb (mixed layouts).
+The archived fixed-yaw 3A/3B/3C commands are separate from the RGB course.
+
 Use run_course.py train --stage 2A with a three-action Stage 1 checkpoint.
 Each scene contains solid obstacles and three 1.00 m wide openings. The car
 traverses one or two of the 1.2, 1.4 and 1.6 m tunnels and bypasses the rest.
@@ -103,3 +111,75 @@ reward_center_score and reward_valid from actual visibility and valid tracking.
 Evaluation uses only unblocked frames in both denominators, including missed
 frames with a clear line of sight. A pass requires a completed episode, 99%
 valid tracking and 96% visibility or better, with no safety failure.
+
+## Stage 2B | straight tunnel continuation
+
+Start from artifacts/2026-12-14/stage2A-256/final.zip. The three tunnel lengths
+are 1.6, 1.8 and 2.0 m. Width, car speed, one or two passages per episode,
+seven solid obstacles, 25 s duration and 20 Hz RGB control match Stage 2A.
+The stage2a_heading_433 reward identifier is shared by both stages.
+The three body-frame controls are forward speed, left speed and yaw rate.
+Run from projects/3d-to-2d with a fresh output directory.
+
+~~~bash
+python run_course.py train --stage 2B --model artifacts/2026-12-14/stage2A-256/final.zip --updates 256 --seed 17 --output "$RUN/stage2"
+~~~
+
+## Stage 3A | straight 2, 3 and 4 m tunnels
+
+Use the 2B final checkpoint with the three-action RGB policy.
+Each 25 s episode uses three randomly ordered tunnels. The car drives through
+one or two of them. The longer slots are spaced by their endpoints and
+validated with the full car footprint. Reward and PPO settings carry over from 2B.
+The old fixed-yaw stage label 3A is reserved for archived results.
+
+~~~sh
+python run_course.py train --stage 3A-rgb --model "$STAGE2B_FINAL" --updates 256 --seed 17 --output "$RUN/stage3"
+~~~
+
+## Stage 3B | curved 2, 3 and 4 m tunnels
+
+Use the 3A-rgb final checkpoint. The 7 solid obstacles, nominal lengths, 1 m
+clear width, 25 s episode and frustum-based RGB training reward carry over.
+Each of the 3 tunnels now bends left or right by 0.65 to 1.03 rad. The car
+traverses one or two and bypasses the others. The policy sees only RGB.
+The fixed-yaw legacy 3B and 3B-rgb labels remain distinct.
+
+~~~sh
+python run_course.py train --stage 3B-rgb --model "$STAGE3A_FINAL" --updates 256 --seed 17 --output "$RUN/stage3"
+~~~
+
+## Stage 3C | RGB mixed corridors
+
+The three-output environment uses the 3C-rgb label. See CURRICULUM.md for
+the shape and timing distributions. Geometry lives in mixed_course.py.
+Tests cover the old and new labels, slot dimensions across resets,
+the car footprint, physical occlusion and reward. The inspection script
+does not load any policy. Use a new output directory for each preview.
+
+~~~sh
+python -m unittest test_stage3c test_stage2a test_rear_tracking test_course_geometry
+python preview_stage3c.py --output "$OUT" --seeds 276 304 349 595
+python plot_stage3c.py "$OUT" "$OUT/figures"
+~~~
+
+The first two commands use the project Gazebo environment. The plotting
+command only needs NumPy, Pillow and Matplotlib, and can run separately.
+The sheets plot all 2,001 centre positions at 20 Hz, including two open loops. Camera stills
+show the car set on the sampled route before entering a portal.
+
+
+The current 3C-rgb geometry (3c_tight_v2) has a 1.5 m quarter-turn radius, 6 to
+8 m right-angle tunnels, and two 70 to 90 degree bends per S tunnel. Separate
+tunnels have 4 m of clearance. The trajectory includes at least 5 m and 6 s
+of open travel between successive passages. A route lasts 100 seconds.
+
+To record the 3B policy's actual RGB inputs for the first passage, run
+
+~~~sh
+python capture_stage3c.py --model "$STAGE3B_FINAL" --output "$OUT/onboard" --seed 304
+~~~
+
+Individual PNG files match the raw observations. The video is an H.264 preview.
+The CSV contains frame timestamps and observation hashes. The route in
+layout.json covers the entire episode, even when only the first passage is recorded.

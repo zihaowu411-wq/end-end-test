@@ -1,0 +1,8 @@
+{
+  "stage": "3B-rgb",
+  "updates": 256,
+  "model": "/root/autodl-tmp/results/ground-stage3B-rgb-arc-256-LO6S4vxO/stage3/final.zip",
+  "steps": 2883584,
+  "sha256": "89dff45f32fb92022f1b9994eeed83d067d2854d26c1cab4af9bd58aadf905b8",
+  "source": "829a92cc7a6e52e3ae9de13f3ce304695434614f"
+}

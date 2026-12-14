@@ -1,0 +1,163 @@
+[
+  {
+    "sha256": "00225a55b92855073e6d2e3cf453362920ef6adf23bb01789a782107ebafc71d",
+    "model": "70fa62ba04f1e7addb1ce46c6fd5c28dc9f185692ea829859302d21624f5b06c",
+    "skew": 0,
+    "times": [
+      [
+        2.025,
+        4.375
+      ],
+      [
+        7.95,
+        11.35
+      ],
+      [
+        25.9,
+        30.725
+      ],
+      [
+        44.9,
+        48.175
+      ]
+    ],
+    "seed": 48078,
+    "update": 8,
+    "match": true,
+    "delta": 1.0125233984581428e-13,
+    "frames": 2000,
+    "loss_times_video_s": []
+  },
+  {
+    "sha256": "170cfa49bb8ca691a561a6d743e08d50f3d0cad350e4d857b45466cd4bd3de63",
+    "model": "70fa62ba04f1e7addb1ce46c6fd5c28dc9f185692ea829859302d21624f5b06c",
+    "skew": 0,
+    "times": [
+      [
+        2.4,
+        6.4
+      ],
+      [
+        21.325,
+        26.35
+      ]
+    ],
+    "seed": 48026,
+    "update": 8,
+    "match": true,
+    "delta": 5.5067062021407764e-14,
+    "frames": 1398,
+    "loss_times_video_s": [
+      [
+        26.35,
+        34.95
+      ]
+    ]
+  },
+  {
+    "sha256": "281ce7ff10b7159e0f2cad7876dd39021ede6487fcf55752292238f7e12b0801",
+    "model": "70fa62ba04f1e7addb1ce46c6fd5c28dc9f185692ea829859302d21624f5b06c",
+    "skew": 0,
+    "times": [
+      [
+        9.775,
+        12.3
+      ],
+      [
+        29.125,
+        32.525
+      ]
+    ],
+    "seed": 48083,
+    "update": 8,
+    "match": true,
+    "delta": 1.1013412404281553e-13,
+    "frames": 2000,
+    "loss_times_video_s": []
+  },
+  {
+    "sha256": "e4549f6d3d54171b30912ecce38894eb8a8200c4641fabe2fd7cb94aa82608eb",
+    "model": "70fa62ba04f1e7addb1ce46c6fd5c28dc9f185692ea829859302d21624f5b06c",
+    "skew": 0,
+    "times": [
+      [
+        2.35,
+        3.8
+      ],
+      [
+        7.325,
+        10.5
+      ],
+      [
+        25.65,
+        31.075
+      ]
+    ],
+    "seed": 48011,
+    "update": 8,
+    "match": true,
+    "delta": 1.1723955140041653e-13,
+    "frames": 1560,
+    "loss_times_video_s": [
+      [
+        31.075,
+        39.0
+      ]
+    ]
+  },
+  {
+    "sha256": "8b16ed2689f267e9e75faae6774aac6453f812917908420e35ecb9fae1f672c9",
+    "model": "70fa62ba04f1e7addb1ce46c6fd5c28dc9f185692ea829859302d21624f5b06c",
+    "skew": 0,
+    "times": [
+      [
+        2.25,
+        4.625
+      ],
+      [
+        19.7,
+        22.2
+      ],
+      [
+        25.9,
+        28.45
+      ],
+      [
+        32.0,
+        35.775
+      ]
+    ],
+    "seed": 48092,
+    "update": 8,
+    "match": true,
+    "delta": 6.838973831690964e-14,
+    "frames": 2000,
+    "loss_times_video_s": []
+  },
+  {
+    "sha256": "45bffb12b6e08b289e0a7faddec051518be220c261b0633522fbf939b09c8369",
+    "model": "70fa62ba04f1e7addb1ce46c6fd5c28dc9f185692ea829859302d21624f5b06c",
+    "skew": 0,
+    "times": [
+      [
+        20.225,
+        23.8
+      ],
+      [
+        42.65,
+        44.75
+      ]
+    ],
+    "seed": 48037,
+    "update": 8,
+    "match": true,
+    "delta": 9.059419880941277e-14,
+    "frames": 2000,
+    "loss_times_video_s": [
+      [
+        23.8,
+        25.625
+      ]
+    ]
+  }
+]
