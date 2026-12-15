@@ -126,8 +126,57 @@ def init_rear_from_xy(path, env, seed, device):
     return model
 
 
+def radius_environment(directory, stage, *, joint=False):
+    """Train on easier 90-degree curves, with no changes to the evaluation sampler."""
+    import gymnasium as gym
+    from mixed_course import scheduled_radius, new_mixed_route
+    if stage != STAGE_3C_RGB:
+        raise ValueError("The radius curriculum is only defined for 3C-rgb")
+
+    class ScheduledCorners(gym.Wrapper):
+        def __init__(self, base):
+            super().__init__(base)
+            self.steps = 0
+
+        def reset(self, **kwargs):
+            radius = scheduled_radius(self.steps)
+            self.unwrapped.sampler = lambda stage, rng: new_mixed_route(rng, corner_radius=radius, joint=joint)
+            result = self.env.reset(**kwargs)
+            route = self.unwrapped.route
+            portal = route.tunnels[2]
+            hit = np.flatnonzero(portal.membership(route.xy))
+            record = dict(start=self.steps, radius_m=radius,
+                          turn_deg=float(np.degrees(portal.turns[0])),
+                          through=bool(len(hit)), length_m=float(portal.width),
+                          enter=int(hit[0]) if len(hit) else None,
+                          exit=int(hit[-1]+1) if len(hit) else None,
+                          clearance_m=float(route.minimum_clearance))
+            record["crossings"] = []
+            for idx,t in enumerate(route.tunnels):
+                frames = np.flatnonzero(t.membership(route.xy))
+                if len(frames):
+                    record["crossings"].append(dict(slot=idx, kind=t.kind,
+                        degrees=float(np.degrees(t.turns[0])), enter=int(frames[0]), exit=int(frames[-1]+1)))
+            if joint:
+                assert len(hit) and abs(record["turn_deg"]) == 90.
+                assert any(c["kind"] == "s" for c in record["crossings"])
+            with (directory/'radius.jsonl').open('a') as log:
+                print(json.dumps(record),file=log)
+            return result
+
+        def step(self, action):
+            transition = self.env.step(action)
+            self.steps += 1
+            return transition
+
+    return ScheduledCorners(create_environment(directory, stage))
+
+
 def train(a):
-    env=SubprocVecEnv([partial(create_environment,a.output/f'sim-{i}',a.stage)
+    factory = create_environment
+    if a.radius_curriculum or a.joint_curriculum:
+        factory = partial(radius_environment, joint=a.joint_curriculum)
+    env=SubprocVecEnv([partial(factory,a.output/f'sim-{i}',a.stage)
                         for i in range(ENV_COUNT)],start_method='spawn')
     try:
         if a.init_from_xy:
@@ -155,7 +204,14 @@ if __name__=='__main__':
     parser.add_argument('--updates',type=int)
     parser.add_argument('--init-from-xy',action='store_true',
                         help='Warm start a rear-follow stage from a two-output ground policy (new Adam)')
+    schedule=parser.add_mutually_exclusive_group()
+    schedule.add_argument('--joint-curriculum',action='store_true',
+                          help='3C training only: visit both a 90-degree bend and an S, with increasing difficulty')
+    schedule.add_argument('--radius-curriculum',action='store_true',
+                        help='3C training only: gradually tighten right-angle tunnels at resets')
     a=parser.parse_args()
+    if (a.radius_curriculum or a.joint_curriculum) and (a.mode != 'train' or a.stage != STAGE_3C_RGB):
+        parser.error('The corner curricula require train --stage 3C-rgb')
     if a.init_from_xy and (a.mode!='train' or a.stage not in REAR_STAGES):
         parser.error('--init-from-xy is only valid when training a rear-follow stage')
     if not a.model.is_file():parser.error('checkpoint missing')
@@ -190,6 +246,17 @@ if __name__=='__main__':
             if a.stage == STAGE_3C_RGB:
                 from mixed_course import config as mixed_config
                 config.update(mixed_config())
+                if a.radius_curriculum or a.joint_curriculum:
+                    from mixed_course import RADIUS_SCHEDULE, JOINT_S_TURNS
+                    config.update(radius_schedule_steps_m=RADIUS_SCHEDULE,
+                                  radius_switch="per_env_next_episode",
+                                  evaluation_radius_m=RADIUS_SCHEDULE[-1][1])
+                    if a.joint_curriculum:
+                        config.update(required_crossings=["quarter_circle","s"],right_angle_probability=1.,
+                                      s_half_turn_deg_by_radius=JOINT_S_TURNS,
+                                      training_levels=[dict(start=start,radius_m=r,s_half_turn_deg=JOINT_S_TURNS[r])
+                                                       for start,r in RADIUS_SCHEDULE])
+                        config["bends_deg"]=[0,[30,60],[90,90],"scheduled","scheduled"]
             if a.stage == STAGE_3B_RGB:
                 config.update(tunnel_kind='arc', tunnel_angle_rad=ARC_ANGLE_RAD,
                               tunnel_bends=['left','right'], sections_per_arc=ARC_SECTIONS,

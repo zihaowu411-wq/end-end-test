@@ -1,0 +1,9 @@
+{
+  "model": "../updates/update-0016.zip",
+  "traces": [
+    "batch-47000-try0.csv.gz",
+    "batch-47002-try0.csv.gz",
+    "batch-47004-try0.csv.gz",
+    "batch-47006-try0.csv.gz"
+  ]
+}

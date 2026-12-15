@@ -18,7 +18,11 @@ MODULE_M = .25
 # 2*.68*tan(.5/(2*min_radius)) of overlap at a curved seam.
 JOINT_M = .12
 CORNER_RADIUS_M = 1.50
+# Cumulative steps per environment. Switch only when sampling a new scene.
+RADIUS_SCHEDULE = ((0, 3.), (2000, 2.25), (4000, CORNER_RADIUS_M))
 S_TURN_DEG = (70.,90.)
+# Absolute heading change of the first half of each S. The second half reverses it.
+JOINT_S_TURNS = {3.: (40.,55.), 2.25: (55.,70.), CORNER_RADIUS_M: S_TURN_DEG}
 SPACING_M = 1.
 TUNNEL_GAP_M = 4.0
 OPEN_RUN_M = 5.0
@@ -62,7 +66,13 @@ def _bearing(a):
     return np.array([math.cos(a),math.sin(a)])
 
 
-def _piece(start, yaw, length, turns):
+def scheduled_radius(completed_steps):
+    if completed_steps < 0:
+        raise ValueError("Negative training step")
+    return next(r for start,r in reversed(RADIUS_SCHEDULE) if completed_steps >= start)
+
+
+def _piece(start, yaw, length, turns, *, corner_radius=CORNER_RADIUS_M):
     """Equal arc-length samples, including every join and the S inflection."""
     count = max(24, 2*int(round(length*20)))
     u = np.linspace(0.,1.,count+1)
@@ -70,7 +80,7 @@ def _piece(start, yaw, length, turns):
     # Join two straight tangents with an exact quarter circle for either hand.
     if len(turns)==1 and abs(turns[0])==math.pi/2:
         angle=turns[0]
-        radius=CORNER_RADIUS_M
+        radius=corner_radius
         arc=radius*abs(angle)
         leg=(length-arc)/2.
         if leg<0:
@@ -101,21 +111,28 @@ def _tunnel(points, idx, lengths, angles):
     return t
 
 
-def _angles(rng):
-    big = 90. if rng.random()<.5 else rng.uniform(60.,90.)
+def _angles(rng, joint_s=None):
+    big = 90. if joint_s is not None or rng.random()<.5 else rng.uniform(60.,90.)
+    s_range = S_TURN_DEG if joint_s is None else joint_s
     sign = rng.choice([-1.,1.],size=4)
     arc,sharp,s1,s2 = np.radians([rng.uniform(30.,60.),big,
-                                  rng.uniform(*S_TURN_DEG),rng.uniform(*S_TURN_DEG)])*sign
+                                  rng.uniform(*s_range),rng.uniform(*s_range)])*sign
     return ((0.,),(arc,),(sharp,),(s1,-s1),(s2,-s2))
 
 
-def _plan(rng,n):
-    angles = _angles(rng)
+def _plan(rng,n,*,corner_radius=CORNER_RADIUS_M,joint_s=None):
+    angles = _angles(rng,joint_s)
     corner = abs(angles[2][0])==math.pi/2
     options = CORNER_LENGTHS_M if corner else ARC_LENGTHS_M
     layouts = BY_LENGTH[options[rng.integers(len(options))]]
     lengths = layouts[rng.integers(len(layouts))]
-    chosen = list(map(int,rng.choice(5,n,replace=False)))
+    if joint_s is None:
+        chosen = list(map(int,rng.choice(5,n,replace=False)))
+    else:
+        # Always visit the quarter circle and one random S. Other slots are optional.
+        s_idx = int(rng.integers(3,5))
+        extra = rng.choice([0,1,7-s_idx],n-2,replace=False)
+        chosen = list(map(int,rng.permutation([2,s_idx,*extra])))
     # Two omega-shaped detours in separate open gaps. Each is tangent to
     # the incoming and outgoing straight at a shared intersection. The car
     # crosses its own previous path, never an occupied tunnel a second time.
@@ -141,7 +158,7 @@ def _plan(rng,n):
 
     def add(length,turns):
         nonlocal cursor,yaw,dist
-        xy,a = _piece(cursor,yaw,length,turns)
+        xy,a = _piece(cursor,yaw,length,turns,corner_radius=corner_radius)
         parts.append(xy[:-1])
         headings.append(a[:-1])
         distances.append(dist+np.arange(len(a)-1)*length/(len(a)-1))
@@ -213,7 +230,7 @@ def _plan(rng,n):
 
 
 
-def _placement(rng,plan):
+def _placement(rng,plan,*,corner_radius=CORNER_RADIUS_M):
     xy,yaw,speed,rate,portals,solids,detours,modes,lengths,angles,loop_frames = plan
     occupied = []
     tunnel_boxes = []
@@ -250,7 +267,7 @@ def _placement(rng,plan):
         for trial in range(80):
             if trial<48: pt,a=near_route(3.1,6.2)
             else: pt,a=rng.uniform(-HALF+5.,HALF-5.,2),rng.uniform(-np.pi,np.pi)
-            path,_=_piece(np.zeros(2),a,lengths[k],angles[k])
+            path,_=_piece(np.zeros(2),a,lengths[k],angles[k],corner_radius=corner_radius)
             path += pt-path[len(path)//2]
             t=_tunnel(path,k,lengths,angles)
             boxes=roofs(t)
@@ -300,12 +317,17 @@ def _placement(rng,plan):
     return MixedRoute(xy,yaw,speed,rate,minimum,tuple(solids),tuple(portals),modes,tuple(detours),loop_frames)
 
 
-def new_mixed_route(rng):
+def new_mixed_route(rng, *, corner_radius=CORNER_RADIUS_M, joint=False):
+    if not CORNER_RADIUS_M <= corner_radius <= min(CORNER_LENGTHS_M)*2/math.pi:
+        raise ValueError("Radius outside the safe range for 6 m corners")
+    if joint and corner_radius not in JOINT_S_TURNS:
+        raise ValueError("Unknown joint curriculum level")
+    joint_s = JOINT_S_TURNS[corner_radius] if joint else None
     n=int(rng.integers(2,5))
     for _ in range(500):
-        plan=_plan(rng,n)
+        plan=_plan(rng,n,corner_radius=corner_radius,joint_s=joint_s)
         if plan is not None:
-            r=_placement(rng,plan)
+            r=_placement(rng,plan,corner_radius=corner_radius)
             if r is not None: return r
     raise RuntimeError('Unable to sample a safe mixed RGB route')
 

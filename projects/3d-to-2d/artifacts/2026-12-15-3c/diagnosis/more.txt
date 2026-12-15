@@ -1,0 +1,45 @@
+J0 right/left yaw, overall yaw, pre yaw -6.31 -0.95 -3.63 -6.14
+J1 right/left yaw, overall yaw, pre yaw -6.32 -1.01 -3.67 -5.51
+J3 right/left yaw, overall yaw, pre yaw -5.38 0.07 -2.65 -4.05
+J6 right/left yaw, overall yaw, pre yaw -5.03 0.91 -2.06 -4.24
+J8 right/left yaw, overall yaw, pre yaw -3.59 2.79 -0.4 -3.37
+J9 right/left yaw, overall yaw, pre yaw -3.34 3.18 -0.08 -3.31
+J10 right/left yaw, overall yaw, pre yaw -2.38 4.05 0.84 -3.09
+J12 right/left yaw, overall yaw, pre yaw -1.98 4.4 1.21 -1.83
+J16 right/left yaw, overall yaw, pre yaw 0.68 7.21 3.94 1.56
+J18 right/left yaw, overall yaw, pre yaw 1.75 8.8 5.28 1.71
+J20 right/left yaw, overall yaw, pre yaw 3.37 10.64 7.01 2.56
+J22 right/left yaw, overall yaw, pre yaw -0.82 6.54 2.86 -0.68
+J25 right/left yaw, overall yaw, pre yaw 0.57 7.63 4.1 1.19
+J27 right/left yaw, overall yaw, pre yaw 1.74 9.13 5.44 2.57
+J29 right/left yaw, overall yaw, pre yaw 2.52 9.79 6.15 3.59
+J30 right/left yaw, overall yaw, pre yaw 4.83 11.86 8.35 4.63
+P8 right/left yaw, overall yaw, pre yaw -2.96 3.06 0.05 -1.35
+P16 right/left yaw, overall yaw, pre yaw -0.09 6.3 3.11 3.48
+P30 right/left yaw, overall yaw, pre yaw -0.72 6.9 3.09 -1.0
+Per seed
+47006 -0.101 -7.435 -0.124 -4.356 -0.18 4.685 -0.137 -0.878
+48012 -0.095 -7.009 -0.117 -4.478 -0.18 4.111 -0.125 -1.945
+48015 -0.098 -6.77 -0.122 -4.267 -0.18 3.515 -0.135 -1.712
+47002 -0.104 -4.006 -0.127 -1.247 -0.173 7.021 -0.127 1.637
+48006 -0.11 -0.609 -0.128 2.891 -0.175 9.588 -0.13 6.058
+48010 -0.058 0.09 -0.075 4.074 -0.12 13.925 -0.071 8.724
+48008 -0.051 -1.32 -0.077 2.456 -0.119 12.409 -0.077 6.767
+48009 -0.047 -1.952 -0.07 1.729 -0.12 11.514 -0.071 6.032
+[0] right/left yaw, overall yaw, pre yaw 1.74 7.68 4.71 3.9
+[2] right/left yaw, overall yaw, pre yaw 2.88 9.54 6.21 3.87
+[4] right/left yaw, overall yaw, pre yaw 3.58 10.45 7.02 5.17
+[8] right/left yaw, overall yaw, pre yaw 2.99 10.54 6.77 2.89
+[0, 2, 4] right/left yaw, overall yaw, pre yaw -1.8 3.96 1.08 1.22
+[0, 2] right/left yaw, overall yaw, pre yaw -0.5 5.33 2.42 1.88
+[4, 8] right/left yaw, overall yaw, pre yaw 1.83 9.23 5.53 2.58
+J0 visible 1508 [ 0.783  0.009 -7.71 ]
+J0 blocked 1034 [ 0.695 -0.083 -4.755]
+J8 visible 1508 [ 0.704  0.054 -4.928]
+J8 blocked 1034 [ 0.702 -0.111 -1.717]
+J16 visible 1508 [ 0.672  0.018 -0.281]
+J16 blocked 1034 [ 0.761 -0.136  2.472]
+J30 visible 1508 [ 0.656 -0.019  2.354]
+J30 blocked 1034 [ 0.804 -0.163  7.295]
+P30 visible 1508 [ 0.682  0.078 -2.033]
+P30 blocked 1034 [ 0.762 -0.118  1.693]

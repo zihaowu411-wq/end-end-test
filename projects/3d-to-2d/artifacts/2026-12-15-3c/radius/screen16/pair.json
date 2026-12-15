@@ -1,0 +1,49 @@
+{
+  "label": "screen16",
+  "seed": 47000,
+  "baseline": {
+    "passed": 4,
+    "n": 8,
+    "complete": 5,
+    "tracking": 0.8816094000356062,
+    "visibility": 0.8826775858999466,
+    "coverage": 0.7322194292473754,
+    "bounds": 3,
+    "collisions": 0,
+    "height": 0,
+    "planned": 23,
+    "reached": 20,
+    "regained": 15,
+    "corners": 2,
+    "corner_reached": 2,
+    "corner_recovered": 2,
+    "corner_episodes_passed": 1
+  },
+  "curriculum": {
+    "passed": 6,
+    "n": 8,
+    "complete": 7,
+    "tracking": 0.976987942312239,
+    "visibility": 0.9773031759791946,
+    "coverage": 0.9399499582985822,
+    "bounds": 1,
+    "collisions": 0,
+    "height": 0,
+    "planned": 23,
+    "reached": 23,
+    "regained": 21,
+    "corners": 2,
+    "corner_reached": 2,
+    "corner_recovered": 2,
+    "corner_episodes_passed": 1
+  },
+  "sharp": {
+    "47003": 90.0,
+    "47005": 90.0
+  },
+  "better": [
+    47002,
+    47004
+  ],
+  "worse": []
+}

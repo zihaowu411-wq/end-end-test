@@ -1,0 +1,685 @@
+.......................
+----------------------------------------------------------------------
+Ran 23 tests in 7.004s
+
+OK
+Adam CNN 110040 1e-05 other 161671 3e-05
+from 2883584 steps cuda Box(0, 255, (3, 144, 256), uint8) Box(-1.0, 1.0, (3,), float32)
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 500      |
+|    ep_rew_mean     | 454      |
+| time/              |          |
+|    fps             | 82       |
+|    iterations      | 1        |
+|    time_elapsed    | 24       |
+|    total_timesteps | 2885632  |
+---------------------------------
+COURSE {"update": 1, "added": 2048, "episodes": 0, "fps": 60.4}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 500         |
+|    ep_rew_mean          | 454         |
+| time/                   |             |
+|    fps                  | 71          |
+|    iterations           | 2           |
+|    time_elapsed         | 57          |
+|    total_timesteps      | 2887680     |
+| train/                  |             |
+|    approx_kl            | 0.004773678 |
+|    clip_fraction        | 0.0579      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.15        |
+|    explained_variance   | 0.358       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 3.11        |
+|    n_updates            | 7045        |
+|    policy_gradient_loss | -0.000707   |
+|    std                  | 0.179       |
+|    value_loss           | 1.07        |
+-----------------------------------------
+COURSE {"update": 2, "added": 4096, "episodes": 0, "fps": 70.4}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 502         |
+|    ep_rew_mean          | 452         |
+| time/                   |             |
+|    fps                  | 74          |
+|    iterations           | 3           |
+|    time_elapsed         | 82          |
+|    total_timesteps      | 2889728     |
+| train/                  |             |
+|    approx_kl            | 0.014124696 |
+|    clip_fraction        | 0.143       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.16        |
+|    explained_variance   | 0.101       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 0.264       |
+|    n_updates            | 7050        |
+|    policy_gradient_loss | 0.00176     |
+|    std                  | 0.179       |
+|    value_loss           | 329         |
+-----------------------------------------
+COURSE {"update": 3, "added": 6144, "episodes": 1, "fps": 72.1, "complete": 0.0, "visibility": 0.43295638126009695, "tracking": 0.43295638126009695, "legacy_valid": 0.134, "passed": 0.0, "occ_delta": 0.3482142461731472, "geometry_steps": 0.0}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 502         |
+|    ep_rew_mean          | 452         |
+| time/                   |             |
+|    fps                  | 74          |
+|    iterations           | 4           |
+|    time_elapsed         | 109         |
+|    total_timesteps      | 2891776     |
+| train/                  |             |
+|    approx_kl            | 0.008124871 |
+|    clip_fraction        | 0.0761      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.16        |
+|    explained_variance   | 0.164       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 25.2        |
+|    n_updates            | 7055        |
+|    policy_gradient_loss | 0.00256     |
+|    std                  | 0.179       |
+|    value_loss           | 1.79e+03    |
+-----------------------------------------
+COURSE {"update": 4, "added": 8192, "episodes": 1, "fps": 73.9, "complete": 0.0, "visibility": 0.43295638126009695, "tracking": 0.43295638126009695, "legacy_valid": 0.134, "passed": 0.0, "occ_delta": 0.3482142461731472, "geometry_steps": 0.0}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 509         |
+|    ep_rew_mean          | 452         |
+| time/                   |             |
+|    fps                  | 74          |
+|    iterations           | 5           |
+|    time_elapsed         | 136         |
+|    total_timesteps      | 2893824     |
+| train/                  |             |
+|    approx_kl            | 0.004713365 |
+|    clip_fraction        | 0.0141      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.16        |
+|    explained_variance   | 0.512       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 334         |
+|    n_updates            | 7060        |
+|    policy_gradient_loss | 0.000484    |
+|    std                  | 0.179       |
+|    value_loss           | 416         |
+-----------------------------------------
+COURSE {"update": 5, "added": 10240, "episodes": 2, "fps": 73.9, "complete": 0.0, "visibility": 0.44910591471801925, "tracking": 0.44910591471801925, "legacy_valid": 0.16325, "passed": 0.0, "occ_delta": 0.360377816470337, "geometry_steps": 0.0}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 509         |
+|    ep_rew_mean          | 452         |
+| time/                   |             |
+|    fps                  | 76          |
+|    iterations           | 6           |
+|    time_elapsed         | 159         |
+|    total_timesteps      | 2895872     |
+| train/                  |             |
+|    approx_kl            | 0.004701836 |
+|    clip_fraction        | 0.015       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.16        |
+|    explained_variance   | 0.389       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 23.4        |
+|    n_updates            | 7065        |
+|    policy_gradient_loss | 6.23e-05    |
+|    std                  | 0.179       |
+|    value_loss           | 1.53e+03    |
+-----------------------------------------
+COURSE {"update": 6, "added": 12288, "episodes": 2, "fps": 76.3, "complete": 0.0, "visibility": 0.44910591471801925, "tracking": 0.44910591471801925, "legacy_valid": 0.16325, "passed": 0.0, "occ_delta": 0.360377816470337, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 520          |
+|    ep_rew_mean          | 454          |
+| time/                   |              |
+|    fps                  | 76           |
+|    iterations           | 7            |
+|    time_elapsed         | 186          |
+|    total_timesteps      | 2897920      |
+| train/                  |              |
+|    approx_kl            | 0.0027427622 |
+|    clip_fraction        | 0.00674      |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.645        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 3.71         |
+|    n_updates            | 7070         |
+|    policy_gradient_loss | -0.000334    |
+|    std                  | 0.179        |
+|    value_loss           | 357          |
+------------------------------------------
+COURSE {"update": 7, "added": 14336, "episodes": 3, "fps": 75.8, "complete": 0.0, "visibility": 0.4850069735006974, "tracking": 0.4850069735006974, "legacy_valid": 0.23183333333333334, "passed": 0.0, "occ_delta": 0.358658401068047, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 598          |
+|    ep_rew_mean          | 516          |
+| time/                   |              |
+|    fps                  | 75           |
+|    iterations           | 8            |
+|    time_elapsed         | 216          |
+|    total_timesteps      | 2899968      |
+| train/                  |              |
+|    approx_kl            | 0.0030864405 |
+|    clip_fraction        | 0.0156       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.519        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 0.895        |
+|    n_updates            | 7075         |
+|    policy_gradient_loss | -0.000939    |
+|    std                  | 0.179        |
+|    value_loss           | 311          |
+------------------------------------------
+COURSE {"update": 8, "added": 16384, "episodes": 9, "fps": 73.3, "complete": 0.5555555555555556, "visibility": 0.8388137810728304, "tracking": 0.836197121674662, "legacy_valid": 0.5326111111111111, "passed": 0.4444444444444444, "occ_delta": 0.3599475748940237, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 598          |
+|    ep_rew_mean          | 516          |
+| time/                   |              |
+|    fps                  | 71           |
+|    iterations           | 9            |
+|    time_elapsed         | 256          |
+|    total_timesteps      | 2902016      |
+| train/                  |              |
+|    approx_kl            | 0.0020018932 |
+|    clip_fraction        | 0.00322      |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.42         |
+|    learning_rate        | 3e-05        |
+|    loss                 | 0.756        |
+|    n_updates            | 7080         |
+|    policy_gradient_loss | -0.000833    |
+|    std                  | 0.179        |
+|    value_loss           | 1.46e+03     |
+------------------------------------------
+COURSE {"update": 9, "added": 18432, "episodes": 9, "fps": 71.4, "complete": 0.5555555555555556, "visibility": 0.8388137810728304, "tracking": 0.836197121674662, "legacy_valid": 0.5326111111111111, "passed": 0.4444444444444444, "occ_delta": 0.3599475748940237, "geometry_steps": 0.0}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 598         |
+|    ep_rew_mean          | 516         |
+| time/                   |             |
+|    fps                  | 68          |
+|    iterations           | 10          |
+|    time_elapsed         | 300         |
+|    total_timesteps      | 2904064     |
+| train/                  |             |
+|    approx_kl            | 0.002773877 |
+|    clip_fraction        | 0.0257      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.16        |
+|    explained_variance   | 0.748       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 1.58        |
+|    n_updates            | 7085        |
+|    policy_gradient_loss | 0.000199    |
+|    std                  | 0.179       |
+|    value_loss           | 65.5        |
+-----------------------------------------
+COURSE {"update": 10, "added": 20480, "episodes": 9, "fps": 67.8, "complete": 0.5555555555555556, "visibility": 0.8388137810728304, "tracking": 0.836197121674662, "legacy_valid": 0.5326111111111111, "passed": 0.4444444444444444, "occ_delta": 0.3599475748940237, "geometry_steps": 0.0}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 615         |
+|    ep_rew_mean          | 525         |
+| time/                   |             |
+|    fps                  | 65          |
+|    iterations           | 11          |
+|    time_elapsed         | 343         |
+|    total_timesteps      | 2906112     |
+| train/                  |             |
+|    approx_kl            | 0.006090129 |
+|    clip_fraction        | 0.0279      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.16        |
+|    explained_variance   | 0.548       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 48.6        |
+|    n_updates            | 7090        |
+|    policy_gradient_loss | -0.00199    |
+|    std                  | 0.179       |
+|    value_loss           | 388         |
+-----------------------------------------
+COURSE {"update": 11, "added": 22528, "episodes": 11, "fps": 64.7, "complete": 0.5454545454545454, "visibility": 0.8390873163820743, "tracking": 0.8366266497651181, "legacy_valid": 0.51, "passed": 0.45454545454545453, "occ_delta": 0.35686674324639717, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 615          |
+|    ep_rew_mean          | 525          |
+| time/                   |              |
+|    fps                  | 63           |
+|    iterations           | 12           |
+|    time_elapsed         | 387          |
+|    total_timesteps      | 2908160      |
+| train/                  |              |
+|    approx_kl            | 0.0058560665 |
+|    clip_fraction        | 0.0561       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.403        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 33.8         |
+|    n_updates            | 7095         |
+|    policy_gradient_loss | -0.00138     |
+|    std                  | 0.179        |
+|    value_loss           | 1.72e+03     |
+------------------------------------------
+COURSE {"update": 12, "added": 24576, "episodes": 11, "fps": 63.2, "complete": 0.5454545454545454, "visibility": 0.8390873163820743, "tracking": 0.8366266497651181, "legacy_valid": 0.51, "passed": 0.45454545454545453, "occ_delta": 0.35686674324639717, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 621          |
+|    ep_rew_mean          | 523          |
+| time/                   |              |
+|    fps                  | 62           |
+|    iterations           | 13           |
+|    time_elapsed         | 427          |
+|    total_timesteps      | 2910208      |
+| train/                  |              |
+|    approx_kl            | 0.0011009327 |
+|    clip_fraction        | 9.77e-05     |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.581        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 1.36e+03     |
+|    n_updates            | 7100         |
+|    policy_gradient_loss | -0.000487    |
+|    std                  | 0.179        |
+|    value_loss           | 368          |
+------------------------------------------
+COURSE {"update": 13, "added": 26624, "episodes": 12, "fps": 61.8, "complete": 0.5, "visibility": 0.8046913064662072, "tracking": 0.8023943760005569, "legacy_valid": 0.48033333333333333, "passed": 0.4166666666666667, "occ_delta": 0.35672902018019814, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 636          |
+|    ep_rew_mean          | 536          |
+| time/                   |              |
+|    fps                  | 61           |
+|    iterations           | 14           |
+|    time_elapsed         | 465          |
+|    total_timesteps      | 2912256      |
+| train/                  |              |
+|    approx_kl            | 0.0032065122 |
+|    clip_fraction        | 0.0121       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.39         |
+|    learning_rate        | 3e-05        |
+|    loss                 | 13.8         |
+|    n_updates            | 7105         |
+|    policy_gradient_loss | -0.000887    |
+|    std                  | 0.179        |
+|    value_loss           | 790          |
+------------------------------------------
+COURSE {"update": 14, "added": 28672, "episodes": 13, "fps": 61.1, "complete": 0.5384615384615384, "visibility": 0.8233998363647806, "tracking": 0.8213229278116936, "legacy_valid": 0.5019230769230769, "passed": 0.46153846153846156, "occ_delta": 0.3577136730560554, "geometry_steps": 0.0}
+---------------------------------------
+| rollout/                |           |
+|    ep_len_mean          | 636       |
+|    ep_rew_mean          | 536       |
+| time/                   |           |
+|    fps                  | 60        |
+|    iterations           | 15        |
+|    time_elapsed         | 503       |
+|    total_timesteps      | 2914304   |
+| train/                  |           |
+|    approx_kl            | 0.0125332 |
+|    clip_fraction        | 0.133     |
+|    clip_range           | 0.2       |
+|    entropy_loss         | 1.16      |
+|    explained_variance   | 0.257     |
+|    learning_rate        | 3e-05     |
+|    loss                 | 0.233     |
+|    n_updates            | 7110      |
+|    policy_gradient_loss | 0.00141   |
+|    std                  | 0.179     |
+|    value_loss           | 9         |
+---------------------------------------
+COURSE {"update": 15, "added": 30720, "episodes": 13, "fps": 60.8, "complete": 0.5384615384615384, "visibility": 0.8233998363647806, "tracking": 0.8213229278116936, "legacy_valid": 0.5019230769230769, "passed": 0.46153846153846156, "occ_delta": 0.3577136730560554, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 700          |
+|    ep_rew_mean          | 591          |
+| time/                   |              |
+|    fps                  | 60           |
+|    iterations           | 16           |
+|    time_elapsed         | 542          |
+|    total_timesteps      | 2916352      |
+| train/                  |              |
+|    approx_kl            | 0.0041162744 |
+|    clip_fraction        | 0.0131       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.304        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 7.17         |
+|    n_updates            | 7115         |
+|    policy_gradient_loss | -0.00146     |
+|    std                  | 0.179        |
+|    value_loss           | 199          |
+------------------------------------------
+COURSE {"update": 16, "added": 32768, "episodes": 18, "fps": 59.6, "complete": 0.6111111111111112, "visibility": 0.876536360532605, "tracking": 0.8749146466370774, "legacy_valid": 0.5694722222222223, "passed": 0.5555555555555556, "occ_delta": 0.35609263153321913, "geometry_steps": 0.0}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 710         |
+|    ep_rew_mean          | 593         |
+| time/                   |             |
+|    fps                  | 59          |
+|    iterations           | 17          |
+|    time_elapsed         | 586         |
+|    total_timesteps      | 2918400     |
+| train/                  |             |
+|    approx_kl            | 0.005104144 |
+|    clip_fraction        | 0.0242      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.16        |
+|    explained_variance   | 0.322       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 13.6        |
+|    n_updates            | 7120        |
+|    policy_gradient_loss | -0.00148    |
+|    std                  | 0.179       |
+|    value_loss           | 1.42e+03    |
+-----------------------------------------
+COURSE {"update": 17, "added": 34816, "episodes": 19, "fps": 59.0, "complete": 0.5789473684210527, "visibility": 0.8677743305029393, "tracking": 0.8661414108425866, "legacy_valid": 0.558342105263158, "passed": 0.5263157894736842, "occ_delta": 0.3565370685500528, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 710          |
+|    ep_rew_mean          | 593          |
+| time/                   |              |
+|    fps                  | 58           |
+|    iterations           | 18           |
+|    time_elapsed         | 630          |
+|    total_timesteps      | 2920448      |
+| train/                  |              |
+|    approx_kl            | 0.0025908018 |
+|    clip_fraction        | 0.00596      |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.415        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 1.63         |
+|    n_updates            | 7125         |
+|    policy_gradient_loss | -0.000726    |
+|    std                  | 0.179        |
+|    value_loss           | 1.48e+03     |
+------------------------------------------
+COURSE {"update": 18, "added": 36864, "episodes": 19, "fps": 58.4, "complete": 0.5789473684210527, "visibility": 0.8677743305029393, "tracking": 0.8661414108425866, "legacy_valid": 0.558342105263158, "passed": 0.5263157894736842, "occ_delta": 0.3565370685500528, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 725          |
+|    ep_rew_mean          | 606          |
+| time/                   |              |
+|    fps                  | 58           |
+|    iterations           | 19           |
+|    time_elapsed         | 663          |
+|    total_timesteps      | 2922496      |
+| train/                  |              |
+|    approx_kl            | 0.0032550627 |
+|    clip_fraction        | 0.0258       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.571        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 2.61         |
+|    n_updates            | 7130         |
+|    policy_gradient_loss | -0.00224     |
+|    std                  | 0.179        |
+|    value_loss           | 51.9         |
+------------------------------------------
+COURSE {"update": 19, "added": 38912, "episodes": 20, "fps": 58.5, "complete": 0.6, "visibility": 0.8758099766113262, "tracking": 0.8742762930869215, "legacy_valid": 0.5700500000000001, "passed": 0.55, "occ_delta": 0.35671533738695704, "geometry_steps": 0.0}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 725         |
+|    ep_rew_mean          | 606         |
+| time/                   |             |
+|    fps                  | 59          |
+|    iterations           | 20          |
+|    time_elapsed         | 694         |
+|    total_timesteps      | 2924544     |
+| train/                  |             |
+|    approx_kl            | 0.006134335 |
+|    clip_fraction        | 0.071       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.16        |
+|    explained_variance   | 0.674       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 0.0908      |
+|    n_updates            | 7135        |
+|    policy_gradient_loss | -0.00215    |
+|    std                  | 0.179       |
+|    value_loss           | 1.65        |
+-----------------------------------------
+COURSE {"update": 20, "added": 40960, "episodes": 20, "fps": 58.9, "complete": 0.6, "visibility": 0.8758099766113262, "tracking": 0.8742762930869215, "legacy_valid": 0.5700500000000001, "passed": 0.55, "occ_delta": 0.35671533738695704, "geometry_steps": 0.0}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 725         |
+|    ep_rew_mean          | 606         |
+| time/                   |             |
+|    fps                  | 59          |
+|    iterations           | 21          |
+|    time_elapsed         | 725         |
+|    total_timesteps      | 2926592     |
+| train/                  |             |
+|    approx_kl            | 0.010184761 |
+|    clip_fraction        | 0.0708      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.16        |
+|    explained_variance   | 0.775       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 1.87        |
+|    n_updates            | 7140        |
+|    policy_gradient_loss | -0.00272    |
+|    std                  | 0.179       |
+|    value_loss           | 3.41        |
+-----------------------------------------
+COURSE {"update": 21, "added": 43008, "episodes": 20, "fps": 59.2, "complete": 0.6, "visibility": 0.8758099766113262, "tracking": 0.8742762930869215, "legacy_valid": 0.5700500000000001, "passed": 0.55, "occ_delta": 0.35671533738695704, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 750          |
+|    ep_rew_mean          | 624          |
+| time/                   |              |
+|    fps                  | 58           |
+|    iterations           | 22           |
+|    time_elapsed         | 767          |
+|    total_timesteps      | 2928640      |
+| train/                  |              |
+|    approx_kl            | 0.0030506155 |
+|    clip_fraction        | 0.0161       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.328        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 954          |
+|    n_updates            | 7145         |
+|    policy_gradient_loss | -0.000272    |
+|    std                  | 0.179        |
+|    value_loss           | 377          |
+------------------------------------------
+COURSE {"update": 22, "added": 45056, "episodes": 22, "fps": 58.4, "complete": 0.5909090909090909, "visibility": 0.8783013622463163, "tracking": 0.8769113149847095, "legacy_valid": 0.5735, "passed": 0.5454545454545454, "occ_delta": 0.35691679709995194, "geometry_steps": 0.0}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 775         |
+|    ep_rew_mean          | 638         |
+| time/                   |             |
+|    fps                  | 57          |
+|    iterations           | 23          |
+|    time_elapsed         | 813         |
+|    total_timesteps      | 2930688     |
+| train/                  |             |
+|    approx_kl            | 0.003273521 |
+|    clip_fraction        | 0.013       |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.16        |
+|    explained_variance   | 0.252       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 319         |
+|    n_updates            | 7150        |
+|    policy_gradient_loss | -0.00122    |
+|    std                  | 0.179       |
+|    value_loss           | 1.44e+03    |
+-----------------------------------------
+COURSE {"update": 23, "added": 47104, "episodes": 24, "fps": 57.6, "complete": 0.5416666666666666, "visibility": 0.8719875697615425, "tracking": 0.8707191780821918, "legacy_valid": 0.5720625, "passed": 0.5, "occ_delta": 0.35752389309333754, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 805          |
+|    ep_rew_mean          | 665          |
+| time/                   |              |
+|    fps                  | 57           |
+|    iterations           | 24           |
+|    time_elapsed         | 859          |
+|    total_timesteps      | 2932736      |
+| train/                  |              |
+|    approx_kl            | 0.0041033793 |
+|    clip_fraction        | 0.011        |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.445        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 1.41e+03     |
+|    n_updates            | 7155         |
+|    policy_gradient_loss | -1.5e-05     |
+|    std                  | 0.179        |
+|    value_loss           | 1.79e+03     |
+------------------------------------------
+COURSE {"update": 24, "added": 49152, "episodes": 26, "fps": 56.9, "complete": 0.5769230769230769, "visibility": 0.8839542370932506, "tracking": 0.882804415315626, "legacy_valid": 0.5905961538461539, "passed": 0.5384615384615384, "occ_delta": 0.35837403914349264, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 820          |
+|    ep_rew_mean          | 676          |
+| time/                   |              |
+|    fps                  | 56           |
+|    iterations           | 25           |
+|    time_elapsed         | 904          |
+|    total_timesteps      | 2934784      |
+| train/                  |              |
+|    approx_kl            | 0.0016704862 |
+|    clip_fraction        | 0.00225      |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.719        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 2.42         |
+|    n_updates            | 7160         |
+|    policy_gradient_loss | -0.00147     |
+|    std                  | 0.179        |
+|    value_loss           | 82.6         |
+------------------------------------------
+COURSE {"update": 25, "added": 51200, "episodes": 27, "fps": 56.4, "complete": 0.5925925925925926, "visibility": 0.8875313715215534, "tracking": 0.8864281971372625, "legacy_valid": 0.5952037037037038, "passed": 0.5185185185185185, "occ_delta": 0.3583294431875586, "geometry_steps": 0.0}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 820         |
+|    ep_rew_mean          | 676         |
+| time/                   |             |
+|    fps                  | 56          |
+|    iterations           | 26          |
+|    time_elapsed         | 943         |
+|    total_timesteps      | 2936832     |
+| train/                  |             |
+|    approx_kl            | 0.007681505 |
+|    clip_fraction        | 0.0336      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.16        |
+|    explained_variance   | 0.569       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 1.42e+03    |
+|    n_updates            | 7165        |
+|    policy_gradient_loss | -0.00229    |
+|    std                  | 0.179       |
+|    value_loss           | 348         |
+-----------------------------------------
+COURSE {"update": 26, "added": 53248, "episodes": 27, "fps": 56.3, "complete": 0.5925925925925926, "visibility": 0.8875313715215534, "tracking": 0.8864281971372625, "legacy_valid": 0.5952037037037038, "passed": 0.5185185185185185, "occ_delta": 0.3583294431875586, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 842          |
+|    ep_rew_mean          | 689          |
+| time/                   |              |
+|    fps                  | 56           |
+|    iterations           | 27           |
+|    time_elapsed         | 982          |
+|    total_timesteps      | 2938880      |
+| train/                  |              |
+|    approx_kl            | 0.0023442153 |
+|    clip_fraction        | 0.0135       |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.623        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 12           |
+|    n_updates            | 7170         |
+|    policy_gradient_loss | -3.45e-05    |
+|    std                  | 0.179        |
+|    value_loss           | 298          |
+------------------------------------------
+COURSE {"update": 27, "added": 55296, "episodes": 29, "fps": 56.0, "complete": 0.5862068965517241, "visibility": 0.881013503106228, "tracking": 0.8799866509215998, "legacy_valid": 0.5910172413793106, "passed": 0.5172413793103449, "occ_delta": 0.35780024266861166, "geometry_steps": 0.0}
+-----------------------------------------
+| rollout/                |             |
+|    ep_len_mean          | 842         |
+|    ep_rew_mean          | 689         |
+| time/                   |             |
+|    fps                  | 55          |
+|    iterations           | 28          |
+|    time_elapsed         | 1024        |
+|    total_timesteps      | 2940928     |
+| train/                  |             |
+|    approx_kl            | 0.005259308 |
+|    clip_fraction        | 0.0315      |
+|    clip_range           | 0.2         |
+|    entropy_loss         | 1.16        |
+|    explained_variance   | 0.256       |
+|    learning_rate        | 3e-05       |
+|    loss                 | 1.18        |
+|    n_updates            | 7175        |
+|    policy_gradient_loss | -0.000346   |
+|    std                  | 0.179       |
+|    value_loss           | 576         |
+-----------------------------------------
+COURSE {"update": 28, "added": 57344, "episodes": 29, "fps": 55.9, "complete": 0.5862068965517241, "visibility": 0.881013503106228, "tracking": 0.8799866509215998, "legacy_valid": 0.5910172413793106, "passed": 0.5172413793103449, "occ_delta": 0.35780024266861166, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 842          |
+|    ep_rew_mean          | 689          |
+| time/                   |              |
+|    fps                  | 56           |
+|    iterations           | 29           |
+|    time_elapsed         | 1060         |
+|    total_timesteps      | 2942976      |
+| train/                  |              |
+|    approx_kl            | 0.0017011047 |
+|    clip_fraction        | 0.026        |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.838        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 0.91         |
+|    n_updates            | 7180         |
+|    policy_gradient_loss | -0.000366    |
+|    std                  | 0.179        |
+|    value_loss           | 5.3          |
+------------------------------------------
+COURSE {"update": 29, "added": 59392, "episodes": 29, "fps": 55.9, "complete": 0.5862068965517241, "visibility": 0.881013503106228, "tracking": 0.8799866509215998, "legacy_valid": 0.5910172413793106, "passed": 0.5172413793103449, "occ_delta": 0.35780024266861166, "geometry_steps": 0.0}
+------------------------------------------
+| rollout/                |              |
+|    ep_len_mean          | 857          |
+|    ep_rew_mean          | 702          |
+| time/                   |              |
+|    fps                  | 55           |
+|    iterations           | 30           |
+|    time_elapsed         | 1097         |
+|    total_timesteps      | 2945024      |
+| train/                  |              |
+|    approx_kl            | 0.0016790155 |
+|    clip_fraction        | 0.00342      |
+|    clip_range           | 0.2          |
+|    entropy_loss         | 1.16         |
+|    explained_variance   | 0.763        |
+|    learning_rate        | 3e-05        |
+|    loss                 | 1.91         |
+|    n_updates            | 7185         |
+|    policy_gradient_loss | -0.000105    |
+|    std                  | 0.179        |
+|    value_loss           | 11.1         |
+------------------------------------------
+COURSE {"update": 30, "added": 61440, "episodes": 30, "fps": 55.8, "complete": 0.6, "visibility": 0.8857051266244175, "tracking": 0.8847187631001406, "legacy_valid": 0.5979666666666668, "passed": 0.5333333333333333, "occ_delta": 0.3568790450779153, "geometry_steps": 0.0}

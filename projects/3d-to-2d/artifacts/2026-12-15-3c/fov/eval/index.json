@@ -1,0 +1,13 @@
+{
+  "model": "../final.zip",
+  "traces": [
+    "batch-48000-try0.csv.gz",
+    "batch-48002-try0.csv.gz",
+    "batch-48004-try0.csv.gz",
+    "batch-48006-try0.csv.gz",
+    "batch-48008-try0.csv.gz",
+    "batch-48010-try0.csv.gz",
+    "batch-48012-try0.csv.gz",
+    "batch-48014-try0.csv.gz"
+  ]
+}

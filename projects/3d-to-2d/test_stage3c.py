@@ -111,6 +111,46 @@ class MixedCourseTest(unittest.TestCase):
         self.assertEqual(turns,{-1,1})
         self.assertEqual(sides,{-1,1})
 
+    def test_corner_schedule(self):
+        from mixed_course import scheduled_radius, _piece, new_mixed_route, CORNER_LENGTHS_M
+        self.assertEqual([scheduled_radius(k) for k in (0,1999,2000,3999,4000,7500)],
+                         [3.,3.,2.25,2.25,1.5,1.5])
+        with self.assertRaises(ValueError):
+            new_mixed_route(np.random.default_rng(0),corner_radius=4.)
+        for radius in [3.,2.25,1.5]:
+            for side in (-1,1):
+                for length in CORNER_LENGTHS_M:
+                    xy,a=_piece(np.zeros(2),0.,length,(side*math.pi/2,),corner_radius=radius)
+                    leg=(length-radius*math.pi/2)/2.
+                    mask=(abs(a)>0)&(abs(a)<math.pi/2)
+                    np.testing.assert_allclose(np.linalg.norm(xy[mask]-[leg,side*radius],axis=1),radius)
+                    self.assertAlmostEqual(a[-1],side*math.pi/2)
+            for seed in [17,24]:
+                route=new_mixed_route(np.random.default_rng(seed),corner_radius=radius)
+                self.assertGreaterEqual(route.minimum_clearance,REAR_MIN_GAP_M)
+                self.assertEqual(len(route.xy),2001)
+        expected=self.route(48004)
+        actual=new_mixed_route(np.random.default_rng(48004),corner_radius=1.5)
+        np.testing.assert_array_equal(expected.xy,actual.xy)
+
+    def test_joint_course(self):
+        from mixed_course import JOINT_S_TURNS,new_mixed_route
+        for radius,(lo,hi) in JOINT_S_TURNS.items():
+            for seed in (17,18,24,47):
+                route=new_mixed_route(np.random.default_rng(seed),corner_radius=radius,joint=True)
+                self.assertEqual(len(route.solids),14)
+                self.assertEqual(route.tunnels[0].kind,"line")
+                self.assertEqual(len(route.detours),2)
+                self.assertGreaterEqual(route.minimum_clearance,REAR_MIN_GAP_M)
+                self.assertEqual(abs(route.tunnels[2].turns[0]),math.pi/2)
+                self.assertTrue(route.tunnels[2].membership(route.xy).any())
+                self.assertTrue(any(t.membership(route.xy).any() for t in route.tunnels[3:]))
+                for t in route.tunnels[3:]:
+                    self.assertTrue(lo<=abs(math.degrees(t.turns[0]))<=hi)
+                    self.assertAlmostEqual(sum(t.turns),0.)
+        with self.assertRaises(ValueError):
+            new_mixed_route(np.random.default_rng(0),corner_radius=2.,joint=True)
+
     def test_unchanged_occluded_reward(self):
         r=self.route(317)
         env=object.__new__(GroundVehicleTracking)

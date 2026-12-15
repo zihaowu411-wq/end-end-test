@@ -1,0 +1,200 @@
+diff --git a/projects/3d-to-2d/mixed_course.py b/projects/3d-to-2d/mixed_course.py
+index 01fc0ae..aa82783 100644
+--- a/projects/3d-to-2d/mixed_course.py
++++ b/projects/3d-to-2d/mixed_course.py
+@@ -18,6 +18,8 @@ MODULE_M = .25
+ # 2*.68*tan(.5/(2*min_radius)) of overlap at a curved seam.
+ JOINT_M = .12
+ CORNER_RADIUS_M = 1.50
++# Cumulative steps per environment. Switch only when sampling a new scene.
++RADIUS_SCHEDULE = ((0, 3.), (2000, 2.25), (4000, CORNER_RADIUS_M))
+ S_TURN_DEG = (70.,90.)
+ SPACING_M = 1.
+ TUNNEL_GAP_M = 4.0
+@@ -62,7 +64,13 @@ def _bearing(a):
+     return np.array([math.cos(a),math.sin(a)])
+ 
+ 
+-def _piece(start, yaw, length, turns):
++def scheduled_radius(completed_steps):
++    if completed_steps < 0:
++        raise ValueError("Negative training step")
++    return next(r for start,r in reversed(RADIUS_SCHEDULE) if completed_steps >= start)
++
++
++def _piece(start, yaw, length, turns, *, corner_radius=CORNER_RADIUS_M):
+     """Equal arc-length samples, including every join and the S inflection."""
+     count = max(24, 2*int(round(length*20)))
+     u = np.linspace(0.,1.,count+1)
+@@ -70,7 +78,7 @@ def _piece(start, yaw, length, turns):
+     # Join two straight tangents with an exact quarter circle for either hand.
+     if len(turns)==1 and abs(turns[0])==math.pi/2:
+         angle=turns[0]
+-        radius=CORNER_RADIUS_M
++        radius=corner_radius
+         arc=radius*abs(angle)
+         leg=(length-arc)/2.
+         if leg<0:
+@@ -109,7 +117,7 @@ def _angles(rng):
+     return ((0.,),(arc,),(sharp,),(s1,-s1),(s2,-s2))
+ 
+ 
+-def _plan(rng,n):
++def _plan(rng,n,*,corner_radius=CORNER_RADIUS_M):
+     angles = _angles(rng)
+     corner = abs(angles[2][0])==math.pi/2
+     options = CORNER_LENGTHS_M if corner else ARC_LENGTHS_M
+@@ -141,7 +149,7 @@ def _plan(rng,n):
+ 
+     def add(length,turns):
+         nonlocal cursor,yaw,dist
+-        xy,a = _piece(cursor,yaw,length,turns)
++        xy,a = _piece(cursor,yaw,length,turns,corner_radius=corner_radius)
+         parts.append(xy[:-1])
+         headings.append(a[:-1])
+         distances.append(dist+np.arange(len(a)-1)*length/(len(a)-1))
+@@ -213,7 +221,7 @@ def _plan(rng,n):
+ 
+ 
+ 
+-def _placement(rng,plan):
++def _placement(rng,plan,*,corner_radius=CORNER_RADIUS_M):
+     xy,yaw,speed,rate,portals,solids,detours,modes,lengths,angles,loop_frames = plan
+     occupied = []
+     tunnel_boxes = []
+@@ -250,7 +258,7 @@ def _placement(rng,plan):
+         for trial in range(80):
+             if trial<48: pt,a=near_route(3.1,6.2)
+             else: pt,a=rng.uniform(-HALF+5.,HALF-5.,2),rng.uniform(-np.pi,np.pi)
+-            path,_=_piece(np.zeros(2),a,lengths[k],angles[k])
++            path,_=_piece(np.zeros(2),a,lengths[k],angles[k],corner_radius=corner_radius)
+             path += pt-path[len(path)//2]
+             t=_tunnel(path,k,lengths,angles)
+             boxes=roofs(t)
+@@ -300,12 +308,14 @@ def _placement(rng,plan):
+     return MixedRoute(xy,yaw,speed,rate,minimum,tuple(solids),tuple(portals),modes,tuple(detours),loop_frames)
+ 
+ 
+-def new_mixed_route(rng):
++def new_mixed_route(rng, *, corner_radius=CORNER_RADIUS_M):
++    if not CORNER_RADIUS_M <= corner_radius <= min(CORNER_LENGTHS_M)*2/math.pi:
++        raise ValueError("Radius outside the safe range for 6 m corners")
+     n=int(rng.integers(2,5))
+     for _ in range(500):
+-        plan=_plan(rng,n)
++        plan=_plan(rng,n,corner_radius=corner_radius)
+         if plan is not None:
+-            r=_placement(rng,plan)
++            r=_placement(rng,plan,corner_radius=corner_radius)
+             if r is not None: return r
+     raise RuntimeError('Unable to sample a safe mixed RGB route')
+ 
+diff --git a/projects/3d-to-2d/run_course.py b/projects/3d-to-2d/run_course.py
+index 4511ce1..7720ffc 100644
+--- a/projects/3d-to-2d/run_course.py
++++ b/projects/3d-to-2d/run_course.py
+@@ -126,8 +126,46 @@ def init_rear_from_xy(path, env, seed, device):
+     return model
+ 
+ 
++def radius_environment(directory, stage):
++    """Train on easier 90-degree curves, with no changes to the evaluation sampler."""
++    import gymnasium as gym
++    from mixed_course import scheduled_radius, new_mixed_route
++    if stage != STAGE_3C_RGB:
++        raise ValueError("The radius curriculum is only defined for 3C-rgb")
++
++    class ScheduledCorners(gym.Wrapper):
++        def __init__(self, base):
++            super().__init__(base)
++            self.steps = 0
++
++        def reset(self, **kwargs):
++            radius = scheduled_radius(self.steps)
++            self.unwrapped.sampler = lambda stage, rng: new_mixed_route(rng, corner_radius=radius)
++            result = self.env.reset(**kwargs)
++            route = self.unwrapped.route
++            portal = route.tunnels[2]
++            hit = np.flatnonzero(portal.membership(route.xy))
++            record = dict(start=self.steps, radius_m=radius,
++                          turn_deg=float(np.degrees(portal.turns[0])),
++                          through=bool(len(hit)), length_m=float(portal.width),
++                          enter=int(hit[0]) if len(hit) else None,
++                          exit=int(hit[-1]+1) if len(hit) else None,
++                          clearance_m=float(route.minimum_clearance))
++            with (directory/'radius.jsonl').open('a') as log:
++                print(json.dumps(record),file=log)
++            return result
++
++        def step(self, action):
++            transition = self.env.step(action)
++            self.steps += 1
++            return transition
++
++    return ScheduledCorners(create_environment(directory, stage))
++
++
+ def train(a):
+-    env=SubprocVecEnv([partial(create_environment,a.output/f'sim-{i}',a.stage)
++    factory = radius_environment if a.radius_curriculum else create_environment
++    env=SubprocVecEnv([partial(factory,a.output/f'sim-{i}',a.stage)
+                         for i in range(ENV_COUNT)],start_method='spawn')
+     try:
+         if a.init_from_xy:
+@@ -155,7 +193,11 @@ if __name__=='__main__':
+     parser.add_argument('--updates',type=int)
+     parser.add_argument('--init-from-xy',action='store_true',
+                         help='Warm start a rear-follow stage from a two-output ground policy (new Adam)')
++    parser.add_argument('--radius-curriculum',action='store_true',
++                        help='3C training only: gradually tighten right-angle tunnels at resets')
+     a=parser.parse_args()
++    if a.radius_curriculum and (a.mode != 'train' or a.stage != STAGE_3C_RGB):
++        parser.error('--radius-curriculum requires train --stage 3C-rgb')
+     if a.init_from_xy and (a.mode!='train' or a.stage not in REAR_STAGES):
+         parser.error('--init-from-xy is only valid when training a rear-follow stage')
+     if not a.model.is_file():parser.error('checkpoint missing')
+@@ -190,6 +232,11 @@ if __name__=='__main__':
+             if a.stage == STAGE_3C_RGB:
+                 from mixed_course import config as mixed_config
+                 config.update(mixed_config())
++                if a.radius_curriculum:
++                    from mixed_course import RADIUS_SCHEDULE
++                    config.update(radius_schedule_steps_m=RADIUS_SCHEDULE,
++                                  radius_switch="per_env_next_episode",
++                                  evaluation_radius_m=RADIUS_SCHEDULE[-1][1])
+             if a.stage == STAGE_3B_RGB:
+                 config.update(tunnel_kind='arc', tunnel_angle_rad=ARC_ANGLE_RAD,
+                               tunnel_bends=['left','right'], sections_per_arc=ARC_SECTIONS,
+diff --git a/projects/3d-to-2d/test_stage3c.py b/projects/3d-to-2d/test_stage3c.py
+index f4cb838..3003364 100644
+--- a/projects/3d-to-2d/test_stage3c.py
++++ b/projects/3d-to-2d/test_stage3c.py
+@@ -111,6 +111,28 @@ class MixedCourseTest(unittest.TestCase):
+         self.assertEqual(turns,{-1,1})
+         self.assertEqual(sides,{-1,1})
+ 
++    def test_corner_schedule(self):
++        from mixed_course import scheduled_radius, _piece, new_mixed_route, CORNER_LENGTHS_M
++        self.assertEqual([scheduled_radius(k) for k in (0,1999,2000,3999,4000,7500)],
++                         [3.,3.,2.25,2.25,1.5,1.5])
++        with self.assertRaises(ValueError):
++            new_mixed_route(np.random.default_rng(0),corner_radius=4.)
++        for radius in [3.,2.25,1.5]:
++            for side in (-1,1):
++                for length in CORNER_LENGTHS_M:
++                    xy,a=_piece(np.zeros(2),0.,length,(side*math.pi/2,),corner_radius=radius)
++                    leg=(length-radius*math.pi/2)/2.
++                    mask=(abs(a)>0)&(abs(a)<math.pi/2)
++                    np.testing.assert_allclose(np.linalg.norm(xy[mask]-[leg,side*radius],axis=1),radius)
++                    self.assertAlmostEqual(a[-1],side*math.pi/2)
++            for seed in [17,24]:
++                route=new_mixed_route(np.random.default_rng(seed),corner_radius=radius)
++                self.assertGreaterEqual(route.minimum_clearance,REAR_MIN_GAP_M)
++                self.assertEqual(len(route.xy),2001)
++        expected=self.route(48004)
++        actual=new_mixed_route(np.random.default_rng(48004),corner_radius=1.5)
++        np.testing.assert_array_equal(expected.xy,actual.xy)
++
+     def test_unchanged_occluded_reward(self):
+         r=self.route(317)
+         env=object.__new__(GroundVehicleTracking)

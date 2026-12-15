@@ -1,0 +1,52 @@
+{
+  "label": "paired16",
+  "seed": 48000,
+  "baseline": {
+    "passed": 12,
+    "n": 16,
+    "complete": 12,
+    "tracking": 0.925672268907563,
+    "visibility": 0.925672268907563,
+    "coverage": 0.8417131504546497,
+    "bounds": 4,
+    "collisions": 0,
+    "height": 0,
+    "planned": 52,
+    "reached": 48,
+    "regained": 43,
+    "corners": 4,
+    "corner_reached": 4,
+    "corner_recovered": 0,
+    "corner_episodes_passed": 0
+  },
+  "curriculum": {
+    "passed": 12,
+    "n": 16,
+    "complete": 13,
+    "tracking": 0.9293145523825834,
+    "visibility": 0.9307702187780965,
+    "coverage": 0.8256999391357274,
+    "bounds": 3,
+    "collisions": 0,
+    "height": 0,
+    "planned": 52,
+    "reached": 48,
+    "regained": 42,
+    "corners": 4,
+    "corner_reached": 3,
+    "corner_recovered": 2,
+    "corner_episodes_passed": 1
+  },
+  "sharp": {
+    "48004": -90.0,
+    "48005": 90.0,
+    "48008": 90.0,
+    "48011": 90.0
+  },
+  "better": [
+    48008
+  ],
+  "worse": [
+    48002
+  ]
+}
