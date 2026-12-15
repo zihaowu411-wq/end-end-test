@@ -39,3 +39,7 @@
 - 预览种子 276 和 304 首座隧道为 8 m 左、右 90° 急弯。349 和 595 首座为反向排列的 S 弯。preview_stage3c.py 生成外部观察图。capture_stage3c.py 用指定模型从重置开始执行确定性动作，保存首座隧道前后的机载观测原帧、时间记录和原速短片。
 
 - 3C 从 3B 第 256 轮继续 512 轮。独立评估使用 [3C 第 8 轮检查点](artifacts/2026-12-15/stage3C-512/best.zip)，100 局通过 62 局。评估与筛选结果分别保存在 [holdout](artifacts/2026-12-15/stage3C-512/holdout/) 和 [selection.json](artifacts/2026-12-15/stage3C-512/selection.json)。
+
+## 3C 补充实验（2026 年 12 月 15 日）
+
+[课程、模型与诊断结果](artifacts/2026-12-15-3c/README.md) 收录视场外奖励试验、两种课程训练，以及 CNN 与后续网络交叉替换测试。主代码沿用原版奖励。训练时可选择 `--radius-curriculum` 或 `--joint-curriculum`，默认均关闭。评估使用原始混合隧道环境。
