@@ -1,0 +1,9 @@
+{
+  "stage": "C2",
+  "num_envs": 6,
+  "steps": 174768,
+  "updates": 3639,
+  "source": "3119884796a9b69784a7784e86e57892c08274f779205d5b9e05c0d5639ed710",
+  "model_sha256": "677f4960012a00a050d8d7793d6e04e0966f60245f347268ffcc21ca50510b17",
+  "replay": true
+}

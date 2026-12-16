@@ -1,0 +1,4 @@
+height False False True -0.0960221470158768
+edge False False True -0.5532640941949746
+contact True False True -0.5532640941949746
+BOUNDS_OK

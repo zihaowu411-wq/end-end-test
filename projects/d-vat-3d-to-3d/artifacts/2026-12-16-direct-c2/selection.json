@@ -1,0 +1,9 @@
+{
+  "steps": 873840,
+  "path": "/root/autodl-tmp/results/dvat-direct-c2-seed17-20261216/training/step-0000873840/actor.pt",
+  "sha256": "aa30c3abb99800b627a64b7df795e48e1986dbb904a2b7101cbd11b99dd5c785",
+  "successes": 0,
+  "valid_rate": 0.2753203125,
+  "safe_full_routes": 0,
+  "visible_rate": 0.2980833333333333
+}

@@ -1,0 +1,24 @@
+{
+  "start": "2026-12-16T06:46:31.533118+00:00",
+  "protocol": "direct-C2",
+  "curriculum": false,
+  "reference_source_sha256": "3119884796a9b69784a7784e86e57892c08274f779205d5b9e05c0d5639ed710",
+  "seed": 17,
+  "envs": 6,
+  "requested_steps": 1048576,
+  "effective_steps": 1048608,
+  "save_every": 174768,
+  "validation_seeds": [
+    81000,
+    81001,
+    81002,
+    81003,
+    81004,
+    81005,
+    81006,
+    81007
+  ],
+  "learning": "SAC with ImageNet ResNet18",
+  "selection": "successes, valid_rate, safe_full_routes, visible_rate, earlier step",
+  "revision": "4af31fa47cd217cb1f250bcede2ce1f54001e6d8"
+}

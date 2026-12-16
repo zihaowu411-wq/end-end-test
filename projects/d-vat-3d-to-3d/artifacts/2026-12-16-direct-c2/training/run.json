@@ -1,0 +1,28 @@
+{
+  "output": "/root/autodl-tmp/results/dvat-direct-c2-seed17-20261216/training",
+  "stage": "C2",
+  "smoke": false,
+  "steps": 1048576,
+  "resume": null,
+  "init_from": null,
+  "seed": 17,
+  "device": "cuda",
+  "envs": 6,
+  "checkpoint_every": 174768,
+  "save_replay": true,
+  "source_sha256": "3119884796a9b69784a7784e86e57892c08274f779205d5b9e05c0d5639ed710",
+  "sac": {
+    "learning_rate": 0.0003,
+    "gamma": 0.99,
+    "batch_size": 64,
+    "buffer_size": 10000,
+    "train_freq": 8,
+    "learning_starts": 100,
+    "gradient_steps": 1,
+    "tau": 0.005,
+    "ent_coef": "auto",
+    "target_entropy": "auto",
+    "target_update_interval": 1
+  },
+  "torch": "2.8.0+cu126"
+}

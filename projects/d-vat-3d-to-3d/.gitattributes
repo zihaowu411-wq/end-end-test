@@ -1,0 +1,5 @@
+artifacts/** -text whitespace=cr-at-eol,-blank-at-eof
+artifacts/**/*.pt binary
+artifacts/**/*.mp4 binary
+artifacts/**/*.gz binary
+artifacts/**/*.png binary

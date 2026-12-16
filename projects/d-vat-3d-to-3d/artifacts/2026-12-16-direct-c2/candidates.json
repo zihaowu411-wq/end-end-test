@@ -1,0 +1,56 @@
+[
+  {
+    "steps": 174768,
+    "path": "/root/autodl-tmp/results/dvat-direct-c2-seed17-20261216/training/step-0000174768/actor.pt",
+    "sha256": "6ee2d39f71739b763c934f8a8c5f20f86c4e8d15311c9df7736294490f7f2fba",
+    "successes": 0,
+    "valid_rate": 0.0103515625,
+    "safe_full_routes": 0,
+    "visible_rate": 0.012330729166666667
+  },
+  {
+    "steps": 349536,
+    "path": "/root/autodl-tmp/results/dvat-direct-c2-seed17-20261216/training/step-0000349536/actor.pt",
+    "sha256": "336bf2dd4dea7ecd96685f252ad3b7dd9f1cfa02ba17fd81fced7dde2d8172c1",
+    "successes": 0,
+    "valid_rate": 0.0398984375,
+    "safe_full_routes": 0,
+    "visible_rate": 0.11077083333333333
+  },
+  {
+    "steps": 524304,
+    "path": "/root/autodl-tmp/results/dvat-direct-c2-seed17-20261216/training/step-0000524304/actor.pt",
+    "sha256": "be9ad74405880d1a34fc0b4c437e55012c1d65f056f9d53d8d616cb23efe8d78",
+    "successes": 0,
+    "valid_rate": 0.21547916666666667,
+    "safe_full_routes": 0,
+    "visible_rate": 0.3419401041666667
+  },
+  {
+    "steps": 699072,
+    "path": "/root/autodl-tmp/results/dvat-direct-c2-seed17-20261216/training/step-0000699072/actor.pt",
+    "sha256": "b89ed850d45cb32c313ae5d588ff932afb0a1e8310d2f21848b564c779619dd1",
+    "successes": 0,
+    "valid_rate": 0.23995052083333335,
+    "safe_full_routes": 0,
+    "visible_rate": 0.4120078125
+  },
+  {
+    "steps": 873840,
+    "path": "/root/autodl-tmp/results/dvat-direct-c2-seed17-20261216/training/step-0000873840/actor.pt",
+    "sha256": "aa30c3abb99800b627a64b7df795e48e1986dbb904a2b7101cbd11b99dd5c785",
+    "successes": 0,
+    "valid_rate": 0.2753203125,
+    "safe_full_routes": 0,
+    "visible_rate": 0.2980833333333333
+  },
+  {
+    "steps": 1048608,
+    "path": "/root/autodl-tmp/results/dvat-direct-c2-seed17-20261216/training/step-0001048608/actor.pt",
+    "sha256": "58bb6fa5eaac0f94bf2d2fd15890bd9c10bcbae709eb96dee49bf7585342bdf1",
+    "successes": 0,
+    "valid_rate": 0.13484114583333334,
+    "safe_full_routes": 0,
+    "visible_rate": 0.14802083333333332
+  }
+]
