@@ -78,11 +78,20 @@ def run(out):
     final = out / "paired-c2"
     execute("paired-c2", "evaluate.py", "--actor", best["path"], "--reference-panel",
             "--output", final)
-    report = json.loads((final / "report.json").read_text())
-    if report["actor_sha256"] != best["sha256"] or report["episodes"] != 100:
+    finalize(out)
+
+
+def finalize(out):
+    """Publish status from the completed report without running any more episodes."""
+    best = json.loads((out / "selection.json").read_text())
+    report = json.loads((out / "paired-c2/report.json").read_text())
+    if (report["actor_sha256"] != best["sha256"] or report["episodes"] != 100
+            or report["stage"] != "C2" or not report["reference_panel"]
+            or [row["seed"] for row in report["results"]] != list(range(28400, 28500))):
         raise ValueError("Incomplete or mismatched evaluation")
-    dump(out / "status.json", dict(stage="complete", finished=now(), actor=best,
-                                  **{k: v for k, v in report.items() if k != "results"}))
+    summary = {k: v for k, v in report.items() if k not in ("results", "stage")}
+    summary.update(stage="complete", task_stage=report["stage"], finished=now(), actor=best)
+    dump(out / "status.json", summary)
 
 
 if __name__ == "__main__":

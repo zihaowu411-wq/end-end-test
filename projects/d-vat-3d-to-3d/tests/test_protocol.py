@@ -53,6 +53,24 @@ def test_archive_and_score(tmp_path):
     assert paired(ref["results"], ref["results"])["lost"] == []
 
 
+def test_status_after_final_report(tmp_path):
+    import json
+    from direct_c2 import dump, finalize
+    dump(tmp_path/"selection.json", {"sha256": "test"})
+    panel = tmp_path/"paired-c2"
+    panel.mkdir()
+    report = dict(actor_sha256="test", stage="C2", episodes=100, reference_panel=True,
+                  results=[dict(seed=i) for i in range(28400, 28500)])
+    dump(panel/"report.json", report)
+    finalize(tmp_path)
+    status = json.loads((tmp_path/"status.json").read_text())
+    assert status["stage"] == "complete" and status["task_stage"] == "C2"
+    report["results"].pop()
+    dump(panel/"report.json", report)
+    with pytest.raises(ValueError):
+        finalize(tmp_path)
+
+
 def test_policy_isolation():
     import gymnasium as gym
     import torch
