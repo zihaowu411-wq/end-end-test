@@ -44,3 +44,27 @@ r  = −10                     若 ||(x,y,z)|| ≤ 0.3 m
 2. 准备独立 Python 环境，确保 Gazebo Transport 13、Msgs 10、Harmonic 场景资源和 CUDA 可用。先验证快照、数学公式、策略输入隔离和指标，再短跑仿真与一次 SAC 更新。检查悬停、姿态变化、RGB、有限损失和模型重载。
 3. 用冻结场景生成器离线核对 100 个历史种子的路线和过柱时刻，不在该组上调参。独立验证集用于选择检查点。
 4. 确认训练安排后按阶段训练，保留配置、日志、模型与恢复点。最终输出报告与逐局结果，核验原项目目录及标签不变。
+
+### 服务器运行入口
+
+以下均为待验证的 Linux 命令，工作目录为本项目。使用独立 Python 3.10 环境，确保能读取系统的 Gazebo Python 绑定。按服务器驱动选择匹配的 PyTorch 2.8 CUDA 轮子，再安装 `requirements.txt`。不要覆盖原 PPO 环境。每次运行使用独立新目录。
+
+```bash
+export PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python
+python -m pytest -q tests
+python train.py --stage C2 --smoke --seed 91000 --output runs/check-c2
+```
+
+短测使用随机初始化、1 个环境、4 步采样、1 次小批量更新与 Actor 重载。通过后仍需在服务器检查相机姿态、实际接触、并行采样、预训练权重和正式批量的显存峰值。短测模型不参与正式比较。
+
+下面的环境变量由确定后的预算和已选检查点给出。阶段切换使用 `--init-from`，恢复同一阶段用 `--resume` 并指向带回放池的完整目录。不要加载不受信任的训练检查点。
+
+```bash
+python train.py --stage B --steps "${B_STEPS:?}" --output runs/free
+python train.py --stage C1 --steps "${C1_STEPS:?}" --init-from "${B_CHECKPOINT:?}" --output runs/c1
+python train.py --stage C2 --steps "${C2_STEPS:?}" --init-from "${C1_CHECKPOINT:?}" --save-replay --output runs/c2
+python evaluate.py --actor "${C2_CHECKPOINT:?}/actor.pt" --output runs/validation
+python evaluate.py --actor "${C2_CHECKPOINT:?}/actor.pt" --reference-panel --output runs/paired-c2
+```
+
+步数按环境数乘采样频率向上取整。默认每 10 万步左右保存模型与单独的 Actor。可选回放池约占 6.2 GiB/次，开训前需要检查磁盘预算。恢复时重新开始仿真回合，不保证逐位复现。指标文件为 `episodes.jsonl` 和 `report.json`，正式对比额外包含 `paired_vs_ppo173`。
