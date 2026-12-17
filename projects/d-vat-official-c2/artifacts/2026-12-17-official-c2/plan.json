@@ -1,0 +1,32 @@
+{
+  "start": "2026-12-16T13:43:28.361031+00:00",
+  "protocol": "D-VAT-Official-C2",
+  "curriculum": false,
+  "obstacle_reward": false,
+  "official_revision": "b08161a6e169da635aa9aa33058dd4d4c81b6990",
+  "gap_m": 2.0,
+  "normal_reward_scale": 0.5,
+  "min_distance_m": 0.3,
+  "max_distance_m": 5.5,
+  "block_steps": 10000,
+  "rolling_replay": true,
+  "reference_source_sha256": "3119884796a9b69784a7784e86e57892c08274f779205d5b9e05c0d5639ed710",
+  "seed": 17,
+  "envs": 6,
+  "requested_steps": 1048576,
+  "effective_steps": 1048608,
+  "save_every": 174768,
+  "validation_seeds": [
+    81000,
+    81001,
+    81002,
+    81003,
+    81004,
+    81005,
+    81006,
+    81007
+  ],
+  "learning": "SAC with ImageNet ResNet18",
+  "selection": "successes, valid_rate, safe_full_routes, visible_rate, earlier step",
+  "revision": "4813da49c0c41e40d4321e7ee64640003592dfc2"
+}

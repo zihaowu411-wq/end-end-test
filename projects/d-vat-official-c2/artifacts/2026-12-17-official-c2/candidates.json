@@ -1,0 +1,56 @@
+[
+  {
+    "steps": 174768,
+    "path": "/root/autodl-tmp/repos/dvat-official-p72UTN5t/formal-c2/training/step-0000174768/actor.pt",
+    "sha256": "959232474d34fd5b6abc71b14bbeb8bd3314ae9f7ccfba813a905f0d732cf0c5",
+    "successes": 0,
+    "valid_rate": 0.0146796875,
+    "safe_full_routes": 0,
+    "visible_rate": 0.021458333333333333
+  },
+  {
+    "steps": 349536,
+    "path": "/root/autodl-tmp/repos/dvat-official-p72UTN5t/formal-c2/training/step-0000349536/actor.pt",
+    "sha256": "1fcce761f1ff32d541e55389b143853b072008b0c3077738ab0bfe3815004b56",
+    "successes": 0,
+    "valid_rate": 0.03259635416666667,
+    "safe_full_routes": 0,
+    "visible_rate": 0.11203906250000001
+  },
+  {
+    "steps": 524304,
+    "path": "/root/autodl-tmp/repos/dvat-official-p72UTN5t/formal-c2/training/step-0000524304/actor.pt",
+    "sha256": "81227e913899c49c1dd3352e3bdc5f4321b2f4f450a278ee59d3d4d317a3aff8",
+    "successes": 0,
+    "valid_rate": 0.4275807291666667,
+    "safe_full_routes": 2,
+    "visible_rate": 0.5833567708333334
+  },
+  {
+    "steps": 699072,
+    "path": "/root/autodl-tmp/repos/dvat-official-p72UTN5t/formal-c2/training/step-0000699072/actor.pt",
+    "sha256": "520523dbe2f7e05c499b44420cf6a315ae49f954875cc2b85b464d34c4d7805c",
+    "successes": 0,
+    "valid_rate": 0.4109140625,
+    "safe_full_routes": 0,
+    "visible_rate": 0.48075
+  },
+  {
+    "steps": 873840,
+    "path": "/root/autodl-tmp/repos/dvat-official-p72UTN5t/formal-c2/training/step-0000873840/actor.pt",
+    "sha256": "54a38073f51162b06ea73d8b214129d5eee795d0afca0ee962d3e7dcf4fed917",
+    "successes": 1,
+    "valid_rate": 0.31433333333333335,
+    "safe_full_routes": 1,
+    "visible_rate": 0.33319010416666667
+  },
+  {
+    "steps": 1048608,
+    "path": "/root/autodl-tmp/repos/dvat-official-p72UTN5t/formal-c2/training/step-0001048608/actor.pt",
+    "sha256": "3fd4f4d6075e6dfc8266b75b57d758f7bd9ad2e76ca67cc515ecbd6a3dbabd24",
+    "successes": 0,
+    "valid_rate": 0.36273958333333334,
+    "safe_full_routes": 0,
+    "visible_rate": 0.36319010416666664
+  }
+]
