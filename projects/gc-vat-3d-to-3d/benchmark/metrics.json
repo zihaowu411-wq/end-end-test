@@ -1,0 +1,26 @@
+{
+  "GC-VAT": {
+    "episodes": 100,
+    "successes": 0,
+    "success_rate": 0.0,
+    "valid_rate": 0.005126666666666666,
+    "visible_rate": 0.5871425,
+    "safe_full_routes": 100,
+    "all_checkpoints": 0,
+    "collisions": 0,
+    "altitude_boundaries": 0,
+    "horizontal_boundaries": 0
+  },
+  "PPO173": {
+    "episodes": 100,
+    "successes": 99,
+    "success_rate": 0.99,
+    "valid_rate": 0.9961054166666666,
+    "visible_rate": 0.996140625,
+    "safe_full_routes": 99,
+    "all_checkpoints": 99,
+    "collisions": 1,
+    "altitude_boundaries": 0,
+    "horizontal_boundaries": 0
+  }
+}

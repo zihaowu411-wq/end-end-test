@@ -1,0 +1,35 @@
+{
+  "rounds": {
+    "B": 512,
+    "C1": 776,
+    "C2": 512
+  },
+  "C1_intermediate_round": 768,
+  "C1_extra_rounds": 8,
+  "envs": 8,
+  "rollout": 256,
+  "batch": 2048,
+  "training_steps": 3686400,
+  "seed": 17,
+  "algorithm": "GC-VAT",
+  "reward": "GC-VAT geometric only, no PPO shaping",
+  "actors": 9,
+  "inherit": "Actor and Critic at B->C1 and C1->C2, new Adam, zero GRU",
+  "candidates": [
+    100,
+    200,
+    300,
+    400,
+    500,
+    512
+  ],
+  "validate": [
+    81000,
+    81007
+  ],
+  "formal": [
+    28400,
+    28499
+  ],
+  "delivery": "aggregate only, preserve all models on server"
+}

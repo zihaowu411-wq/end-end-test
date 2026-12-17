@@ -1,0 +1,7 @@
+# Linux, Python 3.10. Install the Gazebo bindings via the OS (README.md).
+numpy==1.25.0
+torch==2.2.0
+gymnasium==1.1.1
+opencv-python-headless==4.9.0.80
+protobuf==4.25.8
+Pillow==10.4.0
