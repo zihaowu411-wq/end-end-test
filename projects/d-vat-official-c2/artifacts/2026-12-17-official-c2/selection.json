@@ -1,0 +1,9 @@
+{
+  "steps": 873840,
+  "path": "/root/autodl-tmp/repos/dvat-official-p72UTN5t/formal-c2/training/step-0000873840/actor.pt",
+  "sha256": "54a38073f51162b06ea73d8b214129d5eee795d0afca0ee962d3e7dcf4fed917",
+  "successes": 1,
+  "valid_rate": 0.31433333333333335,
+  "safe_full_routes": 1,
+  "visible_rate": 0.33319010416666667
+}
