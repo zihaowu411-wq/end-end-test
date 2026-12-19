@@ -30,14 +30,16 @@ def test_scene_contract(tmp_path):
     scene = json.loads((tmp_path/dst).read_text())
     assert len(scene["actors"]) == 2
     assert scene["actors"][0]["origin"]["xyz"] == "1.0 2.0 -3.0"
-    assert scene["clock"]["step-ns"] == PERIOD_NS and scene["clock"]["pause-on-start"]
+    substep = scene["clock"]["step-ns"]
+    assert substep == 12_500_000 and PERIOD_NS % substep == 0
+    assert scene["clock"]["pause-on-start"]
     p = json.loads((tmp_path/"pursuer.jsonc").read_text())
     assert p["physics-type"] == "non-physics"
     camera, = p["sensors"]
     rgb, = camera["capture-settings"]
     assert rgb["image-type"] == 0 and (rgb["width"],rgb["height"],rgb["fov-degrees"]) == (256,144,70)
     assert rgb["motion-blur-amount"] == 0
-    assert PERIOD_NS / 1e9 - .002 < camera["capture-interval"] < PERIOD_NS / 1e9
+    assert 0 < camera["capture-interval"] < substep / 1e9
     assert not json.loads((tmp_path/"target.jsonc").read_text())["sensors"]
 
 

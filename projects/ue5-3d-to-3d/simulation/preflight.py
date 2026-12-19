@@ -13,6 +13,7 @@ import time
 import zlib
 
 import numpy as np
+from .frame_fence import FrameFence
 from .math3d import PERIOD_NS, Pose
 from .scene import CAMERA_ID, HEIGHT, WIDTH, PACKAGED_PROBE_MESH, write_scene
 
@@ -104,7 +105,8 @@ def smoke(args, root, report):
         return Pose(*vals[:3], math.radians(vals[3]))
 
     p, q = specified(args.pursuer), specified(args.target)
-    filename = write_scene(root, p, q, args.mesh)
+    fence = FrameFence(timeout_s=args.frame_timeout)
+    filename = write_scene(root, p, q, args.mesh, frame_fence=fence)
     report.update(probe_pursuer=asdict(p), probe_target=asdict(q), probe_mesh=args.mesh,
                   geometry_approved=False, route_approved=False, stage_b_ready=False)
     client = ProjectAirSimClient(address="127.0.0.1", port_topics=args.port_topics,
@@ -133,6 +135,16 @@ def smoke(args, root, report):
             ("north_turn_rise", (1,.25,1,1), (.1,-.25,-1,-1)),
             ("hover_end", (-1,0,0,0), (-1,0,0,0)),
         ]
+        initial = fence.advance(world, frames)
+        initial_rgb = pixels(initial)
+        if initial_rgb.min() == initial_rgb.max():
+            raise RuntimeError("Uniform RGB after initialization")
+        report["initialization"] = {
+            "excluded_from_probe_cases": True,
+            "period_ns": PERIOD_NS,
+            "engine_step_ns": fence.step_ns,
+            "image_stamp_ns": int(initial["time_stamp"]),
+        }
         report["frames"] = rows = []
         for k, (label, ca, cb) in enumerate(cmds):
             before = int(world.get_sim_time())
@@ -141,11 +153,10 @@ def smoke(args, root, report):
                 if not robot.set_pose(SDKPose(expected.sdk()), reset_kinematics=True):
                     raise RuntimeError(f"Pose command rejected for {robot.name}")
             start = time.monotonic()
-            world.continue_for_sim_time(PERIOD_NS, True)
+            image = fence.advance(world, frames)
             after = int(world.get_sim_time())
             if after-before != PERIOD_NS:
                 raise RuntimeError(f"Clock advanced {after-before} ns, expected {PERIOD_NS}")
-            image = frames.wait(after, args.frame_timeout)
             rgb = pixels(image)
             frame_hash = sha256(rgb.tobytes()).hexdigest()
             actual_p = Pose.from_sdk(SDKPose(pursuer.get_ground_truth_pose()))

@@ -3,12 +3,14 @@ import json
 import math
 from pathlib import Path
 
-from .math3d import PERIOD_NS, Pose
+from .frame_fence import FrameFence
+from .math3d import Pose
 
 CAMERA_ID, WIDTH, HEIGHT = "FrontRGB", 256, 144
 PACKAGED_PROBE_MESH = "/Drone/Quadrotor1"
 
-def write_scene(root: Path, pursuer: Pose, target: Pose, probe_mesh=PACKAGED_PROBE_MESH):
+def write_scene(root: Path, pursuer: Pose, target: Pose, probe_mesh=PACKAGED_PROBE_MESH, *, frame_fence=None):
+    fence = frame_fence or FrameFence()
     def actor(name, pose, robot_file):
         return {
             "type": "robot", "name": name,
@@ -31,9 +33,8 @@ def write_scene(root: Path, pursuer: Pose, target: Pose, probe_mesh=PACKAGED_PRO
     rgb = {
         "id": CAMERA_ID, "type": "camera", "enabled": True,
         "parent-link": "Frame",
-        # UE captures when elapsed > interval (not >=). Keep the threshold
-        # below one tick; the steppable clock still produces 20 Hz samples.
-        "capture-interval": (PERIOD_NS-1_000_000)/1e9,
+        # Render each internal tick, but only expose the 50 ms boundary.
+        "capture-interval": fence.capture_interval_ns / 1e9,
         "capture-settings": [{
             "image-type": 0, "width": WIDTH, "height": HEIGHT, "fov-degrees": 70,
             "capture-enabled": True, "streaming-enabled": False,
@@ -50,8 +51,7 @@ def write_scene(root: Path, pursuer: Pose, target: Pose, probe_mesh=PACKAGED_PRO
             "id": "CityEnvironRGBProbe",
             "actors": [actor("Pursuer", pursuer, "pursuer.jsonc"),
                        actor("Target", target, "target.jsonc")],
-            "clock": {"type": "steppable", "step-ns": PERIOD_NS,
-                      "real-time-update-rate": PERIOD_NS, "pause-on-start": True},
+            "clock": fence.scene_clock(),
             "home-geo-point": {"latitude": 33.04735, "longitude": -97.292663,
                                "altitude": 222.0},
             "scene-type": "UnrealNative",
