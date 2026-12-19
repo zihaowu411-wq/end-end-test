@@ -58,6 +58,10 @@ class FrameSync:
 def pixels(image):
     w, h, stride = (int(image[x]) for x in ("width", "height", "step"))
     encoding = image["encoding"].lower()
+    # Project AirSim v1.1.0 ImagePackingAsyncTask serializes uncompressed
+    # color as packed BGR and emits step=1 (not a row-byte stride).
+    if encoding == "bgr" and stride == 1:
+        encoding, stride = "bgr8", w * 3
     if (w, h) != (WIDTH, HEIGHT) or encoding not in ENCODINGS:
         raise ValueError(f"Unexpected camera format {w}x{h} {encoding}")
     channels, reorder = ENCODINGS[encoding]

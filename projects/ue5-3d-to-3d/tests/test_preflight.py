@@ -76,3 +76,9 @@ def test_rejects_dimensions_or_source():
         pixels(dict(height=128,width=256,step=768,encoding="rgb8",data=b""))
     with pytest.raises(ValueError):
         pixels(dict(height=144,width=256,step=768,encoding="8UC1",data=b""))
+
+
+def test_exact_v110_wire_format():
+    rgb = pixels(dict(height=144,width=256,step=1,encoding="BGR",
+                      data=bytes([70, 120, 220])*144*256))
+    np.testing.assert_array_equal(rgb[10,10], [220, 120, 70])
