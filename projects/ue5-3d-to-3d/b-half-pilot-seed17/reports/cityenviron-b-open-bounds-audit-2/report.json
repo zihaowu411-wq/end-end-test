@@ -1,0 +1,127 @@
+{
+  "not_a_training_approval": true,
+  "scope": "0.125 m native occupancy, cells no more than 0.125 m above surveyed ground mode treated as floor for this diagnostic; cube edges are not certified beyond sampled cover",
+  "results": [
+    {
+      "tile": "0-0",
+      "pool": "model_review",
+      "routes": 48,
+      "occupied_above_mode_ground_cells": 23450,
+      "nominal_references_min_sampled_cell_center_distance_capped_at_3m": 1.6752399532380264,
+      "operating_box_min_sampled_cell_center_distance_m": 0.0,
+      "warning_geometry_edge_margin_m": 0.5,
+      "body_plus_voxel_conservative_padding_m": 0.5411503919113221,
+      "whole_open_box_certified": false
+    },
+    {
+      "tile": "0-1",
+      "pool": "independent_acceptance",
+      "routes": 10,
+      "occupied_above_mode_ground_cells": 12492,
+      "nominal_references_min_sampled_cell_center_distance_capped_at_3m": 1.673999650722236,
+      "operating_box_min_sampled_cell_center_distance_m": 1.05,
+      "warning_geometry_edge_margin_m": 0.5,
+      "body_plus_voxel_conservative_padding_m": 0.5411503919113221,
+      "whole_open_box_certified": false
+    },
+    {
+      "tile": "0-3",
+      "pool": "independent_acceptance",
+      "routes": 10,
+      "occupied_above_mode_ground_cells": 181943,
+      "nominal_references_min_sampled_cell_center_distance_capped_at_3m": 2.115998550734154,
+      "operating_box_min_sampled_cell_center_distance_m": 0.0,
+      "warning_geometry_edge_margin_m": 0.5,
+      "body_plus_voxel_conservative_padding_m": 0.5411503919113221,
+      "whole_open_box_certified": false
+    },
+    {
+      "tile": "0-4",
+      "pool": "train",
+      "routes": 16,
+      "occupied_above_mode_ground_cells": 699406,
+      "nominal_references_min_sampled_cell_center_distance_capped_at_3m": 1.6829574164248804,
+      "operating_box_min_sampled_cell_center_distance_m": 0.0,
+      "warning_geometry_edge_margin_m": 0.5,
+      "body_plus_voxel_conservative_padding_m": 0.5411503919113221,
+      "whole_open_box_certified": false
+    },
+    {
+      "tile": "1-0",
+      "pool": "train",
+      "routes": 16,
+      "occupied_above_mode_ground_cells": 171382,
+      "nominal_references_min_sampled_cell_center_distance_capped_at_3m": 1.1051978801530344,
+      "operating_box_min_sampled_cell_center_distance_m": 0.0,
+      "warning_geometry_edge_margin_m": 0.5,
+      "body_plus_voxel_conservative_padding_m": 0.5411503919113221,
+      "whole_open_box_certified": false
+    },
+    {
+      "tile": "1-2",
+      "pool": "train",
+      "routes": 16,
+      "occupied_above_mode_ground_cells": 583477,
+      "nominal_references_min_sampled_cell_center_distance_capped_at_3m": 1.492338344815937,
+      "operating_box_min_sampled_cell_center_distance_m": 0.0,
+      "warning_geometry_edge_margin_m": 0.5,
+      "body_plus_voxel_conservative_padding_m": 0.5411503919113221,
+      "whole_open_box_certified": false
+    },
+    {
+      "tile": "2-0",
+      "pool": "train",
+      "routes": 16,
+      "occupied_above_mode_ground_cells": 13564,
+      "nominal_references_min_sampled_cell_center_distance_capped_at_3m": 2.6370066441599627,
+      "operating_box_min_sampled_cell_center_distance_m": 0.0,
+      "warning_geometry_edge_margin_m": 0.5,
+      "body_plus_voxel_conservative_padding_m": 0.5411503919113221,
+      "whole_open_box_certified": false
+    },
+    {
+      "tile": "2-4",
+      "pool": "train",
+      "routes": 16,
+      "occupied_above_mode_ground_cells": 1094154,
+      "nominal_references_min_sampled_cell_center_distance_capped_at_3m": 1.4674464186362628,
+      "operating_box_min_sampled_cell_center_distance_m": 0.0,
+      "warning_geometry_edge_margin_m": 0.5,
+      "body_plus_voxel_conservative_padding_m": 0.5411503919113221,
+      "whole_open_box_certified": false
+    },
+    {
+      "tile": "3-2",
+      "pool": "train",
+      "routes": 16,
+      "occupied_above_mode_ground_cells": 40281,
+      "nominal_references_min_sampled_cell_center_distance_capped_at_3m": 1.4805108042233988,
+      "operating_box_min_sampled_cell_center_distance_m": 0.0,
+      "warning_geometry_edge_margin_m": 0.5,
+      "body_plus_voxel_conservative_padding_m": 0.5411503919113221,
+      "whole_open_box_certified": false
+    },
+    {
+      "tile": "3-4",
+      "pool": "train",
+      "routes": 16,
+      "occupied_above_mode_ground_cells": 16148,
+      "nominal_references_min_sampled_cell_center_distance_capped_at_3m": 1.6622903840339112,
+      "operating_box_min_sampled_cell_center_distance_m": 0.0,
+      "warning_geometry_edge_margin_m": 0.5,
+      "body_plus_voxel_conservative_padding_m": 0.5411503919113221,
+      "whole_open_box_certified": false
+    },
+    {
+      "tile": "4-0",
+      "pool": "train",
+      "routes": 16,
+      "occupied_above_mode_ground_cells": 104866,
+      "nominal_references_min_sampled_cell_center_distance_capped_at_3m": 0.9232551688885231,
+      "operating_box_min_sampled_cell_center_distance_m": 0.0,
+      "warning_geometry_edge_margin_m": 0.5,
+      "body_plus_voxel_conservative_padding_m": 0.5411503919113221,
+      "whole_open_box_certified": false
+    }
+  ]
+}

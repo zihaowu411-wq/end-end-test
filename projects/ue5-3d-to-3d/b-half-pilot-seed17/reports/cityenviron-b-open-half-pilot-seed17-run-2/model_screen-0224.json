@@ -1,0 +1,17 @@
+{
+  "round": 224,
+  "episodes": 16,
+  "success": 0,
+  "collision": 0,
+  "horizontal_out": 0,
+  "too_high": 0,
+  "too_low": 0,
+  "etr": 0.3421875,
+  "p05": 1.5515271335840226,
+  "horizontal": 0.35407878529358716,
+  "vertical": 0.4575823516381373,
+  "visibility": 0.5924479166666666,
+  "distance_mae_m": 1.2898520697065565,
+  "mean_inference_ms": 4.00103653955739,
+  "episodes_sha256": "790be05f4501276d9559eb739a2c1e0931d0d99104aae0fcd0157016cdc0537d"
+}

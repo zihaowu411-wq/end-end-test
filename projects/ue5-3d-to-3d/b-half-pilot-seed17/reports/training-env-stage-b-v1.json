@@ -1,0 +1,14 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "torch": "2.8.0+cu128",
+  "cuda": "12.8",
+  "versions": {
+    "projectairsim": "1.1.0",
+    "gymnasium": "1.2.1",
+    "stable-baselines3": "2.7.1",
+    "sb3-contrib": "2.7.1",
+    "numpy": "2.2.6"
+  },
+  "imports_and_cuda_smoke": true,
+  "stage_b_ready": false
+}

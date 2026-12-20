@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "old_error_reproduced": true,
+  "repaired_archive_sha256": "367c63ca2e4f4ba2380ee640a63b1aa6a21daf1caf482ad8f8e6a138b77296ab",
+  "adam_entries": 25,
+  "no_training_samples": true
+}

@@ -1,0 +1,35 @@
+{
+  "id": "CityEnvironRGBProbe",
+  "actors": [
+    {
+      "type": "robot",
+      "name": "Pursuer",
+      "origin": {
+        "xyz": "0 0 -8",
+        "rpy-deg": "0 0 0.0"
+      },
+      "robot-config": "pursuer.jsonc"
+    },
+    {
+      "type": "robot",
+      "name": "Target",
+      "origin": {
+        "xyz": "2 0 -8",
+        "rpy-deg": "0 0 0.0"
+      },
+      "robot-config": "target.jsonc"
+    }
+  ],
+  "clock": {
+    "type": "steppable",
+    "step-ns": 12500000,
+    "real-time-update-rate": 1000000,
+    "pause-on-start": true
+  },
+  "home-geo-point": {
+    "latitude": 33.04735,
+    "longitude": -97.292663,
+    "altitude": 222.0
+  },
+  "scene-type": "UnrealNative"
+}

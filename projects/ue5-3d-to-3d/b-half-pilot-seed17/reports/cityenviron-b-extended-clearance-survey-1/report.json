@@ -1,0 +1,1081 @@
+{
+  "scope": "extended physical clearance coverage for existing train and validation blocks; no holdout, no control, no policy",
+  "stage_b_ready": false,
+  "results": [],
+  "cubes": [
+    {
+      "tile": "0-0",
+      "name": "0-0-n-12-e-12.npz",
+      "diff_cells": 2,
+      "occupied": 48216
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n-12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 36205
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n-12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 33145
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n-12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 33809
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n-4-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 36099
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n-4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 37375
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n-4-e4.npz",
+      "diff_cells": 1,
+      "occupied": 38181
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n-4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 42700
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n4-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 36611
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 41234
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 41756
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 48485
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 47327
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 55460
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n12-e4.npz",
+      "diff_cells": 1,
+      "occupied": 83623
+    },
+    {
+      "tile": "0-0",
+      "name": "0-0-n12-e12.npz",
+      "diff_cells": 1,
+      "occupied": 75525
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n-12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 37370
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n-12-e-4.npz",
+      "diff_cells": 2,
+      "occupied": 31481
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n-12-e4.npz",
+      "diff_cells": 1,
+      "occupied": 27936
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n-12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 27936
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n-4-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 41793
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n-4-e-4.npz",
+      "diff_cells": 1,
+      "occupied": 34029
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n-4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 27648
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n-4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 27648
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n4-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 50825
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 36701
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 27648
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 27648
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 62217
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 41626
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 27936
+    },
+    {
+      "tile": "0-1",
+      "name": "0-1-n12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 27936
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n-12-e-12.npz",
+      "diff_cells": 3,
+      "occupied": 203647
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n-12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 33166
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n-12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 36880
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n-12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 39716
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n-4-e-12.npz",
+      "diff_cells": 3,
+      "occupied": 284519
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n-4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 10817
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n-4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 19340
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n-4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 22198
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n4-e-12.npz",
+      "diff_cells": 5,
+      "occupied": 286809
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n4-e-4.npz",
+      "diff_cells": 3,
+      "occupied": 9219
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 9216
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 54576
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n12-e-12.npz",
+      "diff_cells": 4,
+      "occupied": 290785
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n12-e-4.npz",
+      "diff_cells": 3,
+      "occupied": 9219
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 9216
+    },
+    {
+      "tile": "0-3",
+      "name": "0-3-n12-e12.npz",
+      "diff_cells": 1,
+      "occupied": 112896
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n-12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 43134
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n-12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 44774
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n-12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 41597
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n-12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 33519
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n-4-e-12.npz",
+      "diff_cells": 2,
+      "occupied": 18982
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n-4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 30628
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n-4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 44187
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n-4-e12.npz",
+      "diff_cells": 1,
+      "occupied": 37779
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n4-e-12.npz",
+      "diff_cells": 6,
+      "occupied": 318476
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n4-e-4.npz",
+      "diff_cells": 1,
+      "occupied": 401348
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 217510
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n4-e12.npz",
+      "diff_cells": 1,
+      "occupied": 38511
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n12-e-12.npz",
+      "diff_cells": 9,
+      "occupied": 695041
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n12-e-4.npz",
+      "diff_cells": 3,
+      "occupied": 875520
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n12-e4.npz",
+      "diff_cells": 2,
+      "occupied": 434921
+    },
+    {
+      "tile": "0-4",
+      "name": "0-4-n12-e12.npz",
+      "diff_cells": 8,
+      "occupied": 37535
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n-12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 80924
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n-12-e-4.npz",
+      "diff_cells": 1,
+      "occupied": 84477
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n-12-e4.npz",
+      "diff_cells": 1,
+      "occupied": 119588
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n-12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 98999
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n-4-e-12.npz",
+      "diff_cells": 2,
+      "occupied": 72194
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n-4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 68730
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n-4-e4.npz",
+      "diff_cells": 1,
+      "occupied": 84948
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n-4-e12.npz",
+      "diff_cells": 1,
+      "occupied": 73218
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n4-e-12.npz",
+      "diff_cells": 1,
+      "occupied": 51981
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n4-e-4.npz",
+      "diff_cells": 2,
+      "occupied": 73997
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 71812
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 53128
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n12-e-12.npz",
+      "diff_cells": 4,
+      "occupied": 34895
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 45018
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 51291
+    },
+    {
+      "tile": "1-0",
+      "name": "1-0-n12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 45778
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n-12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 39501
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n-12-e-4.npz",
+      "diff_cells": 2,
+      "occupied": 341847
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n-12-e4.npz",
+      "diff_cells": 2,
+      "occupied": 586768
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n-12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 583691
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n-4-e-12.npz",
+      "diff_cells": 13,
+      "occupied": 39541
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n-4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 126507
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n-4-e4.npz",
+      "diff_cells": 2,
+      "occupied": 178475
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n-4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 176571
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n4-e-12.npz",
+      "diff_cells": 1,
+      "occupied": 42952
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 45664
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 23115
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 17937
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 38516
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 38193
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 29972
+    },
+    {
+      "tile": "1-2",
+      "name": "1-2-n12-e12.npz",
+      "diff_cells": 1,
+      "occupied": 28469
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n-12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 31348
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n-12-e-4.npz",
+      "diff_cells": 2,
+      "occupied": 36763
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n-12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 42535
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n-12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 38602
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n-4-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 62563
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n-4-e-4.npz",
+      "diff_cells": 2,
+      "occupied": 42149
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n-4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 38400
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n-4-e12.npz",
+      "diff_cells": 1,
+      "occupied": 40788
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n4-e-12.npz",
+      "diff_cells": 1,
+      "occupied": 80586
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 44629
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n4-e4.npz",
+      "diff_cells": 1,
+      "occupied": 39356
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 47320
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 42285
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n12-e-4.npz",
+      "diff_cells": 1,
+      "occupied": 39474
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 41582
+    },
+    {
+      "tile": "2-0",
+      "name": "2-0-n12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 52121
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n-12-e-12.npz",
+      "diff_cells": 6,
+      "occupied": 663552
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n-12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 663552
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n-12-e4.npz",
+      "diff_cells": 6,
+      "occupied": 298907
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n-12-e12.npz",
+      "diff_cells": 6,
+      "occupied": 36052
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n-4-e-12.npz",
+      "diff_cells": 5,
+      "occupied": 607104
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n-4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 613419
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n-4-e4.npz",
+      "diff_cells": 5,
+      "occupied": 274526
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n-4-e12.npz",
+      "diff_cells": 3,
+      "occupied": 37792
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n4-e-12.npz",
+      "diff_cells": 2,
+      "occupied": 191199
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 197844
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n4-e4.npz",
+      "diff_cells": 1,
+      "occupied": 105387
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 35457
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 30128
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 31645
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n12-e4.npz",
+      "diff_cells": 2,
+      "occupied": 34749
+    },
+    {
+      "tile": "2-4",
+      "name": "2-4-n12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 33730
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n-12-e-12.npz",
+      "diff_cells": 2,
+      "occupied": 31187
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n-12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 30223
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n-12-e4.npz",
+      "diff_cells": 1,
+      "occupied": 51375
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n-12-e12.npz",
+      "diff_cells": 1,
+      "occupied": 40875
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n-4-e-12.npz",
+      "diff_cells": 1,
+      "occupied": 22907
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n-4-e-4.npz",
+      "diff_cells": 3,
+      "occupied": 27104
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n-4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 50802
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n-4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 40706
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n4-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 10566
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 38581
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 49504
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 39325
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 39691
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n12-e-4.npz",
+      "diff_cells": 1,
+      "occupied": 49118
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 42994
+    },
+    {
+      "tile": "3-2",
+      "name": "3-2-n12-e12.npz",
+      "diff_cells": 1,
+      "occupied": 37982
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n-12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 27936
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n-12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 27648
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n-12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 33591
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n-12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 37449
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n-4-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 27936
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n-4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 27648
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n-4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 33663
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n-4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 37569
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n4-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 36449
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 37884
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n4-e4.npz",
+      "diff_cells": 0,
+      "occupied": 38644
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 33707
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n12-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 25951
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 34658
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n12-e4.npz",
+      "diff_cells": 1,
+      "occupied": 37613
+    },
+    {
+      "tile": "3-4",
+      "name": "3-4-n12-e12.npz",
+      "diff_cells": 0,
+      "occupied": 32567
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n-12-e-12.npz",
+      "diff_cells": 2,
+      "occupied": 74523
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n-12-e-4.npz",
+      "diff_cells": 2,
+      "occupied": 38734
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n-12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 37604
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n-12-e12.npz",
+      "diff_cells": 1,
+      "occupied": 38103
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n-4-e-12.npz",
+      "diff_cells": 1,
+      "occupied": 81311
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n-4-e-4.npz",
+      "diff_cells": 2,
+      "occupied": 75793
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n-4-e4.npz",
+      "diff_cells": 4,
+      "occupied": 45300
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n-4-e12.npz",
+      "diff_cells": 0,
+      "occupied": 38617
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n4-e-12.npz",
+      "diff_cells": 0,
+      "occupied": 72989
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n4-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 94032
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n4-e4.npz",
+      "diff_cells": 5,
+      "occupied": 76114
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n4-e12.npz",
+      "diff_cells": 1,
+      "occupied": 46899
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n12-e-12.npz",
+      "diff_cells": 1,
+      "occupied": 242488
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n12-e-4.npz",
+      "diff_cells": 0,
+      "occupied": 241870
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n12-e4.npz",
+      "diff_cells": 0,
+      "occupied": 257308
+    },
+    {
+      "tile": "4-0",
+      "name": "4-0-n12-e12.npz",
+      "diff_cells": 7,
+      "occupied": 200661
+    }
+  ],
+  "complete": true,
+  "train_passes_per_tile": {
+    "0-0": 0,
+    "0-1": 0,
+    "0-3": 0,
+    "0-4": 0,
+    "1-0": 0,
+    "1-2": 0,
+    "2-0": 0,
+    "2-4": 0,
+    "3-2": 0,
+    "3-4": 0,
+    "4-0": 0
+  },
+  "passes": {
+    "clearance_margin": 0
+  },
+  "coverage_horizontal_half_m": 18.0
+}

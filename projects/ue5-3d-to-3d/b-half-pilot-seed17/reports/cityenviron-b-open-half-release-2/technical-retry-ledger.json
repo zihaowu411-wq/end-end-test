@@ -1,0 +1,9 @@
+{
+  "previous": "reports/cityenviron-b-open-half-pilot-seed17-run-1",
+  "reason": "runtime callback RLock serialization at first checkpoint",
+  "completed_updates": 8,
+  "discarded_only_due_to_unrecoverable_technical_failure": true,
+  "interactions_of_failed_attempt": 16384,
+  "restart_seed": 17,
+  "usable_checkpoint": false
+}

@@ -1,0 +1,46 @@
+{
+  "physics-type": "non-physics",
+  "links": [
+    {
+      "name": "Frame",
+      "collision": {
+        "enabled": false
+      },
+      "visual": {
+        "geometry": {
+          "type": "unreal_mesh",
+          "name": "/Drone/Quadrotor1"
+        }
+      }
+    }
+  ],
+  "joints": [],
+  "sensors": [
+    {
+      "id": "FrontRGB",
+      "type": "camera",
+      "enabled": true,
+      "parent-link": "Frame",
+      "capture-interval": 0.012,
+      "capture-settings": [
+        {
+          "image-type": 0,
+          "width": 256,
+          "height": 144,
+          "fov-degrees": 70,
+          "capture-enabled": true,
+          "streaming-enabled": false,
+          "pixels-as-float": false,
+          "compress": false,
+          "auto-exposure-min-brightness": 1.0,
+          "auto-exposure-max-brightness": 1.0,
+          "motion-blur-amount": 0.0
+        }
+      ],
+      "origin": {
+        "xyz": "0.27 0.0 0.0",
+        "rpy-deg": "0 0 0"
+      }
+    }
+  ]
+}

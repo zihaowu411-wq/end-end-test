@@ -1,0 +1,5 @@
+reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/*.zip filter=lfs diff=lfs merge=lfs -text
+reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/*.pt filter=lfs diff=lfs merge=lfs -text
+source/** -text
+reports/** -text
+runtime/** -text
