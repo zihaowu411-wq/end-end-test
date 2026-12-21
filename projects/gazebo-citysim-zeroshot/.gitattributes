@@ -1,0 +1,4 @@
+*.zip -filter -diff -merge -text
+*.mp4 -filter -diff -merge -text
+*.csv -text
+*.json -text

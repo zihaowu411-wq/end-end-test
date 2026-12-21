@@ -1,0 +1,284 @@
+{
+  "B": {
+    "episodes": 100,
+    "sr": 0.0,
+    "etr": 0.058125,
+    "visibility": 0.14116666666666666,
+    "executed_visibility": 0.1552134872640645,
+    "gap": 6.109670661072556,
+    "gap_mae": 4.109670661072557,
+    "altitude_mae": 0.803673717778276,
+    "reasons": {
+      "etr_low": 71,
+      "below": 18,
+      "collision": 3,
+      "above": 8
+    },
+    "totals": {
+      "N": 24000,
+      "steps": 21828,
+      "valid_frames": 1395,
+      "visible_frames": 3388,
+      "out_fov": 18440,
+      "occluded": 0,
+      "near_visible": 0,
+      "far_visible": 1993,
+      "remaining": 2172,
+      "overlap_frames": 18,
+      "near_contact_valid": 0,
+      "success": 0,
+      "reached": 100
+    },
+    "max_sync_lag_ms": 0.0,
+    "by_first": {
+      "1": [
+        50,
+        0,
+        0.05941666666666665
+      ],
+      "-1": [
+        50,
+        0,
+        0.05683333333333333
+      ]
+    },
+    "passed_points": {
+      "0": 100
+    },
+    "first_loss_types": {
+      "outside_fov": 100
+    },
+    "loss_median_s": 0.8,
+    "contacts": {
+      "building": 3
+    },
+    "initial_vz": -0.05651,
+    "max_etr": 0.1,
+    "first_s_gap": 2.64259,
+    "same_first_action_pairs": 26,
+    "median_duration_s": 12.0,
+    "by_direction": {
+      "up": {
+        "n": 50,
+        "sr": 0.0,
+        "etr": 0.05942,
+        "ends": {
+          "etr_low": 35,
+          "below": 9,
+          "collision": 2,
+          "above": 4
+        }
+      },
+      "down": {
+        "n": 50,
+        "sr": 0.0,
+        "etr": 0.05683,
+        "ends": {
+          "etr_low": 36,
+          "below": 9,
+          "collision": 1,
+          "above": 4
+        }
+      }
+    }
+  },
+  "C1": {
+    "episodes": 100,
+    "sr": 0.0,
+    "etr": 0.13377272727272727,
+    "visibility": 0.16661363636363638,
+    "executed_visibility": 0.37886304909560725,
+    "gap": 3.255922918583012,
+    "gap_mae": 1.3769426816696129,
+    "altitude_mae": 0.6735773651249947,
+    "reasons": {
+      "collision": 66,
+      "above": 24,
+      "missed_checkpoint": 3,
+      "etr_low": 7
+    },
+    "totals": {
+      "N": 44000,
+      "steps": 19350,
+      "valid_frames": 5886,
+      "visible_frames": 7331,
+      "out_fov": 12019,
+      "occluded": 0,
+      "near_visible": 1443,
+      "far_visible": 2,
+      "remaining": 24650,
+      "overlap_frames": 190,
+      "near_contact_valid": 0,
+      "success": 0,
+      "reached": 17
+    },
+    "max_sync_lag_ms": 0.0,
+    "by_first": {
+      "1": [
+        50,
+        0,
+        0.1116818181818182
+      ],
+      "-1": [
+        50,
+        0,
+        0.1558636363636364
+      ]
+    },
+    "passed_points": {
+      "0": 79,
+      "1": 21
+    },
+    "first_loss_types": {
+      "outside_fov": 94,
+      "no_loss": 6
+    },
+    "loss_median_s": 1.1,
+    "contacts": {
+      "building": 57,
+      "lamp": 9
+    },
+    "initial_vz": 0.14749,
+    "max_etr": 0.8704545454545455,
+    "first_s_gap": 2.0855,
+    "same_first_action_pairs": 4,
+    "median_duration_s": 7.775,
+    "by_direction": {
+      "up": {
+        "n": 50,
+        "sr": 0.0,
+        "etr": 0.15586,
+        "ends": {
+          "collision": 30,
+          "above": 13,
+          "missed_checkpoint": 3,
+          "etr_low": 4
+        }
+      },
+      "down": {
+        "n": 50,
+        "sr": 0.0,
+        "etr": 0.11168,
+        "ends": {
+          "collision": 36,
+          "above": 11,
+          "etr_low": 3
+        }
+      }
+    }
+  },
+  "C2": {
+    "episodes": 100,
+    "sr": 0.0,
+    "etr": 0.008160454090939488,
+    "visibility": 0.008242483397650057,
+    "executed_visibility": 0.24199288256227758,
+    "gap": 2.7876774117472416,
+    "gap_mae": 0.7877065247095609,
+    "altitude_mae": 0.9728161595199584,
+    "reasons": {
+      "above": 83,
+      "collision": 17
+    },
+    "totals": {
+      "N": 215088,
+      "steps": 7306,
+      "valid_frames": 1751,
+      "visible_frames": 1768,
+      "out_fov": 5538,
+      "occluded": 0,
+      "near_visible": 0,
+      "far_visible": 17,
+      "remaining": 207782,
+      "overlap_frames": 108,
+      "near_contact_valid": 0,
+      "success": 0,
+      "reached": 0
+    },
+    "max_sync_lag_ms": 0.0,
+    "by_first": {
+      "1": [
+        50,
+        0,
+        0.004827828959460087
+      ],
+      "-1": [
+        50,
+        0,
+        0.011493079222418892
+      ]
+    },
+    "passed_points": {
+      "0": 100
+    },
+    "first_loss_types": {
+      "outside_fov": 100
+    },
+    "loss_median_s": 0.65,
+    "contacts": {
+      "building": 13,
+      "lamp": 4
+    },
+    "initial_vz": 0.72549,
+    "max_etr": 0.020813623462630087,
+    "first_s_gap": 2.38778,
+    "same_first_action_pairs": 3,
+    "median_duration_s": 2.3,
+    "by_direction": {
+      "up": {
+        "n": 50,
+        "sr": 0.0,
+        "etr": 0.01149,
+        "ends": {
+          "above": 41,
+          "collision": 9
+        }
+      },
+      "down": {
+        "n": 50,
+        "sr": 0.0,
+        "etr": 0.00483,
+        "ends": {
+          "above": 42,
+          "collision": 8
+        }
+      }
+    }
+  },
+  "timing": {
+    "steps": 48484,
+    "seconds": 442.0743808746338,
+    "overall_evaluation_fps": 109.6738515000022
+  },
+  "fields": [
+    "step",
+    "px",
+    "py",
+    "pz",
+    "pyaw",
+    "tx",
+    "ty",
+    "tz",
+    "tyaw",
+    "distance",
+    "inview",
+    "occluded",
+    "visible",
+    "valid",
+    "contact",
+    "envelope_overlap",
+    "ncheck",
+    "af",
+    "al",
+    "ayaw",
+    "avz",
+    "image_ns",
+    "sim_ns"
+  ],
+  "sha256": {
+    "B": "d5cbb22e49c20482f6a9fb9e04cec4273bd50df77befb55cfc28994142422b53",
+    "C1": "2e0ca38a6342159fda06ab2f3b51fbf03a745a435de597dd1b67223e3243d302",
+    "C2": "315180ffd6ddda09c1f188b36b1a8b24b5bb8ddb039a9dbcca83ca945896e6fb"
+  },
+  "geometry_sha256": "a403d4d94b28e2d05d1073e5203b87c32c2bbd87ef09c800c6121a087060ae70"
+}
