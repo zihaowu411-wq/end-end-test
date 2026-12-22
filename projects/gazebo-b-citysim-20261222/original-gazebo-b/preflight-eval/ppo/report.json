@@ -1,0 +1,38 @@
+{
+  "method": "ppo",
+  "count": 1,
+  "model_sha256": "d5cbb22e49c20482f6a9fb9e04cec4273bd50df77befb55cfc28994142422b53",
+  "source_sha256": "3119884796a9b69784a7784e86e57892c08274f779205d5b9e05c0d5639ed710",
+  "summary": {
+    "success": 1,
+    "safe_complete": 1,
+    "valid_rate": 1.0,
+    "visibility": 1.0,
+    "gap_mae_m": 0.03378208472935965,
+    "altitude_mae_m": 0.18428600299090545,
+    "collision": 0,
+    "boundary": 0,
+    "legacy_geometry_valid_rate": 1.0,
+    "steps": 240
+  },
+  "rows": [
+    {
+      "seed": 28400,
+      "target_profile_sha256": "32c541a41a201241584463a39dbfa55d5fb94bbcc06f511fb3e6323e3b4abc99",
+      "steps": 240,
+      "horizon": 240,
+      "success": true,
+      "safe_complete": true,
+      "valid_rate": 1.0,
+      "visibility": 1.0,
+      "legacy_geometry_valid_rate": 1.0,
+      "legacy_geometry_visibility": 1.0,
+      "gap_mae_m": 0.03378208472935965,
+      "altitude_mae_m": 0.18428600299090545,
+      "collision": false,
+      "boundary": false,
+      "distance_event": ""
+    }
+  ],
+  "success_rule": "240 steps, no terminal failure, >=228 valid frames; distance 1.5-2.5 m and in actual camera FOV; early remainder invalid"
+}

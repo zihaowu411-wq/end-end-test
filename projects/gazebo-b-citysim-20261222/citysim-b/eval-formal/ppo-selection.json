@@ -1,0 +1,125 @@
+{
+  "selected": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-ppo/final.zip",
+  "sha256": "2802f8cbbab855f9c88cab736ad2263399102a03a97376b7af00e79d84be4a1f",
+  "validation": [
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-ppo/checkpoint-0174080.zip",
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.9375,
+        "etr": 0.20807291666666666,
+        "visible": 0.24314236111111112,
+        "occluded": 0.0,
+        "gap_mae_m": 0.7966009000850167,
+        "altitude_mae_m": 0.7198397237414035,
+        "collision": 0.0625,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.0625,
+        "steps": 237.3125
+      }
+    },
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-ppo/checkpoint-0348160.zip",
+      "summary": {
+        "success": 0.08333333333333333,
+        "safe_complete": 0.7083333333333334,
+        "etr": 0.5526909722222222,
+        "visible": 0.6397569444444444,
+        "occluded": 0.0,
+        "gap_mae_m": 0.34413307705756807,
+        "altitude_mae_m": 0.5857032845222386,
+        "collision": 0,
+        "boundary": 0.2916666666666667,
+        "distance_event": 0,
+        "early_stop": 0.2916666666666667,
+        "steps": 224.5625
+      }
+    },
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-ppo/checkpoint-0522240.zip",
+      "summary": {
+        "success": 0.041666666666666664,
+        "safe_complete": 0.7708333333333334,
+        "etr": 0.46102430555555557,
+        "visible": 0.5630208333333333,
+        "occluded": 0.0,
+        "gap_mae_m": 0.5300414910307988,
+        "altitude_mae_m": 0.6226472725246122,
+        "collision": 0,
+        "boundary": 0.22916666666666666,
+        "distance_event": 0,
+        "early_stop": 0.22916666666666666,
+        "steps": 218
+      }
+    },
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-ppo/checkpoint-0696320.zip",
+      "summary": {
+        "success": 0.375,
+        "safe_complete": 0.9583333333333334,
+        "etr": 0.7533854166666667,
+        "visible": 0.8793402777777778,
+        "occluded": 0.0,
+        "gap_mae_m": 0.33537556647739203,
+        "altitude_mae_m": 0.29195621439750113,
+        "collision": 0,
+        "boundary": 0.041666666666666664,
+        "distance_event": 0,
+        "early_stop": 0.041666666666666664,
+        "steps": 236.85416666666666
+      }
+    },
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-ppo/checkpoint-0870400.zip",
+      "summary": {
+        "success": 0.3958333333333333,
+        "safe_complete": 0.875,
+        "etr": 0.73984375,
+        "visible": 0.8512152777777777,
+        "occluded": 0.0,
+        "gap_mae_m": 0.32858167110906267,
+        "altitude_mae_m": 0.3633775865394598,
+        "collision": 0,
+        "boundary": 0.125,
+        "distance_event": 0,
+        "early_stop": 0.125,
+        "steps": 232.20833333333334
+      }
+    },
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-ppo/checkpoint-1044480.zip",
+      "summary": {
+        "success": 0.6666666666666666,
+        "safe_complete": 0.9583333333333334,
+        "etr": 0.8751736111111111,
+        "visible": 0.9105034722222223,
+        "occluded": 0.0,
+        "gap_mae_m": 0.2998304043291182,
+        "altitude_mae_m": 0.28418803196789816,
+        "collision": 0.020833333333333332,
+        "boundary": 0.020833333333333332,
+        "distance_event": 0,
+        "early_stop": 0.041666666666666664,
+        "steps": 236.5
+      }
+    },
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-ppo/final.zip",
+      "summary": {
+        "success": 0.6875,
+        "safe_complete": 0.9583333333333334,
+        "etr": 0.9053819444444444,
+        "visible": 0.9557291666666666,
+        "occluded": 0.0,
+        "gap_mae_m": 0.24704398002209277,
+        "altitude_mae_m": 0.2589981785252842,
+        "collision": 0,
+        "boundary": 0.041666666666666664,
+        "distance_event": 0,
+        "early_stop": 0.041666666666666664,
+        "steps": 236.35416666666666
+      }
+    }
+  ]
+}

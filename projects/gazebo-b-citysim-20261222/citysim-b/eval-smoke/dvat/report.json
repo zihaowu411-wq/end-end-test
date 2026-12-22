@@ -1,0 +1,40 @@
+{
+  "kind": "dvat",
+  "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/pilot-dvat/step-0000000004/actor.pt",
+  "model_sha256": "d7ff1164da76b92dbd03ab17056349a93b7863cde1512401fd5c7d7aa978e31c",
+  "count": 1,
+  "summary": {
+    "success": 0,
+    "safe_complete": 0,
+    "etr": 0.0625,
+    "visible": 0.18333333333333332,
+    "occluded": 0.0,
+    "gap_mae_m": 1.1279119980339414,
+    "altitude_mae_m": 0.2793147781947779,
+    "collision": 0,
+    "boundary": 0,
+    "distance_event": 1,
+    "early_stop": 1,
+    "steps": 52
+  },
+  "rows": [
+    {
+      "route_id": 0,
+      "route_seed": 740000,
+      "scenario_sha256": "80bc522277331000ae10fa481ef46d1e412f4e5a845b74adb131749ef34e99d7",
+      "steps": 52,
+      "success": false,
+      "safe_complete": false,
+      "etr": 0.0625,
+      "visible": 0.18333333333333332,
+      "occluded": 0.0,
+      "gap_mae_m": 1.1279119980339414,
+      "altitude_mae_m": 0.2793147781947779,
+      "collision": false,
+      "boundary": false,
+      "distance_event": true,
+      "early_stop": true,
+      "target_max_drift_m": 7.105427357601002e-15
+    }
+  ]
+}

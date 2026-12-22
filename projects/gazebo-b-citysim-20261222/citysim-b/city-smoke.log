@@ -1,0 +1,4 @@
+  File "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/smoke.py", line 19
+    obs,rew,done,trunc,info=env.step(cmd)
+    ^
+IndentationError: expected an indented block after 'if' statement on line 18

@@ -1,0 +1,10 @@
+.cache/
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.zip
+*.pt
+*.pkl
+runs/
+outputs/

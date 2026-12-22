@@ -1,0 +1,42 @@
+{
+  "smoke": true,
+  "count": 1,
+  "ppo": {
+    "success": 0,
+    "safe_complete": 1,
+    "etr": 0.08333333333333333,
+    "visible": 0.08333333333333333,
+    "occluded": 0.0,
+    "gap_mae_m": 0.6447511593583733,
+    "altitude_mae_m": 0.6596952466556996,
+    "collision": 0,
+    "boundary": 0,
+    "distance_event": 0,
+    "early_stop": 0,
+    "steps": 240
+  },
+  "dvat": {
+    "success": 0,
+    "safe_complete": 0,
+    "etr": 0.0625,
+    "visible": 0.18333333333333332,
+    "occluded": 0.0,
+    "gap_mae_m": 1.1279119980339414,
+    "altitude_mae_m": 0.2793147781947779,
+    "collision": 0,
+    "boundary": 0,
+    "distance_event": 1,
+    "early_stop": 1,
+    "steps": 52
+  },
+  "models": {
+    "ppo": {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/pilot-ppo-attempt2/final.zip",
+      "sha256": "77e1d64c19f11707773b4b3b189a1578a637d85ad8df79f76cc510f710318fcd"
+    },
+    "dvat": {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/pilot-dvat/step-0000000004/actor.pt",
+      "sha256": "d7ff1164da76b92dbd03ab17056349a93b7863cde1512401fd5c7d7aa978e31c"
+    }
+  }
+}

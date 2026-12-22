@@ -1,0 +1,14 @@
+Training on NVIDIA GeForce RTX 3090
+Using cuda device
+Logging to /root/autodl-tmp/results/gz-citysim-curriculum-20261222/pilot-ppo-attempt2/tensorboard/RecurrentPPO_1
+steps=512 mean_return_20=19.93 training_valid_rate=26.7% training_visible_rate=43.8% training_collisions=0/2 training_passed_episodes=0/2 steps_per_second=49.5
+---------------------------------
+| rollout/           |          |
+|    ep_len_mean     | 240      |
+|    ep_rew_mean     | 19.9     |
+| time/              |          |
+|    fps             | 49       |
+|    iterations      | 1        |
+|    time_elapsed    | 10       |
+|    total_timesteps | 512      |
+---------------------------------

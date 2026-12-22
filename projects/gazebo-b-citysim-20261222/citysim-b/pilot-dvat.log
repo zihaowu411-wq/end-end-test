@@ -1,0 +1,5 @@
+Using cuda device
+Logging to /root/autodl-tmp/results/gz-citysim-curriculum-20261222/pilot-dvat
+SAC learn 0 4 reset True
+Saved step-0000000004
+Smoke passed. No performance estimate.

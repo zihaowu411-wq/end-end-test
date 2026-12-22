@@ -1,0 +1,6 @@
+/root/autodl-tmp/results/gz-f5-zeroshot-2KITAM/urban/boxes.json: OK
+/root/autodl-tmp/results/gz-f5-zeroshot-2KITAM/urban/delivery/CitySim-300-archive.zip: OK
+/root/autodl-tmp/results/gz-f5-zeroshot-2KITAM/urban_map.py: OK
+/root/autodl-tmp/results/gz-f5-zeroshot-2KITAM/city.py: OK
+/root/autodl-tmp/results/gz-f5-zeroshot-2KITAM/test_street.py: OK
+Smoke passed. No performance estimate.

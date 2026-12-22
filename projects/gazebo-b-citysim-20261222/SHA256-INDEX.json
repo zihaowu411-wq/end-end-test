@@ -1,0 +1,2234 @@
+{
+  "citysim-b/BOTH_TRAINING_FINISHED": {
+    "sha256": "bfb70ce753aa4eceb73321f3b4462b554f1795fb3c39b9b59931069651c99651",
+    "size": 26
+  },
+  "citysim-b/CITY_B_FROZEN.sha256": {
+    "sha256": "460b91fcd329aa6980884e0e7e06e5898c6688e2e9e2b655ec1b4f649c114230",
+    "size": 469
+  },
+  "citysim-b/CITY_B_FROZEN_ATTEMPT2.sha256": {
+    "sha256": "89f4f87ca48b0221fcbe97f33eccba90e59f73953a0313a189a771bd0be5fd8a",
+    "size": 478
+  },
+  "citysim-b/DVAT_STARTED": {
+    "sha256": "5080097a5e2aa84a49ba6c895804736b4431ab5e1b28942cd9c76974c50c9d5c",
+    "size": 26
+  },
+  "citysim-b/EVAL_FINISHED": {
+    "sha256": "d6bac125b10186acd80f4c65dd634e7335c2d5ba970dbc9380f230ad84d96918",
+    "size": 26
+  },
+  "citysim-b/EVAL_STARTED": {
+    "sha256": "fe0c204079779f3bf731a6a21b118e6e660e79b8123ce991d8acc9315787cfd8",
+    "size": 26
+  },
+  "citysim-b/PILOTS_PASSED": {
+    "sha256": "e01e6d88c938bc8543ee29591a1b6cb28534199e32257e41e027d39002f08cd2",
+    "size": 26
+  },
+  "citysim-b/PPO_FINISHED": {
+    "sha256": "5080097a5e2aa84a49ba6c895804736b4431ab5e1b28942cd9c76974c50c9d5c",
+    "size": 26
+  },
+  "citysim-b/PPO_STARTED": {
+    "sha256": "e01e6d88c938bc8543ee29591a1b6cb28534199e32257e41e027d39002f08cd2",
+    "size": 26
+  },
+  "citysim-b/PROVENANCE.sha256": {
+    "sha256": "88972e0a57215d9f1599e26e59f84722d659136fe8689fd7b8c1edae708edf3d",
+    "size": 657
+  },
+  "citysim-b/SMOKE_PASSED.json": {
+    "sha256": "84db3c881234cf6fcb08c36f2fa12fce4f15c924af71c5fc5595d9bb8098249a",
+    "size": 1011
+  },
+  "citysim-b/city-b-attempt2.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "size": 2
+  },
+  "citysim-b/city-b-driver-attempt2.log": {
+    "sha256": "cded86e21f30a7fd6454a036a01ef6c4532632ef2ec8c99407b72e1b5f9559e7",
+    "size": 386
+  },
+  "citysim-b/city-b-driver-attempt2.sh": {
+    "sha256": "18bccdb72ec86b63ab96f3df9346e2dd134a60b1d3ece405c09a080cdb43d85b",
+    "size": 1959
+  },
+  "citysim-b/city-b-driver.log": {
+    "sha256": "cded86e21f30a7fd6454a036a01ef6c4532632ef2ec8c99407b72e1b5f9559e7",
+    "size": 386
+  },
+  "citysim-b/city-b-driver.sh": {
+    "sha256": "3a0f8804210684e405c819c7fa88e820a0f2540f5446a46c43558c526d552d5c",
+    "size": 1976
+  },
+  "citysim-b/city-b-eval-driver.sh": {
+    "sha256": "ba59ca076af2620a5ab785b93e7943c139b829a0a10a8d214cdeafcb1c42908f",
+    "size": 1115
+  },
+  "citysim-b/city-b-eval.exit": {
+    "sha256": "9a271f2a916b0b6ee6cecb2426f0b3206ef074578be55d9bc94f6f3fe3ab86aa",
+    "size": 2
+  },
+  "citysim-b/city-b-eval.log": {
+    "sha256": "f97059597d488c468a37247dec963b3c052100263025cd16988c7f249f3e7aa7",
+    "size": 453
+  },
+  "citysim-b/city-b.exit": {
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "size": 2
+  },
+  "citysim-b/city-smoke-attempt2.log": {
+    "sha256": "aa91f8225567ae886cc4d34d9e0693bb769bbdfaabf1cc4acde403d3faa092a7",
+    "size": 13
+  },
+  "citysim-b/city-smoke.log": {
+    "sha256": "89a97acea6fc570da24329d79985f7726445d39cbc8a0419af1435367f32e7b1",
+    "size": 208
+  },
+  "citysim-b/cityb.py": {
+    "sha256": "c36ff9d9aa21ce505a0967495628394833b8b8df31b266b477db07057d37684b",
+    "size": 4603
+  },
+  "citysim-b/dvat-city-frame.png": {
+    "sha256": "fc4d13898dd3ecec0532cb0680e3ac52f68f876e6c2a2c187b39fa7f39d5286f",
+    "size": 35070
+  },
+  "citysim-b/eval-formal/COMPARISON.json": {
+    "sha256": "3ae81ed745879f46c28c81e68372940cb1cea812c4f3da0d16c63cd710f30e08",
+    "size": 1146
+  },
+  "citysim-b/eval-formal/dvat-selection.json": {
+    "sha256": "ab55acd1360d999ef7f36e2ff2e43c66ddb7c974a698d7a44594bfbf4744cc2b",
+    "size": 3759
+  },
+  "citysim-b/eval-formal/dvat-test-sim/gazebo.log": {
+    "sha256": "5a8662c489b6f182164716e1133fd537adb7b730ee3946ddaef17d64df1ced35",
+    "size": 24539
+  },
+  "citysim-b/eval-formal/dvat-test-sim/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/eval-formal/dvat-test-sim/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/eval-formal/dvat-val-00/episodes.jsonl": {
+    "sha256": "ccad0a2533b6da856f45e22e1669e3d86453b4f00c790d289f809cf88f6c28c5",
+    "size": 21472
+  },
+  "citysim-b/eval-formal/dvat-val-00/report.json": {
+    "sha256": "47b8ce97bdf55896a9ef9a621da653cce1c171b457aa478dae68a17a3d68b466",
+    "size": 27251
+  },
+  "citysim-b/eval-formal/dvat-val-01/episodes.jsonl": {
+    "sha256": "203e9a393b779ed014de876d06400adf8cd134ed898d95f1653266f585de9128",
+    "size": 21335
+  },
+  "citysim-b/eval-formal/dvat-val-01/report.json": {
+    "sha256": "2c7ae17c1228a49a1bbbe3fc2748a2876e08b2524330ffad2b88cb91ad7a841f",
+    "size": 27119
+  },
+  "citysim-b/eval-formal/dvat-val-02/episodes.jsonl": {
+    "sha256": "24dde36724a756b767bf2ee57a5406128e005b869d456f568a90330d9966d395",
+    "size": 21527
+  },
+  "citysim-b/eval-formal/dvat-val-02/report.json": {
+    "sha256": "4315cdf164ef417b97a54c7ceb8713187b5264a9e2b2ebf6db5213a15fdf9542",
+    "size": 27298
+  },
+  "citysim-b/eval-formal/dvat-val-03/episodes.jsonl": {
+    "sha256": "49dd304ac0dc3fd939a98c9a6a6e5b2dc04230ef392e9c92054469eaf34e7636",
+    "size": 21472
+  },
+  "citysim-b/eval-formal/dvat-val-03/report.json": {
+    "sha256": "4e0222d1679d22f5278775e2d5caa6ea86eaec94d2e5581dca714a01fd640145",
+    "size": 27273
+  },
+  "citysim-b/eval-formal/dvat-val-04/episodes.jsonl": {
+    "sha256": "98400cc505a127c1b54b78dd17fe7d957f1e0e2b60805f1a287230e317c10c4e",
+    "size": 21246
+  },
+  "citysim-b/eval-formal/dvat-val-04/report.json": {
+    "sha256": "16ae5a0e63a6147d8286ce24c0686b06590cbebaa24e16839a81f15b3e9578b6",
+    "size": 27046
+  },
+  "citysim-b/eval-formal/dvat-val-05/episodes.jsonl": {
+    "sha256": "5824b3eb9e18343483973fa5e9f9292081762631405bd8f22856535ed56ace64",
+    "size": 21318
+  },
+  "citysim-b/eval-formal/dvat-val-05/report.json": {
+    "sha256": "75b4927dd1a7b9b8828a739d86be59e098707115738551c02db0c9d5edd84eda",
+    "size": 27140
+  },
+  "citysim-b/eval-formal/dvat-val-sim/gazebo.log": {
+    "sha256": "40210e3dd4b30708f82bd84622eb0d9a4b5d28ae1d614706b824f7444b3d9244",
+    "size": 24490
+  },
+  "citysim-b/eval-formal/dvat-val-sim/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/eval-formal/dvat-val-sim/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/eval-formal/dvat/episodes.jsonl": {
+    "sha256": "7f932583689b2b9b0a19ff8c200d08539ab57463e1d0f98f1423e9cd7e70e477",
+    "size": 44237
+  },
+  "citysim-b/eval-formal/dvat/report.json": {
+    "sha256": "b90d51d81c084ff0bf75471e3dacb623725834fad570e5ad068a435db234559a",
+    "size": 55533
+  },
+  "citysim-b/eval-formal/ppo-selection.json": {
+    "sha256": "4936deb35c6d52c752fa8393fcca26a8489ae148ed2e56342145df8bf902ea7e",
+    "size": 4173
+  },
+  "citysim-b/eval-formal/ppo-test-sim/gazebo.log": {
+    "sha256": "a6ceaf7089871f6bfb16821042608d51a9fe9a87e6033c5b321d2e3c489dbbbd",
+    "size": 24490
+  },
+  "citysim-b/eval-formal/ppo-test-sim/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/eval-formal/ppo-test-sim/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/eval-formal/ppo-val-00/episodes.jsonl": {
+    "sha256": "2bf2bbcae64b2b7c3faa82225e9b21cc0d133305177f3c98c94b9b3832e182b7",
+    "size": 21566
+  },
+  "citysim-b/eval-formal/ppo-val-00/report.json": {
+    "sha256": "cf0ba7b0b941c9f496a732bd356718c74903943161b8865bf0a6db09fd45cca6",
+    "size": 27294
+  },
+  "citysim-b/eval-formal/ppo-val-01/episodes.jsonl": {
+    "sha256": "c68f2500f2fd11e43a704d2ea7f08fe2ab619b436ea901e3f3173b2b5b8c2ffb",
+    "size": 21324
+  },
+  "citysim-b/eval-formal/ppo-val-01/report.json": {
+    "sha256": "78e97b6f450480494ee222f2b1b2b4fbe8378b61ac276a171c43c46acc55b260",
+    "size": 27105
+  },
+  "citysim-b/eval-formal/ppo-val-02/episodes.jsonl": {
+    "sha256": "b82ae36ebf3a760ed8b3dfdba84824008bd4433d9d53098852b59d4ef9c9344e",
+    "size": 21546
+  },
+  "citysim-b/eval-formal/ppo-val-02/report.json": {
+    "sha256": "6a4522bad944e30a5d41a6fa1e5339084c10df322c54c6504d6f0ce777c20bfe",
+    "size": 27325
+  },
+  "citysim-b/eval-formal/ppo-val-03/episodes.jsonl": {
+    "sha256": "2b218f07f469df7d8e26d7d4d48a3ba69dcfaff6f5c3e912874b9be2eb6ef1f6",
+    "size": 21013
+  },
+  "citysim-b/eval-formal/ppo-val-03/report.json": {
+    "sha256": "5ee3d5955f19be532a6735d0dbbba0d39a9c7d414d29f4ead12d1384700a1d40",
+    "size": 26795
+  },
+  "citysim-b/eval-formal/ppo-val-04/episodes.jsonl": {
+    "sha256": "0d988364258f3563a3bdc3f7be1c7dd5c329104bdbd4288739b444a3c1e54353",
+    "size": 21162
+  },
+  "citysim-b/eval-formal/ppo-val-04/report.json": {
+    "sha256": "b39bea704f227b765d3ac34e50e6acee15c5bd74ecdf4e9ce51f29adf8bd8b2b",
+    "size": 26905
+  },
+  "citysim-b/eval-formal/ppo-val-05/episodes.jsonl": {
+    "sha256": "c3e2f8c1f5729c75a547072b33a58142d0ea1cb48eb8503b1c111510d90f775c",
+    "size": 20872
+  },
+  "citysim-b/eval-formal/ppo-val-05/report.json": {
+    "sha256": "a6da34b533391da53a88cf7ee2ee83306bfab525acab32d2f8955797b33c8202",
+    "size": 26672
+  },
+  "citysim-b/eval-formal/ppo-val-06/episodes.jsonl": {
+    "sha256": "66ff73d7815c8b9ecfbd9ba10e946e67dd9d91bd61edb0952dd1aa5b3a76f792",
+    "size": 20733
+  },
+  "citysim-b/eval-formal/ppo-val-06/report.json": {
+    "sha256": "b16c4a4a05d253c04500c76fa63a67720ce457b15ac70b11a8bf29fb20bfd4f9",
+    "size": 26502
+  },
+  "citysim-b/eval-formal/ppo-val-sim/gazebo.log": {
+    "sha256": "1665cdcd015b2eae951ffba177545a3a328c226e764387af163d7085a4522ab4",
+    "size": 24441
+  },
+  "citysim-b/eval-formal/ppo-val-sim/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/eval-formal/ppo-val-sim/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/eval-formal/ppo/episodes.jsonl": {
+    "sha256": "eb23254d6d0fcf3a7141d820a7fc3fda0dc80f3b8f1d2b2429b1bfd9903d1158",
+    "size": 43668
+  },
+  "citysim-b/eval-formal/ppo/report.json": {
+    "sha256": "7c5192a01c0b314efdf21c0c78716879723fdca63168a4b2250fcf487211bf97",
+    "size": 54932
+  },
+  "citysim-b/eval-smoke.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  "citysim-b/eval-smoke/COMPARISON.json": {
+    "sha256": "2f45b0b432bc7fd39533fdf14c1ff7c0ca21cad01738dbe59d20670fd7765b8b",
+    "size": 1115
+  },
+  "citysim-b/eval-smoke/dvat-test-sim/gazebo.log": {
+    "sha256": "45133b1529632de512ad71117cfe9f17f519f9e99ae1a78723e5b54fa05cf7b1",
+    "size": 24490
+  },
+  "citysim-b/eval-smoke/dvat-test-sim/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/eval-smoke/dvat-test-sim/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/eval-smoke/dvat/episodes.jsonl": {
+    "sha256": "c7f19b8b81791c9a8aa38d1dc8529067bd501808cb82efb2559fac09215bc13a",
+    "size": 443
+  },
+  "citysim-b/eval-smoke/dvat/report.json": {
+    "sha256": "1d16ac1d6598dc613e178dd8a36f7ff59bc5103e25cef5936837874547f117d4",
+    "size": 1111
+  },
+  "citysim-b/eval-smoke/ppo-test-sim/gazebo.log": {
+    "sha256": "d3b1da30da4ebaf3931ba782f48c7aaee933f5ab70a4875abb5aa5a55aab8ee1",
+    "size": 24441
+  },
+  "citysim-b/eval-smoke/ppo-test-sim/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/eval-smoke/ppo-test-sim/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/eval-smoke/ppo/episodes.jsonl": {
+    "sha256": "401eeca1280220af9da3abf35f445d52668e013a886430e51a4da964a3b2fc0b",
+    "size": 458
+  },
+  "citysim-b/eval-smoke/ppo/report.json": {
+    "sha256": "0ac5c458cb9bf520148ecb9e3eec3a0e5c28f842fb81ced184175fe98f0ff65e",
+    "size": 1132
+  },
+  "citysim-b/evaluate_cityb.py": {
+    "sha256": "7f9b14e3b83a848e6a2b6b8eea3df50cd37a709ef4d4549fc182ca969cfd8b8e",
+    "size": 6712
+  },
+  "citysim-b/pilot-dvat.log": {
+    "sha256": "a0101ba84c0f6ae73440fd890d5448d05f52e9e4f50cbfa08f60179d0518b0f6",
+    "size": 182
+  },
+  "citysim-b/pilot-dvat/blocks.jsonl": {
+    "sha256": "2080791c4d76680afe3fa9741a28aeb1aee46fd81a46c5be92a5c07e1c14f958",
+    "size": 60
+  },
+  "citysim-b/pilot-dvat/monitor.csv": {
+    "sha256": "c5520a137f07016cce64a6af07bbf16c6ce39a3ab122f97fe567748ee28efee3",
+    "size": 140
+  },
+  "citysim-b/pilot-dvat/progress.csv": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  "citysim-b/pilot-dvat/run.json": {
+    "sha256": "8dfac606c7675995a95911e8ca38e32c7c77d5e85584d0ecd61382f05806360a",
+    "size": 968
+  },
+  "citysim-b/pilot-dvat/sim-0/gazebo.log": {
+    "sha256": "d53f538b0607f5c8ae9792cc647a59eb7be08fd7b9bb426b75a71b67bb8f0e78",
+    "size": 24098
+  },
+  "citysim-b/pilot-dvat/sim-0/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/pilot-dvat/sim-0/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/pilot-dvat/step-0000000004/state.json": {
+    "sha256": "19713dced14f33eef43ecc9bf27328d3fde7e3077668262b348155d872262ed0",
+    "size": 390
+  },
+  "citysim-b/pilot-ppo-attempt2.log": {
+    "sha256": "08debcbefab9c1ef0d077dba8672fe194971955ca4a482667580692672795cd1",
+    "size": 667
+  },
+  "citysim-b/pilot-ppo-attempt2/config.json": {
+    "sha256": "da3696547efd42a86038684de61225a089fdc3452386e6f74476e6dc5181dcc5",
+    "size": 2105
+  },
+  "citysim-b/pilot-ppo-attempt2/sim-0/episodes.monitor.csv": {
+    "sha256": "463907871159c1f4799f1a488c840503e63ba14995987c3b7a39a730a2a083c3",
+    "size": 83
+  },
+  "citysim-b/pilot-ppo-attempt2/sim-0/gazebo.log": {
+    "sha256": "77d7542754584f30738226ab4fd1853fddf00f66b70c20f3b516062840f3a321",
+    "size": 24490
+  },
+  "citysim-b/pilot-ppo-attempt2/sim-0/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/pilot-ppo-attempt2/sim-0/world.sdf": {
+    "sha256": "307693bda631eb701deb457e90bca7f72a4d55af04eb7e46854a56cae6f8e019",
+    "size": 131319
+  },
+  "citysim-b/pilot-ppo-attempt2/sim-1/episodes.monitor.csv": {
+    "sha256": "ee0971f77513ee5bb52a525f2bb8e850367793cd5f18e8d051e159fa3e8e1775",
+    "size": 83
+  },
+  "citysim-b/pilot-ppo-attempt2/sim-1/gazebo.log": {
+    "sha256": "504041938c113939a10cf8e68dda7daa2c826233bee43e081beec81fb4c7fe71",
+    "size": 24490
+  },
+  "citysim-b/pilot-ppo-attempt2/sim-1/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/pilot-ppo-attempt2/sim-1/world.sdf": {
+    "sha256": "307693bda631eb701deb457e90bca7f72a4d55af04eb7e46854a56cae6f8e019",
+    "size": 131319
+  },
+  "citysim-b/pilot-ppo-attempt2/training-summary.json": {
+    "sha256": "bc7c17a761bfcee79949f5d80f1234539d75bde98edd4fde9bdd99fb8eacbcf8",
+    "size": 171
+  },
+  "citysim-b/pilot-ppo.log": {
+    "sha256": "3b816c333a90b487fb75fd06c239b358ab34e4c5cca601d2530adad892592da9",
+    "size": 237
+  },
+  "citysim-b/ppo-city-frame.png": {
+    "sha256": "fc4d13898dd3ecec0532cb0680e3ac52f68f876e6c2a2c187b39fa7f39d5286f",
+    "size": 35070
+  },
+  "citysim-b/replay-b-paired-route0/REPLAY.json": {
+    "sha256": "517eb100393d4903dc299f5a2779c6e54558099f03e363194550b09ca1d172e1",
+    "size": 2461
+  },
+  "citysim-b/replay-b-paired-route0/dvat-B-route0.mp4": {
+    "sha256": "0bb0aa10de6386c4de6d5b3cd886e4f448442989d99feda14357731fa314609f",
+    "size": 3017316
+  },
+  "citysim-b/replay-b-paired-route0/dvat-sim/gazebo.log": {
+    "sha256": "113047e71ef972606217f7deba56bbe641f02bd346a52c2766d7575db0506119",
+    "size": 24833
+  },
+  "citysim-b/replay-b-paired-route0/dvat-sim/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/replay-b-paired-route0/dvat-sim/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/replay-b-paired-route0/ppo-B-route0.mp4": {
+    "sha256": "602e069ce8e315a04fa3c1b699a4e40c1c7859d69a1e9fe5d68e56f9554ba0a7",
+    "size": 1640735
+  },
+  "citysim-b/replay-b-paired-route0/ppo-sim/gazebo.log": {
+    "sha256": "b0bfef491cee82850d84968bcbbd45e061c265b2375338dbfc3ae5487af333f7",
+    "size": 24784
+  },
+  "citysim-b/replay-b-paired-route0/ppo-sim/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/replay-b-paired-route0/ppo-sim/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/replay-b-video.log": {
+    "sha256": "595c1c2b5d9647a995a03ca69773b7360f2b343dfaf2bae969a87119a5b2c028",
+    "size": 928
+  },
+  "citysim-b/replay_b_video.py": {
+    "sha256": "a0d449dd2d0e5c2be7691a3956d251eacbed58982c9dbfc66c44b008b83839ef",
+    "size": 1706
+  },
+  "citysim-b/route-bank.log": {
+    "sha256": "bd6b9b1e17790d554b2a7755c671b1abed8f3ee605ec1fb52f8980b162a5057d",
+    "size": 83
+  },
+  "citysim-b/smoke-dvat/gazebo.log": {
+    "sha256": "fe379c7f280e808ff7629119e100d71dd4a1f412882f64c2e77b23abf362e271",
+    "size": 23804
+  },
+  "citysim-b/smoke-dvat/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/smoke-dvat/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/smoke-ppo/gazebo.log": {
+    "sha256": "a76b22553b8daa765ecc3b1c52817e44f311ff51c9c9d1facfd32690788b9cff",
+    "size": 23755
+  },
+  "citysim-b/smoke-ppo/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/smoke-ppo/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/smoke.py": {
+    "sha256": "351288b0fc7f886daae08bd12fb810ddce2d25b223ebe2c0d3eba05b49a3cd3d",
+    "size": 1085
+  },
+  "citysim-b/test.npz": {
+    "sha256": "c7d362e48d2af842f4e372a547a97c94953fa841a6cf7bc3df96bc670156c5a7",
+    "size": 743633
+  },
+  "citysim-b/train-dvat.log": {
+    "sha256": "d9970fd866978e4177169ed3f44b00fafae5e89d51269f6cace3a5f335312ef4",
+    "size": 1114409
+  },
+  "citysim-b/train-dvat/blocks.jsonl": {
+    "sha256": "7b0b8d7e5806ade4ce009d908a09f5616c64c059b100e298ea32688f2291c5be",
+    "size": 7972
+  },
+  "citysim-b/train-dvat/monitor.csv": {
+    "sha256": "84a6185175f22b73a38bd329892cbb1b412e571a23f25ffa78639bc841331d82",
+    "size": 565981
+  },
+  "citysim-b/train-dvat/progress.csv": {
+    "sha256": "44bfee3923c9f9f464cc5c012a865d9dcb73ab56974f1b836cd465f133c74cec",
+    "size": 254535
+  },
+  "citysim-b/train-dvat/run.json": {
+    "sha256": "f15230965095110f85341fd729cd08e96bfe25ab3eafa6d9171691ccc7f0c621",
+    "size": 987
+  },
+  "citysim-b/train-dvat/sim-0/gazebo.log": {
+    "sha256": "beb96365fd189780a394194461ae516097aa1b394920b67cc012ee71d8090c66",
+    "size": 24098
+  },
+  "citysim-b/train-dvat/sim-0/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-dvat/sim-0/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/train-dvat/sim-1/gazebo.log": {
+    "sha256": "9082fe073cbad6741c498042add68a1a1e4c8d5ed1f4813df26b80f8a521a87f",
+    "size": 24098
+  },
+  "citysim-b/train-dvat/sim-1/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-dvat/sim-1/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/train-dvat/sim-2/gazebo.log": {
+    "sha256": "cfd9b48ba328abff2907a31c1eb81ba019e33fd43abb068f5f1737164747d004",
+    "size": 24098
+  },
+  "citysim-b/train-dvat/sim-2/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-dvat/sim-2/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/train-dvat/sim-3/gazebo.log": {
+    "sha256": "f6bb7d44f87a63f5e68bb36eb3e0963e748e2c3e5335830e42557aaa091592dc",
+    "size": 24098
+  },
+  "citysim-b/train-dvat/sim-3/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-dvat/sim-3/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/train-dvat/sim-4/gazebo.log": {
+    "sha256": "84c853ad43f06b926b5e5165254613f88e23aba13d8f92916969e5e9f5399cc5",
+    "size": 24098
+  },
+  "citysim-b/train-dvat/sim-4/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-dvat/sim-4/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/train-dvat/sim-5/gazebo.log": {
+    "sha256": "6c3f31eaf88ef44177e64af0cc63240f5bbc71f3d2474620e26922061a6d76cf",
+    "size": 24098
+  },
+  "citysim-b/train-dvat/sim-5/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-dvat/sim-5/world.sdf": {
+    "sha256": "50ec1345fc65cfb3f57a2329b29bf6cf967bce605bec5060920c5be2d5b0cccf",
+    "size": 131317
+  },
+  "citysim-b/train-dvat/step-0000174768/actor.pt": {
+    "sha256": "eced7974e05e048de9c94df45a56f68dc9e1070cd13ef4d86b457fe30e6a73ab",
+    "size": 50052131
+  },
+  "citysim-b/train-dvat/step-0000174768/sac.zip": {
+    "sha256": "9c0ab33ce3c0e7fe70713465b8336b636a38658889f104c88798d9bfa82c801b",
+    "size": 165854762
+  },
+  "citysim-b/train-dvat/step-0000174768/state.json": {
+    "sha256": "582d7859ca788c05f4aebdbb507042cc59825d1f2d976e69aeac7d759a0a3209",
+    "size": 340
+  },
+  "citysim-b/train-dvat/step-0000349536/actor.pt": {
+    "sha256": "3084834100950b4924ae014c797aa1999b921b8cdb3aec6e4881e0b453d8211f",
+    "size": 50052131
+  },
+  "citysim-b/train-dvat/step-0000349536/sac.zip": {
+    "sha256": "f6996485f288a6f55917fb215d14f1a1b88bdcd80715a4e95560bf37ba743a73",
+    "size": 165854493
+  },
+  "citysim-b/train-dvat/step-0000349536/state.json": {
+    "sha256": "f8a2566a3989be8cce24a3859d27e8afe0c224d9d6e39ade098e59e3cd97d8b3",
+    "size": 340
+  },
+  "citysim-b/train-dvat/step-0000524304/actor.pt": {
+    "sha256": "70d7b4720770b7470ebd1571b63bb3e5180bf2a7a3d1169a8b8005dc57c1b052",
+    "size": 50052131
+  },
+  "citysim-b/train-dvat/step-0000524304/sac.zip": {
+    "sha256": "e1d659b3ce9afd8817f9676130118737c501d2dff6736362536df0fb8ffbeb08",
+    "size": 165851231
+  },
+  "citysim-b/train-dvat/step-0000524304/state.json": {
+    "sha256": "3139dc03374297b2309a022c60085d101da6c4f43a01f143edbe8df4c0b89e0c",
+    "size": 341
+  },
+  "citysim-b/train-dvat/step-0000699072/actor.pt": {
+    "sha256": "437892d3a29d583ccffcda7586000791011f5795dd7e81dcec6fd05daf2516b4",
+    "size": 50052131
+  },
+  "citysim-b/train-dvat/step-0000699072/sac.zip": {
+    "sha256": "95cb0ddf283efba5ddd55af7370c325b9b1356a11f2a6e3a1725890b132fbbad",
+    "size": 165852988
+  },
+  "citysim-b/train-dvat/step-0000699072/state.json": {
+    "sha256": "816dead57f7b97b721ea6e78ed996e188220000c74275a1ed5f765c2f81fdd3d",
+    "size": 341
+  },
+  "citysim-b/train-dvat/step-0000873840/actor.pt": {
+    "sha256": "dcb636301f6d305f4f18d502cf49cf8085b8956399c0c3ec6fc86b93904f5823",
+    "size": 50052131
+  },
+  "citysim-b/train-dvat/step-0000873840/sac.zip": {
+    "sha256": "adffc66a73e3d30efaad167aca77eb42b7bad8300a83b1d922b1b68700c8ad04",
+    "size": 165849997
+  },
+  "citysim-b/train-dvat/step-0000873840/state.json": {
+    "sha256": "1517d3fd822a1e08dfa788c1f218b48ab0cc40e3a6c775d041f9d17cddaab654",
+    "size": 341
+  },
+  "citysim-b/train-dvat/step-0001048560/actor.pt": {
+    "sha256": "7e67052a0f6e8dc19420377bcc3ca18b3a34a76bdda6e8468d2c9a1a2b208222",
+    "size": 50052131
+  },
+  "citysim-b/train-dvat/step-0001048560/sac.zip": {
+    "sha256": "dc92d9f3dab7af80dda2e26ceee6bc854e60e0a70ddee3760cf73bffe8da0944",
+    "size": 165851992
+  },
+  "citysim-b/train-dvat/step-0001048560/state.json": {
+    "sha256": "2647611aff06883d2e2ff76de8b7adb9864c62c8977867bf466674d16a1abe6b",
+    "size": 342
+  },
+  "citysim-b/train-ppo.log": {
+    "sha256": "6e6f1a2be002723dd26a4fad77e7ef82511d0ad8c0811a4a5bdca0443466dcef",
+    "size": 831721
+  },
+  "citysim-b/train-ppo/checkpoint-0174080.zip": {
+    "sha256": "4614a9991d5d5d1d33bab2bc40520cbc1684add1f42d09a861f58cf5a7df2d34",
+    "size": 5080439
+  },
+  "citysim-b/train-ppo/checkpoint-0348160.zip": {
+    "sha256": "36b037c73a0442aaa66eb3341243af0106cedee5af52228d393920b4f1eccf69",
+    "size": 5080441
+  },
+  "citysim-b/train-ppo/checkpoint-0522240.zip": {
+    "sha256": "d297fa9e4aa6ac90814162625ad5e2c8caaada564a7ede84e5497eaa732e88f7",
+    "size": 5080441
+  },
+  "citysim-b/train-ppo/checkpoint-0696320.zip": {
+    "sha256": "79414c60b8c5dcee41c53fee5d65535547e0ffab79389cb310af0a1ac5353790",
+    "size": 5080442
+  },
+  "citysim-b/train-ppo/checkpoint-0870400.zip": {
+    "sha256": "c924618fa2ffddc977b1149e64499879104b23669eb3f21d79c2c7605d1e4bfb",
+    "size": 5080439
+  },
+  "citysim-b/train-ppo/checkpoint-1044480.zip": {
+    "sha256": "0781f1bc2f5c3313a380aa81e3b5aec0ea568d535f2e914648ac3b534b766160",
+    "size": 5080443
+  },
+  "citysim-b/train-ppo/completed": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  "citysim-b/train-ppo/config.json": {
+    "sha256": "270a3d564571fecad8724403c8e52817ad3224b21a39e051046b44d5ac909932",
+    "size": 2100
+  },
+  "citysim-b/train-ppo/final.zip": {
+    "sha256": "2802f8cbbab855f9c88cab736ad2263399102a03a97376b7af00e79d84be4a1f",
+    "size": 5080435
+  },
+  "citysim-b/train-ppo/sim-0/episodes.monitor.csv": {
+    "sha256": "9b4341833e4f716fcc567e329ddbbc36852d9f68691d6b65e94c1f92e67978c9",
+    "size": 15020
+  },
+  "citysim-b/train-ppo/sim-0/gazebo.log": {
+    "sha256": "0273dab6a1b4ca53a42bed1c6cdbdb73114968340cbc7b5eac9af8fa3be77bee",
+    "size": 24049
+  },
+  "citysim-b/train-ppo/sim-0/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-ppo/sim-0/world.sdf": {
+    "sha256": "307693bda631eb701deb457e90bca7f72a4d55af04eb7e46854a56cae6f8e019",
+    "size": 131319
+  },
+  "citysim-b/train-ppo/sim-1/episodes.monitor.csv": {
+    "sha256": "d4ac521e56ff7234a01f96655e2c79c97071a6649de7e43b31cad523b062307d",
+    "size": 14962
+  },
+  "citysim-b/train-ppo/sim-1/gazebo.log": {
+    "sha256": "ae1ba53676f60e8bfcec4979f3d85ca2b0f367b0ae087f97a9733919bb69d272",
+    "size": 24049
+  },
+  "citysim-b/train-ppo/sim-1/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-ppo/sim-1/world.sdf": {
+    "sha256": "307693bda631eb701deb457e90bca7f72a4d55af04eb7e46854a56cae6f8e019",
+    "size": 131319
+  },
+  "citysim-b/train-ppo/sim-2/episodes.monitor.csv": {
+    "sha256": "2b88a084bfa5122f355bcb03bffa9965dea6832e5949bc5632b79196f1035279",
+    "size": 15073
+  },
+  "citysim-b/train-ppo/sim-2/gazebo.log": {
+    "sha256": "a7d0d6cebf65847be97dd1d58e51a0e2706086c572ea8f2b567ae8059dbe2efd",
+    "size": 24049
+  },
+  "citysim-b/train-ppo/sim-2/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-ppo/sim-2/world.sdf": {
+    "sha256": "307693bda631eb701deb457e90bca7f72a4d55af04eb7e46854a56cae6f8e019",
+    "size": 131319
+  },
+  "citysim-b/train-ppo/sim-3/episodes.monitor.csv": {
+    "sha256": "aa1cc1a0d57ca9575aeeef47a6111269204c5a12cb72e67395fc77a2e1673121",
+    "size": 15051
+  },
+  "citysim-b/train-ppo/sim-3/gazebo.log": {
+    "sha256": "b49c094174c235ec2f8789feb265bf72b8a80ce5675a3ba7bb3b81745233fa19",
+    "size": 24049
+  },
+  "citysim-b/train-ppo/sim-3/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-ppo/sim-3/world.sdf": {
+    "sha256": "307693bda631eb701deb457e90bca7f72a4d55af04eb7e46854a56cae6f8e019",
+    "size": 131319
+  },
+  "citysim-b/train-ppo/sim-4/episodes.monitor.csv": {
+    "sha256": "b70da97ae5d6649161475b93894225e2c1ac68aa921ab1d390e31d2113652bc7",
+    "size": 15012
+  },
+  "citysim-b/train-ppo/sim-4/gazebo.log": {
+    "sha256": "2731be856176910d88d04a1c8df38680a6d1427b18513bb4f0ea7de303a467ea",
+    "size": 24049
+  },
+  "citysim-b/train-ppo/sim-4/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-ppo/sim-4/world.sdf": {
+    "sha256": "307693bda631eb701deb457e90bca7f72a4d55af04eb7e46854a56cae6f8e019",
+    "size": 131319
+  },
+  "citysim-b/train-ppo/sim-5/episodes.monitor.csv": {
+    "sha256": "28f3c6838e9b0224fcd4f38a322daf312529899f540ddaea8070cbdce314db53",
+    "size": 14905
+  },
+  "citysim-b/train-ppo/sim-5/gazebo.log": {
+    "sha256": "cafb2d963efcba5dafb5d2e0756ced2a0f88bc88c5c918aa80837a0e83decfa6",
+    "size": 24049
+  },
+  "citysim-b/train-ppo/sim-5/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-ppo/sim-5/world.sdf": {
+    "sha256": "307693bda631eb701deb457e90bca7f72a4d55af04eb7e46854a56cae6f8e019",
+    "size": 131319
+  },
+  "citysim-b/train-ppo/sim-6/episodes.monitor.csv": {
+    "sha256": "264da3c931c38205542174b7d0ebb50c915a5d9e766da43ca1e615f69876887b",
+    "size": 14916
+  },
+  "citysim-b/train-ppo/sim-6/gazebo.log": {
+    "sha256": "fdc31c45047773c8fd62a578ffbbaee4165939cba6fe22091c999689cb50a4c0",
+    "size": 24049
+  },
+  "citysim-b/train-ppo/sim-6/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-ppo/sim-6/world.sdf": {
+    "sha256": "307693bda631eb701deb457e90bca7f72a4d55af04eb7e46854a56cae6f8e019",
+    "size": 131319
+  },
+  "citysim-b/train-ppo/sim-7/episodes.monitor.csv": {
+    "sha256": "d589de32383197d7e095d97f4c08935cec4ed8a636b5f4082940e0f86790345c",
+    "size": 15094
+  },
+  "citysim-b/train-ppo/sim-7/gazebo.log": {
+    "sha256": "32c84fe34f33de4567a97b074a91910ceefc6cbd1357ea2d419019896df064ed",
+    "size": 24049
+  },
+  "citysim-b/train-ppo/sim-7/quad-template.sdf": {
+    "sha256": "c811547bf1a8d930e87a827e46dbc428a9ccee0688fccaf355a4aec9a3d5b2fd",
+    "size": 31732
+  },
+  "citysim-b/train-ppo/sim-7/world.sdf": {
+    "sha256": "307693bda631eb701deb457e90bca7f72a4d55af04eb7e46854a56cae6f8e019",
+    "size": 131319
+  },
+  "citysim-b/train-ppo/tensorboard/RecurrentPPO_1/events.out.tfevents.1797886263.autodl-container-f9074882c7-7718040c.15523.0": {
+    "sha256": "0ec74ebbec566fbdb2a98c3112c1f5ffd29806b715acbc8f1d37dee761e68f89",
+    "size": 377291
+  },
+  "citysim-b/train-ppo/training-summary.json": {
+    "sha256": "d3794ca0d1267b32fb6948e100e955820c9e58cdec37544d105d158e9390678f",
+    "size": 195
+  },
+  "citysim-b/train.npz": {
+    "sha256": "f68d48d9f210d3dbb654c360ba2cd416014a7690b28992d3a210e1d2e48ee06a",
+    "size": 3811897
+  },
+  "citysim-b/train_dvat_city.py": {
+    "sha256": "3610caf98b20ec89d6b6643d6540ab108d2f21a53ef0c92c324258a4034e30e8",
+    "size": 545
+  },
+  "citysim-b/train_ppo_city.py": {
+    "sha256": "00191975ac96192eb8dce01923e0d7dab44beff2ae0a5ff6d10a00caa443c4f4",
+    "size": 629
+  },
+  "citysim-b/train_ppo_city_attempt2.py": {
+    "sha256": "e1b34ca9e65f7774b85b080428a2810dacf7b7486cb216a398dc92ab07c7ab47",
+    "size": 952
+  },
+  "citysim-b/val.npz": {
+    "sha256": "6856172236afb819434bc1f8c30e34d8d336f77f8153724a22a3f5bc98e69de5",
+    "size": 355497
+  },
+  "citysim-source/city.py": {
+    "sha256": "d6b5f53fd22b28522c0d11ab83c13415f842426020a745ab1142c7a7861d3263",
+    "size": 3599
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/README.md": {
+    "sha256": "b15c61d7b7c89561a506a98be59598a9d2f9191609a487ad39de98e7800c9622",
+    "size": 3953
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/capture.py": {
+    "sha256": "1a9c799773383136a7f4c082121f7c3938bc692a5e0f55bcd26e667e3d857423",
+    "size": 5250
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/capture.sh": {
+    "sha256": "f6f00f24b488a72464d8f37da130d4b4c5b103c3425ef1e027f730e00195ba57",
+    "size": 793
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/one_pillar.sdf": {
+    "sha256": "4dc75ad904dcb31ba596380aff5da9e49592d724709c5a44d6a0606e7bd2d76a",
+    "size": 12595
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/README.md": {
+    "sha256": "c2e9dc2a95ab8501818d066bfd74fc07cdacf0ec82c472336d4169b717c1ac98",
+    "size": 2541
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/README.md": {
+    "sha256": "2b8eec17ebdd3eb8061f54a95808887da63df291f8fa1d25ff35264ba7b6658d",
+    "size": 518
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_ccw.dae": {
+    "sha256": "69a91480806ff8f403271983f808d79bbe6d0a909e5a13d4d064a50de036b42b",
+    "size": 22543
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_cw.dae": {
+    "sha256": "9ccb22d57d91229ef276205ad40eefda690617068d49863b3aba59f82880a677",
+    "size": 15557
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.dae": {
+    "sha256": "1c31424fe1c9086ac3f939748b18c7c1bac650dd892121086361a80b2b8ad5f0",
+    "size": 381234
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.png": {
+    "sha256": "82e2e08831618e3299c35b7a80a23a39742c0aa71c737116063be6b0f0143faf",
+    "size": 633262
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/model.sdf": {
+    "sha256": "b76c085236760a42d888a7208bd1b7c6c4c5ea7bd25c344672cce54965defcf0",
+    "size": 8164
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/README.md": {
+    "sha256": "a6390b500c2e96dabbf5f0a63364d7fce636888a8be2dec655c3db07a9591e96",
+    "size": 3054
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/evaluate_scenes.py": {
+    "sha256": "d96c02947aa9eab1b94af4350795284c2c3650ddee251f52e6bf3ea9e259d492",
+    "size": 15874
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/run_x3_suite.sh": {
+    "sha256": "b1969775aa6b374672904770b952af93680ffcb436f905e18ce4d9c2fa37fb16",
+    "size": 5234
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes-060.json": {
+    "sha256": "13571a5dd168e3702c0c3f63a1589202568f20a412ac6112264b3434fb7e7b47",
+    "size": 793072
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes-075.json": {
+    "sha256": "a96c4ce890357dfab99a38f7414c66b31c6d71f7a785654c4aa657673e14a04a",
+    "size": 638512
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes.json": {
+    "sha256": "ec97bab8ecc3dd55f2898c3b4de05c043db09d8ebb86fa239367a0ef8b0b6b24",
+    "size": 484056
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/c2_layout.py": {
+    "sha256": "0008a719f18c3db7d7a7f23a21b55a1ab3f26900682373fdd7feb65e93a73ca2",
+    "size": 12784
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/evaluate.py": {
+    "sha256": "6f7a8b8870c92f138e4e79e12414e880991a4e2099f0a3b21f6bacc1ba3ef704",
+    "size": 24579
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/multi_pillar_env.py": {
+    "sha256": "32f1bff7df0ab0fca00230933c53a6c08c5cdc69b272322c22b80145399cebb5",
+    "size": 11222
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/preview_c2.py": {
+    "sha256": "34a9bc9773b736d38c001dfafb14f78a0190ed50b5788ac195d70ba910b2573b",
+    "size": 6184
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/quad_smoke.py": {
+    "sha256": "5a601bc1319b2eff6d9e273a531c1dcc289e93ddb3271b2dd1299ac77e4be8f0",
+    "size": 3734
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/quad_tracking_env.py": {
+    "sha256": "eb698f2cddc2462672dc25c3e9d0cd8211be8125aebce6e43fd48b779b5e351d",
+    "size": 36963
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/replay.py": {
+    "sha256": "7d0799107357ed4a95d7362e96dda5a3146f8697dff5737c24d2388aa735bc1a",
+    "size": 2987
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/run_20hz_curriculum.sh": {
+    "sha256": "393fda5a6ee1919fd0bf99f43ab1e60fc6794d9260d7817feb63163366751a29",
+    "size": 2225
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/run_quad_curriculum.sh": {
+    "sha256": "bf18d791a31b389260a2a2fbaea10ee17accafa9271afec381c6f6f1863c0770",
+    "size": 2456
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/run_stage_c_clearance.sh": {
+    "sha256": "cb8f6ef34d353ba64249fd9f617ebd446e87902b6826363b59c3fbaf59d290af",
+    "size": 1422
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/smoke.py": {
+    "sha256": "2a3977e2d6bf67e5d8b947ae34e48b3229f87a9057825073aa9acd79c140c895",
+    "size": 2750
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/tracking_env.py": {
+    "sha256": "b1338a3aa404293a4df09dfff40e514e3875e863402c08236337438ed579dc07",
+    "size": 36099
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/train.py": {
+    "sha256": "21bf5ab89daefaaa09d6ed3699eb1e7d9865038d38bc90c5867155f2a5b3030f",
+    "size": 27920
+  },
+  "citysim-source/gazebo-occlusion-one-pillar/visual-tracking/world_requests.py": {
+    "sha256": "8f3c90bf58347bafeb99cdd298ef96a94584a860ca3c87d51ea11cccd63e3f50",
+    "size": 772
+  },
+  "citysim-source/test_street.py": {
+    "sha256": "1265b3a228b7e4999f6d01b5ba1969a95d490e91d2a95f4540808efab88d7ac6",
+    "size": 4789
+  },
+  "citysim-source/urban/boxes.json": {
+    "sha256": "a403d4d94b28e2d05d1073e5203b87c32c2bbd87ef09c800c6121a087060ae70",
+    "size": 12633
+  },
+  "citysim-source/urban_map.py": {
+    "sha256": "86ebc7af1fdea375fc359c8f1e41e8462bcd67da9bebdd6b305addd13a45d1a4",
+    "size": 4294
+  },
+  "original-gazebo-b/TRAIN_FINISHED": {
+    "sha256": "3fac7e7b4c33d09f8d9c232cf8833e8caeebbe58cd5fc219281a4b2e2b39a259",
+    "size": 26
+  },
+  "original-gazebo-b/TRAIN_STARTED": {
+    "sha256": "6f951a5707b7dc15a88744a408ea5d4e879e69bd9e37fa4ebf8b5d06c7bc89b3",
+    "size": 26
+  },
+  "original-gazebo-b/benchmark-pair-audit/COMPARISON.json": {
+    "sha256": "f088889ca14f5fa362222753304d981123a0e3f38a66b2326ca92fb4b72663c0",
+    "size": 2835
+  },
+  "original-gazebo-b/benchmark-pair-audit/PAIR_AUDIT.json": {
+    "sha256": "75e7c1b02cfb3a009ddcff8b6dbd1698a9bc1a83c089f5d0e5e31b49354a4d7b",
+    "size": 9746
+  },
+  "original-gazebo-b/benchmark-pair-audit/dvat/episodes.jsonl": {
+    "sha256": "3aa7c7c5dd07dc25059b28ba7bc56f6bebcf5ecff19235cea24fce996976cc5b",
+    "size": 1055199
+  },
+  "original-gazebo-b/benchmark-pair-audit/dvat/report.json": {
+    "sha256": "2ce570fe95409175343ad7783a058c79b9baf468955efa51181d42ee3e60baaa",
+    "size": 1573400
+  },
+  "original-gazebo-b/benchmark-pair-audit/dvat/sim/gazebo.log": {
+    "sha256": "a985d2153ec00aee20f37bf5e6bd76ac04e6c757cf0959925ae69f698e6700d8",
+    "size": 24764
+  },
+  "original-gazebo-b/benchmark-pair-audit/dvat/sim/quad-template.sdf": {
+    "sha256": "d63e43883c5fe84e386205398675ad1570fb070b33bfe3b731d9b1a677122f47",
+    "size": 32272
+  },
+  "original-gazebo-b/benchmark-pair-audit/dvat/sim/world.sdf": {
+    "sha256": "a8e660258ed2a25c85f7df2de2ae2c5af216183ff73b978c7532f538aad2ed4a",
+    "size": 20877
+  },
+  "original-gazebo-b/benchmark-pair-audit/ppo/episodes.jsonl": {
+    "sha256": "b9501ecca8d048961a167544967f090f0c4b5f6e33a6215fb1086a63f513aa01",
+    "size": 1052561
+  },
+  "original-gazebo-b/benchmark-pair-audit/ppo/report.json": {
+    "sha256": "6749379808c1fdb4614a0423a659f2050b1aa2f258c103fdf29062f9341a231f",
+    "size": 1570714
+  },
+  "original-gazebo-b/benchmark-pair-audit/ppo/sim/gazebo.log": {
+    "sha256": "1a7b18f9a4c04fc8ef4bacdb3769a9b372831df8774a9513739d34d59a2b3469",
+    "size": 24715
+  },
+  "original-gazebo-b/benchmark-pair-audit/ppo/sim/quad-template.sdf": {
+    "sha256": "d63e43883c5fe84e386205398675ad1570fb070b33bfe3b731d9b1a677122f47",
+    "size": 32272
+  },
+  "original-gazebo-b/benchmark-pair-audit/ppo/sim/world.sdf": {
+    "sha256": "a8e660258ed2a25c85f7df2de2ae2c5af216183ff73b978c7532f538aad2ed4a",
+    "size": 20877
+  },
+  "original-gazebo-b/benchmark-pair-audit/replay.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  "original-gazebo-b/benchmark-pair-audit/replay.py": {
+    "sha256": "a9d73e70b4eaa4edcacceb680d69e7fdc5d85e477d97ac5986acddcb3d240fc4",
+    "size": 3076
+  },
+  "original-gazebo-b/benchmark.log": {
+    "sha256": "95aebcf9b74daa815f5e5692f3db0c58b22ace98838740862eae395573930316",
+    "size": 487
+  },
+  "original-gazebo-b/benchmark/dvat/episodes.jsonl": {
+    "sha256": "c5f3ff757959ace8b8bc7c262ea5608312de02218377fc505a8ddc2fcce687ed",
+    "size": 44711
+  },
+  "original-gazebo-b/benchmark/dvat/report.json": {
+    "sha256": "bfb6eb160515bfef7fbe6b34be855bfd72492568b0ab641b26be88cce395bafd",
+    "size": 55512
+  },
+  "original-gazebo-b/benchmark/dvat/sim/gazebo.log": {
+    "sha256": "abd56fc53a8d38c53ec079931483b3d3cd1958dda23cf5a9a140e315a8d1754c",
+    "size": 24225
+  },
+  "original-gazebo-b/benchmark/dvat/sim/quad-template.sdf": {
+    "sha256": "d63e43883c5fe84e386205398675ad1570fb070b33bfe3b731d9b1a677122f47",
+    "size": 32272
+  },
+  "original-gazebo-b/benchmark/dvat/sim/world.sdf": {
+    "sha256": "a8e660258ed2a25c85f7df2de2ae2c5af216183ff73b978c7532f538aad2ed4a",
+    "size": 20877
+  },
+  "original-gazebo-b/benchmark/ppo/episodes.jsonl": {
+    "sha256": "f1fd144dcc383fbe91e0553cfcdb4a75c27e1e01b58dce2a76522153a1a922d6",
+    "size": 42072
+  },
+  "original-gazebo-b/benchmark/ppo/report.json": {
+    "sha256": "5a6549b3af81f25ef2bd8a83a873c8346f12265395f57f47ce00817bc2a894b2",
+    "size": 52826
+  },
+  "original-gazebo-b/benchmark/ppo/sim/gazebo.log": {
+    "sha256": "bc1c5b00053667244bbb19080e66ea0a7480fb89534aee5d4a3ba45cd9173584",
+    "size": 24176
+  },
+  "original-gazebo-b/benchmark/ppo/sim/quad-template.sdf": {
+    "sha256": "d63e43883c5fe84e386205398675ad1570fb070b33bfe3b731d9b1a677122f47",
+    "size": 32272
+  },
+  "original-gazebo-b/benchmark/ppo/sim/world.sdf": {
+    "sha256": "a8e660258ed2a25c85f7df2de2ae2c5af216183ff73b978c7532f538aad2ed4a",
+    "size": 20877
+  },
+  "original-gazebo-b/benchmark/selection.json": {
+    "sha256": "40b5eac81c64ccd11950da1923d974cd89c729d2bb47656a9f28bedda73d3a82",
+    "size": 2244
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/episodes.jsonl": {
+    "sha256": "6e7a08eaab11a5a70aa9321d26556c919e1b462b6fab84808a351381d0113c88",
+    "size": 3677
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/report.json": {
+    "sha256": "a096ac032e2d10f2e592a40c4d8222c3df76b669ead71cc29596d5516f582899",
+    "size": 5169
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/sim/gazebo.log": {
+    "sha256": "f7c5d3d3d7b4350d0287db1a0a89cbbe79695fc80228527fee3faeef19d1a964",
+    "size": 25303
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/sim/quad-template.sdf": {
+    "sha256": "d63e43883c5fe84e386205398675ad1570fb070b33bfe3b731d9b1a677122f47",
+    "size": 32272
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/sim/world.sdf": {
+    "sha256": "a8e660258ed2a25c85f7df2de2ae2c5af216183ff73b978c7532f538aad2ed4a",
+    "size": 20877
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/chain_check.py": {
+    "sha256": "8ddd87042df04a27ba9e851813d96af156c9b17b4ef024bd160a6dcc95425d40",
+    "size": 167
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/README.md": {
+    "sha256": "b15c61d7b7c89561a506a98be59598a9d2f9191609a487ad39de98e7800c9622",
+    "size": 3953
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/capture.py": {
+    "sha256": "1a9c799773383136a7f4c082121f7c3938bc692a5e0f55bcd26e667e3d857423",
+    "size": 5250
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/capture.sh": {
+    "sha256": "f6f00f24b488a72464d8f37da130d4b4c5b103c3425ef1e027f730e00195ba57",
+    "size": 793
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/one_pillar.sdf": {
+    "sha256": "4dc75ad904dcb31ba596380aff5da9e49592d724709c5a44d6a0606e7bd2d76a",
+    "size": 12595
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/README.md": {
+    "sha256": "c2e9dc2a95ab8501818d066bfd74fc07cdacf0ec82c472336d4169b717c1ac98",
+    "size": 2541
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/README.md": {
+    "sha256": "2b8eec17ebdd3eb8061f54a95808887da63df291f8fa1d25ff35264ba7b6658d",
+    "size": 518
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_ccw.dae": {
+    "sha256": "69a91480806ff8f403271983f808d79bbe6d0a909e5a13d4d064a50de036b42b",
+    "size": 22543
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_cw.dae": {
+    "sha256": "9ccb22d57d91229ef276205ad40eefda690617068d49863b3aba59f82880a677",
+    "size": 15557
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.dae": {
+    "sha256": "1c31424fe1c9086ac3f939748b18c7c1bac650dd892121086361a80b2b8ad5f0",
+    "size": 381234
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.png": {
+    "sha256": "82e2e08831618e3299c35b7a80a23a39742c0aa71c737116063be6b0f0143faf",
+    "size": 633262
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/model.config": {
+    "sha256": "de9c372edd336fd798cd744b4e3e1d3075f7dacc7e81868a8301f799f61027d9",
+    "size": 371
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/model.sdf": {
+    "sha256": "b76c085236760a42d888a7208bd1b7c6c4c5ea7bd25c344672cce54965defcf0",
+    "size": 8164
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/README.md": {
+    "sha256": "a6390b500c2e96dabbf5f0a63364d7fce636888a8be2dec655c3db07a9591e96",
+    "size": 3054
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/evaluate_scenes.py": {
+    "sha256": "d96c02947aa9eab1b94af4350795284c2c3650ddee251f52e6bf3ea9e259d492",
+    "size": 15874
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/run_x3_suite.sh": {
+    "sha256": "b1969775aa6b374672904770b952af93680ffcb436f905e18ce4d9c2fa37fb16",
+    "size": 5234
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes-060.json": {
+    "sha256": "13571a5dd168e3702c0c3f63a1589202568f20a412ac6112264b3434fb7e7b47",
+    "size": 793072
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes-075.json": {
+    "sha256": "a96c4ce890357dfab99a38f7414c66b31c6d71f7a785654c4aa657673e14a04a",
+    "size": 638512
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes.json": {
+    "sha256": "ec97bab8ecc3dd55f2898c3b4de05c043db09d8ebb86fa239367a0ef8b0b6b24",
+    "size": 484056
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/c2_layout.py": {
+    "sha256": "0008a719f18c3db7d7a7f23a21b55a1ab3f26900682373fdd7feb65e93a73ca2",
+    "size": 12784
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/evaluate.py": {
+    "sha256": "6f7a8b8870c92f138e4e79e12414e880991a4e2099f0a3b21f6bacc1ba3ef704",
+    "size": 24579
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/multi_pillar_env.py": {
+    "sha256": "32f1bff7df0ab0fca00230933c53a6c08c5cdc69b272322c22b80145399cebb5",
+    "size": 11222
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/preview_c2.py": {
+    "sha256": "34a9bc9773b736d38c001dfafb14f78a0190ed50b5788ac195d70ba910b2573b",
+    "size": 6184
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/quad_smoke.py": {
+    "sha256": "5a601bc1319b2eff6d9e273a531c1dcc289e93ddb3271b2dd1299ac77e4be8f0",
+    "size": 3734
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/quad_tracking_env.py": {
+    "sha256": "eb698f2cddc2462672dc25c3e9d0cd8211be8125aebce6e43fd48b779b5e351d",
+    "size": 36963
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/replay.py": {
+    "sha256": "7d0799107357ed4a95d7362e96dda5a3146f8697dff5737c24d2388aa735bc1a",
+    "size": 2987
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_20hz_curriculum.sh": {
+    "sha256": "393fda5a6ee1919fd0bf99f43ab1e60fc6794d9260d7817feb63163366751a29",
+    "size": 2225
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_quad_curriculum.sh": {
+    "sha256": "bf18d791a31b389260a2a2fbaea10ee17accafa9271afec381c6f6f1863c0770",
+    "size": 2456
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_stage_c_clearance.sh": {
+    "sha256": "cb8f6ef34d353ba64249fd9f617ebd446e87902b6826363b59c3fbaf59d290af",
+    "size": 1422
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/smoke.py": {
+    "sha256": "2a3977e2d6bf67e5d8b947ae34e48b3229f87a9057825073aa9acd79c140c895",
+    "size": 2750
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/tracking_env.py": {
+    "sha256": "b1338a3aa404293a4df09dfff40e514e3875e863402c08236337438ed579dc07",
+    "size": 36099
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/train.py": {
+    "sha256": "21bf5ab89daefaaa09d6ed3699eb1e7d9865038d38bc90c5867155f2a5b3030f",
+    "size": 27920
+  },
+  "original-gazebo-b/benchmark/validation-step-0000174768/snapshot/gazebo-occlusion-one-pillar/visual-tracking/world_requests.py": {
+    "sha256": "8f3c90bf58347bafeb99cdd298ef96a94584a860ca3c87d51ea11cccd63e3f50",
+    "size": 772
+  },
+  "original-gazebo-b/benchmark/validation-step-0000349536/episodes.jsonl": {
+    "sha256": "4e5d5564be53f17803f820e7694f00c89cc6dfbe85ac2213ab8490add5cb0fa2",
+    "size": 3634
+  },
+  "original-gazebo-b/benchmark/validation-step-0000349536/report.json": {
+    "sha256": "b30a187290f5a4d4d6dadc324a88324b35d7471ddc1c7a131bcc97a49132e06f",
+    "size": 5122
+  },
+  "original-gazebo-b/benchmark/validation-step-0000349536/sim/gazebo.log": {
+    "sha256": "0feb932f1c76acdd63233324ba4cfd881b9660ccb86dcb7546d33f7006025f5a",
+    "size": 25303
+  },
+  "original-gazebo-b/benchmark/validation-step-0000349536/sim/quad-template.sdf": {
+    "sha256": "d63e43883c5fe84e386205398675ad1570fb070b33bfe3b731d9b1a677122f47",
+    "size": 32272
+  },
+  "original-gazebo-b/benchmark/validation-step-0000349536/sim/world.sdf": {
+    "sha256": "a8e660258ed2a25c85f7df2de2ae2c5af216183ff73b978c7532f538aad2ed4a",
+    "size": 20877
+  },
+  "original-gazebo-b/benchmark/validation-step-0000524304/episodes.jsonl": {
+    "sha256": "64bc8805f71ead9b92897cbeedc891a70c4e0821d8ddd9df157f50e0f588f7ab",
+    "size": 3722
+  },
+  "original-gazebo-b/benchmark/validation-step-0000524304/report.json": {
+    "sha256": "5460e14c2c12d5a623261a41acee1059fadcdb9b23d51b8a38f69b80147eaa68",
+    "size": 5217
+  },
+  "original-gazebo-b/benchmark/validation-step-0000524304/sim/gazebo.log": {
+    "sha256": "45fec099f8b279b1dd333ddaf8c53aceeaa39634e299bf5b16988b50d806cf41",
+    "size": 25303
+  },
+  "original-gazebo-b/benchmark/validation-step-0000524304/sim/quad-template.sdf": {
+    "sha256": "d63e43883c5fe84e386205398675ad1570fb070b33bfe3b731d9b1a677122f47",
+    "size": 32272
+  },
+  "original-gazebo-b/benchmark/validation-step-0000524304/sim/world.sdf": {
+    "sha256": "a8e660258ed2a25c85f7df2de2ae2c5af216183ff73b978c7532f538aad2ed4a",
+    "size": 20877
+  },
+  "original-gazebo-b/benchmark/validation-step-0000699072/episodes.jsonl": {
+    "sha256": "9af9d3057c3ce4501a2bd0f710a6441f8706e7a2c5ff1f93718bb4e0f78d7bdf",
+    "size": 3668
+  },
+  "original-gazebo-b/benchmark/validation-step-0000699072/report.json": {
+    "sha256": "d78c85117f867aaa03a51833c5760810782e01fd2c3e4117e0f33858b77f33e6",
+    "size": 5154
+  },
+  "original-gazebo-b/benchmark/validation-step-0000699072/sim/gazebo.log": {
+    "sha256": "28adb77ad25fcb3561a499a21b1e06f8a26fb728bed58d34d150dec4dbd828cc",
+    "size": 25303
+  },
+  "original-gazebo-b/benchmark/validation-step-0000699072/sim/quad-template.sdf": {
+    "sha256": "d63e43883c5fe84e386205398675ad1570fb070b33bfe3b731d9b1a677122f47",
+    "size": 32272
+  },
+  "original-gazebo-b/benchmark/validation-step-0000699072/sim/world.sdf": {
+    "sha256": "a8e660258ed2a25c85f7df2de2ae2c5af216183ff73b978c7532f538aad2ed4a",
+    "size": 20877
+  },
+  "original-gazebo-b/benchmark/validation-step-0000873840/episodes.jsonl": {
+    "sha256": "6c62d781f85ea4b9b5ad8321749e5b92ad1fe8dff44fd660e4a68e1737cb73dc",
+    "size": 3601
+  },
+  "original-gazebo-b/benchmark/validation-step-0000873840/report.json": {
+    "sha256": "8cdd2ffc9e854b87821ca5608f2f97a7d915a936447683d20578567130701a03",
+    "size": 5112
+  },
+  "original-gazebo-b/benchmark/validation-step-0000873840/sim/gazebo.log": {
+    "sha256": "68517c799bfe6a2f1bc8f178e91038faa2d40e4feafd8401bff5300e35046730",
+    "size": 25303
+  },
+  "original-gazebo-b/benchmark/validation-step-0000873840/sim/quad-template.sdf": {
+    "sha256": "d63e43883c5fe84e386205398675ad1570fb070b33bfe3b731d9b1a677122f47",
+    "size": 32272
+  },
+  "original-gazebo-b/benchmark/validation-step-0000873840/sim/world.sdf": {
+    "sha256": "a8e660258ed2a25c85f7df2de2ae2c5af216183ff73b978c7532f538aad2ed4a",
+    "size": 20877
+  },
+  "original-gazebo-b/benchmark/validation-step-0001048560/episodes.jsonl": {
+    "sha256": "d0092f96012c20f52265aad5e1dddd9ce5ca85e3fa4834f51302d10ed48cd8d9",
+    "size": 3618
+  },
+  "original-gazebo-b/benchmark/validation-step-0001048560/report.json": {
+    "sha256": "0134dd3210eb7eb66503730e6e8a35f32d8f62689ada9e802f0b9d4ad5e57454",
+    "size": 5116
+  },
+  "original-gazebo-b/benchmark/validation-step-0001048560/sim/gazebo.log": {
+    "sha256": "b4b275b2cfe24af75e42dfc6f062f3efe63b85425faa15e6bb775f6dd49d5910",
+    "size": 25303
+  },
+  "original-gazebo-b/benchmark/validation-step-0001048560/sim/quad-template.sdf": {
+    "sha256": "d63e43883c5fe84e386205398675ad1570fb070b33bfe3b731d9b1a677122f47",
+    "size": 32272
+  },
+  "original-gazebo-b/benchmark/validation-step-0001048560/sim/world.sdf": {
+    "sha256": "a8e660258ed2a25c85f7df2de2ae2c5af216183ff73b978c7532f538aad2ed4a",
+    "size": 20877
+  },
+  "original-gazebo-b/driver-attempt1.exit": {
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "size": 2
+  },
+  "original-gazebo-b/driver-attempt1.log": {
+    "sha256": "f41506b1bac81aacc18f7c071ef6aa4a5d221f3540513f791f90392e5d7c4b6a",
+    "size": 39
+  },
+  "original-gazebo-b/driver.exit": {
+    "sha256": "4355a46b19d348dc2f57c046f8ef63d4538ebb936000f3c9ee954a27460dd865",
+    "size": 2
+  },
+  "original-gazebo-b/driver.log": {
+    "sha256": "f41506b1bac81aacc18f7c071ef6aa4a5d221f3540513f791f90392e5d7c4b6a",
+    "size": 39
+  },
+  "original-gazebo-b/driver.sh": {
+    "sha256": "1fed5d3199726a4048ce4518a8bcd75c49bdff19e59cdf3273181ac457427117",
+    "size": 1333
+  },
+  "original-gazebo-b/historical-ppo/final.zip": {
+    "sha256": "d5cbb22e49c20482f6a9fb9e04cec4273bd50df77befb55cfc28994142422b53",
+    "size": 5082208
+  },
+  "original-gazebo-b/preflight-eval-attempt1.log": {
+    "sha256": "c12a2bfa8161ecd6b0fcca9ba0738873871e7f296177b0bdd72f9606cdc975ea",
+    "size": 583
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/episodes.jsonl": {
+    "sha256": "79b22d66ca03be541eae7b6976b1e9679b7b4c8987294812add705946e37123a",
+    "size": 452
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/report.json": {
+    "sha256": "3d4396598f80eeefa5f3f2c3ad9065e49a7c4607e0c98f05dacb1de7964f60ec",
+    "size": 1219
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/sim/gazebo.log": {
+    "sha256": "b80d137e840af3d09a6715e1441a09db277e04eed20b98956d63742705c37b35",
+    "size": 24470
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/sim/quad-template.sdf": {
+    "sha256": "579787e5d568048382a3cb17315eb640cb240788aec35984eda7f1983397677e",
+    "size": 32102
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/sim/world.sdf": {
+    "sha256": "546aac7831efc9b0a7a7c0d844b9f6d219e16ef531700d1f6bd8b6c78dbc5df9",
+    "size": 20707
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/chain_check.py": {
+    "sha256": "8ddd87042df04a27ba9e851813d96af156c9b17b4ef024bd160a6dcc95425d40",
+    "size": 167
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/README.md": {
+    "sha256": "b15c61d7b7c89561a506a98be59598a9d2f9191609a487ad39de98e7800c9622",
+    "size": 3953
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/capture.py": {
+    "sha256": "1a9c799773383136a7f4c082121f7c3938bc692a5e0f55bcd26e667e3d857423",
+    "size": 5250
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/capture.sh": {
+    "sha256": "f6f00f24b488a72464d8f37da130d4b4c5b103c3425ef1e027f730e00195ba57",
+    "size": 793
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/one_pillar.sdf": {
+    "sha256": "4dc75ad904dcb31ba596380aff5da9e49592d724709c5a44d6a0606e7bd2d76a",
+    "size": 12595
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/README.md": {
+    "sha256": "c2e9dc2a95ab8501818d066bfd74fc07cdacf0ec82c472336d4169b717c1ac98",
+    "size": 2541
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/README.md": {
+    "sha256": "2b8eec17ebdd3eb8061f54a95808887da63df291f8fa1d25ff35264ba7b6658d",
+    "size": 518
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_ccw.dae": {
+    "sha256": "69a91480806ff8f403271983f808d79bbe6d0a909e5a13d4d064a50de036b42b",
+    "size": 22543
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_cw.dae": {
+    "sha256": "9ccb22d57d91229ef276205ad40eefda690617068d49863b3aba59f82880a677",
+    "size": 15557
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.dae": {
+    "sha256": "1c31424fe1c9086ac3f939748b18c7c1bac650dd892121086361a80b2b8ad5f0",
+    "size": 381234
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.png": {
+    "sha256": "82e2e08831618e3299c35b7a80a23a39742c0aa71c737116063be6b0f0143faf",
+    "size": 633262
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/model.config": {
+    "sha256": "de9c372edd336fd798cd744b4e3e1d3075f7dacc7e81868a8301f799f61027d9",
+    "size": 371
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/model.sdf": {
+    "sha256": "b76c085236760a42d888a7208bd1b7c6c4c5ea7bd25c344672cce54965defcf0",
+    "size": 8164
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/README.md": {
+    "sha256": "a6390b500c2e96dabbf5f0a63364d7fce636888a8be2dec655c3db07a9591e96",
+    "size": 3054
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/evaluate_scenes.py": {
+    "sha256": "d96c02947aa9eab1b94af4350795284c2c3650ddee251f52e6bf3ea9e259d492",
+    "size": 15874
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/run_x3_suite.sh": {
+    "sha256": "b1969775aa6b374672904770b952af93680ffcb436f905e18ce4d9c2fa37fb16",
+    "size": 5234
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes-060.json": {
+    "sha256": "13571a5dd168e3702c0c3f63a1589202568f20a412ac6112264b3434fb7e7b47",
+    "size": 793072
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes-075.json": {
+    "sha256": "a96c4ce890357dfab99a38f7414c66b31c6d71f7a785654c4aa657673e14a04a",
+    "size": 638512
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes.json": {
+    "sha256": "ec97bab8ecc3dd55f2898c3b4de05c043db09d8ebb86fa239367a0ef8b0b6b24",
+    "size": 484056
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/c2_layout.py": {
+    "sha256": "0008a719f18c3db7d7a7f23a21b55a1ab3f26900682373fdd7feb65e93a73ca2",
+    "size": 12784
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/evaluate.py": {
+    "sha256": "6f7a8b8870c92f138e4e79e12414e880991a4e2099f0a3b21f6bacc1ba3ef704",
+    "size": 24579
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/multi_pillar_env.py": {
+    "sha256": "32f1bff7df0ab0fca00230933c53a6c08c5cdc69b272322c22b80145399cebb5",
+    "size": 11222
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/preview_c2.py": {
+    "sha256": "34a9bc9773b736d38c001dfafb14f78a0190ed50b5788ac195d70ba910b2573b",
+    "size": 6184
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/quad_smoke.py": {
+    "sha256": "5a601bc1319b2eff6d9e273a531c1dcc289e93ddb3271b2dd1299ac77e4be8f0",
+    "size": 3734
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/quad_tracking_env.py": {
+    "sha256": "eb698f2cddc2462672dc25c3e9d0cd8211be8125aebce6e43fd48b779b5e351d",
+    "size": 36963
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/replay.py": {
+    "sha256": "7d0799107357ed4a95d7362e96dda5a3146f8697dff5737c24d2388aa735bc1a",
+    "size": 2987
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_20hz_curriculum.sh": {
+    "sha256": "393fda5a6ee1919fd0bf99f43ab1e60fc6794d9260d7817feb63163366751a29",
+    "size": 2225
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_quad_curriculum.sh": {
+    "sha256": "bf18d791a31b389260a2a2fbaea10ee17accafa9271afec381c6f6f1863c0770",
+    "size": 2456
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_stage_c_clearance.sh": {
+    "sha256": "cb8f6ef34d353ba64249fd9f617ebd446e87902b6826363b59c3fbaf59d290af",
+    "size": 1422
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/smoke.py": {
+    "sha256": "2a3977e2d6bf67e5d8b947ae34e48b3229f87a9057825073aa9acd79c140c895",
+    "size": 2750
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/tracking_env.py": {
+    "sha256": "b1338a3aa404293a4df09dfff40e514e3875e863402c08236337438ed579dc07",
+    "size": 36099
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/train.py": {
+    "sha256": "21bf5ab89daefaaa09d6ed3699eb1e7d9865038d38bc90c5867155f2a5b3030f",
+    "size": 27920
+  },
+  "original-gazebo-b/preflight-eval-attempt1/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/world_requests.py": {
+    "sha256": "8f3c90bf58347bafeb99cdd298ef96a94584a860ca3c87d51ea11cccd63e3f50",
+    "size": 772
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/chain_check.py": {
+    "sha256": "8ddd87042df04a27ba9e851813d96af156c9b17b4ef024bd160a6dcc95425d40",
+    "size": 167
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/README.md": {
+    "sha256": "b15c61d7b7c89561a506a98be59598a9d2f9191609a487ad39de98e7800c9622",
+    "size": 3953
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/capture.py": {
+    "sha256": "1a9c799773383136a7f4c082121f7c3938bc692a5e0f55bcd26e667e3d857423",
+    "size": 5250
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/capture.sh": {
+    "sha256": "f6f00f24b488a72464d8f37da130d4b4c5b103c3425ef1e027f730e00195ba57",
+    "size": 793
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/one_pillar.sdf": {
+    "sha256": "4dc75ad904dcb31ba596380aff5da9e49592d724709c5a44d6a0606e7bd2d76a",
+    "size": 12595
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/README.md": {
+    "sha256": "c2e9dc2a95ab8501818d066bfd74fc07cdacf0ec82c472336d4169b717c1ac98",
+    "size": 2541
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/README.md": {
+    "sha256": "2b8eec17ebdd3eb8061f54a95808887da63df291f8fa1d25ff35264ba7b6658d",
+    "size": 518
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_ccw.dae": {
+    "sha256": "69a91480806ff8f403271983f808d79bbe6d0a909e5a13d4d064a50de036b42b",
+    "size": 22543
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_cw.dae": {
+    "sha256": "9ccb22d57d91229ef276205ad40eefda690617068d49863b3aba59f82880a677",
+    "size": 15557
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.dae": {
+    "sha256": "1c31424fe1c9086ac3f939748b18c7c1bac650dd892121086361a80b2b8ad5f0",
+    "size": 381234
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.png": {
+    "sha256": "82e2e08831618e3299c35b7a80a23a39742c0aa71c737116063be6b0f0143faf",
+    "size": 633262
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/model.config": {
+    "sha256": "de9c372edd336fd798cd744b4e3e1d3075f7dacc7e81868a8301f799f61027d9",
+    "size": 371
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/model.sdf": {
+    "sha256": "b76c085236760a42d888a7208bd1b7c6c4c5ea7bd25c344672cce54965defcf0",
+    "size": 8164
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/README.md": {
+    "sha256": "a6390b500c2e96dabbf5f0a63364d7fce636888a8be2dec655c3db07a9591e96",
+    "size": 3054
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/evaluate_scenes.py": {
+    "sha256": "d96c02947aa9eab1b94af4350795284c2c3650ddee251f52e6bf3ea9e259d492",
+    "size": 15874
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/run_x3_suite.sh": {
+    "sha256": "b1969775aa6b374672904770b952af93680ffcb436f905e18ce4d9c2fa37fb16",
+    "size": 5234
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes-060.json": {
+    "sha256": "13571a5dd168e3702c0c3f63a1589202568f20a412ac6112264b3434fb7e7b47",
+    "size": 793072
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes-075.json": {
+    "sha256": "a96c4ce890357dfab99a38f7414c66b31c6d71f7a785654c4aa657673e14a04a",
+    "size": 638512
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes.json": {
+    "sha256": "ec97bab8ecc3dd55f2898c3b4de05c043db09d8ebb86fa239367a0ef8b0b6b24",
+    "size": 484056
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/c2_layout.py": {
+    "sha256": "0008a719f18c3db7d7a7f23a21b55a1ab3f26900682373fdd7feb65e93a73ca2",
+    "size": 12784
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/evaluate.py": {
+    "sha256": "6f7a8b8870c92f138e4e79e12414e880991a4e2099f0a3b21f6bacc1ba3ef704",
+    "size": 24579
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/multi_pillar_env.py": {
+    "sha256": "32f1bff7df0ab0fca00230933c53a6c08c5cdc69b272322c22b80145399cebb5",
+    "size": 11222
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/preview_c2.py": {
+    "sha256": "34a9bc9773b736d38c001dfafb14f78a0190ed50b5788ac195d70ba910b2573b",
+    "size": 6184
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/quad_smoke.py": {
+    "sha256": "5a601bc1319b2eff6d9e273a531c1dcc289e93ddb3271b2dd1299ac77e4be8f0",
+    "size": 3734
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/quad_tracking_env.py": {
+    "sha256": "eb698f2cddc2462672dc25c3e9d0cd8211be8125aebce6e43fd48b779b5e351d",
+    "size": 36963
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/replay.py": {
+    "sha256": "7d0799107357ed4a95d7362e96dda5a3146f8697dff5737c24d2388aa735bc1a",
+    "size": 2987
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_20hz_curriculum.sh": {
+    "sha256": "393fda5a6ee1919fd0bf99f43ab1e60fc6794d9260d7817feb63163366751a29",
+    "size": 2225
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_quad_curriculum.sh": {
+    "sha256": "bf18d791a31b389260a2a2fbaea10ee17accafa9271afec381c6f6f1863c0770",
+    "size": 2456
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_stage_c_clearance.sh": {
+    "sha256": "cb8f6ef34d353ba64249fd9f617ebd446e87902b6826363b59c3fbaf59d290af",
+    "size": 1422
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/smoke.py": {
+    "sha256": "2a3977e2d6bf67e5d8b947ae34e48b3229f87a9057825073aa9acd79c140c895",
+    "size": 2750
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/tracking_env.py": {
+    "sha256": "b1338a3aa404293a4df09dfff40e514e3875e863402c08236337438ed579dc07",
+    "size": 36099
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/train.py": {
+    "sha256": "21bf5ab89daefaaa09d6ed3699eb1e7d9865038d38bc90c5867155f2a5b3030f",
+    "size": 27920
+  },
+  "original-gazebo-b/preflight-eval-attempt1/ppo/snapshot/gazebo-occlusion-one-pillar/visual-tracking/world_requests.py": {
+    "sha256": "8f3c90bf58347bafeb99cdd298ef96a94584a860ca3c87d51ea11cccd63e3f50",
+    "size": 772
+  },
+  "original-gazebo-b/preflight-eval.log": {
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size": 0
+  },
+  "original-gazebo-b/preflight-eval/PASSED.json": {
+    "sha256": "cd447dbbdf7341d0846cd2102973392a50523343e2f227d57f894ea05f217c56",
+    "size": 596
+  },
+  "original-gazebo-b/preflight-eval/dvat/episodes.jsonl": {
+    "sha256": "79b22d66ca03be541eae7b6976b1e9679b7b4c8987294812add705946e37123a",
+    "size": 452
+  },
+  "original-gazebo-b/preflight-eval/dvat/report.json": {
+    "sha256": "3d4396598f80eeefa5f3f2c3ad9065e49a7c4607e0c98f05dacb1de7964f60ec",
+    "size": 1219
+  },
+  "original-gazebo-b/preflight-eval/dvat/sim/gazebo.log": {
+    "sha256": "b80d137e840af3d09a6715e1441a09db277e04eed20b98956d63742705c37b35",
+    "size": 24470
+  },
+  "original-gazebo-b/preflight-eval/dvat/sim/quad-template.sdf": {
+    "sha256": "579787e5d568048382a3cb17315eb640cb240788aec35984eda7f1983397677e",
+    "size": 32102
+  },
+  "original-gazebo-b/preflight-eval/dvat/sim/world.sdf": {
+    "sha256": "546aac7831efc9b0a7a7c0d844b9f6d219e16ef531700d1f6bd8b6c78dbc5df9",
+    "size": 20707
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/chain_check.py": {
+    "sha256": "8ddd87042df04a27ba9e851813d96af156c9b17b4ef024bd160a6dcc95425d40",
+    "size": 167
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/README.md": {
+    "sha256": "b15c61d7b7c89561a506a98be59598a9d2f9191609a487ad39de98e7800c9622",
+    "size": 3953
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/capture.py": {
+    "sha256": "1a9c799773383136a7f4c082121f7c3938bc692a5e0f55bcd26e667e3d857423",
+    "size": 5250
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/capture.sh": {
+    "sha256": "f6f00f24b488a72464d8f37da130d4b4c5b103c3425ef1e027f730e00195ba57",
+    "size": 793
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/one_pillar.sdf": {
+    "sha256": "4dc75ad904dcb31ba596380aff5da9e49592d724709c5a44d6a0606e7bd2d76a",
+    "size": 12595
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/README.md": {
+    "sha256": "c2e9dc2a95ab8501818d066bfd74fc07cdacf0ec82c472336d4169b717c1ac98",
+    "size": 2541
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/README.md": {
+    "sha256": "2b8eec17ebdd3eb8061f54a95808887da63df291f8fa1d25ff35264ba7b6658d",
+    "size": 518
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_ccw.dae": {
+    "sha256": "69a91480806ff8f403271983f808d79bbe6d0a909e5a13d4d064a50de036b42b",
+    "size": 22543
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_cw.dae": {
+    "sha256": "9ccb22d57d91229ef276205ad40eefda690617068d49863b3aba59f82880a677",
+    "size": 15557
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.dae": {
+    "sha256": "1c31424fe1c9086ac3f939748b18c7c1bac650dd892121086361a80b2b8ad5f0",
+    "size": 381234
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.png": {
+    "sha256": "82e2e08831618e3299c35b7a80a23a39742c0aa71c737116063be6b0f0143faf",
+    "size": 633262
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/model.config": {
+    "sha256": "de9c372edd336fd798cd744b4e3e1d3075f7dacc7e81868a8301f799f61027d9",
+    "size": 371
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/model.sdf": {
+    "sha256": "b76c085236760a42d888a7208bd1b7c6c4c5ea7bd25c344672cce54965defcf0",
+    "size": 8164
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/README.md": {
+    "sha256": "a6390b500c2e96dabbf5f0a63364d7fce636888a8be2dec655c3db07a9591e96",
+    "size": 3054
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/evaluate_scenes.py": {
+    "sha256": "d96c02947aa9eab1b94af4350795284c2c3650ddee251f52e6bf3ea9e259d492",
+    "size": 15874
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/run_x3_suite.sh": {
+    "sha256": "b1969775aa6b374672904770b952af93680ffcb436f905e18ce4d9c2fa37fb16",
+    "size": 5234
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes-060.json": {
+    "sha256": "13571a5dd168e3702c0c3f63a1589202568f20a412ac6112264b3434fb7e7b47",
+    "size": 793072
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes-075.json": {
+    "sha256": "a96c4ce890357dfab99a38f7414c66b31c6d71f7a785654c4aa657673e14a04a",
+    "size": 638512
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes.json": {
+    "sha256": "ec97bab8ecc3dd55f2898c3b4de05c043db09d8ebb86fa239367a0ef8b0b6b24",
+    "size": 484056
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/c2_layout.py": {
+    "sha256": "0008a719f18c3db7d7a7f23a21b55a1ab3f26900682373fdd7feb65e93a73ca2",
+    "size": 12784
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/evaluate.py": {
+    "sha256": "6f7a8b8870c92f138e4e79e12414e880991a4e2099f0a3b21f6bacc1ba3ef704",
+    "size": 24579
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/multi_pillar_env.py": {
+    "sha256": "32f1bff7df0ab0fca00230933c53a6c08c5cdc69b272322c22b80145399cebb5",
+    "size": 11222
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/preview_c2.py": {
+    "sha256": "34a9bc9773b736d38c001dfafb14f78a0190ed50b5788ac195d70ba910b2573b",
+    "size": 6184
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/quad_smoke.py": {
+    "sha256": "5a601bc1319b2eff6d9e273a531c1dcc289e93ddb3271b2dd1299ac77e4be8f0",
+    "size": 3734
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/quad_tracking_env.py": {
+    "sha256": "eb698f2cddc2462672dc25c3e9d0cd8211be8125aebce6e43fd48b779b5e351d",
+    "size": 36963
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/replay.py": {
+    "sha256": "7d0799107357ed4a95d7362e96dda5a3146f8697dff5737c24d2388aa735bc1a",
+    "size": 2987
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_20hz_curriculum.sh": {
+    "sha256": "393fda5a6ee1919fd0bf99f43ab1e60fc6794d9260d7817feb63163366751a29",
+    "size": 2225
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_quad_curriculum.sh": {
+    "sha256": "bf18d791a31b389260a2a2fbaea10ee17accafa9271afec381c6f6f1863c0770",
+    "size": 2456
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_stage_c_clearance.sh": {
+    "sha256": "cb8f6ef34d353ba64249fd9f617ebd446e87902b6826363b59c3fbaf59d290af",
+    "size": 1422
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/smoke.py": {
+    "sha256": "2a3977e2d6bf67e5d8b947ae34e48b3229f87a9057825073aa9acd79c140c895",
+    "size": 2750
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/tracking_env.py": {
+    "sha256": "b1338a3aa404293a4df09dfff40e514e3875e863402c08236337438ed579dc07",
+    "size": 36099
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/train.py": {
+    "sha256": "21bf5ab89daefaaa09d6ed3699eb1e7d9865038d38bc90c5867155f2a5b3030f",
+    "size": 27920
+  },
+  "original-gazebo-b/preflight-eval/dvat/snapshot/gazebo-occlusion-one-pillar/visual-tracking/world_requests.py": {
+    "sha256": "8f3c90bf58347bafeb99cdd298ef96a94584a860ca3c87d51ea11cccd63e3f50",
+    "size": 772
+  },
+  "original-gazebo-b/preflight-eval/ppo/episodes.jsonl": {
+    "sha256": "88f8c00d4f6d323113eed26b3c2e23980d2cef8f6972ae3986350ab74f30f825",
+    "size": 421
+  },
+  "original-gazebo-b/preflight-eval/ppo/report.json": {
+    "sha256": "a45f6d762c95d4535c26c23b270229fbec4f307cf8db959342ae935e6567cc11",
+    "size": 1173
+  },
+  "original-gazebo-b/preflight-eval/ppo/sim/gazebo.log": {
+    "sha256": "f940dc311557b1b7fb473c1d5f9210eded615b7f35cd781b7f50ac6529533906",
+    "size": 24421
+  },
+  "original-gazebo-b/preflight-eval/ppo/sim/quad-template.sdf": {
+    "sha256": "579787e5d568048382a3cb17315eb640cb240788aec35984eda7f1983397677e",
+    "size": 32102
+  },
+  "original-gazebo-b/preflight-eval/ppo/sim/world.sdf": {
+    "sha256": "546aac7831efc9b0a7a7c0d844b9f6d219e16ef531700d1f6bd8b6c78dbc5df9",
+    "size": 20707
+  },
+  "original-gazebo-b/projects/3d-to-3d/source/gazebo-tracking-92cf323.zip": {
+    "sha256": "3119884796a9b69784a7784e86e57892c08274f779205d5b9e05c0d5639ed710",
+    "size": 1539632
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/.gitignore": {
+    "sha256": "9a9066ae2fcf5ace0eb24431207f279c23b60e2d53ccd6ebf02207f6e21efb8f",
+    "size": 81
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/README.md": {
+    "sha256": "a6a44766e55d28f8d27bb44456b393d1d9f539566ad0a1ab1c518606918b8c9c",
+    "size": 4686
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/audit_direct_c2.py": {
+    "sha256": "9fe9dc9da1d4d49991d0622312528e3e0c12d557937887c141929d5a031d9448",
+    "size": 6378
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/direct_c2.py": {
+    "sha256": "ba1f16d24636d9610c95a983aeeb6232600359a63649b969b7a82e3b2653825b",
+    "size": 5396
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/dvat/__init__.py": {
+    "sha256": "f614afa884a87a103600ff00abf651bb7286160567760f847af3802677411bb8",
+    "size": 53
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/dvat/archive.py": {
+    "sha256": "18c7ae1b108a117d5f1236c41fa567897e15b0b44d198fafcedd1d6c2629d5a1",
+    "size": 1040
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/dvat/config.py": {
+    "sha256": "8fda3260b2bde042f38a88815953752cc46e966c63057955ab3f78c1b12dbf7e",
+    "size": 1398
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/dvat/environment.py": {
+    "sha256": "bdb660b90431e731b5bd5fc80c92cb61191b8ec20543d97b51456a518c5aff1e",
+    "size": 5687
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/dvat/metrics.py": {
+    "sha256": "d209a451cc5aa6fddef44304f9a3f15631d29875d23dd164b09c0ac36fe35a25",
+    "size": 3332
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/dvat/physics.py": {
+    "sha256": "4bee941f3fd76414161279dd18d863ff5a8abca31e5b7f8efd13338bc8168139",
+    "size": 4226
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/dvat/policy.py": {
+    "sha256": "9180427d20f56f5b36dab6d74fbe1b7b1998b8976aaad6a0f42f0ffa33554ff3",
+    "size": 3863
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/evaluate.py": {
+    "sha256": "778f9cc5a8023baa3e844677d9be3b5d9b8dc00842128817fb037b86e8398381",
+    "size": 4885
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/evaluate_b.py": {
+    "sha256": "c1b1a66a86c31fc9a13a63bbb92a35561fd892f539c99ee0dbb385b74fb8bb68",
+    "size": 6591
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/record.py": {
+    "sha256": "4080b1afe5211d7336b86af61352236c193411055127cad01c6d3c09509d207d",
+    "size": 5093
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/requirements.txt": {
+    "sha256": "c9dc65b1eae8b9b05b8a7c87f9a285c78979952f8f0cc7caf374e9e653c1ffc3",
+    "size": 234
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/tests/test_official.py": {
+    "sha256": "e32eca5e405bc139273d5336aeb92231e7c0d9360509113f3f0c596102faf875",
+    "size": 4411
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/tests/test_protocol.py": {
+    "sha256": "d6ffee9c32fa86c9557606856a372cc5b26f469f6976823bd91147edeb866c05",
+    "size": 5699
+  },
+  "original-gazebo-b/projects/d-vat-official-c2/train.py": {
+    "sha256": "ad4d336841588237f39aaa7085fca62a30f636659eb08c9275e6d4426dbbb45e",
+    "size": 8312
+  },
+  "original-gazebo-b/smoke.log": {
+    "sha256": "e602f246252705d3047a97586c1077ee0de99cbcf760e569212f1af625f4208c",
+    "size": 2963
+  },
+  "original-gazebo-b/smoke2.log": {
+    "sha256": "96990ef59ceda243adab95f244d64c01dd5d7321515176bcffdccedb8b329e0f",
+    "size": 186
+  },
+  "original-gazebo-b/training.log": {
+    "sha256": "2b36a549739bec8dc6ee5cd086342942a551d87cc96b9fadd522dbb3c7bec6f3",
+    "size": 1102855
+  },
+  "original-gazebo-b/training/blocks.jsonl": {
+    "sha256": "7b0b8d7e5806ade4ce009d908a09f5616c64c059b100e298ea32688f2291c5be",
+    "size": 7972
+  },
+  "original-gazebo-b/training/monitor.csv": {
+    "sha256": "be18ddbbd8e9eca7fdbc9b44f62b0c21b1b797d2fb1a7d06b5212835b3ab05e9",
+    "size": 558473
+  },
+  "original-gazebo-b/training/progress.csv": {
+    "sha256": "68ddeb06720f08313b717568f392aa54597b2a5921a0819194545a0e5008c399",
+    "size": 252108
+  },
+  "original-gazebo-b/training/run.json": {
+    "sha256": "f0f759913b0157a776c0e3561646b4b1ce9f37b203d51a650faf6e3196ab5b52",
+    "size": 1049
+  },
+  "original-gazebo-b/training/sim-0/gazebo.log": {
+    "sha256": "f399b3f6f2b3f23966bfe39e14555df62eecbdcbdc7980e1a6775e0607e6eeda",
+    "size": 24029
+  },
+  "original-gazebo-b/training/sim-0/quad-template.sdf": {
+    "sha256": "87a5834e00d56f1c94fa1b3197c079d0658d734b8da5d2aef997cee332d9789b",
+    "size": 31992
+  },
+  "original-gazebo-b/training/sim-0/world.sdf": {
+    "sha256": "a11a6c7051e28e4f29b193686725034ad12ed10884a65f1ff7bfbae23d29d779",
+    "size": 20597
+  },
+  "original-gazebo-b/training/sim-1/gazebo.log": {
+    "sha256": "94a00bab16768565c926a715b3c2c2a2987300f497aa69ea9b5c35bf79eb823b",
+    "size": 24029
+  },
+  "original-gazebo-b/training/sim-1/quad-template.sdf": {
+    "sha256": "87a5834e00d56f1c94fa1b3197c079d0658d734b8da5d2aef997cee332d9789b",
+    "size": 31992
+  },
+  "original-gazebo-b/training/sim-1/world.sdf": {
+    "sha256": "a11a6c7051e28e4f29b193686725034ad12ed10884a65f1ff7bfbae23d29d779",
+    "size": 20597
+  },
+  "original-gazebo-b/training/sim-2/gazebo.log": {
+    "sha256": "d0883a032ad2ad3f9688b2af6ab203084e2851f1a2ee1042fb02a54364738012",
+    "size": 24029
+  },
+  "original-gazebo-b/training/sim-2/quad-template.sdf": {
+    "sha256": "87a5834e00d56f1c94fa1b3197c079d0658d734b8da5d2aef997cee332d9789b",
+    "size": 31992
+  },
+  "original-gazebo-b/training/sim-2/world.sdf": {
+    "sha256": "a11a6c7051e28e4f29b193686725034ad12ed10884a65f1ff7bfbae23d29d779",
+    "size": 20597
+  },
+  "original-gazebo-b/training/sim-3/gazebo.log": {
+    "sha256": "fc4c9895556004697871410d3fe34ed53bf9cd8234c4488dcd717693d1721cd3",
+    "size": 24029
+  },
+  "original-gazebo-b/training/sim-3/quad-template.sdf": {
+    "sha256": "87a5834e00d56f1c94fa1b3197c079d0658d734b8da5d2aef997cee332d9789b",
+    "size": 31992
+  },
+  "original-gazebo-b/training/sim-3/world.sdf": {
+    "sha256": "a11a6c7051e28e4f29b193686725034ad12ed10884a65f1ff7bfbae23d29d779",
+    "size": 20597
+  },
+  "original-gazebo-b/training/sim-4/gazebo.log": {
+    "sha256": "0674289eff6b5bf3139a45d8446c377eff8280a3e9d36b2f7f1b4069d003370d",
+    "size": 24029
+  },
+  "original-gazebo-b/training/sim-4/quad-template.sdf": {
+    "sha256": "87a5834e00d56f1c94fa1b3197c079d0658d734b8da5d2aef997cee332d9789b",
+    "size": 31992
+  },
+  "original-gazebo-b/training/sim-4/world.sdf": {
+    "sha256": "a11a6c7051e28e4f29b193686725034ad12ed10884a65f1ff7bfbae23d29d779",
+    "size": 20597
+  },
+  "original-gazebo-b/training/sim-5/gazebo.log": {
+    "sha256": "96ef4098f6a6509d1ec13f81295f4cb191657781efdb5e447ba7a65f3a62e875",
+    "size": 24029
+  },
+  "original-gazebo-b/training/sim-5/quad-template.sdf": {
+    "sha256": "87a5834e00d56f1c94fa1b3197c079d0658d734b8da5d2aef997cee332d9789b",
+    "size": 31992
+  },
+  "original-gazebo-b/training/sim-5/world.sdf": {
+    "sha256": "a11a6c7051e28e4f29b193686725034ad12ed10884a65f1ff7bfbae23d29d779",
+    "size": 20597
+  },
+  "original-gazebo-b/training/snapshot/chain_check.py": {
+    "sha256": "8ddd87042df04a27ba9e851813d96af156c9b17b4ef024bd160a6dcc95425d40",
+    "size": 167
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/README.md": {
+    "sha256": "b15c61d7b7c89561a506a98be59598a9d2f9191609a487ad39de98e7800c9622",
+    "size": 3953
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/capture.py": {
+    "sha256": "1a9c799773383136a7f4c082121f7c3938bc692a5e0f55bcd26e667e3d857423",
+    "size": 5250
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/capture.sh": {
+    "sha256": "f6f00f24b488a72464d8f37da130d4b4c5b103c3425ef1e027f730e00195ba57",
+    "size": 793
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/one_pillar.sdf": {
+    "sha256": "4dc75ad904dcb31ba596380aff5da9e49592d724709c5a44d6a0606e7bd2d76a",
+    "size": 12595
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/README.md": {
+    "sha256": "c2e9dc2a95ab8501818d066bfd74fc07cdacf0ec82c472336d4169b717c1ac98",
+    "size": 2541
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/README.md": {
+    "sha256": "2b8eec17ebdd3eb8061f54a95808887da63df291f8fa1d25ff35264ba7b6658d",
+    "size": 518
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_ccw.dae": {
+    "sha256": "69a91480806ff8f403271983f808d79bbe6d0a909e5a13d4d064a50de036b42b",
+    "size": 22543
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_cw.dae": {
+    "sha256": "9ccb22d57d91229ef276205ad40eefda690617068d49863b3aba59f82880a677",
+    "size": 15557
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.dae": {
+    "sha256": "1c31424fe1c9086ac3f939748b18c7c1bac650dd892121086361a80b2b8ad5f0",
+    "size": 381234
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.png": {
+    "sha256": "82e2e08831618e3299c35b7a80a23a39742c0aa71c737116063be6b0f0143faf",
+    "size": 633262
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/model.config": {
+    "sha256": "de9c372edd336fd798cd744b4e3e1d3075f7dacc7e81868a8301f799f61027d9",
+    "size": 371
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/model.sdf": {
+    "sha256": "b76c085236760a42d888a7208bd1b7c6c4c5ea7bd25c344672cce54965defcf0",
+    "size": 8164
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/README.md": {
+    "sha256": "a6390b500c2e96dabbf5f0a63364d7fce636888a8be2dec655c3db07a9591e96",
+    "size": 3054
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/evaluate_scenes.py": {
+    "sha256": "d96c02947aa9eab1b94af4350795284c2c3650ddee251f52e6bf3ea9e259d492",
+    "size": 15874
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/run_x3_suite.sh": {
+    "sha256": "b1969775aa6b374672904770b952af93680ffcb436f905e18ce4d9c2fa37fb16",
+    "size": 5234
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes-060.json": {
+    "sha256": "13571a5dd168e3702c0c3f63a1589202568f20a412ac6112264b3434fb7e7b47",
+    "size": 793072
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes-075.json": {
+    "sha256": "a96c4ce890357dfab99a38f7414c66b31c6d71f7a785654c4aa657673e14a04a",
+    "size": 638512
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/benchmarks/c2_v4/scenes.json": {
+    "sha256": "ec97bab8ecc3dd55f2898c3b4de05c043db09d8ebb86fa239367a0ef8b0b6b24",
+    "size": 484056
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/c2_layout.py": {
+    "sha256": "0008a719f18c3db7d7a7f23a21b55a1ab3f26900682373fdd7feb65e93a73ca2",
+    "size": 12784
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/evaluate.py": {
+    "sha256": "6f7a8b8870c92f138e4e79e12414e880991a4e2099f0a3b21f6bacc1ba3ef704",
+    "size": 24579
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/multi_pillar_env.py": {
+    "sha256": "32f1bff7df0ab0fca00230933c53a6c08c5cdc69b272322c22b80145399cebb5",
+    "size": 11222
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/preview_c2.py": {
+    "sha256": "34a9bc9773b736d38c001dfafb14f78a0190ed50b5788ac195d70ba910b2573b",
+    "size": 6184
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/quad_smoke.py": {
+    "sha256": "5a601bc1319b2eff6d9e273a531c1dcc289e93ddb3271b2dd1299ac77e4be8f0",
+    "size": 3734
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/quad_tracking_env.py": {
+    "sha256": "eb698f2cddc2462672dc25c3e9d0cd8211be8125aebce6e43fd48b779b5e351d",
+    "size": 36963
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/replay.py": {
+    "sha256": "7d0799107357ed4a95d7362e96dda5a3146f8697dff5737c24d2388aa735bc1a",
+    "size": 2987
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_20hz_curriculum.sh": {
+    "sha256": "393fda5a6ee1919fd0bf99f43ab1e60fc6794d9260d7817feb63163366751a29",
+    "size": 2225
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_quad_curriculum.sh": {
+    "sha256": "bf18d791a31b389260a2a2fbaea10ee17accafa9271afec381c6f6f1863c0770",
+    "size": 2456
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/run_stage_c_clearance.sh": {
+    "sha256": "cb8f6ef34d353ba64249fd9f617ebd446e87902b6826363b59c3fbaf59d290af",
+    "size": 1422
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/smoke.py": {
+    "sha256": "2a3977e2d6bf67e5d8b947ae34e48b3229f87a9057825073aa9acd79c140c895",
+    "size": 2750
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/tracking_env.py": {
+    "sha256": "b1338a3aa404293a4df09dfff40e514e3875e863402c08236337438ed579dc07",
+    "size": 36099
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/train.py": {
+    "sha256": "21bf5ab89daefaaa09d6ed3699eb1e7d9865038d38bc90c5867155f2a5b3030f",
+    "size": 27920
+  },
+  "original-gazebo-b/training/snapshot/gazebo-occlusion-one-pillar/visual-tracking/world_requests.py": {
+    "sha256": "8f3c90bf58347bafeb99cdd298ef96a94584a860ca3c87d51ea11cccd63e3f50",
+    "size": 772
+  },
+  "original-gazebo-b/training/step-0000174768/actor.pt": {
+    "sha256": "7e15963759419313b1ddc4e5c88c56bcade9fb5250ce458e6aea803d1957baed",
+    "size": 50052131
+  },
+  "original-gazebo-b/training/step-0000174768/sac.zip": {
+    "sha256": "9425182b95ebacf3e664a8da3035e4551ac87bacbe01a2f6a7640609b997ba9c",
+    "size": 165855398
+  },
+  "original-gazebo-b/training/step-0000174768/state.json": {
+    "sha256": "8a537aede222d37ff9860484ebe0eb5ff0a91d23c8a6468b7685cc09fc90146e",
+    "size": 340
+  },
+  "original-gazebo-b/training/step-0000349536/actor.pt": {
+    "sha256": "986be8ff536c6e494fc01d31c6f81321c278c89caed72b849079e41201753b83",
+    "size": 50052131
+  },
+  "original-gazebo-b/training/step-0000349536/sac.zip": {
+    "sha256": "6381c4ab9e19be8b22355611a96fcd74e7d438a54474207212bd059863434dcf",
+    "size": 165853258
+  },
+  "original-gazebo-b/training/step-0000349536/state.json": {
+    "sha256": "ca244576ce3e42626daa9dce9eeaa10b794cbfef16dbf327890d0c49059aaf53",
+    "size": 340
+  },
+  "original-gazebo-b/training/step-0000524304/actor.pt": {
+    "sha256": "e9f624ffa6fdaf264a3f292ee8e86b2f6aefacd6373a130370dd94f172a49b72",
+    "size": 50052131
+  },
+  "original-gazebo-b/training/step-0000524304/sac.zip": {
+    "sha256": "0aebecfe3699c720277a2eb21bd58151b5c899488b338db83ff22407736582bb",
+    "size": 165850266
+  },
+  "original-gazebo-b/training/step-0000524304/state.json": {
+    "sha256": "fe57311139517e592a5fd7809e689e623bb42efbd9ad47274fb175f6e64358b1",
+    "size": 341
+  },
+  "original-gazebo-b/training/step-0000699072/actor.pt": {
+    "sha256": "848bb8d6c43b2b78a4660d1b0436bbe0900abf717b49c8003c2672de758c5571",
+    "size": 50052131
+  },
+  "original-gazebo-b/training/step-0000699072/sac.zip": {
+    "sha256": "75c0709884a43b97bc570fd309586784d1ce5599aa13076fb00adcab45e821d3",
+    "size": 165851991
+  },
+  "original-gazebo-b/training/step-0000699072/state.json": {
+    "sha256": "ae5c9d1fa8b1c92be7075cc7825c43dd437ae0ad770c6894379f5ff95e65d15c",
+    "size": 341
+  },
+  "original-gazebo-b/training/step-0000873840/actor.pt": {
+    "sha256": "acd2b3506adff5cd2b916ecaf2db9e943463794775dd804047f67ec0af73012d",
+    "size": 50052131
+  },
+  "original-gazebo-b/training/step-0000873840/sac.zip": {
+    "sha256": "8760de905dfa40e73cf342ab1b53ac1a63fe7096d55534b73f9efe74e0318f0b",
+    "size": 165849997
+  },
+  "original-gazebo-b/training/step-0000873840/state.json": {
+    "sha256": "35931bca0baaa06a621c19336943a3822fc141459ccf4a3b05ccf231c908aad5",
+    "size": 341
+  },
+  "original-gazebo-b/training/step-0001048560/actor.pt": {
+    "sha256": "e4a759e417b8f6d8e2e3dd82043819540ed79f228dcbc3f6e3da01df2c38f396",
+    "size": 50052131
+  },
+  "original-gazebo-b/training/step-0001048560/sac.zip": {
+    "sha256": "c9ad7b74da78d2b70f4e3701746d37cb41ba1d7137ec7b6b43f9ba01f8361147",
+    "size": 165851992
+  },
+  "original-gazebo-b/training/step-0001048560/state.json": {
+    "sha256": "91691cf3077d8e3003f7fd2e78fcb8f1efb7b407281e3c965742bc672a0e130d",
+    "size": 342
+  }
+}

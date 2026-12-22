@@ -1,0 +1,78 @@
+{
+  "selected": "step-0000699072",
+  "sha256": "848bb8d6c43b2b78a4660d1b0436bbe0900abf717b49c8003c2672de758c5571",
+  "candidates": {
+    "step-0000174768": {
+      "success": 0,
+      "safe_complete": 0,
+      "valid_rate": 0.1875,
+      "visibility": 0.37395833333333334,
+      "gap_mae_m": 0.5445180657324248,
+      "altitude_mae_m": 0.2999555414833843,
+      "collision": 0.375,
+      "boundary": 0.625,
+      "legacy_geometry_valid_rate": 0.1875,
+      "steps": 101.125
+    },
+    "step-0000349536": {
+      "success": 0,
+      "safe_complete": 0.625,
+      "valid_rate": 0.2734375,
+      "visibility": 0.9453125,
+      "gap_mae_m": 0.6712335860145254,
+      "altitude_mae_m": 0.1874986232131623,
+      "collision": 0,
+      "boundary": 0.375,
+      "legacy_geometry_valid_rate": 0.2734375,
+      "steps": 226.875
+    },
+    "step-0000524304": {
+      "success": 0,
+      "safe_complete": 0.375,
+      "valid_rate": 0.4171875,
+      "visibility": 0.4244791666666667,
+      "gap_mae_m": 0.2270789669819248,
+      "altitude_mae_m": 0.5488857099761068,
+      "collision": 0,
+      "boundary": 0.625,
+      "legacy_geometry_valid_rate": 0.4171875,
+      "steps": 137.5
+    },
+    "step-0000699072": {
+      "success": 0.125,
+      "safe_complete": 0.5,
+      "valid_rate": 0.684375,
+      "visibility": 0.9109375,
+      "gap_mae_m": 0.4545091904050297,
+      "altitude_mae_m": 0.18123732496707212,
+      "collision": 0,
+      "boundary": 0.25,
+      "legacy_geometry_valid_rate": 0.684375,
+      "steps": 226.5
+    },
+    "step-0000873840": {
+      "success": 0,
+      "safe_complete": 0.875,
+      "valid_rate": 0.6526041666666667,
+      "visibility": 0.9864583333333333,
+      "gap_mae_m": 0.44750951238957776,
+      "altitude_mae_m": 0.11692320855216312,
+      "collision": 0,
+      "boundary": 0,
+      "legacy_geometry_valid_rate": 0.6526041666666667,
+      "steps": 238.5
+    },
+    "step-0001048560": {
+      "success": 0,
+      "safe_complete": 0.625,
+      "valid_rate": 0.6078125,
+      "visibility": 0.9822916666666667,
+      "gap_mae_m": 0.4850420514844629,
+      "altitude_mae_m": 0.27982108200760086,
+      "collision": 0,
+      "boundary": 0.375,
+      "legacy_geometry_valid_rate": 0.6078125,
+      "steps": 236.125
+    }
+  }
+}
