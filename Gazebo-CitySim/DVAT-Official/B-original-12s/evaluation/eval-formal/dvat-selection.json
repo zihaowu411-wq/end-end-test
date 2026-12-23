@@ -1,0 +1,108 @@
+{
+  "selected": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-dvat/step-0001048560/actor.pt",
+  "sha256": "7e67052a0f6e8dc19420377bcc3ca18b3a34a76bdda6e8468d2c9a1a2b208222",
+  "validation": [
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-dvat/step-0000174768/actor.pt",
+      "summary": {
+        "success": 0,
+        "safe_complete": 0,
+        "etr": 0.17604166666666668,
+        "visible": 0.2467013888888889,
+        "occluded": 0.0,
+        "gap_mae_m": 0.4990284056842798,
+        "altitude_mae_m": 0.40800480986287313,
+        "collision": 0.08333333333333333,
+        "boundary": 0.7708333333333334,
+        "distance_event": 0.14583333333333334,
+        "early_stop": 1,
+        "steps": 81.97916666666667
+      }
+    },
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-dvat/step-0000349536/actor.pt",
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.5416666666666666,
+        "etr": 0.48098958333333336,
+        "visible": 0.7419270833333333,
+        "occluded": 0.0,
+        "gap_mae_m": 0.4424774866342125,
+        "altitude_mae_m": 0.19578303268474712,
+        "collision": 0.14583333333333334,
+        "boundary": 0.3125,
+        "distance_event": 0,
+        "early_stop": 0.4583333333333333,
+        "steps": 186.52083333333334
+      }
+    },
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-dvat/step-0000524304/actor.pt",
+      "summary": {
+        "success": 0,
+        "safe_complete": 0,
+        "etr": 0.29713541666666665,
+        "visible": 0.5506076388888889,
+        "occluded": 0.0005208333333333333,
+        "gap_mae_m": 0.7245958392848487,
+        "altitude_mae_m": 0.1188380601517885,
+        "collision": 0.2708333333333333,
+        "boundary": 0.25,
+        "distance_event": 0.5416666666666666,
+        "early_stop": 1,
+        "steps": 136.1875
+      }
+    },
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-dvat/step-0000699072/actor.pt",
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.14583333333333334,
+        "etr": 0.21041666666666667,
+        "visible": 0.5887152777777778,
+        "occluded": 0.0,
+        "gap_mae_m": 0.9072023328781282,
+        "altitude_mae_m": 0.18897843519514526,
+        "collision": 0.375,
+        "boundary": 0.22916666666666666,
+        "distance_event": 0.2708333333333333,
+        "early_stop": 0.8541666666666666,
+        "steps": 161.33333333333334
+      }
+    },
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-dvat/step-0000873840/actor.pt",
+      "summary": {
+        "success": 0.041666666666666664,
+        "safe_complete": 0.4375,
+        "etr": 0.44418402777777777,
+        "visible": 0.7134548611111111,
+        "occluded": 0.0,
+        "gap_mae_m": 0.47546314643954796,
+        "altitude_mae_m": 0.17274720572656313,
+        "collision": 0.10416666666666667,
+        "boundary": 0.4166666666666667,
+        "distance_event": 0.041666666666666664,
+        "early_stop": 0.5625,
+        "steps": 182.875
+      }
+    },
+    {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-dvat/step-0001048560/actor.pt",
+      "summary": {
+        "success": 0.041666666666666664,
+        "safe_complete": 0.6041666666666666,
+        "etr": 0.5347222222222222,
+        "visible": 0.8418402777777778,
+        "occluded": 0.0,
+        "gap_mae_m": 0.40612398518839027,
+        "altitude_mae_m": 0.14589349628733955,
+        "collision": 0.08333333333333333,
+        "boundary": 0.2916666666666667,
+        "distance_event": 0.020833333333333332,
+        "early_stop": 0.3958333333333333,
+        "steps": 207.25
+      }
+    }
+  ]
+}

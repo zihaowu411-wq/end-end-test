@@ -1,0 +1,843 @@
+{
+  "winner": {
+    "round": 208,
+    "added_steps": 425984,
+    "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1474560.zip",
+    "episodes": 100,
+    "completed": 100,
+    "valid": 0.9352833333333334,
+    "visible": 0.93555,
+    "collision": 0,
+    "outside": 0,
+    "height_violation": 0,
+    "by_tunnel_passages": {
+      "0": {
+        "episodes": 32,
+        "completed": 32,
+        "valid": 0.9997395833333333,
+        "visible": 1.0,
+        "collision": 0,
+        "outside": 0,
+        "height_violation": 0
+      },
+      "1": {
+        "episodes": 36,
+        "completed": 36,
+        "valid": 0.9351388888888889,
+        "visible": 0.9354629629629629,
+        "collision": 0,
+        "outside": 0,
+        "height_violation": 0
+      },
+      "2": {
+        "episodes": 32,
+        "completed": 32,
+        "valid": 0.8709895833333333,
+        "visible": 0.8711979166666667,
+        "collision": 0,
+        "outside": 0,
+        "height_violation": 0
+      }
+    }
+  },
+  "finalists": [
+    {
+      "round": 208,
+      "added_steps": 425984,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1474560.zip",
+      "episodes": 100,
+      "completed": 100,
+      "valid": 0.9352833333333334,
+      "visible": 0.93555,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 32,
+          "completed": 32,
+          "valid": 0.9997395833333333,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 36,
+          "completed": 36,
+          "valid": 0.9351388888888889,
+          "visible": 0.9354629629629629,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 32,
+          "completed": 32,
+          "valid": 0.8709895833333333,
+          "visible": 0.8711979166666667,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 230,
+      "added_steps": 471040,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1519616.zip",
+      "episodes": 100,
+      "completed": 100,
+      "valid": 0.9350666666666667,
+      "visible": 0.9353333333333333,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 32,
+          "completed": 32,
+          "valid": 0.9997395833333333,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 36,
+          "completed": 36,
+          "valid": 0.935,
+          "visible": 0.935324074074074,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 32,
+          "completed": 32,
+          "valid": 0.87046875,
+          "visible": 0.8706770833333334,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 279,
+      "added_steps": 571392,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1619968.zip",
+      "episodes": 100,
+      "completed": 100,
+      "valid": 0.9348,
+      "visible": 0.9350666666666667,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 32,
+          "completed": 32,
+          "valid": 0.9997395833333333,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 36,
+          "completed": 36,
+          "valid": 0.9347685185185185,
+          "visible": 0.9350925925925926,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 32,
+          "completed": 32,
+          "valid": 0.8698958333333333,
+          "visible": 0.8701041666666667,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 512,
+      "added_steps": 1048576,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/final.zip",
+      "episodes": 100,
+      "completed": 94,
+      "valid": 0.6227333333333334,
+      "visible": 0.7535,
+      "collision": 0,
+      "outside": 6,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 32,
+          "completed": 30,
+          "valid": 0.8038541666666666,
+          "visible": 0.8690104166666667,
+          "collision": 0,
+          "outside": 2,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 36,
+          "completed": 34,
+          "valid": 0.6430555555555556,
+          "visible": 0.772824074074074,
+          "collision": 0,
+          "outside": 2,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 32,
+          "completed": 30,
+          "valid": 0.41875,
+          "visible": 0.61625,
+          "collision": 0,
+          "outside": 2,
+          "height_violation": 0
+        }
+      }
+    }
+  ],
+  "screened": [
+    {
+      "round": 230,
+      "added_steps": 471040,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1519616.zip",
+      "episodes": 12,
+      "completed": 12,
+      "valid": 0.9351388888888889,
+      "visible": 0.9354166666666667,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9991666666666666,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9337500000000001,
+          "visible": 0.9337500000000001,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.8725,
+          "visible": 0.8725,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 279,
+      "added_steps": 571392,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1619968.zip",
+      "episodes": 12,
+      "completed": 12,
+      "valid": 0.9351388888888889,
+      "visible": 0.9354166666666667,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9991666666666666,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.93375,
+          "visible": 0.93375,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.8725,
+          "visible": 0.8725,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 208,
+      "added_steps": 425984,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1474560.zip",
+      "episodes": 12,
+      "completed": 12,
+      "valid": 0.9348611111111111,
+      "visible": 0.9351388888888889,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9991666666666666,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9337500000000001,
+          "visible": 0.9337500000000001,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.8716666666666666,
+          "visible": 0.8716666666666666,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 212,
+      "added_steps": 434176,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1482752.zip",
+      "episodes": 12,
+      "completed": 12,
+      "valid": 0.9347222222222222,
+      "visible": 0.935,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9991666666666666,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9337500000000001,
+          "visible": 0.9337500000000001,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.87125,
+          "visible": 0.87125,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 295,
+      "added_steps": 604160,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1652736.zip",
+      "episodes": 12,
+      "completed": 12,
+      "valid": 0.9344444444444444,
+      "visible": 0.9347222222222222,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9991666666666666,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9329166666666667,
+          "visible": 0.9329166666666667,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.87125,
+          "visible": 0.87125,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 166,
+      "added_steps": 339968,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1388544.zip",
+      "episodes": 12,
+      "completed": 12,
+      "valid": 0.9322222222222222,
+      "visible": 0.9325,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9991666666666666,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9308333333333333,
+          "visible": 0.9308333333333333,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.8666666666666667,
+          "visible": 0.8666666666666667,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 404,
+      "added_steps": 827392,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1875968.zip",
+      "episodes": 12,
+      "completed": 12,
+      "valid": 0.9318055555555556,
+      "visible": 0.9322222222222223,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.99875,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9304166666666667,
+          "visible": 0.9304166666666667,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.86625,
+          "visible": 0.86625,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 146,
+      "added_steps": 299008,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1347584.zip",
+      "episodes": 12,
+      "completed": 12,
+      "valid": 0.9295833333333333,
+      "visible": 0.9298611111111111,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9991666666666666,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9275,
+          "visible": 0.9275,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.8620833333333333,
+          "visible": 0.8620833333333333,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 29,
+      "added_steps": 59392,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1107968.zip",
+      "episodes": 12,
+      "completed": 12,
+      "valid": 0.9283333333333333,
+      "visible": 0.928611111111111,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9991666666666666,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9266666666666666,
+          "visible": 0.9266666666666666,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.8591666666666666,
+          "visible": 0.8591666666666666,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 80,
+      "added_steps": 163840,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1212416.zip",
+      "episodes": 12,
+      "completed": 12,
+      "valid": 0.9277777777777778,
+      "visible": 0.9280555555555555,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9991666666666666,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.92625,
+          "visible": 0.92625,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.8579166666666667,
+          "visible": 0.8579166666666667,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 61,
+      "added_steps": 124928,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-1173504.zip",
+      "episodes": 12,
+      "completed": 12,
+      "valid": 0.9254166666666667,
+      "visible": 0.9270833333333334,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9991666666666666,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9233333333333333,
+          "visible": 0.925,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.85375,
+          "visible": 0.85625,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    },
+    {
+      "round": 487,
+      "added_steps": 997376,
+      "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/checkpoint-2045952.zip",
+      "episodes": 12,
+      "completed": 12,
+      "valid": 0.9115277777777778,
+      "visible": 0.9293055555555556,
+      "collision": 0,
+      "outside": 0,
+      "height_violation": 0,
+      "by_tunnel_passages": {
+        "0": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.985,
+          "visible": 1.0,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "1": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.9275,
+          "visible": 0.9275,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        },
+        "2": {
+          "episodes": 4,
+          "completed": 4,
+          "valid": 0.8220833333333333,
+          "visible": 0.8604166666666666,
+          "collision": 0,
+          "outside": 0,
+          "height_violation": 0
+        }
+      }
+    }
+  ],
+  "saved_model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/best.zip",
+  "sha256": "31629319416740e448fc5833a1e1023c38b8d62e5fc9f63195278a69f63ee6e5",
+  "code_version": "34eb74feaea7ce118c51242b52595f57b6071c7d",
+  "train_config": {
+    "mode": "train",
+    "device": "cuda",
+    "environments": 8,
+    "updates": 512,
+    "rollout_steps": 256,
+    "learning_rate": 0.0001,
+    "resume": "/root/autodl-tmp/results/3d-to-2d-stage1-512-dpInSPtm/train/final.zip",
+    "stage": 2,
+    "seed": 17,
+    "output": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train"
+  },
+  "selection_dir": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/best-selection-l4Xm506P",
+  "screen_seeds": [
+    34210,
+    34212,
+    34219,
+    34234,
+    34243,
+    34245,
+    34251,
+    34267,
+    34278,
+    34279,
+    34282,
+    34295
+  ],
+  "confirm_seeds": [
+    34200,
+    34201,
+    34202,
+    34203,
+    34204,
+    34205,
+    34206,
+    34207,
+    34208,
+    34209,
+    34210,
+    34211,
+    34212,
+    34213,
+    34214,
+    34215,
+    34216,
+    34217,
+    34218,
+    34219,
+    34220,
+    34221,
+    34222,
+    34223,
+    34224,
+    34225,
+    34226,
+    34227,
+    34228,
+    34229,
+    34230,
+    34231,
+    34232,
+    34233,
+    34234,
+    34235,
+    34236,
+    34237,
+    34238,
+    34239,
+    34240,
+    34241,
+    34242,
+    34243,
+    34244,
+    34245,
+    34246,
+    34247,
+    34248,
+    34249,
+    34250,
+    34251,
+    34252,
+    34253,
+    34254,
+    34255,
+    34256,
+    34257,
+    34258,
+    34259,
+    34260,
+    34261,
+    34262,
+    34263,
+    34264,
+    34265,
+    34266,
+    34267,
+    34268,
+    34269,
+    34270,
+    34271,
+    34272,
+    34273,
+    34274,
+    34275,
+    34276,
+    34277,
+    34278,
+    34279,
+    34280,
+    34281,
+    34282,
+    34283,
+    34284,
+    34285,
+    34286,
+    34287,
+    34288,
+    34289,
+    34290,
+    34291,
+    34292,
+    34293,
+    34294,
+    34295,
+    34296,
+    34297,
+    34298,
+    34299
+  ],
+  "rank_criteria": [
+    "fewer collisions",
+    "fewer height violations",
+    "more completed episodes",
+    "higher full-episode tracking rate",
+    "earlier checkpoint on exact ties"
+  ],
+  "checkpoint_timing": "Intermediate checkpoints save before the PPO update for their last rollout."
+}

@@ -1,0 +1,7 @@
+{
+  "stage": "3A-rgb",
+  "model": "/root/autodl-tmp/results/ground-stage3A-heading-256-MbWJ0Zzn/stage3/final.zip",
+  "sha256": "dec7ec0c1eeb442fa15cbc48e1b454a885cde9d3c56756de8d4e48637b60898e",
+  "steps": 2359296,
+  "source": "829a92cc7a6e52e3ae9de13f3ce304695434614f"
+}

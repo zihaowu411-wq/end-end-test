@@ -1,0 +1,12 @@
+{
+  "stage": "B",
+  "protocol": "D-VAT-Official-B",
+  "num_envs": 6,
+  "steps": 873840,
+  "local_steps": 1056,
+  "replay_sha256": null,
+  "updates": 18029,
+  "source": "3119884796a9b69784a7784e86e57892c08274f779205d5b9e05c0d5639ed710",
+  "model_sha256": "8760de905dfa40e73cf342ab1b53ac1a63fe7096d55534b73f9efe74e0318f0b",
+  "replay": false
+}

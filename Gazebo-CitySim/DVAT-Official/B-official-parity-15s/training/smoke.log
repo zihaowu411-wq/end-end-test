@@ -1,0 +1,5 @@
+Using cuda device
+Logging to /root/autodl-tmp/citysim-b-dvat-official-parity-20261222/smoke
+SAC learn 0 4 reset True
+Saved step-0000000004
+Smoke passed. No performance estimate.

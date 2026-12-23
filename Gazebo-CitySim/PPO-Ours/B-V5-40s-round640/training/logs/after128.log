@@ -1,0 +1,5 @@
+2026-12-24T01:13:50+08:00 QUEUED: wait for training lock release, then validate round 640
+2026-12-24T01:43:51+08:00 V5 TRAINING FINISHED. VALIDATING FINAL ON 128 ROUTES.
+2026-12-24T01:43:51+08:00 VALIDATING 640 1 8
+2026-12-24T01:54:23+08:00 SCORE 640 127 /128 {'success': 0.9921875, 'safe_complete': 1, 'etr': 0.99884765625, 'visible': 1.0, 'occluded': 0.0, 'gap_mae_m': 0.09624885064648694, 'altitude_mae_m': 0.30196927976953225, 'collision': 0, 'boundary': 0, 'distance_event': 0, 'early_stop': 0, 'steps': 800}
+2026-12-24T01:54:23+08:00 FINAL_VALIDATION_COMPLETE 127 128

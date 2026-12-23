@@ -1,0 +1,71 @@
+{
+  "stage": 2,
+  "round": 208,
+  "model": "artifacts/2026-12-12/stage-2/best.zip",
+  "sha256": "31629319416740e448fc5833a1e1023c38b8d62e5fc9f63195278a69f63ee6e5",
+  "version": "6822c2f3088a06665d238b48fecd5ec56bca1ed5",
+  "deterministic": true,
+  "seed_range": [
+    34200,
+    34299
+  ],
+  "overall": {
+    "n": 100,
+    "completed": 100,
+    "valid": 0.9352833333333334,
+    "visible": 0.93555,
+    "collisions": 0,
+    "outside": 0,
+    "height": 0,
+    "error_m": 0.08851396681336962,
+    "visible_steps": 56133,
+    "valid_steps": 56117,
+    "occluded_steps": 3867,
+    "target_collisions": 0
+  },
+  "by_passages": {
+    "0": {
+      "n": 32,
+      "completed": 32,
+      "valid": 0.9997395833333333,
+      "visible": 1.0,
+      "collisions": 0,
+      "outside": 0,
+      "height": 0,
+      "error_m": 0.07354382252699086,
+      "visible_steps": 19200,
+      "valid_steps": 19195,
+      "occluded_steps": 0,
+      "target_collisions": 0
+    },
+    "1": {
+      "n": 36,
+      "completed": 36,
+      "valid": 0.9351388888888889,
+      "visible": 0.9354629629629629,
+      "collisions": 0,
+      "outside": 0,
+      "height": 0,
+      "error_m": 0.08823136258654839,
+      "visible_steps": 20206,
+      "valid_steps": 20199,
+      "occluded_steps": 1394,
+      "target_collisions": 0
+    },
+    "2": {
+      "n": 32,
+      "completed": 32,
+      "valid": 0.8709895833333333,
+      "visible": 0.8711979166666667,
+      "collisions": 0,
+      "outside": 0,
+      "height": 0,
+      "error_m": 0.10380204085492228,
+      "visible_steps": 16727,
+      "valid_steps": 16723,
+      "occluded_steps": 2473,
+      "target_collisions": 0
+    }
+  },
+  "changed_against_archive": []
+}

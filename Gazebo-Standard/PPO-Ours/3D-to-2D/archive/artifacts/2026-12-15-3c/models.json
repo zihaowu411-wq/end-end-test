@@ -1,0 +1,478 @@
+[
+  {
+    "experiment": "fov",
+    "update": 1,
+    "steps": 2885632,
+    "path": "fov/updates/update-0001.zip",
+    "sha256": "80cbde904520a4aa45489de90c16af0a030b5ff23b293710255a6e87c7bf0923"
+  },
+  {
+    "experiment": "fov",
+    "update": 2,
+    "steps": 2887680,
+    "path": "fov/updates/update-0002.zip",
+    "sha256": "49f33ca589a95287a1fa1954d9f946928b6fcfae1ea37433abe332f5b403f651"
+  },
+  {
+    "experiment": "fov",
+    "update": 3,
+    "steps": 2889728,
+    "path": "fov/updates/update-0003.zip",
+    "sha256": "035c73227e852b5f197f753af979bcb77288292e15140ced6e73d4835670ade6"
+  },
+  {
+    "experiment": "fov",
+    "update": 4,
+    "steps": 2891776,
+    "path": "fov/updates/update-0004.zip",
+    "sha256": "9c70539a40af29411cb79b42d39bd8ed3f90fa9e327d729c8b6045fe378cc8e3"
+  },
+  {
+    "experiment": "fov",
+    "update": 5,
+    "steps": 2893824,
+    "path": "fov/updates/update-0005.zip",
+    "sha256": "2a32842f6685e1b63c0e5016d49a7216bc5900a92e449392113461086ea72313"
+  },
+  {
+    "experiment": "fov",
+    "update": 6,
+    "steps": 2895872,
+    "path": "fov/updates/update-0006.zip",
+    "sha256": "91b2dd39160782792548e4a2296ac0652ca703af92561fb87bc2b20b878643d5"
+  },
+  {
+    "experiment": "fov",
+    "update": 7,
+    "steps": 2897920,
+    "path": "fov/updates/update-0007.zip",
+    "sha256": "7189b5db8098df1086f33bc4c158bcdd3c4f023a5414adc758b253101c3b087b"
+  },
+  {
+    "experiment": "fov",
+    "update": 8,
+    "steps": 2899968,
+    "path": "fov/final.zip",
+    "sha256": "82b0e7d2ced82d7440b440d9352d12496eccd2c921dbe3e5a630d172d23dd96c"
+  },
+  {
+    "experiment": "radius",
+    "update": 1,
+    "steps": 2885632,
+    "path": "radius/updates/update-0001.zip",
+    "sha256": "20eabbec8b4ce773e562c2c896c6e6385b62064e9bb919506e6f1e4a952d11db"
+  },
+  {
+    "experiment": "radius",
+    "update": 2,
+    "steps": 2887680,
+    "path": "radius/updates/update-0002.zip",
+    "sha256": "1aff644500d1fa7c5a95c5d8cea38bf1452f3b62fee9261dfe8ba32456e0b921"
+  },
+  {
+    "experiment": "radius",
+    "update": 3,
+    "steps": 2889728,
+    "path": "radius/updates/update-0003.zip",
+    "sha256": "5b292c0786c152adfe8f3e66a18783f476c14ebaee92cc63b3c6d2eccefe2536"
+  },
+  {
+    "experiment": "radius",
+    "update": 4,
+    "steps": 2891776,
+    "path": "radius/updates/update-0004.zip",
+    "sha256": "7034e1966f16efb1879acd15a473fbf5c3f851b20ac3bd2e9f0416db0cbfc5b7"
+  },
+  {
+    "experiment": "radius",
+    "update": 5,
+    "steps": 2893824,
+    "path": "radius/updates/update-0005.zip",
+    "sha256": "991ab3a8277876acac50ed415d646517449472fe569f000cac549e53639f470f"
+  },
+  {
+    "experiment": "radius",
+    "update": 6,
+    "steps": 2895872,
+    "path": "radius/updates/update-0006.zip",
+    "sha256": "3b9f7fcb826a645487b30133fb11f73ce1ce05fe36a8435a0bfa20bdfc8f96b2"
+  },
+  {
+    "experiment": "radius",
+    "update": 7,
+    "steps": 2897920,
+    "path": "radius/updates/update-0007.zip",
+    "sha256": "83f73f754a0422b13fff99ce49ef0da42404a7729731bc882b012eddf1b410a7"
+  },
+  {
+    "experiment": "radius",
+    "update": 8,
+    "steps": 2899968,
+    "path": "radius/updates/update-0008.zip",
+    "sha256": "c0c590f7f810f3139b832d9ca67f2b06d2bc9bd3029ec8155885df629b72f8ff"
+  },
+  {
+    "experiment": "radius",
+    "update": 9,
+    "steps": 2902016,
+    "path": "radius/updates/update-0009.zip",
+    "sha256": "0ff139acc7c9f7c4090fc7a534307860ef693765c15e6f2e992b5ff6bbbcfe41"
+  },
+  {
+    "experiment": "radius",
+    "update": 10,
+    "steps": 2904064,
+    "path": "radius/updates/update-0010.zip",
+    "sha256": "262cc356f6d7bb3a4801a1eadadee52596f2c5ce163128c4ab804242b056d2d1"
+  },
+  {
+    "experiment": "radius",
+    "update": 11,
+    "steps": 2906112,
+    "path": "radius/updates/update-0011.zip",
+    "sha256": "2dff1fd5fd90307d8c81506691cda627533ba379b84a612d022d98c44a79981d"
+  },
+  {
+    "experiment": "radius",
+    "update": 12,
+    "steps": 2908160,
+    "path": "radius/updates/update-0012.zip",
+    "sha256": "110be212011cbae928727a7e7eb365fbab3a1078e05ae30e5ffb43a0a34a7cb7"
+  },
+  {
+    "experiment": "radius",
+    "update": 13,
+    "steps": 2910208,
+    "path": "radius/updates/update-0013.zip",
+    "sha256": "91affdafff89e7b6f158871025e26f3c39fb21f86df6d1031943429e6c9d8b04"
+  },
+  {
+    "experiment": "radius",
+    "update": 14,
+    "steps": 2912256,
+    "path": "radius/updates/update-0014.zip",
+    "sha256": "8c537dd384017de49346be5097587d69c7b1751b18b684c3512a002bff8d3c60"
+  },
+  {
+    "experiment": "radius",
+    "update": 15,
+    "steps": 2914304,
+    "path": "radius/updates/update-0015.zip",
+    "sha256": "f3442e9274ad6b477582f40935d0d87532e97d24f07ebaf697bd751b836b8c12"
+  },
+  {
+    "experiment": "radius",
+    "update": 16,
+    "steps": 2916352,
+    "path": "radius/updates/update-0016.zip",
+    "sha256": "1c861b77890bd8b1ce139b0d00642f5cf754aec5ea8663c3a20051fa95fd22ab"
+  },
+  {
+    "experiment": "radius",
+    "update": 17,
+    "steps": 2918400,
+    "path": "radius/updates/update-0017.zip",
+    "sha256": "a66412bee8084344439c823e87684c8bf5e25d99c79fb127c62f7ba0d5426cd2"
+  },
+  {
+    "experiment": "radius",
+    "update": 18,
+    "steps": 2920448,
+    "path": "radius/updates/update-0018.zip",
+    "sha256": "552fea0a5f7d97f85f99c943931c1ca6da44eeb4d907cf8093f6528462fbdaca"
+  },
+  {
+    "experiment": "radius",
+    "update": 19,
+    "steps": 2922496,
+    "path": "radius/updates/update-0019.zip",
+    "sha256": "530b0b63323e66163918d72c2f9e2bfd28857457130fcde3f165d5ae586d5e1e"
+  },
+  {
+    "experiment": "radius",
+    "update": 20,
+    "steps": 2924544,
+    "path": "radius/updates/update-0020.zip",
+    "sha256": "4ca373adccef7f83daac96775d28a2b49c55b1614c4a0af8be98f65bab132276"
+  },
+  {
+    "experiment": "radius",
+    "update": 21,
+    "steps": 2926592,
+    "path": "radius/updates/update-0021.zip",
+    "sha256": "30683d7a4d073e5e9e467e89a87024f15ba5a39c502fe11b858066e618ffa588"
+  },
+  {
+    "experiment": "radius",
+    "update": 22,
+    "steps": 2928640,
+    "path": "radius/updates/update-0022.zip",
+    "sha256": "6574723a14e4aa18a02642e563df8a32c86eae8e1d16aa014495d3c809ef99d4"
+  },
+  {
+    "experiment": "radius",
+    "update": 23,
+    "steps": 2930688,
+    "path": "radius/updates/update-0023.zip",
+    "sha256": "5f6a86c8aa29b0a4572974c7c4d03a18e0092b183dedf9b8dc0999c9d3dd7523"
+  },
+  {
+    "experiment": "radius",
+    "update": 24,
+    "steps": 2932736,
+    "path": "radius/updates/update-0024.zip",
+    "sha256": "72187954736f92214e72a7efec3bf5254dfccb19c0c56a55df8345332f0cdd93"
+  },
+  {
+    "experiment": "radius",
+    "update": 25,
+    "steps": 2934784,
+    "path": "radius/updates/update-0025.zip",
+    "sha256": "d887044d6b4a3cbb921577653b070d998ea6d23d9e0a31ef136ad6bd4fac73bf"
+  },
+  {
+    "experiment": "radius",
+    "update": 26,
+    "steps": 2936832,
+    "path": "radius/updates/update-0026.zip",
+    "sha256": "284ff9ba54b2b42ed1e3e3d50c79107527a0185fc44a207f85956b5c2ae14b93"
+  },
+  {
+    "experiment": "radius",
+    "update": 27,
+    "steps": 2938880,
+    "path": "radius/updates/update-0027.zip",
+    "sha256": "b0a94136f1217287edce37c931e3d3e4ed9485056d1dc34602a31e5f7d9ae4d4"
+  },
+  {
+    "experiment": "radius",
+    "update": 28,
+    "steps": 2940928,
+    "path": "radius/updates/update-0028.zip",
+    "sha256": "21b52638bc3b22d49410da62a8b31db75e8f3be2d131f3d18e7c0aa7ed7a7ff0"
+  },
+  {
+    "experiment": "radius",
+    "update": 29,
+    "steps": 2942976,
+    "path": "radius/updates/update-0029.zip",
+    "sha256": "ef4d8ad00540ecb61603f04a279e52b4b77eb7239bb660fae718ea43589e7769"
+  },
+  {
+    "experiment": "radius",
+    "update": 30,
+    "steps": 2945024,
+    "path": "radius/final.zip",
+    "sha256": "d724937b4ee164e43b673eb5846630fe9f3a0d0fe3761669bba9c6bb944a70f8"
+  },
+  {
+    "experiment": "joint",
+    "update": 1,
+    "steps": 2885632,
+    "path": "joint/updates/update-0001.zip",
+    "sha256": "edc3b2edb548a0efe99dde6c15f928884eb921c36134db79ba3104c7f22d785c"
+  },
+  {
+    "experiment": "joint",
+    "update": 2,
+    "steps": 2887680,
+    "path": "joint/updates/update-0002.zip",
+    "sha256": "d25cb20a541365d144d01ee72ea658ad3191ae542d2a8b8a4e6a0cf701a7f0b2"
+  },
+  {
+    "experiment": "joint",
+    "update": 3,
+    "steps": 2889728,
+    "path": "joint/updates/update-0003.zip",
+    "sha256": "a6e18f765d1a3b13b0478f48a5506ae8e904117cae28c5a38ef6c667ffef6e94"
+  },
+  {
+    "experiment": "joint",
+    "update": 4,
+    "steps": 2891776,
+    "path": "joint/updates/update-0004.zip",
+    "sha256": "bb44737c1b8b5c2f54ee6c8910e8bb47cd3f430bb8eafca60537866344d7b865"
+  },
+  {
+    "experiment": "joint",
+    "update": 5,
+    "steps": 2893824,
+    "path": "joint/updates/update-0005.zip",
+    "sha256": "4226f92acf582eeef8e5d0d603af7f0c815f7ea23c7e2e5cc3058ddcd3ef7972"
+  },
+  {
+    "experiment": "joint",
+    "update": 6,
+    "steps": 2895872,
+    "path": "joint/updates/update-0006.zip",
+    "sha256": "4c1148e01b0261476e972511c587189398bf957b54070a42fae3964b655e21ef"
+  },
+  {
+    "experiment": "joint",
+    "update": 7,
+    "steps": 2897920,
+    "path": "joint/updates/update-0007.zip",
+    "sha256": "19187b2cbf805f2d32a9bdda7b3466ec4c983c4d5fb0d888d9a334e6cb05965e"
+  },
+  {
+    "experiment": "joint",
+    "update": 8,
+    "steps": 2899968,
+    "path": "joint/updates/update-0008.zip",
+    "sha256": "7154b625a10927c38b2cb8e603f984597dcc08ca088c1e2e8a8d33eeb1a8b310"
+  },
+  {
+    "experiment": "joint",
+    "update": 9,
+    "steps": 2902016,
+    "path": "joint/updates/update-0009.zip",
+    "sha256": "d2797fea8da2871c5ae561ab4ba70e30853fc40a3751eec27b1dd52dfcdd6199"
+  },
+  {
+    "experiment": "joint",
+    "update": 10,
+    "steps": 2904064,
+    "path": "joint/updates/update-0010.zip",
+    "sha256": "3b4099a6bc9a26c574ccd3c8a69cd6048b75b1fbebfe517f4d87e409e618cb89"
+  },
+  {
+    "experiment": "joint",
+    "update": 11,
+    "steps": 2906112,
+    "path": "joint/updates/update-0011.zip",
+    "sha256": "08d34181eff19210b666edd8c0435d1163cf8e783d7bc9797fc6917536c16d95"
+  },
+  {
+    "experiment": "joint",
+    "update": 12,
+    "steps": 2908160,
+    "path": "joint/updates/update-0012.zip",
+    "sha256": "2441cb86eae3db6bd3ff1fbce87c13b4bd3c0b1ada3333e8d92b35db75f6b329"
+  },
+  {
+    "experiment": "joint",
+    "update": 13,
+    "steps": 2910208,
+    "path": "joint/updates/update-0013.zip",
+    "sha256": "2c817979918aecfec6cccc74fd185f2ccc57c5145c08605583b2c6837414e5e2"
+  },
+  {
+    "experiment": "joint",
+    "update": 14,
+    "steps": 2912256,
+    "path": "joint/updates/update-0014.zip",
+    "sha256": "3f34ff55752bbc27b02bff64c68a72b162768dcabd80739deec6a97c136fe07c"
+  },
+  {
+    "experiment": "joint",
+    "update": 15,
+    "steps": 2914304,
+    "path": "joint/updates/update-0015.zip",
+    "sha256": "eda3f980d6acccafb91740238c7b65292e8868d885d2f98d8fe82222f10f4190"
+  },
+  {
+    "experiment": "joint",
+    "update": 16,
+    "steps": 2916352,
+    "path": "joint/updates/update-0016.zip",
+    "sha256": "fa7f8d9bec9447d7f1a9ac18d41f46b660602dc4959b9c725ab69551c5ea8f60"
+  },
+  {
+    "experiment": "joint",
+    "update": 17,
+    "steps": 2918400,
+    "path": "joint/updates/update-0017.zip",
+    "sha256": "0f380cd69237509018e3842c4d139866a0875c9f53c790e70679da4ba2311ccb"
+  },
+  {
+    "experiment": "joint",
+    "update": 18,
+    "steps": 2920448,
+    "path": "joint/updates/update-0018.zip",
+    "sha256": "e87b051fd0dd51f7d8b854a24d9d4ddb125633278144b09737160d28462465a3"
+  },
+  {
+    "experiment": "joint",
+    "update": 19,
+    "steps": 2922496,
+    "path": "joint/updates/update-0019.zip",
+    "sha256": "4945de50b173bebb61562ac4d56f2f418a79488c6b1630330f39e536888f0f34"
+  },
+  {
+    "experiment": "joint",
+    "update": 20,
+    "steps": 2924544,
+    "path": "joint/updates/update-0020.zip",
+    "sha256": "f3eaf1122254ede1e9b1faececb87b7bca0e23050f6d9ddecc696624676fe75b"
+  },
+  {
+    "experiment": "joint",
+    "update": 21,
+    "steps": 2926592,
+    "path": "joint/updates/update-0021.zip",
+    "sha256": "fa43779020c70401a70aa6da7bb480c1208686e845a547ca88d42ca68ffbc451"
+  },
+  {
+    "experiment": "joint",
+    "update": 22,
+    "steps": 2928640,
+    "path": "joint/updates/update-0022.zip",
+    "sha256": "6b3b5f07b34f4cf9c6870dae4d0f07fe59a10cf91d0b8764fa8260ec526c6f18"
+  },
+  {
+    "experiment": "joint",
+    "update": 23,
+    "steps": 2930688,
+    "path": "joint/updates/update-0023.zip",
+    "sha256": "533e612b0ee21e72e609eb3588b00bcf905ba81e8a30a8e92dd54f92400a6a39"
+  },
+  {
+    "experiment": "joint",
+    "update": 24,
+    "steps": 2932736,
+    "path": "joint/updates/update-0024.zip",
+    "sha256": "3041dc86302e9d482f3797975b927769fc26a55f8858e836b7bf1e62de645f5f"
+  },
+  {
+    "experiment": "joint",
+    "update": 25,
+    "steps": 2934784,
+    "path": "joint/updates/update-0025.zip",
+    "sha256": "c9f9d3b85989e0656b6ff1e55c618be46bac51783f9b7f8c9c11a3e34650224f"
+  },
+  {
+    "experiment": "joint",
+    "update": 26,
+    "steps": 2936832,
+    "path": "joint/updates/update-0026.zip",
+    "sha256": "40ca6f8acd9f52c38f104297c4841ad0bb7163c74c48bf4e7ca78c90513efbc4"
+  },
+  {
+    "experiment": "joint",
+    "update": 27,
+    "steps": 2938880,
+    "path": "joint/updates/update-0027.zip",
+    "sha256": "939c22c0e17df5521904cc3b4a8e4cafacfc14adad9941510228f8ce6a6baf02"
+  },
+  {
+    "experiment": "joint",
+    "update": 28,
+    "steps": 2940928,
+    "path": "joint/updates/update-0028.zip",
+    "sha256": "f0ee1a374953f2d9909c37f9ceb90db80464c3fcd6aac59cf69e9cebe4a1d06f"
+  },
+  {
+    "experiment": "joint",
+    "update": 29,
+    "steps": 2942976,
+    "path": "joint/updates/update-0029.zip",
+    "sha256": "14b25249ed9807e84681aac4f225df8048846e1d9dfb7f6dd751e32ebf32c815"
+  },
+  {
+    "experiment": "joint",
+    "update": 30,
+    "steps": 2945024,
+    "path": "joint/final.zip",
+    "sha256": "7bad0752761e40246412cf4c3935ba102db6a511b2203b0b942c5729215d2004"
+  }
+]

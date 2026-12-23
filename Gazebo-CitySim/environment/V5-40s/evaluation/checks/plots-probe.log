@@ -1,0 +1,6 @@
+{"split": "train", "route": 1287, "mode": "['straight' 'constant' 'level']", "steps": 800, "seconds": 40.0, "target_pose_error_max": 7.113229329843195e-15, "contacts": []}
+{"split": "train", "route": 3211, "mode": "['small_turn' 'variable' 'rise']", "steps": 800, "seconds": 40.0, "target_pose_error_max": 7.944109290391274e-15, "contacts": []}
+{"split": "train", "route": 2838, "mode": "['large_turn' 'constant' 'descend']", "steps": 800, "seconds": 40.0, "target_pose_error_max": 1.4210854715202004e-14, "contacts": []}
+{"split": "train", "route": 1882, "mode": "['smooth_curve' 'variable' 'sinusoid']", "steps": 800, "seconds": 40.0, "target_pose_error_max": 1.1234667099445444e-14, "contacts": []}
+{"split": "train", "route": 3534, "mode": "['multi_turn' 'variable' 'rise']", "steps": 800, "seconds": 40.0, "target_pose_error_max": 1.464821375527116e-14, "contacts": []}
+{"split": "train", "route": 391, "mode": "['s_curve' 'variable' 'sinusoid']", "steps": 800, "seconds": 40.0, "target_pose_error_max": 1.4458497151625688e-14, "contacts": []}

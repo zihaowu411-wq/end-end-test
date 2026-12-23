@@ -1,0 +1,110 @@
+{
+  "summary": {
+    "episodes": 100,
+    "passed": 100,
+    "complete": 100,
+    "collisions": 0,
+    "bounds": 0,
+    "altitude": 0,
+    "visible_frames": 38441,
+    "tracked_frames": 38441,
+    "outside_frames": 38627,
+    "clear_frames": 38441,
+    "metric": "horizontal_distance_clear_v2",
+    "tracking": 1.0,
+    "visibility": 1.0,
+    "coverage": 1.0,
+    "legacy": 0.76882,
+    "smooth_occ": 0.015833686369362405,
+    "smooth_all": 0.016051810273382275,
+    "jumps_per_episode": 0.0,
+    "planned": 146,
+    "exits": 146,
+    "regained": 146,
+    "recovery": 1.0,
+    "recovery_of_plan": 1.0,
+    "delay_s": 0.5996575342465753,
+    "missing_tracking": 0,
+    "behind_rate": 1.0,
+    "rear_position_rate": 0.70184
+  },
+  "by_length": {
+    "2.0": {
+      "planned": 53,
+      "exits": 53,
+      "regained": 53,
+      "mean_hidden_s": 2.75,
+      "mean_delay_s": 0.6386792452830189,
+      "mean_exit_to_clear_s": 0.6386792452830189,
+      "first_clear": 53,
+      "first_valid": 53,
+      "first_seen": 53,
+      "censored": 0
+    },
+    "3.0": {
+      "planned": 46,
+      "exits": 46,
+      "regained": 46,
+      "mean_hidden_s": 3.993478260869565,
+      "mean_delay_s": 0.6021739130434782,
+      "mean_exit_to_clear_s": 0.6021739130434782,
+      "first_clear": 46,
+      "first_valid": 46,
+      "first_seen": 46,
+      "censored": 0
+    },
+    "4.0": {
+      "planned": 47,
+      "exits": 47,
+      "regained": 47,
+      "mean_hidden_s": 5.287234042553192,
+      "mean_delay_s": 0.5531914893617021,
+      "mean_exit_to_clear_s": 0.5531914893617021,
+      "first_clear": 47,
+      "first_valid": 47,
+      "first_seen": 47,
+      "censored": 0
+    }
+  },
+  "all_lengths": {
+    "planned": 146,
+    "exits": 146,
+    "regained": 146,
+    "mean_hidden_s": 3.9585616438356164,
+    "mean_delay_s": 0.5996575342465753,
+    "mean_exit_to_clear_s": 0.5996575342465753,
+    "first_clear": 146,
+    "first_valid": 146,
+    "first_seen": 146,
+    "censored": 0
+  },
+  "max_reward_diff": 2.220446049250313e-16,
+  "mean_distance_m": 2.865894426504544,
+  "mean_error_m": 0.062476645893871266,
+  "mean_yaw_deg": 10.854607182962676,
+  "mean_blocked_error": 0.15064947486154612,
+  "max_blocked_error": 0.6327975905701724,
+  "totals": {
+    "frames": 50000,
+    "blocked": 11559,
+    "hidden_valid": 11559,
+    "clear": 38441,
+    "visible": 38441,
+    "tracked": 38441,
+    "lost_clear": 0,
+    "bad_distance": 0,
+    "miss_post1": 0,
+    "bad_frames": 0
+  },
+  "failed": [],
+  "by_count": {
+    "1": [
+      54,
+      54
+    ],
+    "2": [
+      46,
+      46
+    ]
+  }
+}

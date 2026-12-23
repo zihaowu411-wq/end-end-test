@@ -1,0 +1,71 @@
+{
+  "status": "FOUR_STATIC_PREVIEWS_VERIFIED",
+  "duration_s": 40,
+  "sample_interval_s": 0.05,
+  "count": 4,
+  "source_hashes_unchanged": true,
+  "records": [
+    {
+      "index": 0,
+      "seed": 2730000,
+      "mode": [
+        "straight",
+        "constant",
+        "level"
+      ],
+      "center": [
+        0,
+        23.5
+      ],
+      "minimum_clearance": 2.6362083233206213,
+      "attempts": 2
+    },
+    {
+      "index": 1,
+      "seed": 2730001,
+      "mode": [
+        "small_turn",
+        "variable",
+        "descend"
+      ],
+      "center": [
+        0,
+        0
+      ],
+      "minimum_clearance": 1.7925857307382764,
+      "attempts": 62
+    },
+    {
+      "index": 2,
+      "seed": 2730002,
+      "mode": [
+        "large_turn",
+        "constant",
+        "sinusoid"
+      ],
+      "center": [
+        0,
+        -23.5
+      ],
+      "minimum_clearance": 1.3514009807178868,
+      "attempts": 1
+    },
+    {
+      "index": 3,
+      "seed": 2730003,
+      "mode": [
+        "smooth_curve",
+        "constant",
+        "level"
+      ],
+      "center": [
+        23.5,
+        23.5
+      ],
+      "minimum_clearance": 1.6700592721736673,
+      "attempts": 14
+    }
+  ],
+  "sha256": "4e08c9d5711b74e068319a72fd325896de866c4687814fd0161c87cdb52e16ee",
+  "scope": "Static-only previews, not a completed train/validation/test bank. Sample and midpoint checks only; no physical collision guarantee or simulator or tracking execution."
+}

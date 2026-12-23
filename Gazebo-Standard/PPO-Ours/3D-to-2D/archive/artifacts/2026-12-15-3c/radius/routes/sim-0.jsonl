@@ -1,0 +1,5 @@
+{"start": 0, "radius_m": 3.0, "turn_deg": -90.0, "through": true, "length_m": 6.5, "enter": 85, "exit": 258, "clearance_m": 0.043214238736715704}
+{"start": 2000, "radius_m": 2.25, "turn_deg": 90.0, "through": true, "length_m": 7.5, "enter": 84, "exit": 278, "clearance_m": 0.04210322792417698}
+{"start": 2735, "radius_m": 2.25, "turn_deg": -90.0, "through": false, "length_m": 6.0, "enter": null, "exit": null, "clearance_m": 0.038759973867419584}
+{"start": 4284, "radius_m": 1.5, "turn_deg": 64.48400163333706, "through": true, "length_m": 4.5, "enter": 1503, "exit": 1613, "clearance_m": 0.04320321238148456}
+{"start": 6284, "radius_m": 1.5, "turn_deg": 90.0, "through": true, "length_m": 7.5, "enter": 863, "exit": 1051, "clearance_m": 0.03879180157279011}

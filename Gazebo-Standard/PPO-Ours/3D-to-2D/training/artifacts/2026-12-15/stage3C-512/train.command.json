@@ -1,0 +1,16 @@
+[
+  "/opt/gazebo-visual-tracking/venv/bin/python",
+  "-u",
+  "run_course.py",
+  "train",
+  "--stage",
+  "3C-rgb",
+  "--model",
+  "/root/autodl-tmp/results/ground-stage3B-rgb-arc-256-LO6S4vxO/stage3/final.zip",
+  "--output",
+  "/root/autodl-tmp/results/ground-stage3C-rgb-tight-512-GrIWsf2T/stage3",
+  "--updates",
+  "512",
+  "--seed",
+  "17"
+]

@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "no_simulator_steps": true,
+  "model_and_optimizer": true,
+  "adam_entries": 25,
+  "loaded_cuda_adam_step_works": true,
+  "bytes": 3895876,
+  "sha256": "089d7f84ffef44f871a75901e3cccfdfc749a31465ceef53e6e50d767d257158"
+}

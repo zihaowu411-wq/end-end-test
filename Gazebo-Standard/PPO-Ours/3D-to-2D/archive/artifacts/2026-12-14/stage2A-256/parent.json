@@ -1,0 +1,7 @@
+{
+  "model": "/root/autodl-tmp/results/ground-stage1-heading-128-1H6CfBK6/stage1/final.zip",
+  "sha256": "4ea768a86b3a156b26904ab43f147e26ada95d1d1526bc25e7edc5c5a880de18",
+  "steps": 786432,
+  "start_update": 384,
+  "added_updates": 256
+}

@@ -1,0 +1,24 @@
+{
+  "stage": 3,
+  "seed": 2,
+  "steps": 2400,
+  "altitude_max_error": 0.0,
+  "min_vertical_clearance": 1.8000000000000003,
+  "target_minimum_ground_clearance": 0.19328742129621468,
+  "tunnel_steps": 179,
+  "tunnel_occlusion_steps": 174,
+  "visible_steps_after_tunnel": 2153,
+  "mean_error": 0.001118221729799715,
+  "red_pixels_in_preview": null,
+  "tunnel_modes": [
+    "bypass",
+    "bypass",
+    "through",
+    "through",
+    "bypass"
+  ],
+  "visited_tunnels": [
+    2,
+    3
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "smoke": false,
+  "count": 100,
+  "ppo": {
+    "success": 0.46,
+    "safe_complete": 0.99,
+    "etr": 0.796875,
+    "visible": 0.9048333333333334,
+    "occluded": 0.0,
+    "gap_mae_m": 0.3182428029405296,
+    "altitude_mae_m": 0.32943216846143586,
+    "collision": 0,
+    "boundary": 0.01,
+    "distance_event": 0,
+    "early_stop": 0.01,
+    "steps": 239.84
+  },
+  "dvat": {
+    "success": 0.06,
+    "safe_complete": 0.8,
+    "etr": 0.6262916666666667,
+    "visible": 0.9228333333333333,
+    "occluded": 0.0,
+    "gap_mae_m": 0.39010080512275286,
+    "altitude_mae_m": 0.12551782418107743,
+    "collision": 0.02,
+    "boundary": 0.17,
+    "distance_event": 0.01,
+    "early_stop": 0.2,
+    "steps": 224.54
+  },
+  "models": {
+    "ppo": {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-ppo/final.zip",
+      "sha256": "2802f8cbbab855f9c88cab736ad2263399102a03a97376b7af00e79d84be4a1f"
+    },
+    "dvat": {
+      "model": "/root/autodl-tmp/results/gz-citysim-curriculum-20261222/train-dvat/step-0001048560/actor.pt",
+      "sha256": "7e67052a0f6e8dc19420377bcc3ca18b3a34a76bdda6e8468d2c9a1a2b208222"
+    }
+  }
+}

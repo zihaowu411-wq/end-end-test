@@ -1,0 +1,7 @@
+{
+  "stage": "2B",
+  "model": "/root/autodl-tmp/results/ground-stage2B-heading-256-BeODz0DP/stage2/final.zip",
+  "sha256": "38b6b2c3629d92ba26afc2267d2a9fd123f585124337bec5b4034b25cac000e4",
+  "steps": 1835008,
+  "source": "829a92cc7a6e52e3ae9de13f3ce304695434614f"
+}

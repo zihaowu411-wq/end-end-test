@@ -1,0 +1,9 @@
+{
+  "split": "test",
+  "route": 19,
+  "mode": "['large_turn' 'variable' 'sinusoid']",
+  "steps": 800,
+  "seconds": 40.0,
+  "target_pose_error_max": 7.119291619286993e-15,
+  "contacts": []
+}

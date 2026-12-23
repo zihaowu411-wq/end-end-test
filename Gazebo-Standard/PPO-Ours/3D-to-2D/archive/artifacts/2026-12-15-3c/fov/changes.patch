@@ -1,0 +1,165 @@
+diff --git a/projects/3d-to-2d/course_select.py b/projects/3d-to-2d/course_select.py
+index 7323687..fb5692d 100644
+--- a/projects/3d-to-2d/course_select.py
++++ b/projects/3d-to-2d/course_select.py
+@@ -11,7 +11,7 @@ project=Path(__file__).resolve().parent
+ 
+ def digest(path):return hashlib.sha256(path.read_bytes()).hexdigest()
+ 
+-def run(job,stage,model,dest,seed,n,workers):
++def run(job,stage,model,dest,seed,n,workers,*,recover_fov=False):
+     dest.mkdir(parents=True,exist_ok=True)
+     def part(args):
+         s,count=args
+@@ -20,12 +20,15 @@ def run(job,stage,model,dest,seed,n,workers):
+             if (folder/'evaluation.json').is_file():
+                 meta=json.loads((folder/'config.json').read_text())
+                 assert meta['stage']==stage and Path(meta['model'])==model and meta['seed']==s and meta['episodes']==count
++                if meta.get('recover_fov',False) != recover_fov:
++                    continue
+                 if stage in REAR_STAGES and meta.get('tracking_metric')!=RANGE_METRIC:
+                     continue
+                 return folder/'trace.csv'
+             if folder.exists():continue
+             cmd=[sys.executable,'-u','run_course.py','evaluate','--stage',stage,'--model',str(model),
+                  '--output',str(folder),'--seed',str(s),'--episodes',str(count)]
++            if recover_fov:cmd.append('--recover-fov')
+             with folder.with_suffix('.log').open('w') as log:
+                 proc=subprocess.run(cmd,cwd=project,stdout=log,stderr=subprocess.STDOUT)
+             if proc.returncode==0 and (folder/'evaluation.json').exists():return folder/'trace.csv'
+diff --git a/projects/3d-to-2d/ground_tracking_env.py b/projects/3d-to-2d/ground_tracking_env.py
+index bd702fd..2bed6f7 100644
+--- a/projects/3d-to-2d/ground_tracking_env.py
++++ b/projects/3d-to-2d/ground_tracking_env.py
+@@ -356,7 +356,15 @@ class GroundVehicleTracking(GazeboTracking):
+         return self.observation(), reward, failed, finished and not failed, info
+ 
+ 
++    recover_fov = False  # opt-in for the mixed 3C pilot only
++
+     def base_reward(self, info):
++        if (self.recover_fov and self.task_stage == STAGE_3C_RGB
++                and not info["reward_in_fov"] and not info["failed"]):
++            # Ground-plane error between roof centre and the camera aim point.
++            # Monotone, bounded in [-LOST_PENALTY, 0], no valid-frame bonus.
++            ratio = info["view_error_m"] / self.nominal_lead_m
++            return -LOST_PENALTY + LOST_PENALTY / (1. + ratio**2)
+         if self.task_stage in PROJECTED_TUNNELS:
+             return ground_tracking_reward(info["tracking_error_m"], info["reward_in_fov"], info["failed"],
+                                           center_score=info["reward_center_score"],
+diff --git a/projects/3d-to-2d/run_course.py b/projects/3d-to-2d/run_course.py
+index 4511ce1..0f9f0eb 100644
+--- a/projects/3d-to-2d/run_course.py
++++ b/projects/3d-to-2d/run_course.py
+@@ -55,6 +55,8 @@ class Progress(BaseCallback):
+         self.last=deque(maxlen=40)
+         self.lst=np.zeros((ENV_COUNT,7))
+         self.seen=0
++        self.out_frames=0
++        self.out_steps_gain=0.
+ 
+     def _on_training_start(self):
+         self.begin=time.monotonic()
+@@ -62,6 +64,9 @@ class Progress(BaseCallback):
+ 
+     def _on_step(self):
+         for k,(row,done) in enumerate(zip(self.locals['infos'],self.locals['dones'])):
++            if not row.get("reward_in_fov", True) and not row['failed']:
++                self.out_frames+=1
++                self.out_steps_gain+=float(self.locals['rewards'][k])+row['smooth_penalty']+LOST_PENALTY
+             clear=row['clear_los']
+             self.lst[k]+=(clear,row['visible_los'],row['tracked_los'],row['valid'],not clear,
+                           row['delta_v_mps']*(not clear),row['geometric_reward_active'])
+@@ -84,6 +89,7 @@ class Progress(BaseCallback):
+         self.model.save(tmp)
+         os.replace(tmp,name)
+         rec=dict(update=n,added=added,episodes=self.seen,fps=round(added/(time.monotonic()-self.begin),1))
++        rec.update(out_frames=self.out_frames,out_gain=self.out_steps_gain)
+         if self.last:
+             c,v,t,g,p,occ,d,geo,o=np.mean(self.last,axis=0)
+             rec.update(complete=c,visibility=v/o if o else None,tracking=t/o if o else None,legacy_valid=g,passed=p,
+@@ -127,7 +133,7 @@ def init_rear_from_xy(path, env, seed, device):
+ 
+ 
+ def train(a):
+-    env=SubprocVecEnv([partial(create_environment,a.output/f'sim-{i}',a.stage)
++    env=SubprocVecEnv([partial(create_environment,a.output/f'sim-{i}',a.stage,recover_fov=a.recover_fov)
+                         for i in range(ENV_COUNT)],start_method='spawn')
+     try:
+         if a.init_from_xy:
+@@ -155,7 +161,10 @@ if __name__=='__main__':
+     parser.add_argument('--updates',type=int)
+     parser.add_argument('--init-from-xy',action='store_true',
+                         help='Warm start a rear-follow stage from a two-output ground policy (new Adam)')
++    parser.add_argument('--recover-fov',action='store_true',help='Use aim-point error outside the 3C camera FOV')
+     a=parser.parse_args()
++    if a.recover_fov and a.stage != STAGE_3C_RGB:
++        parser.error('--recover-fov requires 3C-rgb')
+     if a.init_from_xy and (a.mode!='train' or a.stage not in REAR_STAGES):
+         parser.error('--init-from-xy is only valid when training a rear-follow stage')
+     if not a.model.is_file():parser.error('checkpoint missing')
+@@ -196,6 +205,9 @@ if __name__=='__main__':
+                               joint_overlap_m=ARC_JOINT_M, solid_obstacles=7)
+             reward.update(version="stage2a_heading_433", visibility_gate="body_in_fov_ignore_occlusion",
+                           center_point="roof", valid_condition="in_fov_and_horizontal_range", tunnel=None)
++        if a.recover_fov:
++            reward.update(version="stage3c_fov_recovery_v1", lost_rule="-p+p/(1+(view_error_m/lead_m)^2)",
++                          lead_m=optical_lead_m(altitude_for(a.stage)))
+         config.update(reward=reward)
+     (a.output/'config.json').write_text(json.dumps(config,default=str,indent=2))
+     torch.set_num_threads(2 if a.mode=='train' else 1)
+diff --git a/projects/3d-to-2d/run_ground.py b/projects/3d-to-2d/run_ground.py
+index ac9e5d7..a20b952 100644
+--- a/projects/3d-to-2d/run_ground.py
++++ b/projects/3d-to-2d/run_ground.py
+@@ -22,8 +22,10 @@ from tracking_env import GAMMA
+ from train import FollowingCNN, GAE_LAMBDA, Progress
+ 
+ 
+-def create_environment(directory, stage):
+-    return Monitor(GroundVehicleTracking(directory, stage),
++def create_environment(directory, stage, *, recover_fov=False):
++    env = GroundVehicleTracking(directory, stage)
++    env.recover_fov = recover_fov
++    return Monitor(env,
+                    info_keywords=("episode_valid_rate", "collision", "outside"))
+ 
+ 
+@@ -77,6 +79,7 @@ def train_model(args):
+ def evaluate_model(args):
+     model = RecurrentPPO.load(args.model, device="cpu")
+     env = GroundVehicleTracking(args.output/"sim", args.stage)
++    env.recover_fov = getattr(args, 'recover_fov', False)
+     results=[]
+     try:
+         if env.observation_space != model.observation_space or env.action_space != model.action_space:
+diff --git a/projects/3d-to-2d/test_stage3c.py b/projects/3d-to-2d/test_stage3c.py
+index f4cb838..5dd2a0e 100644
+--- a/projects/3d-to-2d/test_stage3c.py
++++ b/projects/3d-to-2d/test_stage3c.py
+@@ -111,9 +111,25 @@ class MixedCourseTest(unittest.TestCase):
+         self.assertEqual(turns,{-1,1})
+         self.assertEqual(sides,{-1,1})
+ 
++    def test_recovery_only_out_of_fov(self):
++        env=object.__new__(GroundVehicleTracking)
++        env.task_stage=STAGE_3C_RGB
++        env.nominal_lead_m=optical_lead_m(4.8)
++        row=dict(reward_in_fov=False,failed=False,reward_center_score=0.,
++                 yaw_error_rad=0.,tracking_error_m=0.,view_error_m=3.)
++        self.assertEqual(env.base_reward(row),-.15)
++        env.recover_fov=True
++        values=[env.base_reward(dict(row,view_error_m=x)) for x in (12.,6.,3.)]
++        self.assertTrue(-.15 < values[0] < values[1] < values[2] < 0.)
++        self.assertEqual(env.base_reward(dict(row,failed=True)),-5.)
++        self.assertEqual(env.base_reward(dict(row,reward_in_fov=True,reward_center_score=1.)),1.)
++        env.task_stage='3B-rgb'
++        self.assertEqual(env.base_reward(row),-.15)
++
+     def test_unchanged_occluded_reward(self):
+         r=self.route(317)
+         env=object.__new__(GroundVehicleTracking)
++        env.recover_fov=True
+         lead=optical_lead_m(4.8)
+         env.__dict__.update(task_stage=STAGE_3C_RGB,route=r,spawn_z=4.8,
+                             arena_size=(40.,40.),rear_follow=True,nominal_lead_m=lead,

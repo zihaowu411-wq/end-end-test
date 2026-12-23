@@ -1,0 +1,18 @@
+0 diff pct 3.544 common 0.999 gain 1.004 explained by scaling 0.0126
+1 diff pct 5.165 common 0.995 gain 1.0458 explained by scaling 0.7877
+3 diff pct 14.561 common 0.994 gain 1.1256 explained by scaling 0.7437
+5 diff pct 19.051 common 0.994 gain 1.1658 explained by scaling 0.757
+6 diff pct 19.567 common 0.994 gain 1.171 explained by scaling 0.7635
+8 diff pct 13.712 common 0.952 gain 1.0846 explained by scaling 0.3809
+9 diff pct 14.965 common 0.925 gain 1.1083 explained by scaling 0.5239
+temporal trajectory
+0 -0.381
+4 -0.26
+8 0.0
+14 0.348
+15 0.453
+16 0.518
+20 0.763
+22 0.524
+26 0.703
+30 1.0

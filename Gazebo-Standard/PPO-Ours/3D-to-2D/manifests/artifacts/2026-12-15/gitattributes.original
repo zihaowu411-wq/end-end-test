@@ -1,0 +1,2 @@
+# Keep the exact archived bytes when checking out on Windows.
+* -text whitespace=cr-at-eol,-blank-at-eof

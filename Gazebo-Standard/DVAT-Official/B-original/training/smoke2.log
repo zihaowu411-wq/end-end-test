@@ -1,0 +1,5 @@
+Using cuda device
+Logging to /root/autodl-tmp/results/dvat-official-b-native-20261221-seed17/smoke2
+SAC learn 0 4 reset True
+Saved step-0000000004
+Smoke passed. No performance estimate.

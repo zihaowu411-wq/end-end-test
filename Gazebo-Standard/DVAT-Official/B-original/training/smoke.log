@@ -1,0 +1,41 @@
+Process SpawnProcess-1:
+Traceback (most recent call last):
+  File "/usr/lib/python3.10/multiprocessing/process.py", line 314, in _bootstrap
+    self.run()
+  File "/usr/lib/python3.10/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+  File "/root/autodl-tmp/repos/dvat-official-p72UTN5t/vendor/stable_baselines3/common/vec_env/subproc_vec_env.py", line 29, in _worker
+    env = _patch_env(env_fn_wrapper.var())
+  File "/root/autodl-tmp/results/dvat-official-b-native-20261221-seed17/projects/d-vat-official-c2/dvat/environment.py", line 104, in make_env
+    import tracking_env as base
+  File "/root/autodl-tmp/results/dvat-official-b-native-20261221-seed17/smoke/snapshot/gazebo-occlusion-one-pillar/visual-tracking/tracking_env.py", line 18, in <module>
+    from gz.msgs10.contacts_pb2 import Contacts
+  File "/usr/lib/python3/dist-packages/gz/msgs10/contacts_pb2.py", line 14, in <module>
+    from gz.msgs import header_pb2 as gz_dot_msgs_dot_header__pb2
+  File "/usr/lib/python3/dist-packages/gz/msgs10/header_pb2.py", line 14, in <module>
+    from gz.msgs import time_pb2 as gz_dot_msgs_dot_time__pb2
+  File "/usr/lib/python3/dist-packages/gz/msgs10/time_pb2.py", line 36, in <module>
+    _descriptor.FieldDescriptor(
+  File "/opt/gazebo-visual-tracking/venv/lib/python3.10/site-packages/google/protobuf/descriptor.py", line 679, in __new__
+    _message.Message._CheckCalledFromGeneratedFile()
+TypeError: Descriptors cannot be created directly.
+If this call came from a _pb2.py file, your generated code is out of date and must be regenerated with protoc >= 3.19.0.
+If you cannot immediately regenerate your protos, some other possible workarounds are:
+ 1. Downgrade the protobuf package to 3.20.x or lower.
+ 2. Set PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python (but this will use pure-Python parsing and will be much slower).
+
+More information: https://developers.google.com/protocol-buffers/docs/news/2022-05-06#python-updates
+Traceback (most recent call last):
+  File "/root/autodl-tmp/results/dvat-official-b-native-20261221-seed17/projects/d-vat-official-c2/train.py", line 159, in <module>
+    main()
+  File "/root/autodl-tmp/results/dvat-official-b-native-20261221-seed17/projects/d-vat-official-c2/train.py", line 113, in main
+    env = VecMonitor(SubprocVecEnv(workers, start_method="spawn"), str(out / "monitor.csv"),
+  File "/root/autodl-tmp/repos/dvat-official-p72UTN5t/vendor/stable_baselines3/common/vec_env/subproc_vec_env.py", line 127, in __init__
+    observation_space, action_space = self.remotes[0].recv()
+  File "/usr/lib/python3.10/multiprocessing/connection.py", line 250, in recv
+    buf = self._recv_bytes()
+  File "/usr/lib/python3.10/multiprocessing/connection.py", line 414, in _recv_bytes
+    buf = self._recv(4)
+  File "/usr/lib/python3.10/multiprocessing/connection.py", line 379, in _recv
+    chunk = read(handle, remaining)
+ConnectionResetError: [Errno 104] Connection reset by peer

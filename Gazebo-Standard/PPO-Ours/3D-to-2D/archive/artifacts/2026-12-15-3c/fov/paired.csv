@@ -1,0 +1,17 @@
+seed,old_passed,old_steps,old_tracking,old_visibility,old_out_of_bounds,old_lost_s,old_in_s,old_back_s,old_outside,new_passed,new_steps,new_tracking,new_visibility,new_out_of_bounds,new_lost_s,new_in_s,new_back_s,new_outside
+48000,True,2000,1.0,1.0,False,,,,0,True,2000,1.0,1.0,False,,,,0
+48001,True,2000,1.0,1.0,False,,,,0,True,2000,1.0,1.0,False,,,,0
+48002,True,2000,1.0,1.0,False,,,,0,True,2000,1.0,1.0,False,,,,0
+48003,True,2000,1.0,1.0,False,,,,0,True,2000,1.0,1.0,False,,,,0
+48004,False,1262,0.1329608938547486,0.1329608938547486,True,15.5,,,953,False,1256,0.13370786516853933,0.13370786516853933,True,15.45,,,948
+48005,False,1835,0.8972602739726028,0.8972602739726028,True,81.35,,,209,False,1835,0.8973305954825462,0.8973305954825462,True,81.45,,,207
+48006,True,2000,1.0,1.0,False,,,,0,True,2000,1.0,1.0,False,,,,0
+48007,True,2000,1.0,1.0,False,,,,0,True,2000,1.0,1.0,False,,,,0
+48008,False,969,0.280437756497948,0.280437756497948,True,19.0,,,590,False,968,0.2808219178082192,0.2808219178082192,True,19.05,,,588
+48009,True,2000,1.0,1.0,False,,,,0,True,2000,1.0,1.0,False,,,,0
+48010,True,2000,1.0,1.0,False,,,,0,True,2000,1.0,1.0,False,,,,0
+48011,False,1560,0.7262521588946459,0.7262521588946459,True,60.2,,,357,False,1558,0.7275086505190311,0.7275086505190311,True,60.2,,,355
+48012,True,2000,1.0,1.0,False,,,,0,True,2000,1.0,1.0,False,,,,0
+48013,True,2000,1.0,1.0,False,,,,0,True,2000,1.0,1.0,False,,,,0
+48014,True,2000,1.0,1.0,False,,,,0,True,2000,1.0,1.0,False,,,,0
+48015,True,2000,1.0,1.0,False,,,,0,True,2000,1.0,1.0,False,,,,0

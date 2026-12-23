@@ -1,0 +1,1845 @@
+{
+  "executed_source_commit": "8b88dd071cc9538a534756d5309801990ff928f3",
+  "files": [
+    {
+      "path": "reports/cityenviron-b-archive-restore-test-1/report.json",
+      "bytes": 242,
+      "sha256": "34dfba0d3b3223b1d98eef6611acdae2f3fec23d29b1e2c01b918a5178cddef3"
+    },
+    {
+      "path": "reports/cityenviron-b-checkpoint-callback-repair-test-1/report.json",
+      "bytes": 202,
+      "sha256": "24d0ba5fb9bc5f27a173d8954a11ddac96026245680766310fa0e442ce0c5197"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n-12-e-12.npz",
+      "bytes": 3584,
+      "sha256": "ea9f68803808f1101983778d06664f850ab1e2906cede672c66346a14788083a"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n-12-e-4.npz",
+      "bytes": 3573,
+      "sha256": "f112e93a8d4428c230fed40d939223a64b59ca48ae213765c94a0de3ee5a5125"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n-12-e12.npz",
+      "bytes": 3926,
+      "sha256": "c5250f0afbb5b2011ea0762ef72aa1cb6d31bf2b3d803fcaf2ef59ecec80196e"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n-12-e4.npz",
+      "bytes": 4030,
+      "sha256": "56a87b15724c31416b48275472d3fc3f8d85e6b4fbe67b51a724f54b0b9d1657"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n-4-e-12.npz",
+      "bytes": 3488,
+      "sha256": "ae1769ea7cc7393837ae3c54b0206603dd5faeb3cc240659a10a04f3c81e4132"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n-4-e-4.npz",
+      "bytes": 3545,
+      "sha256": "0362b9bd6e3e67bf389f98da99f651533955336fbadf28289c1568693d17c39f"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n-4-e12.npz",
+      "bytes": 3857,
+      "sha256": "641188b721e0255f260b51c756e78b151cec93678e6f595d2072f09d3f1fe8f9"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n-4-e4.npz",
+      "bytes": 3799,
+      "sha256": "35dba3d251bb139ca8761f22d1a317e7df6d0c649bec766005a9198589e12508"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n12-e-12.npz",
+      "bytes": 3753,
+      "sha256": "b5b36f2455f23c48df144a7fb93988c6141c98a248f36c37eb832292cba454d1"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n12-e-4.npz",
+      "bytes": 6241,
+      "sha256": "8ec8b41aa1d1297af1a579eeb31a1efdd00cf3562bd679cec00db3b7804dd1a5"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n12-e12.npz",
+      "bytes": 7796,
+      "sha256": "1104d05120219e05cfac3becf34ba79cabef52edb6e495ea20b7dc59f4c2731f"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n12-e4.npz",
+      "bytes": 9477,
+      "sha256": "d163d71e087bf826a8c0d875a19a99db4e4160e47df572ae5db958d3c05de060"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n4-e-12.npz",
+      "bytes": 3606,
+      "sha256": "6ce04c78bafee34ee4b6e00825b5c54f37fc47268f4054a1c712a482d458f357"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n4-e-4.npz",
+      "bytes": 2969,
+      "sha256": "55fa7ce6973ecb2c1859e5d2a130df2057b971c824059272fd283413a098fe62"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n4-e12.npz",
+      "bytes": 4728,
+      "sha256": "764096304ca133e69b153b562f06d8d4dafbaf220b57396615be48c6d1ed2b8f"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-0-n4-e4.npz",
+      "bytes": 3348,
+      "sha256": "9259c0d1317729324172698b5613d1c67be7a9071cb5f7a5a582cf365739f924"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n-12-e-12.npz",
+      "bytes": 3940,
+      "sha256": "49fc3bd741d64e426a02182e439a3ca613905e6e5bc085c1fcfe698b6dfacab9"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n-12-e-4.npz",
+      "bytes": 3136,
+      "sha256": "06d68becd131edbf3d8c76029e9c0060fae9d4bcb9ab27211a199b199bde4c4a"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n-12-e12.npz",
+      "bytes": 2729,
+      "sha256": "9a8d76da2fa1ddc715c1d99738b2eda4276ac6fbbd721b69150b0376ab1424d3"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n-12-e4.npz",
+      "bytes": 2729,
+      "sha256": "2f09a244357cf0389e3a055b58c50bb707d9a66c04056033c25e1422915ff353"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n-4-e-12.npz",
+      "bytes": 4073,
+      "sha256": "78d0c94239d79772f6a3ab55725d26f146c4595fd24650661fbc8375dc0681cc"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n-4-e-4.npz",
+      "bytes": 3212,
+      "sha256": "a08e2f9a1067ef3d7410bf69d62f6c35d51fafb7d64a006fb11479bf8be184b2"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n-4-e12.npz",
+      "bytes": 2294,
+      "sha256": "baaf5ade8b4df65a517bdecaaf13076946202ba344b3fc2f5ffaf0b179e7b982"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n-4-e4.npz",
+      "bytes": 2294,
+      "sha256": "6d951b817ac7d77d1cf99ffe7f136451c5a86ce9fc041e3033f9da3e9e0a76d6"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n12-e-12.npz",
+      "bytes": 3017,
+      "sha256": "59fd767ca56d5074460c501e5c30dbb8e8532cb74db5b204d9ca870fd5ab5704"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n12-e-4.npz",
+      "bytes": 2545,
+      "sha256": "98f30b5600a11f4b0610133a8065cd9bd17d77ca496c8bd48ef95254b358b7ad"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n12-e12.npz",
+      "bytes": 2729,
+      "sha256": "55596ce80d1efa8aadea3dd8be4f75f91badda6e922d21d37d11eef41997713a"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n12-e4.npz",
+      "bytes": 2729,
+      "sha256": "83bb78c8fd73021084d45acf8305517204fe8db8e75ece8289b8ec72f142ee1e"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n4-e-12.npz",
+      "bytes": 3262,
+      "sha256": "4f051c573a56cd603bc7c406f17c0c1ce5c83e7fecb4205ea9d257dc03e8ea00"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n4-e-4.npz",
+      "bytes": 2492,
+      "sha256": "2a7da74fe3ea03ca0433da2d750400e1312dee3cbdefad2bdce3f18241e77f26"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n4-e12.npz",
+      "bytes": 2294,
+      "sha256": "2b30f026af0d7b52773ffa569fcce6e24183f990f7ea60c75cf6851dc98e8b92"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-1-n4-e4.npz",
+      "bytes": 2294,
+      "sha256": "2fa52cd5677c99ceef36e880f7c964b2dd861523ef03de26a21d65c99892754b"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n-12-e-12.npz",
+      "bytes": 3939,
+      "sha256": "d8e4fb39ba6400fca891f04a10538799150b3eb18a36b28d98a3c31654f1a4ed"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n-12-e-4.npz",
+      "bytes": 2785,
+      "sha256": "7ee3b097da30805ae0b617ba4ac8f7ff4c21a3a45fd3a947ac17c8aad00307bb"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n-12-e12.npz",
+      "bytes": 2434,
+      "sha256": "d886b11318dcfef84dac078b4b87b18fe1a94b3b0dc50a2efba9801026755641"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n-12-e4.npz",
+      "bytes": 2703,
+      "sha256": "478b21257044b3ccc2f9a9269adfe3f55563539dc35e652add890b715a8706cc"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n-4-e-12.npz",
+      "bytes": 2461,
+      "sha256": "78e37994991b36ea41ccfac6860a0353600c823475358b8cfded8db2ea0c2888"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n-4-e-4.npz",
+      "bytes": 2046,
+      "sha256": "93a260155eff1c18555677d9955df8c41bcaa531638a967c3173a2d71d43c191"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n-4-e12.npz",
+      "bytes": 3090,
+      "sha256": "bdf8e1fa3b32ac092d7227bd17055c4881e7b600b9f3d6ac1d7150c8edee7c75"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n-4-e4.npz",
+      "bytes": 2698,
+      "sha256": "ab2e3348e9952597835744e4bbf2612d3ed4eba86fcc63a3aa70233049809255"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n12-e-12.npz",
+      "bytes": 2082,
+      "sha256": "34661cef2858108206fc69b31d038a864b658425b08e0460a2024a568c9c5c9f"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n12-e-4.npz",
+      "bytes": 1748,
+      "sha256": "419598f2ae2a9d8cc1e42f28fb0463f56f55541c3bfff14714b6a7de8e40d8c8"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n12-e12.npz",
+      "bytes": 1872,
+      "sha256": "acf6d95b9108783784cf0a0892153e191bcbacae3ab0d7bd025d1dbc66bd961b"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n12-e4.npz",
+      "bytes": 1734,
+      "sha256": "767284280d016a8f2cdc4ceec75cb6f72674b0a51d0fa2769cb2674859121161"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n4-e-12.npz",
+      "bytes": 2118,
+      "sha256": "ccaddda5d3396d12db057cf8befc9fac55d87bfc99b3c514322ff6c95cccdc8d"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n4-e-4.npz",
+      "bytes": 1749,
+      "sha256": "778b3f6c04e97c1b19d05fc21bb8c5e74b664f9418417d05bae112f958cc2c08"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n4-e12.npz",
+      "bytes": 2119,
+      "sha256": "e46cbe181ffa82a20c5fd77d027acbe974bf8304fdae77bf1f58aff8cec8e946"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-3-n4-e4.npz",
+      "bytes": 1734,
+      "sha256": "b70fb11d852b7427ee358296e9fbf8823441445782b89fdc6fcddb0e0b24766e"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n-12-e-12.npz",
+      "bytes": 2916,
+      "sha256": "924fc1eb91fdb2327a07658249d5ed698d78b9e4b41232dd07ad46d0fd2a2a55"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n-12-e-4.npz",
+      "bytes": 3100,
+      "sha256": "a1c24f4d864a2d42c9ea6df80e9fdb236bdb74ec8c335f7b50430e21a6e50c65"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n-12-e12.npz",
+      "bytes": 3078,
+      "sha256": "1a291abeaba6c3589fa9cd42eab3fbbe520c0a88db2b8ca18ef8c5c612f1656f"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n-12-e4.npz",
+      "bytes": 3288,
+      "sha256": "368397e122f3171e58c2ba9915f56060f18463a5f8526f178f8bd1c215c86924"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n-4-e-12.npz",
+      "bytes": 2500,
+      "sha256": "f3f93447fc561314d152610bac18ba27f25f251c8359f85261930023d558aa25"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n-4-e-4.npz",
+      "bytes": 2439,
+      "sha256": "00d0197b515bc088a936cbf7b95f92e0eaa91b870bdc238b3409b4950b2f8d70"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n-4-e12.npz",
+      "bytes": 3323,
+      "sha256": "7c95a98fb512f6635a074d991ecb7e14124129f970044a948844057accba11c2"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n-4-e4.npz",
+      "bytes": 2637,
+      "sha256": "3676dd193e8540c76e1a2a29198123c78babb80ce8381c7e95e1c5b34c64646e"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n12-e-12.npz",
+      "bytes": 1826,
+      "sha256": "c0da4a3c79d2ecc8a6e00c7b2686ef33664681d6fcaa5c04376ce953efbb39b0"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n12-e-4.npz",
+      "bytes": 1728,
+      "sha256": "ddf1b0c861514b7c3d09255913e6fc59337f98c69db91e9bbb30530cb5281ec5"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n12-e12.npz",
+      "bytes": 2853,
+      "sha256": "bad3ce0e05f1c825cff9ea186fa2edcd55bed71a7d1f2ea2a2183a9f9e6773dd"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n12-e4.npz",
+      "bytes": 2059,
+      "sha256": "35d02353e2f011d114fd9d2fa5cce8b69781922e50e8bbbe761ff9869ee44a56"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n4-e-12.npz",
+      "bytes": 3911,
+      "sha256": "0205fcb8e72bbc4414bdcac22b49bed0ef2824bd0cad04eb77e249c066a09ae1"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n4-e-4.npz",
+      "bytes": 4422,
+      "sha256": "3f87d6708fa825310e5ebd1e89b97975238823860c477114f3c9fc0270318ce9"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n4-e12.npz",
+      "bytes": 3035,
+      "sha256": "b0ae192e81c5804375f1eb7362f744e2e254a41a07f1b8d88eecbda35b68fedd"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/0-4-n4-e4.npz",
+      "bytes": 3569,
+      "sha256": "1dba6d0481f6003bcd8d1ab77addb8f52ed42c9e17f2d94b981957027e07a752"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n-12-e-12.npz",
+      "bytes": 8851,
+      "sha256": "58d124f938a949a8fca45a1ff278b3766f0e9131db469226b15a11794f7b2567"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n-12-e-4.npz",
+      "bytes": 11604,
+      "sha256": "19e1763b42d84342f94c1bb9261a9a4bceaf66a21bffd6e20328e587b2575267"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n-12-e12.npz",
+      "bytes": 9946,
+      "sha256": "c7fca55f1bc7f5226e21441659da09933232502ae70d9c947fa7abe91d2e722c"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n-12-e4.npz",
+      "bytes": 12675,
+      "sha256": "c0da197e26db2ccc224aaf3d8a0e339e292aed5f8e7d04874c7df68fc0ba1749"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n-4-e-12.npz",
+      "bytes": 6953,
+      "sha256": "7be49cbe6f989d35ce76f4573171cbe3ca9f5c8752ae72782d9b72ff39b14332"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n-4-e-4.npz",
+      "bytes": 10104,
+      "sha256": "ee2b97a6c3dffdd5d67d607cd9b744a31729812b502c5b922417f17ff3077971"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n-4-e12.npz",
+      "bytes": 9460,
+      "sha256": "89824f66299d6801ca3b02262f5d2a3c59c9470f9697811b11210dc4d066dec1"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n-4-e4.npz",
+      "bytes": 11350,
+      "sha256": "8201c4268ed420aa9e15f992e99efbeac9e60c37763b4ee01d655e5f169306e3"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n12-e-12.npz",
+      "bytes": 3549,
+      "sha256": "0bd31e1b8d7c3b9e24bc993ba39dcc0634f19debf103ac610c7356c31751c3ea"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n12-e-4.npz",
+      "bytes": 3787,
+      "sha256": "5d346819ff1fed0ae229e1bccb46a01e52a0f15c39628ff57f51fc89eef71ee7"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n12-e12.npz",
+      "bytes": 3625,
+      "sha256": "bd119502b317a4c04b28b5c75f5dc870d21099ac220560f1256c6a3808e1b559"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n12-e4.npz",
+      "bytes": 3674,
+      "sha256": "0ee1c9829426170dc9505a7221a664d9addb336205c4550d8664c877acac801f"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n4-e-12.npz",
+      "bytes": 3281,
+      "sha256": "17d036beee52b91488e5f6d338f746095d392967391be32012eb01942776e17a"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n4-e-4.npz",
+      "bytes": 7730,
+      "sha256": "0abfd0e04d142f202b3ea472627c4e92048b4cd5372a1fb69f6a96db03aa404f"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n4-e12.npz",
+      "bytes": 4646,
+      "sha256": "d82cf602f200b67ed7a72f4c58610193b9a714ead3a8d0e5d2b11e4e113d2bda"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-0-n4-e4.npz",
+      "bytes": 8623,
+      "sha256": "bf1e06eee6e701ae06030727d2f22cbba01a4d0a5f3ffe76d46718205bcdf7f1"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n-12-e-12.npz",
+      "bytes": 2238,
+      "sha256": "00daecab58ec3d5d01f6e25edfa7684602fb373c0107869db372b7e326c4d6a6"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n-12-e-4.npz",
+      "bytes": 3623,
+      "sha256": "8966c10ad9057fedf4313e5a552196703725642d0d09c8161caf40d0636f19f3"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n-12-e12.npz",
+      "bytes": 4782,
+      "sha256": "d91d1dbc636f3142d8cd7889c3b1f9d0af538a0ea51e49b6b6494d762ef3ef40"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n-12-e4.npz",
+      "bytes": 4785,
+      "sha256": "754ac46286298597442fd7ec37aa0ca98a655a039a0b37a56bf88c6839356d19"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n-4-e-12.npz",
+      "bytes": 2472,
+      "sha256": "0095ab3e7ddc391b4a997354233fdb3447264d9e2fd386089109b272adf53019"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n-4-e-4.npz",
+      "bytes": 3948,
+      "sha256": "9823d54cd984e0f4559762ec640087d63d453f24e0cf7917cbbd57f869355d7f"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n-4-e12.npz",
+      "bytes": 6274,
+      "sha256": "db40607eb9f5ebd8f894059b9eb1b1deb245b102aee219a047f2b4b2f2b2e59e"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n-4-e4.npz",
+      "bytes": 5213,
+      "sha256": "7fdb347ab9c1741fd8cf50ff3d66ca65d14a1fd1ad90dca2a942e1ffe8b2a5a9"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n12-e-12.npz",
+      "bytes": 3022,
+      "sha256": "6a87fc6c2f8aa8138cf36ede2221cd9788c3756a164a48da5b912504d47543ce"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n12-e-4.npz",
+      "bytes": 3752,
+      "sha256": "a38457b1ab4525e1c0c8c5d769f8c4a23bcdd78cea9cbcd59a7b2d8cd266cb96"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n12-e12.npz",
+      "bytes": 4017,
+      "sha256": "6b5b1dcf178e890063c7a6f6162cf765781a54c398b8afb286175bf6c653a686"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n12-e4.npz",
+      "bytes": 3855,
+      "sha256": "530537f392cf73668ade46520cdc1477f960eddf2553a99c4dbcd7662776ce0c"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n4-e-12.npz",
+      "bytes": 3649,
+      "sha256": "d8a009ed0851ccb4a7d700ea76c3354f4223d4157ec5793f3a99d9760653a60e"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n4-e-4.npz",
+      "bytes": 3863,
+      "sha256": "11bbdc55e1ef8076edbb9437c0167c9dccf3a014fc672495151f68ef04bb871a"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n4-e12.npz",
+      "bytes": 3767,
+      "sha256": "63d2f6bf9481dc163badc57c911811a43f00c141a86567e69b1a244959acd481"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/1-2-n4-e4.npz",
+      "bytes": 3343,
+      "sha256": "8f1e4ee3e6f8e1acb4a9fb472f4d94e023af41f1e0361dd6da588b43f141d849"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n-12-e-12.npz",
+      "bytes": 3315,
+      "sha256": "5f16811276263bd0c78628ac94e55cd93c0bc432db400754cfb08254d13ce8b4"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n-12-e-4.npz",
+      "bytes": 3702,
+      "sha256": "0720396af0b5ae466180a745b2b6f7afea9bb6be34e24b52968a67b7bc0fdc72"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n-12-e12.npz",
+      "bytes": 3023,
+      "sha256": "32b6c68b0cc45dc9d882e1611ee654693a38be2eddd15a60c677ba33cc13c9b3"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n-12-e4.npz",
+      "bytes": 3949,
+      "sha256": "de8bd2f4fcd67caac51850058d4e83543f7c9cff8674010640e7132e14ca0a1d"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n-4-e-12.npz",
+      "bytes": 4465,
+      "sha256": "a041e3af8697f200429a796ce8c8a1dbcf580f17d321bd27625526ca86c5a21d"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n-4-e-4.npz",
+      "bytes": 3919,
+      "sha256": "f4f3969bee7dbc23b85f7e9d1f9a0140751f6f713caf45f61257f8ec21decf02"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n-4-e12.npz",
+      "bytes": 3043,
+      "sha256": "d6f4e1159180b79975182f525db64620898f7c4339d17789fcfd9b9ea7f0f063"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n-4-e4.npz",
+      "bytes": 3052,
+      "sha256": "69446c541fb38ddc02b28560026d20f97e58504171bb2d592f1d369a1e5a84fb"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n12-e-12.npz",
+      "bytes": 3861,
+      "sha256": "fc3b5da5ad891ace70cab68129e7e6041d9e5046248e3dbd1e923870e708ffa2"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n12-e-4.npz",
+      "bytes": 3179,
+      "sha256": "24d1351ca5f2e43870cffa293f823665de4862af9dacc81b364b13e1a245a218"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n12-e12.npz",
+      "bytes": 3964,
+      "sha256": "0b83a67e93131a73de6b81349fe186157fdc1d18437ed9984cb98c98fd1c54f1"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n12-e4.npz",
+      "bytes": 2825,
+      "sha256": "c46d32a84b2fce669417d814d20e032a7d28c5de0a8dab06308791f6902c2ac6"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n4-e-12.npz",
+      "bytes": 5705,
+      "sha256": "b06d2e2c82b7bebe616d560c75833cde1c0777b183804d76b0f3e6077d377a8b"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n4-e-4.npz",
+      "bytes": 3601,
+      "sha256": "9a515988343ecc351e6c76c0f8a6418f1a92f0c5446cb8bbe2f49fb7f34edef6"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n4-e12.npz",
+      "bytes": 2897,
+      "sha256": "ecce440a8fa6465bb8fe8d5e7aff77f5f7dc3c241fd93616beaf7eef3e14f100"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-0-n4-e4.npz",
+      "bytes": 3077,
+      "sha256": "a79c82ae075457bdf512b5541bff57c11f0a300e5c0b9016f9188d0d4789b6cb"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n-12-e-12.npz",
+      "bytes": 2130,
+      "sha256": "c3c8b7521cb55a3562fa1e92a0352879fd1b7bc7326b645467e55f89810a27fe"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n-12-e-4.npz",
+      "bytes": 2130,
+      "sha256": "2cb78d5dd7a205a1a6465a145414200fa3fc328477eb88270011186207aa0de2"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n-12-e12.npz",
+      "bytes": 2703,
+      "sha256": "2838ada669db311543f462e9388240761202e66d55e11624b76c6b5019f1dcaf"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n-12-e4.npz",
+      "bytes": 2230,
+      "sha256": "bad56c9f053dc076876880e08d326381c8e4b29a3cefb6a43612402a2c29c2b0"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n-4-e-12.npz",
+      "bytes": 3971,
+      "sha256": "14aa4a1d92df78c756fe3d0cde149791b1cf0d373a6a9059895c46061fc3182c"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n-4-e-4.npz",
+      "bytes": 3947,
+      "sha256": "ba62547b9152309dcc378f8c8c3298824d9789ae73476a9d3eeb0423c198082a"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n-4-e12.npz",
+      "bytes": 2786,
+      "sha256": "6f9145233c04ac8d5dda9c5f28b7b0089ed6d5b9a76434b87a71f3e2eb60b9e8"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n-4-e4.npz",
+      "bytes": 3000,
+      "sha256": "0b0ce6982bf4753e74c63979a72c95def10026a31165c67567431a8195d13a78"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n12-e-12.npz",
+      "bytes": 3672,
+      "sha256": "10f5203b7b5866eb9f4d4e6a34a8940743ee1ec78afeb06751141a2ff067128f"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n12-e-4.npz",
+      "bytes": 3377,
+      "sha256": "b02b003138a658e9d3b34ce87bd46ab1f2e0949fe3e300e2e1f953c19391245e"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n12-e12.npz",
+      "bytes": 3190,
+      "sha256": "2dd0a68d3fbbdc9acbe2cb52b3b11530dc32f98e28ed935b137f13187d1e79ae"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n12-e4.npz",
+      "bytes": 3219,
+      "sha256": "a3b3cbaba78be45d0c62a848400201ea37bd91af332616b0c4dc3961df66695b"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n4-e-12.npz",
+      "bytes": 5444,
+      "sha256": "457dc6d3a6fa638b27c7ea71061ba2e47cfb3548a5e8f418de8ec11ebb1e193b"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n4-e-4.npz",
+      "bytes": 4531,
+      "sha256": "e30516b7aef38966eb9086ccf8775039272d480c3273f880df7a5583572bfbfb"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n4-e12.npz",
+      "bytes": 3249,
+      "sha256": "a21154d0a66b0f395d527d0d809896d161319eea920a84ae66cb2d849aac383a"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/2-4-n4-e4.npz",
+      "bytes": 3366,
+      "sha256": "e433e17d5468625d76adaf4e5f4a5237ccf9f2770b2810bb64b7e86f9ac48097"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n-12-e-12.npz",
+      "bytes": 2748,
+      "sha256": "fa0b6e808a37c5f3c627d69e81c9b7cd0c28bc89410c9bd822a03262463126f2"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n-12-e-4.npz",
+      "bytes": 2812,
+      "sha256": "628b866c2843b62f2eb43489160798b79a7447aaa3a162c6e5f63df3f68ba013"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n-12-e12.npz",
+      "bytes": 2363,
+      "sha256": "88fcc70e036d380b2272ac87b06978ebf5129fb9aa53b847ec8c816a9ad48fa9"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n-12-e4.npz",
+      "bytes": 2688,
+      "sha256": "5a5dde23d729016a98ccb01fc95366214e951dd258d2b70353d971b4bb4bd930"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n-4-e-12.npz",
+      "bytes": 3057,
+      "sha256": "509a07ef2baedfe717ece49e0eeb5f8fbaec4a72848aa7df97ee453cc36f08b9"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n-4-e-4.npz",
+      "bytes": 3066,
+      "sha256": "4f7db2cca47cf4a7671c3df9546a1be123f5fbe16fb3f978d7d76c59f5c99924"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n-4-e12.npz",
+      "bytes": 2631,
+      "sha256": "77f8b18de2a10fc5d671e8be5b208b3b4c36b6c51cf3e915b1da444bffece8fe"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n-4-e4.npz",
+      "bytes": 2889,
+      "sha256": "12b2c9ad3b8e68c876b5979384224a23b281470170391884b0aca46cf15b9238"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n12-e-12.npz",
+      "bytes": 6349,
+      "sha256": "4c3db2bdb32741693aaafbe29b3581ae78eaddd7d36a3a193c76dfd7cd7aa367"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n12-e-4.npz",
+      "bytes": 4154,
+      "sha256": "3caf6916cd63e48ac151fb678afe442d1e15c74b85a671ffd79564bdca5c613c"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n12-e12.npz",
+      "bytes": 2801,
+      "sha256": "b9c9235301d4cb3ee8abc230d0c49878a9339b6216f7b47ab1dc09d7fdd4b632"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n12-e4.npz",
+      "bytes": 2921,
+      "sha256": "8c258d727928487fc154dbce65fc2cd281b900732be7ca505c36a5b2a69b1235"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n4-e-12.npz",
+      "bytes": 2656,
+      "sha256": "b05b9be58905d801c984bbac8061b710e9cec31e1da4562c6ea0705808d80a77"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n4-e-4.npz",
+      "bytes": 4897,
+      "sha256": "50a3a25b374e7901454d1424632a4beb3940950bbdcc281ac53e8cd21d6c5835"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n4-e12.npz",
+      "bytes": 2937,
+      "sha256": "073cd7512913b697e64f51bbde9eedbb0520b5733690ce2815a185a73bc6edaf"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-2-n4-e4.npz",
+      "bytes": 3179,
+      "sha256": "98c99355def2a27be56b545a9f474bafb8059ef80d58d00b0cdfa98dd4b6424f"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n-12-e-12.npz",
+      "bytes": 2295,
+      "sha256": "301e486fca7882705ad04a5af2157ad6a1ab1ef54a2d15bb0b9d40db9eb5ce89"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n-12-e-4.npz",
+      "bytes": 2294,
+      "sha256": "1e7ed4035930104c0b3f76a2f142b1808acca0c0448211d2d6a253509da29eb7"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n-12-e12.npz",
+      "bytes": 2661,
+      "sha256": "2bd793a0520bf0e7e2bbb24c4cd864a049a421093761ac2a0282b2d1ca85b87c"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n-12-e4.npz",
+      "bytes": 2413,
+      "sha256": "90b979d6499761fc24bcd79b2affa41558549909cb5af84dfb11280b1639f20e"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n-4-e-12.npz",
+      "bytes": 2295,
+      "sha256": "5d445eb358496f758e77e2cf52b0d48c2220d0f9e2872e845a2f671a8a7f3686"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n-4-e-4.npz",
+      "bytes": 2294,
+      "sha256": "c90f4753cd64fe2dc501bb9eda3997805e379336582ec31ea3a424baa48cdf9e"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n-4-e12.npz",
+      "bytes": 2370,
+      "sha256": "d1bd98f35d43796454162ffb71cb12cf5e0f1962f6a2704ee1237c633abe77a0"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n-4-e4.npz",
+      "bytes": 2374,
+      "sha256": "a046a5e256fbe675c39f43fc1933c92dff838e50b75b186ae1999ac929c95f7b"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n12-e-12.npz",
+      "bytes": 2597,
+      "sha256": "23b90cd905d1d17244123f6d1d2b29dfcc15127e4b2f3dff66ddffa4a4387c53"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n12-e-4.npz",
+      "bytes": 2912,
+      "sha256": "6ba48a1a2e2505485cf9ddaab03af13515bea562c6dd30c34430fd0941ebc75d"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n12-e12.npz",
+      "bytes": 3006,
+      "sha256": "b9e02f08da644fe6eb337f2f13168a258d9b4403749a0d876d3fa51f596ced51"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n12-e4.npz",
+      "bytes": 3582,
+      "sha256": "ac75e737481aa60b954b461965aa03e851a823c8e2a704faafad60307693e64e"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n4-e-12.npz",
+      "bytes": 3153,
+      "sha256": "a55719694438741b234f3168a0a8a660620a9037bef02f76071f0d97a0852c7d"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n4-e-4.npz",
+      "bytes": 3493,
+      "sha256": "b8d9db7d31507887b88dd6826f9734e7d26a9d55f938a9a5399c6313953a78d4"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n4-e12.npz",
+      "bytes": 3093,
+      "sha256": "93979209088d2fc21bc46c8680ca848d4ef0b300951485376b319e6f2d6ab5a3"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/3-4-n4-e4.npz",
+      "bytes": 3671,
+      "sha256": "f48a3beeea013515bce4c6b5908413dd9d66cc1e317a182487758b0339d06ae3"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n-12-e-12.npz",
+      "bytes": 4043,
+      "sha256": "df3b2c210e3da75fd363bda5c849de166125dc17e320f3a9d6e61556038d8c91"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n-12-e-4.npz",
+      "bytes": 3321,
+      "sha256": "452147787ef6b1760c9dea1046341db866bd459c398772316499e7db4481bfd2"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n-12-e12.npz",
+      "bytes": 2945,
+      "sha256": "ca9bf9548f21bc192a8079f3dcf074742c67bd9a225184a7cd04b27a373dc355"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n-12-e4.npz",
+      "bytes": 3159,
+      "sha256": "569a04e6bcdc2465fc5143285dc2f4d2fed1084f8dd75799e1372d8fd9b1a18e"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n-4-e-12.npz",
+      "bytes": 6731,
+      "sha256": "253509fd62b18b1ff0aeefcb51c1868a5fd4f9afb7ec0451542ea41e9e4b2c32"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n-4-e-4.npz",
+      "bytes": 4615,
+      "sha256": "4581a3f5d2cb2594577015dd822819bca825a7aef1f10f7ebc5401589c70eb5c"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n-4-e12.npz",
+      "bytes": 3449,
+      "sha256": "87de8f6a272911c2fba73d578d635a8e61f250ab99906b2f24f2a912132c5381"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n-4-e4.npz",
+      "bytes": 3580,
+      "sha256": "c32890c55923b3a86a3c999df50532ae1d264a882af24db294b51239636f8604"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n12-e-12.npz",
+      "bytes": 7542,
+      "sha256": "0c6b47eeb8f69cc448583c253251e822376b6fb5ed501da790ef6724e1c1b111"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n12-e-4.npz",
+      "bytes": 7093,
+      "sha256": "8680a69d883b405e9ac49b0fb5f5937fb8e9acb1ad1c391c106ab0f5b5aa1a4d"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n12-e12.npz",
+      "bytes": 8376,
+      "sha256": "67a723ad1fe6edff8f49e8fe9f7531bae0c577ecbae12ab286bc7dbc16c802f9"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n12-e4.npz",
+      "bytes": 9151,
+      "sha256": "5324d2cdbbb568f3664ccb4d9f27964108f99019f1db7b631b64072fa99cc6a4"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n4-e-12.npz",
+      "bytes": 6600,
+      "sha256": "f4a9dc7cfc03eded88269f3f75d8a4652d443d3aa01ff75e132210c0147550f3"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n4-e-4.npz",
+      "bytes": 4636,
+      "sha256": "4f4fdd8fb0ec6a3e01e36a95b04217476a9273f30f63fbf43dfc2bddc83c42e7"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n4-e12.npz",
+      "bytes": 3928,
+      "sha256": "5a0b44b9a1aeff14ec932d3cba93e8a09bfd09566bfc0d89bbbd044b49187ca6"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/4-0-n4-e4.npz",
+      "bytes": 4611,
+      "sha256": "b7a6cb9c97924f94895ee3ce524a8c65e43e9e842f8822398bd32e304a3f6b10"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/pursuer.jsonc",
+      "bytes": 968,
+      "sha256": "4fed3d7131f95fc51dec30e2eb908eee3dd3bb4da9390ee6e8fd24fd22ea723e"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/report.json",
+      "bytes": 20571,
+      "sha256": "90c8d3e99a8ff6c338ea59561114031d7477b4cf0506f3ce600eed039543f5be"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/scene.jsonc",
+      "bytes": 678,
+      "sha256": "3bb5522982e2cdcff1236ae87b9cde4bd1429a01b5e4b13c680ea2c165fd1275"
+    },
+    {
+      "path": "reports/cityenviron-b-extended-clearance-survey-1/target.jsonc",
+      "bytes": 305,
+      "sha256": "cac26211640873691533cd1daf8d0b795e9273dc06d231668ed18eb65fa0d46f"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/0-0.npz",
+      "bytes": 2711,
+      "sha256": "252491f96f785c22288d330600fee2f5c9283b887b735cb9c6df297f57d4eb01"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/0-1.npz",
+      "bytes": 1771,
+      "sha256": "f2aa60936fe2b72bec289151fcd5660662dfb71c5785d2c9f7f3234f1d52d6b4"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/0-2.npz",
+      "bytes": 2215,
+      "sha256": "789f3907b4e097e579b28677381e3532883b7709cf7df95caaeca2ffa006926f"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/0-3.npz",
+      "bytes": 1822,
+      "sha256": "da71707261e845eb1cebbac177158b5203b64e3f527df690483507ac21d13a66"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/0-4.npz",
+      "bytes": 2582,
+      "sha256": "388187dda8fe753d1bdc2f71db4a574250cee48dbef06400c4442c545734bc0c"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/1-0.npz",
+      "bytes": 4817,
+      "sha256": "38fae79df6b1c71af755cdc94140e8e452be12a1b81d7515d74789c949dc19e3"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/1-1.npz",
+      "bytes": 2018,
+      "sha256": "ce2ffa81e89ef8984ebefbfd5191bb0a358b5917e43763a8e2f46d686119d76e"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/1-2.npz",
+      "bytes": 2700,
+      "sha256": "2d4c45f51e0c5257c17307fb8b01222da6d1239c5d9d00e858002e699e3a8c55"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/1-3.npz",
+      "bytes": 2427,
+      "sha256": "7f1b9e9f115ba1883b5f3e81c66976aeb89d37edfa56a96d07621a3538c7b174"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/1-4.npz",
+      "bytes": 1724,
+      "sha256": "072123249c20077defaab4ed83f0feeb4e56e57f0852785c71f3acc99a494ff3"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/2-0.npz",
+      "bytes": 2743,
+      "sha256": "0db81cf730b6c0a1d96caacaff559abc4aa18953798906e12caf96f8c1589529"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/2-1.npz",
+      "bytes": 3112,
+      "sha256": "e5a234cec0d000a1682dc7a05c53d0b82afe00f418f174d01586f525bada1f63"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/2-2.npz",
+      "bytes": 2711,
+      "sha256": "43cc0e01910bab3405a32bf52c6728b6a8915ec3d3b017722f459f327f98cde1"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/2-3.npz",
+      "bytes": 2790,
+      "sha256": "a93d2ac9d08e761d2bb4b8482d9f4f09f1e9e9bb302f416ae01bf12546d52115"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/2-4.npz",
+      "bytes": 2711,
+      "sha256": "5e55673f45f5b7d3445c395ebbdb2f0c764065c73953896554710e7bf450c278"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/3-0.npz",
+      "bytes": 2110,
+      "sha256": "fe5ea7b5aaf9b9ed6d54ff3e587e2756ddfb42f19284d503d3e8dc331440b4ea"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/3-1.npz",
+      "bytes": 3835,
+      "sha256": "4fe973ce80b315c0f8ef2f2ad3cb5b7ecebc93b9307b3541ae4e30b1138c8189"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/3-2.npz",
+      "bytes": 2583,
+      "sha256": "fc8926592786d7000eb5bab5000cd4840a88c98e8f87601b84ff37d85340eb28"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/3-3.npz",
+      "bytes": 2399,
+      "sha256": "64e2958b7ca7d917a6a511d222369cc4c22105e8dcaf51ac6bc873db8260cb17"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/3-4.npz",
+      "bytes": 2169,
+      "sha256": "4587a2a021c384142c92a4d79fd8b939e724e4d333efdc11cec6c8e196a84ab4"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/4-0.npz",
+      "bytes": 4618,
+      "sha256": "d8f08cc95a84d6b762a8727f80d18a0c70e1634d8fcfcd728136df72131520a1"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/4-1.npz",
+      "bytes": 2258,
+      "sha256": "336a5244d5d3a018b5a55e12e4a91890104aa747ab5233083284fd89050bad7a"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/4-2.npz",
+      "bytes": 2502,
+      "sha256": "182b7db884c7be55f2ce2e27df2868d35b76b3e1a366753872881a42d516dd8b"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/4-3.npz",
+      "bytes": 2908,
+      "sha256": "5e67b1708a4891d05192900e5a26576c24fceed1319d5a6a87fe64bdc5b7d654"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/4-4.npz",
+      "bytes": 2173,
+      "sha256": "30be1aaba11421db65c0492e29f2237ac3e93f06bf6f72b0d3cfabbddfb46f84"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/pursuer.jsonc",
+      "bytes": 968,
+      "sha256": "4fed3d7131f95fc51dec30e2eb908eee3dd3bb4da9390ee6e8fd24fd22ea723e"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/scene.jsonc",
+      "bytes": 678,
+      "sha256": "3bb5522982e2cdcff1236ae87b9cde4bd1429a01b5e4b13c680ea2c165fd1275"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/summary.json",
+      "bytes": 13954,
+      "sha256": "4e92108db95d8f332d9a7f193bdd76ccea81ea4d82479102ee1d938be5e0a2df"
+    },
+    {
+      "path": "reports/cityenviron-b-geographic-scout-1/target.jsonc",
+      "bytes": 305,
+      "sha256": "cac26211640873691533cd1daf8d0b795e9273dc06d231668ed18eb65fa0d46f"
+    },
+    {
+      "path": "reports/cityenviron-b-open-bounds-audit-2/report.json",
+      "bytes": 5080,
+      "sha256": "aa7637281e975d8aea4c7c710dc57ef274294b9975b2a49136697e88d9f20c02"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/RUN_STARTED.json",
+      "bytes": 152,
+      "sha256": "8a0fd9369c1a5c15dd0a461d1027157af16bf5aa326fceae38c53638f7617ea9"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0008.json",
+      "bytes": 375,
+      "sha256": "bb05e631b03aa71057300ea376f99dbd9727f58240fb203ad20e3163611c2bba"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0008.rng.pt",
+      "bytes": 16285,
+      "sha256": "0532f55d5c8055bfcf1c1445da4e794f043f4cfe61ba9ed24e6b2287a2ecd98c"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0008.zip",
+      "bytes": 5076354,
+      "sha256": "17cba8ced2e46541bd215ccb77adf413698ec7246ad04763d8db8fea0ea3f83a"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0016.json",
+      "bytes": 376,
+      "sha256": "5b9257ca788820c55097117ca70c86b0f92344387fc408df085478a2ff11a81c"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0016.rng.pt",
+      "bytes": 16221,
+      "sha256": "95d9fb3edf1a93e0c0fd4fef834f3686e344a1aff3f322e8e61fa83ed7af8e65"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0016.zip",
+      "bytes": 5076353,
+      "sha256": "f29d9b39c4fa5cdbc5ccf3b22981aab44c232140cf33f17584e5b655abf31c5a"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0024.json",
+      "bytes": 376,
+      "sha256": "a3c8a22d443c6774cb309754a60c50eecf306370cdd61e426855945e3099bcd2"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0024.rng.pt",
+      "bytes": 16221,
+      "sha256": "94cb4b77b21488c477a02f8a2afe1da6d8d2e78fa66fa2afcbc1738d8af31e6f"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0024.zip",
+      "bytes": 5076355,
+      "sha256": "3689be56e3119a4ae4b55d4e26d1ae32685df2447fc1620eba47a9232f02d3df"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0032.json",
+      "bytes": 376,
+      "sha256": "44700b0a5bc46400863487a140bf3ea07c4ab47fbc3877a827fa99048772ff5a"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0032.rng.pt",
+      "bytes": 16221,
+      "sha256": "1a3e3b0d1f5bfe356a6286ceb96951b08a56f564d7f2934fe715fb679fe91389"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0032.zip",
+      "bytes": 5076353,
+      "sha256": "a83b0cb9ddf8ac0184dec77c31515d2223e9de00ddf070c6ce32367fa2bda40c"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0040.json",
+      "bytes": 376,
+      "sha256": "01d7f49ca7a5c4fa97aa928d24bf0345a0866e02de0cb8234a6885553ee84bb3"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0040.rng.pt",
+      "bytes": 16221,
+      "sha256": "c55bf63228b074502cb97861c47c0f28c9df634fd1cd8edc4e80c5d50e308612"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0040.zip",
+      "bytes": 5076355,
+      "sha256": "64c914c1b96e436502c269fb375a058da1fc1c7aef6b927b8c9d1826da35a60c"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0048.json",
+      "bytes": 376,
+      "sha256": "c0e32024fa2c0c23b8f9e6b77d4aec426ad7d5c970fbc73597ec1b8b3e1d2523"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0048.rng.pt",
+      "bytes": 16157,
+      "sha256": "d3d3115fa3a81bd59b9b8988279c6c3084e1065d56dfa19a27ff1560e717f405"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0048.zip",
+      "bytes": 5076354,
+      "sha256": "43edfeeb15584da7d27c8e3a27abb2e23261bdbafad7881fd5d13573acab4ab0"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0056.json",
+      "bytes": 376,
+      "sha256": "6de6296af32b650273e5b06050e8762e018ec3f5a9ecaddc1aaeeb5f127e7f44"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0056.rng.pt",
+      "bytes": 16221,
+      "sha256": "623a05f882738d33c5be3ad051d45e183b74a8537fc74bab66f23ce756a0105f"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0056.zip",
+      "bytes": 5076356,
+      "sha256": "cb94ee37d1b764a3d6bf5a0b0244df1d37b5579727db39005e9b9670a4caceb4"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0064.json",
+      "bytes": 376,
+      "sha256": "75a7f2041b4a65dfcefdcedabf1fe7e4aa23fcd3cdd74613281963f8ac6b14a0"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0064.rng.pt",
+      "bytes": 16221,
+      "sha256": "cf3fe0449d6013d70e0649b2836c088f6edf6f4852cc41f7edb75ad61751e725"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0064.zip",
+      "bytes": 5076353,
+      "sha256": "5abc918f4f8a84b65c45e3ec62af21be47212ce9575b67e05b793b4dfc27175d"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0072.json",
+      "bytes": 376,
+      "sha256": "4812f7f94fdf759f478b2545e0e7ac6207a6120ed9292aca25e360c4d1b20400"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0072.rng.pt",
+      "bytes": 16221,
+      "sha256": "ad3b6196c21970887e6eae2cc9b4d077c282d4d7e24fb4b9d1047b7305c60eae"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0072.zip",
+      "bytes": 5076356,
+      "sha256": "c68b02b3cfec1f9a7bc3feab0a7a7d7c823c98002095f8ab5ad3ed98acf38145"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0080.json",
+      "bytes": 376,
+      "sha256": "95b635422f55e17fcb182751339c08108ce5451048ed0f1076746b810b91a85d"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0080.rng.pt",
+      "bytes": 16285,
+      "sha256": "4af00ec67261faa61617b789b454a50138c0846dbb95787fd7e3801c798e2aef"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0080.zip",
+      "bytes": 5076355,
+      "sha256": "e2bda4e7075101df349a483cb629167edc5dcfd1c5d8e347390c449e5d0d513f"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0088.json",
+      "bytes": 376,
+      "sha256": "c00b6269948f330839fd70c111d641c9b9170039bdbd26e15f2c5aef889c6078"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0088.rng.pt",
+      "bytes": 16221,
+      "sha256": "2310824d99f7227d57fb043f915279878bed0f0ad9f56a1a2d4534b3fdc24695"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0088.zip",
+      "bytes": 5076356,
+      "sha256": "ef90888340652bbbf8f7cbaf96fea906bd19a729fd9648d562d31f8f11b8938e"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0096.json",
+      "bytes": 376,
+      "sha256": "bcbce6ad910c8cdbd116ebf57be172fe4494494aa6c7c7a256b92e2703a83979"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0096.rng.pt",
+      "bytes": 16221,
+      "sha256": "2178d79e1bcbb531d68107978aa577ca61b011b75c2765ad5b96bf785b679090"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0096.zip",
+      "bytes": 5076354,
+      "sha256": "21dcfe00dabad335cfdd9db70344eed984a496e461640a1b21df477176805fe3"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0104.json",
+      "bytes": 377,
+      "sha256": "d90bb666f75bdf2f1468bc621b248320439a003c4819f840737842abebb22070"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0104.rng.pt",
+      "bytes": 16221,
+      "sha256": "6f8b6cccee117cfb338e86930b73e5df4147f8da1d82ed978f77029adbd50c77"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0104.zip",
+      "bytes": 5076356,
+      "sha256": "1fbefbf623001d45e32c5a5c0334e5491aeaa5c22b9b7758ab15798c57ed90f0"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0112.json",
+      "bytes": 377,
+      "sha256": "190413a37bbfdf34c745dc59497dd850dd68978244d5639b517170046c816b31"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0112.rng.pt",
+      "bytes": 16221,
+      "sha256": "7f9ca7c0bfcbc13f4fc1f94d04365756769ae7e1a61667f468f1570cc6298b45"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0112.zip",
+      "bytes": 5076355,
+      "sha256": "1a42da5c2a25bde6321f786557f3665566392997ab0eaab1d44b7187588984bf"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0120.json",
+      "bytes": 377,
+      "sha256": "8b9337da86ffbd5212c3fc003e5690e358c58e154e4372727a56d54ace1350b1"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0120.rng.pt",
+      "bytes": 16221,
+      "sha256": "825a33fd475ee12f824e722ca890f25fe5adb87e0494407e01c68111c90c620f"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0120.zip",
+      "bytes": 5076356,
+      "sha256": "8e439fc9128e1be5c212abc93e8cd403d002206caaf52941642d1f2fc623d621"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0128.json",
+      "bytes": 377,
+      "sha256": "f60d84caba2934a26fb4efdf3fbb1ca589ce12f7208d8038f533f0b8b87a0bb2"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0128.rng.pt",
+      "bytes": 16221,
+      "sha256": "cc60fea49d86a04040d1cec3a4da4571ec971b7ae4ef8df52ad361ac06bc8892"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0128.zip",
+      "bytes": 5076352,
+      "sha256": "089385069a7f49c60b0b61491f0f39fbfeca2ce1b59ec790859792b95539fb39"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0136.json",
+      "bytes": 377,
+      "sha256": "f68885f328f8584c56d666e0a7fcaaa19457a259b8186863ee3338d4df8a0978"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0136.rng.pt",
+      "bytes": 16221,
+      "sha256": "5a84401e58197b4c73241c7747d6ed05d766209121f8303185532cfecb1eb713"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0136.zip",
+      "bytes": 5076356,
+      "sha256": "9ac33e36de13370ed44a55dfda539e0cc1baf4bdffe6c1654ff70e41c4dbccbe"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0144.json",
+      "bytes": 377,
+      "sha256": "0c5b14f2f3386fb153fb6bbb30a5d87852f9f00fed6a80301ea97c6bc5974778"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0144.rng.pt",
+      "bytes": 16285,
+      "sha256": "ab2c13b3dd5c9741a6b451b7ad46ba08cf8c5ca324a06626bc26d4f8650c903e"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0144.zip",
+      "bytes": 5076355,
+      "sha256": "2c0195f2c517b6ddb777369b007ca7e7d52c8a6989d38515ac5cbd746bbd4a60"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0152.json",
+      "bytes": 377,
+      "sha256": "da521166a7e50a2a32abe09fbde4473f0d7edbd4b61bb9c31ee8f74d1c90a245"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0152.rng.pt",
+      "bytes": 16285,
+      "sha256": "25437141458d7bf64991a472b352b22116352305706c53491712e8a8eae89bc0"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0152.zip",
+      "bytes": 5076356,
+      "sha256": "f76a4a4ab9856be20cd15142df20691c118a26bf3f33f2b9fc8124ef87b7efe3"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0160.json",
+      "bytes": 377,
+      "sha256": "9ee3e7037a00f6e148e7ace2aefacb16754e6056f747b6bf991ea003a8013ff7"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0160.rng.pt",
+      "bytes": 16285,
+      "sha256": "6fd34d9dbeb75536502cbf3c344b2348904e15320cd6bf37c706f8e664d7c638"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0160.zip",
+      "bytes": 5076354,
+      "sha256": "50e3df32b195df223b91acce65f5e0529076130d399d4797f9c9bd3969d231bb"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0168.json",
+      "bytes": 377,
+      "sha256": "5b85160037c499734ecfd665a6fb489be07dee839e11fb4e8e940ea8555b5aa9"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0168.rng.pt",
+      "bytes": 16221,
+      "sha256": "732e7a9bc6905b84359a1b69370144b01d80989a78e1753e7351071450bbb779"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0168.zip",
+      "bytes": 5076356,
+      "sha256": "b59f78f231ca061eeb770930d3be6c9d3557feaf5cb07e566a37911396be048a"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0176.json",
+      "bytes": 377,
+      "sha256": "8b2bae04519f35dbbe8056306b32f1ee56c4df2fbe196175a5b61d76cc79a048"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0176.rng.pt",
+      "bytes": 16285,
+      "sha256": "333d1c0c400e5d2eab0ccc384473313ece2ff455d911e966a5b9ebad1665e304"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0176.zip",
+      "bytes": 5076355,
+      "sha256": "d383755eb7b4597e5e93052b5b28dcaa1cd2d0759bbbfedfc6e212f95f903447"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0184.json",
+      "bytes": 377,
+      "sha256": "6ee150de960ed4895709a799970652be0f012d54e3ecaa3dee39bf62c54a29df"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0184.rng.pt",
+      "bytes": 16285,
+      "sha256": "789a22bd66d55bcbd1c8fe294e740bcc9c6bf88949d785dec3484232f0944458"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0184.zip",
+      "bytes": 5076356,
+      "sha256": "72a5b68d9ac45ee89b23df87ba15b43e0c118064ca0fc0d00e1de30addb5e671"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0192.json",
+      "bytes": 377,
+      "sha256": "39c698c3afd33bbfaf2b4a79e9ccc8763f353edf640b1a7908095414b1e2392e"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0192.rng.pt",
+      "bytes": 16285,
+      "sha256": "d88f1989399ae34ddef81d7c9d6e6898764f9acff6798d1d9adcee10b50659c5"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0192.zip",
+      "bytes": 5076353,
+      "sha256": "90270f1ea6c2b74ceb3f58e6d8d3db9f3b089422206e0b30cec654c40b694490"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0200.json",
+      "bytes": 377,
+      "sha256": "f52a1d6fe58b987e58566b37bae3cb9820ecc928a99aae71b9b702b9008b2b5c"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0200.rng.pt",
+      "bytes": 16285,
+      "sha256": "cdb4babb63339e935609cfce3b23f51f319f148159b5b1f76ba739952b8b85a1"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0200.zip",
+      "bytes": 5076357,
+      "sha256": "b9b764ef0439a4d01c8f10efee720561eeb5763602e511c477163a2fded442c5"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0208.json",
+      "bytes": 377,
+      "sha256": "99434c909b992624d28bbdb1bd33f0a2b064f2ab85ee9566373fce8d213db42d"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0208.rng.pt",
+      "bytes": 16285,
+      "sha256": "18531a953de89bcb665af2e60f6d19969641497d88d82a55b213b5683abd621d"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0208.zip",
+      "bytes": 5076356,
+      "sha256": "908a2ed637cd51d5453219666612294db97d180b7de3562ed5c04735236e494f"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0216.json",
+      "bytes": 377,
+      "sha256": "d0a811b7a63f7da87e1a6cca869110e2786f7a5cb3b2522f78fa3d73ed0350b1"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0216.rng.pt",
+      "bytes": 16221,
+      "sha256": "9a78772a8a97468b41e3e590293a9418b562b43723e33075d02de1c6e67b9613"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0216.zip",
+      "bytes": 5076357,
+      "sha256": "af9aa8d22976193ef465edcb07b36d1be7cf763b9fbd2417c83f9ba38134fd3d"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0224.json",
+      "bytes": 377,
+      "sha256": "80f892e836095ac98f980d73bb34ccacdec7b2e3df4c92fe807084dbc0051f9f"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0224.rng.pt",
+      "bytes": 16285,
+      "sha256": "d3298fb8a8ba22586ac5556da9894d828f52342263debdfd3c1735711a878872"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0224.zip",
+      "bytes": 5076355,
+      "sha256": "152a7bfba5e425a3a8c543b00b06f08e1e5cf98c59bdba6ea8bbd14ca13f2638"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0232.json",
+      "bytes": 377,
+      "sha256": "b7cc4f883feb6ee09e5d5eb1206bb2c46a82a11cb848a8fef9d372940fc85173"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0232.rng.pt",
+      "bytes": 16285,
+      "sha256": "65586f00375582647d07643de197bc0fd0b3f736a31c45dd50143cc1a3d4686c"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0232.zip",
+      "bytes": 5076357,
+      "sha256": "f44a9636771ae2e3e03e12a7c9505148537e2a8495db79687e06c9af3acdf9af"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0240.json",
+      "bytes": 377,
+      "sha256": "6523e81865250a44125eb625d536215311ead4c34d3da414e723744a15b89888"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0240.rng.pt",
+      "bytes": 16285,
+      "sha256": "f93bde4443adf74402799d06a074c3e10d826d96eff7e43d15bfb8dfacffceab"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0240.zip",
+      "bytes": 5076356,
+      "sha256": "ac9a90a3c0425cd497803ab9645fc5733cef11cecadef4fd010567ccf38cff09"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0248.json",
+      "bytes": 377,
+      "sha256": "37949dcf97e8823423b4c04ac2679fccb5fffbc75912cb719a2e8d9d0adea387"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0248.rng.pt",
+      "bytes": 16285,
+      "sha256": "3ea0e70757f703c999f53009a665d766d5a1f0f316bbc2804e032d4c9ff9c957"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0248.zip",
+      "bytes": 5076357,
+      "sha256": "fa323d6bfff13f410400070d9bdcabb8f75d4cb584dbd41f5d029babf9fb9e39"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0256.json",
+      "bytes": 377,
+      "sha256": "b53650ae10063ddcc6a7516d223a89f9976392cddc6f14001edbef281689d54d"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0256.rng.pt",
+      "bytes": 16285,
+      "sha256": "2e010bfe7ff34f7f645b36a5b06eb2bf3172d7526be891738a72867e66afbb1f"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0256.zip",
+      "bytes": 5076353,
+      "sha256": "1042a319e20015ea1f78acb3dbd1b24db0c8557c540e43f599045322384c4804"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_review-0032.jsonl",
+      "bytes": 7354,
+      "sha256": "cbe00f00121600051ded96994157ab8f9232753be7cd2bd31f39998c7fb39bba"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0032.json",
+      "bytes": 428,
+      "sha256": "ec292f8fae06f643432eebab395bb9a96be4ab523874566481866e49776dbe8d"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0032.jsonl",
+      "bytes": 8383,
+      "sha256": "9417ec050fd4c7ef5a5fc26eb70b3a68a77684b32aa6b82d31340ecd7de56e40"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0064.json",
+      "bytes": 460,
+      "sha256": "529e5d87b4786805ecf38323b5205b76dd858321c2de175560b4c20a32433817"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0064.jsonl",
+      "bytes": 8444,
+      "sha256": "2e9d858e588de6668b78cff8bf3e9a12836356f56a06eba0c678edbd0f18b552"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0096.json",
+      "bytes": 438,
+      "sha256": "70a7c55830f6932f2dd1e144e1f62ac956d27af809f5c55ebceff500a01891a4"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0096.jsonl",
+      "bytes": 8401,
+      "sha256": "87fa39fc58d3e36155dff361887e554e79947d6217aec1e891073a90b0e0ea74"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0128.json",
+      "bytes": 439,
+      "sha256": "6fc10e46cc2b8a501141629fa0117fef9726bd9f2b9d50a9a09ed1c397793436"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0128.jsonl",
+      "bytes": 8358,
+      "sha256": "44daad289f8df6d75cff0acdd4f18995143545421965f9ba740e47c0ad707903"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0160.json",
+      "bytes": 454,
+      "sha256": "232e75085b51c869759c59bc80a3cbd9f9fd141f4ee7c7eff382cf60460eae70"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0160.jsonl",
+      "bytes": 8350,
+      "sha256": "7f5763c873d224692697d40308a700c04b09a5263e6daaa69eb90d8ebb75cd65"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0192.json",
+      "bytes": 463,
+      "sha256": "e25fe21434c4cc72ca83500c74f1f2295dc698b8a44433451137235556644a7c"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0192.jsonl",
+      "bytes": 8412,
+      "sha256": "668cbfa4d9279462dc03f6f106ee26f3ed79095ab3e4d547eb3b1bd3768484b6"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0224.json",
+      "bytes": 452,
+      "sha256": "8e73d474df856f590948ebf856c8aa093888987783b93f442996653903b97d87"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0224.jsonl",
+      "bytes": 8498,
+      "sha256": "790be05f4501276d9559eb739a2c1e0931d0d99104aae0fcd0157016cdc0537d"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0256.json",
+      "bytes": 463,
+      "sha256": "f02756a3711e4d2c784f95446659a0649b04a6de2a8e8515d1eaf877ef2306e4"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/model_screen-0256.jsonl",
+      "bytes": 8424,
+      "sha256": "8d86ec7b09af89b6ae2e77694710994043de35dda79e163cb64a0ee39610afca"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/train.log",
+      "bytes": 230809,
+      "sha256": "6961b494ee2858253e66a8a8b0af7a41596692706031a8efc120a9a79e1592fd"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/training-episodes.jsonl",
+      "bytes": 629417,
+      "sha256": "0aecb34d9e0fb49d89d5cd4f76f8fd86ae5c70aee6a6e6e321b55399dd31db12"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-pilot-seed17-run-2/updates.jsonl",
+      "bytes": 132369,
+      "sha256": "f244101a1947915070c95101eb6c31ffa3188baaf22e97b10556344ad114b7cb"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-release-2/executed-source-commit.txt",
+      "bytes": 41,
+      "sha256": "218740c3e8a2bc4f37d1978735cbb643e0fb7d634d34c6e10f22ff0247e89b60"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-release-2/permit.json",
+      "bytes": 3313,
+      "sha256": "9254930156bfe2d9e5b61357a8104e2234c2dda450c1cd955392150bbbcd5d60"
+    },
+    {
+      "path": "reports/cityenviron-b-open-half-release-2/technical-retry-ledger.json",
+      "bytes": 328,
+      "sha256": "a2ce7dd88ae03444734d0e7741ba81e8a33cb24c0235066723ac2fad015bb95e"
+    },
+    {
+      "path": "reports/cityenviron-b-open-pilot-candidate-ledger-1/manifest.json",
+      "bytes": 256618,
+      "sha256": "9dd51b784c846c7b1a835ef7a1647ee131a550b65c48a2150b2afb60c61d1c3d"
+    },
+    {
+      "path": "reports/cityenviron-b-open-pilot-candidate-ledger-1/manifest.sha256",
+      "bytes": 80,
+      "sha256": "54af766778ee18add64ac1b50173a5344464420d6f0e7dcfe5c92860582afb60"
+    },
+    {
+      "path": "reports/cityenviron-b-open-route-solid-audit-1/report.json",
+      "bytes": 129541,
+      "sha256": "dea129f885d23c809ba692292c40fe227b169f9b03ef6780ab53f56df23c4412"
+    },
+    {
+      "path": "reports/cityenviron-b-r256-replay-310000033/B-round256-screen-replay.mp4",
+      "bytes": 336694,
+      "sha256": "c75eac03278a1eefa9f6cfa90efb9afccb843bb244ab5c7e05d629cc661f1434"
+    },
+    {
+      "path": "reports/cityenviron-b-r256-replay-310000033/replay.json",
+      "bytes": 1261,
+      "sha256": "657e58a1bc95078eb3bb1c823184519876e15f1ba6e8d2a93f09a1189f623974"
+    },
+    {
+      "path": "reports/training-env-stage-b-v1.freeze.txt",
+      "bytes": 1632,
+      "sha256": "7b95c2ee6f9c9f3ca0b4b3082e8b8fb1d4d16b227185860aa23a094d6c7a5815"
+    },
+    {
+      "path": "reports/training-env-stage-b-v1.json",
+      "bytes": 302,
+      "sha256": "4cf3395651f698907d2bed1e43117760c790a72e7926ed3792d187bdefdfb328"
+    },
+    {
+      "path": "runtime/prepare_city_assets.py",
+      "bytes": 2080,
+      "sha256": "512973f7ce6383b90cb6d3dfc31e8bf48a23d7edf2d0089ffa70260a4b1efdd9"
+    },
+    {
+      "path": "runtime/x3-visual-probe-scripts/convert_original_x3.py",
+      "bytes": 4720,
+      "sha256": "c9e8dddfe015a589ebafc5f871160620f02ddcd693b44ece2e5f23985e86f3db"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/b_open_half_pilot_run_1.sh",
+      "bytes": 1770,
+      "sha256": "8f4421018bf20787c76f20187e4f8ffef2cb87218234e3689b859440b1ba2559"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/b_open_half_pilot_run_2.sh",
+      "bytes": 1770,
+      "sha256": "5f50002f5f89bd488d3a0316285d4ecacff5491ee8c4f1d4d64cac3e08e86348"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/batched_vec.py",
+      "bytes": 4923,
+      "sha256": "9d72ab15ef94b42fc6d575988bc8d5f09559fc84becec99f678835a7f46150e5"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/clearance_b.py",
+      "bytes": 2899,
+      "sha256": "4a231da606c08623f5ecf2638ce8421dc9c00d4481460790f40e398c055950a2"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/combine_worlds.py",
+      "bytes": 3654,
+      "sha256": "08b556c83bcbd2139c63144cc902d92392eb35cc5210e4ec72a9cb8ee9cb7d9d"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/environments/b_env.py",
+      "bytes": 4434,
+      "sha256": "da38facb516c1e7fb2fb7f63f1eaa51805c8acebf8e7a9493b74760904180ce5"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/environments/live_b_backend.py",
+      "bytes": 6819,
+      "sha256": "4f7fbfe2620f00afe037b0d68d86449657d4dfa02ab7f6946cd6aea42f85818f"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/environments/stage_b_score.py",
+      "bytes": 3988,
+      "sha256": "0ca9578b2ca81addff3349977e997fa6baec8284b2a9384d84ef1527a7ec6269"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/geometry/local_broadphase.py",
+      "bytes": 4438,
+      "sha256": "d95ac7a100b7d75b6c01acd2ccf851a471385e1caeb5b40b1fc561ce52606b1e"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/make_open_pilot_ledger_1.py",
+      "bytes": 3414,
+      "sha256": "d584bceb6f3b8d3d8528fdc28e6915e63ceee27ed03f9f6c981f27be225bf2f5"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/open_pilot_backend_1.py",
+      "bytes": 1595,
+      "sha256": "610e0f225caa1dfd1f1bd8a200aa538db83307db31c7344272971e0fff5da2c4"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/open_pilot_eval_2.py",
+      "bytes": 8121,
+      "sha256": "ddebb23b0919896fa44baa6bfe679ca5b83e89ddbd85c08f7d1f1495e341fccc"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/open_pilot_factory_1.py",
+      "bytes": 4563,
+      "sha256": "5962521026901254e1273d368b004294b4217339e463cccba444c7f91cfe79ef"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/open_pilot_train_3.py",
+      "bytes": 7036,
+      "sha256": "a56751ee397a6c6fd8375dc61ba4bb2f40222def7d71d8b52a1c5b3409e3cfc2"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/open_pilot_train_4.py",
+      "bytes": 7222,
+      "sha256": "8317b4a08fcaabf9f9251465907e1955284c24a75ceb391f03f668b2185d4426"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/overlap_survey.py",
+      "bytes": 1832,
+      "sha256": "bbc0ad92d42f35c18801c5e55dfac30c03a5f6177ab7549491c95814f31b5d22"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/real_shared_transport_clearance_1.py",
+      "bytes": 4812,
+      "sha256": "ceb3847803c9fa40f1ee8897205aa0bb107bb6d271613e496e68920f9d1ad59d"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/recurrent_visual.py",
+      "bytes": 2329,
+      "sha256": "c75ae3257800212c3f2804c7d51e0d78874a22c63ba693df89384aa7f0a43860"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/screen_open_b_routes_2.py",
+      "bytes": 4286,
+      "sha256": "c83f3f374ab1e6d57f6ab7289785182a51dee48960f9d5c663190a22cab6a72b"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/screen_open_b_routes_eighth_site_1.py",
+      "bytes": 5680,
+      "sha256": "69acbaed637e55b568f0cd8d8dfce8a9d5abe860c88d5d9941b99779c7ab6b2c"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/screen_open_b_routes_raised_1.py",
+      "bytes": 4419,
+      "sha256": "530e07b23ce6d2acb5f4f47929b4e5b8f5bb18a9f6f52449d51613fda490be58"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/pilot/screen_open_b_routes_redesign_1.py",
+      "bytes": 5669,
+      "sha256": "849def38a3faa283a789f728e641a11c7d919769d24497db7a5bcef45b88fca8"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/simulation/__init__.py",
+      "bytes": 68,
+      "sha256": "fde54702140a0839de3a25054527700c46891401b76fb234ee5a58ca61b05187"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/simulation/frame_fence.py",
+      "bytes": 2129,
+      "sha256": "930856b996108475c88d410ac1a30940cc1f99f60f39eb4194b637e2757e082e"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/simulation/math3d.py",
+      "bytes": 1744,
+      "sha256": "fab0bc083176a20b8764e49da46b7d5361493d46085cdd8780ec06f7fd526b74"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/simulation/preflight.py",
+      "bytes": 10153,
+      "sha256": "23119a64b9fb1d0c6e03b5d63342f731ea45b7fb5adcc515f08ed3c3a7653408"
+    },
+    {
+      "path": "source/projects/ue5-3d-to-3d/simulation/scene.py",
+      "bytes": 2515,
+      "sha256": "97030bfe33c773097179e71a184746cb130f6c5124bea65e4d75b0191afb01ad"
+    }
+  ]
+}

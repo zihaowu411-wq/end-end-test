@@ -1,0 +1,4 @@
+{"add": 0, "total": 256, "episodes": 16, "passed": 16, "track": 1.0, "vis": 1.0, "yaw_error_deg": 31.503257749181845}
+{"add": 32, "total": 288, "episodes": 16, "passed": 16, "track": 1.0, "vis": 1.0, "yaw_error_deg": 20.93274862439694}
+{"add": 64, "total": 320, "episodes": 16, "passed": 16, "track": 1.0, "vis": 1.0, "yaw_error_deg": 14.59600043325676}
+{"add": 96, "total": 352, "episodes": 16, "passed": 16, "track": 1.0, "vis": 1.0, "yaw_error_deg": 11.001538861152007}

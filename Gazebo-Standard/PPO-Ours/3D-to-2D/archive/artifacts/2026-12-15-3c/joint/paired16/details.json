@@ -1,0 +1,1152 @@
+{
+  "prior": {
+    "summary": {
+      "episodes": 16,
+      "passed": 12,
+      "complete": 13,
+      "collisions": 0,
+      "bounds": 3,
+      "altitude": 0,
+      "visible_frames": 21740,
+      "tracked_frames": 21706,
+      "outside_frames": 23424,
+      "clear_frames": 23357,
+      "metric": "horizontal_distance_clear_v2",
+      "tracking": 0.9293145523825834,
+      "visibility": 0.9307702187780965,
+      "coverage": 0.8256999391357274,
+      "legacy": 0.6783125,
+      "smooth_occ": 0.018838711300018966,
+      "smooth_all": 0.0126351036284706,
+      "jumps_per_episode": 3.5625,
+      "planned": 52,
+      "exits": 48,
+      "regained": 42,
+      "recovery": 0.875,
+      "recovery_of_plan": 0.8076923076923077,
+      "delay_s": 0.5964285714285714,
+      "missing_tracking": 0,
+      "behind_rate": 0.9318518008875434,
+      "rear_position_rate": 0.4103340328184664
+    },
+    "groups": {
+      "90": {
+        "entered": 4,
+        "reached": 3,
+        "regained": 2,
+        "clean": 3,
+        "planned": 4,
+        "clean_regained": 2
+      },
+      "s": {
+        "entered": 18,
+        "reached": 18,
+        "regained": 14,
+        "clean": 17,
+        "planned": 20,
+        "clean_regained": 14
+      },
+      "arc": {
+        "entered": 16,
+        "reached": 16,
+        "regained": 15,
+        "clean": 15,
+        "planned": 17,
+        "clean_regained": 15
+      },
+      "line": {
+        "entered": 11,
+        "reached": 11,
+        "regained": 11,
+        "clean": 11,
+        "planned": 11,
+        "clean_regained": 11
+      }
+    },
+    "episodes": {
+      "48000": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 1.0,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "line",
+            0,
+            38.7,
+            43.0,
+            true
+          ],
+          [
+            "arc",
+            73,
+            75.55,
+            82.95,
+            true
+          ]
+        ]
+      },
+      "48001": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 0.9971735443753533,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "arc",
+            38,
+            37.65,
+            41.8,
+            true
+          ],
+          [
+            "s",
+            71,
+            80.65,
+            88.0,
+            true
+          ]
+        ]
+      },
+      "48002": {
+        "passed": false,
+        "steps": 878,
+        "tracking": 0.4194107452339688,
+        "outside": true,
+        "first_off_camera": 20.5,
+        "passages": [
+          [
+            "line",
+            0,
+            3.95,
+            7.05,
+            true
+          ],
+          [
+            "s",
+            -76,
+            14.85,
+            21.65,
+            false
+          ],
+          [
+            "arc",
+            50,
+            28.6,
+            33.7,
+            false
+          ],
+          [
+            "s",
+            -80,
+            64.45,
+            71.3,
+            false
+          ]
+        ]
+      },
+      "48003": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 0.9966799468791501,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "line",
+            0,
+            4.55,
+            10.0,
+            true
+          ],
+          [
+            "s",
+            80,
+            16.85,
+            24.55,
+            true
+          ],
+          [
+            "s",
+            -84,
+            55.1,
+            62.4,
+            true
+          ],
+          [
+            "arc",
+            -40,
+            91.05,
+            95.4,
+            true
+          ]
+        ]
+      },
+      "48004": {
+        "passed": false,
+        "steps": 1106,
+        "tracking": 0.16413793103448276,
+        "outside": true,
+        "first_off_camera": 13.65,
+        "passages": [
+          [
+            "90",
+            -90,
+            5.4,
+            14.8,
+            false
+          ],
+          [
+            "s",
+            80,
+            45.3,
+            51.95,
+            false
+          ],
+          [
+            "s",
+            -72,
+            87.45,
+            95.45,
+            false
+          ]
+        ]
+      },
+      "48005": {
+        "passed": false,
+        "steps": 2000,
+        "tracking": 0.9466145833333334,
+        "outside": false,
+        "first_off_camera": 95.05,
+        "passages": [
+          [
+            "arc",
+            48,
+            26.65,
+            30.65,
+            true
+          ],
+          [
+            "line",
+            0,
+            38.5,
+            42.15,
+            true
+          ],
+          [
+            "90",
+            90,
+            72.85,
+            81.85,
+            true
+          ],
+          [
+            "s",
+            -89,
+            88.85,
+            95.7,
+            false
+          ]
+        ]
+      },
+      "48006": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 1.0,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "arc",
+            36,
+            4.5,
+            10.0,
+            true
+          ],
+          [
+            "s",
+            -78,
+            17.25,
+            23.45,
+            true
+          ],
+          [
+            "arc",
+            -80,
+            52.1,
+            59.7,
+            true
+          ],
+          [
+            "s",
+            81,
+            89.4,
+            95.5,
+            true
+          ]
+        ]
+      },
+      "48007": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 1.0,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "line",
+            0,
+            37.65,
+            42.65,
+            true
+          ],
+          [
+            "arc",
+            56,
+            85.35,
+            89.85,
+            true
+          ]
+        ]
+      },
+      "48008": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 0.9958108916816277,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "90",
+            90,
+            9.7,
+            20.1,
+            true
+          ],
+          [
+            "s",
+            89,
+            63.0,
+            69.4,
+            true
+          ]
+        ]
+      },
+      "48009": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 1.0,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "s",
+            83,
+            4.45,
+            12.0,
+            true
+          ],
+          [
+            "line",
+            0,
+            19.25,
+            22.3,
+            true
+          ],
+          [
+            "arc",
+            -44,
+            51.7,
+            55.75,
+            true
+          ],
+          [
+            "s",
+            84,
+            63.55,
+            71.45,
+            true
+          ]
+        ]
+      },
+      "48010": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 0.9973208305425318,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "s",
+            76,
+            4.25,
+            11.0,
+            true
+          ],
+          [
+            "arc",
+            75,
+            39.75,
+            45.85,
+            true
+          ],
+          [
+            "s",
+            75,
+            75.15,
+            82.9,
+            true
+          ],
+          [
+            "line",
+            0,
+            90.35,
+            95.05,
+            true
+          ]
+        ]
+      },
+      "48011": {
+        "passed": false,
+        "steps": 1085,
+        "tracking": 0.28433734939759037,
+        "outside": true,
+        "first_off_camera": 19.2,
+        "passages": [
+          [
+            "line",
+            0,
+            4.2,
+            6.95,
+            true
+          ],
+          [
+            "s",
+            -84,
+            14.2,
+            20.5,
+            false
+          ],
+          [
+            "90",
+            90,
+            50.85,
+            61.45,
+            false
+          ],
+          [
+            "arc",
+            -53,
+            91.25,
+            95.75,
+            false
+          ]
+        ]
+      },
+      "48012": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 0.9954158480681073,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "arc",
+            -79,
+            4.25,
+            9.8,
+            true
+          ],
+          [
+            "arc",
+            -31,
+            17.65,
+            22.55,
+            true
+          ],
+          [
+            "s",
+            75,
+            52.15,
+            60.4,
+            true
+          ],
+          [
+            "line",
+            0,
+            90.2,
+            95.05,
+            true
+          ]
+        ]
+      },
+      "48013": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 1.0,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "line",
+            0,
+            36.7,
+            39.15,
+            true
+          ],
+          [
+            "arc",
+            -51,
+            79.8,
+            84.15,
+            true
+          ]
+        ]
+      },
+      "48014": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 0.9962097283638661,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "line",
+            0,
+            5.1,
+            8.55,
+            true
+          ],
+          [
+            "s",
+            -77,
+            39.2,
+            45.35,
+            true
+          ],
+          [
+            "arc",
+            31,
+            54.15,
+            58.45,
+            true
+          ],
+          [
+            "s",
+            87,
+            88.2,
+            95.05,
+            true
+          ]
+        ]
+      },
+      "48015": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 1.0,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "arc",
+            -70,
+            8.55,
+            13.4,
+            true
+          ],
+          [
+            "s",
+            -86,
+            44.0,
+            51.45,
+            true
+          ],
+          [
+            "arc",
+            60,
+            87.7,
+            91.95,
+            true
+          ]
+        ]
+      }
+    }
+  },
+  "joint": {
+    "summary": {
+      "episodes": 16,
+      "passed": 4,
+      "complete": 7,
+      "collisions": 0,
+      "bounds": 9,
+      "altitude": 0,
+      "visible_frames": 14523,
+      "tracked_frames": 14420,
+      "outside_frames": 18507,
+      "clear_frames": 18303,
+      "metric": "horizontal_distance_clear_v2",
+      "tracking": 0.7878489865049445,
+      "visibility": 0.7934764792656942,
+      "coverage": 0.5234689802882346,
+      "legacy": 0.450625,
+      "smooth_occ": 0.01529438084851808,
+      "smooth_all": 0.01089447263854231,
+      "jumps_per_episode": 1.875,
+      "planned": 52,
+      "exits": 37,
+      "regained": 22,
+      "recovery": 0.5945945945945946,
+      "recovery_of_plan": 0.4230769230769231,
+      "delay_s": 0.6295454545454545,
+      "missing_tracking": 0,
+      "behind_rate": 0.913780980840218,
+      "rear_position_rate": 0.3947090877131306
+    },
+    "groups": {
+      "90": {
+        "entered": 3,
+        "reached": 3,
+        "regained": 2,
+        "clean": 3,
+        "planned": 4,
+        "clean_regained": 2
+      },
+      "s": {
+        "entered": 13,
+        "reached": 13,
+        "regained": 5,
+        "clean": 12,
+        "planned": 20,
+        "clean_regained": 5
+      },
+      "arc": {
+        "entered": 11,
+        "reached": 11,
+        "regained": 7,
+        "clean": 9,
+        "planned": 17,
+        "clean_regained": 7
+      },
+      "line": {
+        "entered": 10,
+        "reached": 10,
+        "regained": 8,
+        "clean": 8,
+        "planned": 11,
+        "clean_regained": 8
+      }
+    },
+    "episodes": {
+      "48000": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 0.996031746031746,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "line",
+            0,
+            38.7,
+            43.0,
+            true
+          ],
+          [
+            "arc",
+            73,
+            75.55,
+            82.95,
+            true
+          ]
+        ]
+      },
+      "48001": {
+        "passed": false,
+        "steps": 2000,
+        "tracking": 0.9745475113122172,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "arc",
+            38,
+            37.65,
+            41.8,
+            true
+          ],
+          [
+            "s",
+            71,
+            80.65,
+            88.0,
+            true
+          ]
+        ]
+      },
+      "48002": {
+        "passed": false,
+        "steps": 731,
+        "tracking": 0.5487528344671202,
+        "outside": true,
+        "first_off_camera": 18.75,
+        "passages": [
+          [
+            "line",
+            0,
+            3.95,
+            7.05,
+            true
+          ],
+          [
+            "s",
+            -76,
+            14.85,
+            21.65,
+            false
+          ],
+          [
+            "arc",
+            50,
+            28.6,
+            33.7,
+            false
+          ],
+          [
+            "s",
+            -80,
+            64.45,
+            71.3,
+            false
+          ]
+        ]
+      },
+      "48003": {
+        "passed": false,
+        "steps": 1758,
+        "tracking": 0.6410256410256411,
+        "outside": true,
+        "first_off_camera": 59.85,
+        "passages": [
+          [
+            "line",
+            0,
+            4.55,
+            10.0,
+            true
+          ],
+          [
+            "s",
+            80,
+            16.85,
+            24.55,
+            true
+          ],
+          [
+            "s",
+            -84,
+            55.1,
+            62.4,
+            false
+          ],
+          [
+            "arc",
+            -40,
+            91.05,
+            95.4,
+            false
+          ]
+        ]
+      },
+      "48004": {
+        "passed": false,
+        "steps": 562,
+        "tracking": 0.3371104815864023,
+        "outside": true,
+        "first_off_camera": 11.9,
+        "passages": [
+          [
+            "90",
+            -90,
+            5.4,
+            14.8,
+            false
+          ],
+          [
+            "s",
+            80,
+            45.3,
+            51.95,
+            false
+          ],
+          [
+            "s",
+            -72,
+            87.45,
+            95.45,
+            false
+          ]
+        ]
+      },
+      "48005": {
+        "passed": false,
+        "steps": 2000,
+        "tracking": 0.9415204678362573,
+        "outside": false,
+        "first_off_camera": 93.05,
+        "passages": [
+          [
+            "arc",
+            48,
+            26.65,
+            30.65,
+            true
+          ],
+          [
+            "line",
+            0,
+            38.5,
+            42.15,
+            true
+          ],
+          [
+            "90",
+            90,
+            72.85,
+            81.85,
+            true
+          ],
+          [
+            "s",
+            -89,
+            88.85,
+            95.7,
+            false
+          ]
+        ]
+      },
+      "48006": {
+        "passed": false,
+        "steps": 1028,
+        "tracking": 0.318122555410691,
+        "outside": true,
+        "first_off_camera": 21.45,
+        "passages": [
+          [
+            "arc",
+            36,
+            4.5,
+            10.0,
+            true
+          ],
+          [
+            "s",
+            -78,
+            17.25,
+            23.45,
+            false
+          ],
+          [
+            "arc",
+            -80,
+            52.1,
+            59.7,
+            false
+          ],
+          [
+            "s",
+            81,
+            89.4,
+            95.5,
+            false
+          ]
+        ]
+      },
+      "48007": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 1.0,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "line",
+            0,
+            37.65,
+            42.65,
+            true
+          ],
+          [
+            "arc",
+            56,
+            85.35,
+            89.85,
+            true
+          ]
+        ]
+      },
+      "48008": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 0.9952153110047847,
+        "outside": false,
+        "first_off_camera": 16.75,
+        "passages": [
+          [
+            "90",
+            90,
+            9.7,
+            20.1,
+            true
+          ],
+          [
+            "s",
+            89,
+            63.0,
+            69.4,
+            true
+          ]
+        ]
+      },
+      "48009": {
+        "passed": false,
+        "steps": 986,
+        "tracking": 0.13136729222520108,
+        "outside": true,
+        "first_off_camera": 12.25,
+        "passages": [
+          [
+            "s",
+            83,
+            4.45,
+            12.0,
+            false
+          ],
+          [
+            "line",
+            0,
+            19.25,
+            22.3,
+            false
+          ],
+          [
+            "arc",
+            -44,
+            51.7,
+            55.75,
+            false
+          ],
+          [
+            "s",
+            84,
+            63.55,
+            71.45,
+            false
+          ]
+        ]
+      },
+      "48010": {
+        "passed": false,
+        "steps": 1995,
+        "tracking": 0.9214237743451981,
+        "outside": true,
+        "first_off_camera": 93.65,
+        "passages": [
+          [
+            "s",
+            76,
+            4.25,
+            11.0,
+            true
+          ],
+          [
+            "arc",
+            75,
+            39.75,
+            45.85,
+            true
+          ],
+          [
+            "s",
+            75,
+            75.15,
+            82.9,
+            true
+          ],
+          [
+            "line",
+            0,
+            90.35,
+            95.05,
+            false
+          ]
+        ]
+      },
+      "48011": {
+        "passed": false,
+        "steps": 854,
+        "tracking": 0.35066864784546803,
+        "outside": true,
+        "first_off_camera": 17.75,
+        "passages": [
+          [
+            "line",
+            0,
+            4.2,
+            6.95,
+            true
+          ],
+          [
+            "s",
+            -84,
+            14.2,
+            20.5,
+            false
+          ],
+          [
+            "90",
+            90,
+            50.85,
+            61.45,
+            false
+          ],
+          [
+            "arc",
+            -53,
+            91.25,
+            95.75,
+            false
+          ]
+        ]
+      },
+      "48012": {
+        "passed": false,
+        "steps": 302,
+        "tracking": 0.518918918918919,
+        "outside": true,
+        "first_off_camera": 9.0,
+        "passages": [
+          [
+            "arc",
+            -79,
+            4.25,
+            9.8,
+            false
+          ],
+          [
+            "arc",
+            -31,
+            17.65,
+            22.55,
+            false
+          ],
+          [
+            "s",
+            75,
+            52.15,
+            60.4,
+            false
+          ],
+          [
+            "line",
+            0,
+            90.2,
+            95.05,
+            false
+          ]
+        ]
+      },
+      "48013": {
+        "passed": true,
+        "steps": 2000,
+        "tracking": 1.0,
+        "outside": false,
+        "first_off_camera": null,
+        "passages": [
+          [
+            "line",
+            0,
+            36.7,
+            39.15,
+            true
+          ],
+          [
+            "arc",
+            -51,
+            79.8,
+            84.15,
+            true
+          ]
+        ]
+      },
+      "48014": {
+        "passed": false,
+        "steps": 2000,
+        "tracking": 0.4832439678284182,
+        "outside": false,
+        "first_off_camera": 44.2,
+        "passages": [
+          [
+            "line",
+            0,
+            5.1,
+            8.55,
+            true
+          ],
+          [
+            "s",
+            -77,
+            39.2,
+            45.35,
+            false
+          ],
+          [
+            "arc",
+            31,
+            54.15,
+            58.45,
+            false
+          ],
+          [
+            "s",
+            87,
+            88.2,
+            95.05,
+            false
+          ]
+        ]
+      },
+      "48015": {
+        "passed": false,
+        "steps": 540,
+        "tracking": 0.4295942720763723,
+        "outside": true,
+        "first_off_camera": 13.6,
+        "passages": [
+          [
+            "arc",
+            -70,
+            8.55,
+            13.4,
+            false
+          ],
+          [
+            "s",
+            -86,
+            44.0,
+            51.45,
+            false
+          ],
+          [
+            "arc",
+            60,
+            87.7,
+            91.95,
+            false
+          ]
+        ]
+      }
+    }
+  }
+}

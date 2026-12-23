@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "/root/autodl-tmp/results/dvat-official-b-native-20261221-seed17/projects/d-vat-official-c2/evaluate_b.py", line 123, in <module>
+    if __name__=="__main__":main()
+  File "/root/autodl-tmp/results/dvat-official-b-native-20261221-seed17/projects/d-vat-official-c2/evaluate_b.py", line 100, in main
+    p=run("ppo",x.ppo,[28400],out/"ppo")
+  File "/root/autodl-tmp/results/dvat-official-b-native-20261221-seed17/projects/d-vat-official-c2/evaluate_b.py", line 72, in run
+    assert Path(quad.__file__).resolve().parent==source
+AssertionError

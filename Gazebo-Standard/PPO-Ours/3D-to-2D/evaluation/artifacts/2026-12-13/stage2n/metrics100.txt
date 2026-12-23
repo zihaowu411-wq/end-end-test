@@ -1,0 +1,16 @@
+2R test {'passed': 0, 'tracking': 0.5382285204473307, 'visibility': 0.5624208975662386, 'complete': 100, 'regained': 8, 'exits': 156, 'collisions': 0, 'bounds': 0, 'altitude': 0, 'clear_frames': 48197, 'tracked_frames': 25941, 'visible_frames': 27107}
+two mean 0.13952 median 0.00000
+full mean 0.00000 median 0.00000
+along mean 0.08556 median 0.10416
+car mean 0.64329 median 0.64976
+pre mean 0.45021 median 0.46616
+exit_err mean 1.72590 median 1.60959
+2N test {'passed': 2, 'tracking': 0.593576017130621, 'visibility': 0.6380544509024166, 'complete': 100, 'regained': 22, 'exits': 156, 'collisions': 0, 'bounds': 0, 'altitude': 0, 'clear_frames': 49035, 'tracked_frames': 29106, 'visible_frames': 31287}
+two mean 0.61850 median 0.73529
+full mean 0.25231 median 0.00000
+along mean 0.07500 median 0.11996
+car mean 0.64329 median 0.64976
+pre mean 0.43819 median 0.44996
+exit_err mean 1.77909 median 1.62137
+exits gained/lost/same recovered 14 0 8
+improved/unchanged/worse 42 2 56

@@ -1,0 +1,37 @@
+{
+  "v5": "f722f7fc8cbb09fa76d389dc9ac54f6e32cae480",
+  "base": "9f12897c9738ede58be033af696e4f4968e01383",
+  "parent_sha256": "2802f8cbbab855f9c88cab736ad2263399102a03a97376b7af00e79d84be4a1f",
+  "banks": {
+    "train": {
+      "shape": [
+        4096,
+        801,
+        4
+      ],
+      "modes": 48,
+      "sha256": "54007d04072b789f5c74607da100de34a25a8cefeddd115e730ee299ea10c660"
+    },
+    "val": {
+      "shape": [
+        128,
+        801,
+        4
+      ],
+      "modes": 48,
+      "sha256": "efc7433a946ee4e8013179de9e0519cb3bee640b9aac5f789fa5a9a321762024"
+    },
+    "test": {
+      "shape": [
+        100,
+        801,
+        4
+      ],
+      "modes": 32,
+      "sha256": "17a3acae283b5f770b8d31aa7d2564fc27a5f8c49d0152e5cc2061a97a6b5ece"
+    }
+  },
+  "hz": 20,
+  "horizon": 800,
+  "seconds": 40
+}

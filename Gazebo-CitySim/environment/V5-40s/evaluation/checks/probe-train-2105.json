@@ -1,0 +1,9 @@
+{
+  "split": "train",
+  "route": 2105,
+  "mode": "['large_turn' 'constant' 'sinusoid']",
+  "steps": 800,
+  "seconds": 40.0,
+  "target_pose_error_max": 7.944109290391274e-15,
+  "contacts": []
+}

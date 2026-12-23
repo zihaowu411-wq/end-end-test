@@ -1,0 +1,11 @@
+{
+  "round": 512,
+  "parent": "2802f8cbbab855f9c88cab736ad2263399102a03a97376b7af00e79d84be4a1f",
+  "policy_tensors_identical": 41,
+  "old_adam_max_step": 45135,
+  "adam_state_entries": 0,
+  "updates": 1591,
+  "learning_rate": 0.0001,
+  "network": "CNN+LSTM+Actor+Critic",
+  "timesteps": 1048576
+}

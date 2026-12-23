@@ -1,0 +1,12 @@
+global fraction 0.9251794219017029
+new mean yaw right/left, side speed 4.8329487 11.859112 -0.1559305
+oldCNN mean yaw right/left, side speed -3.3286233 2.809685 -0.11165055
+subtract mean yaw right/left, side speed -3.5892813 5.056275 -0.094453365
+add mean yaw right/left, side speed 5.4057074 10.069395 -0.16965522
+CNN shift contribution right, left
+actual 0 [ 0.7956599  -0.17845622  4.8329487 ]
+actual 4 [ 0.84205925 -0.13340479 11.859112  ]
+oldCNN 0 [ 0.6806841  -0.13143939 -3.3286233 ]
+oldCNN 4 [ 0.7067705  -0.09186172  2.809685  ]
+delta feature mean cos between left and right 0.9961788058280945
+tunnel mean delta explained by translation 5.279286861419678 5.2993621826171875

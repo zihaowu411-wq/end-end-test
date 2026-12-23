@@ -1,0 +1,30 @@
+{
+  "mode": "train",
+  "stage": "2N-rear",
+  "model": "/root/autodl-tmp/results/ground-rear-1-2N-1fRoyBJe/1-rear/stage1/best.zip",
+  "output": "/root/autodl-tmp/results/ground-rear-1-2N-1fRoyBJe/2N-rear/stage2",
+  "seed": 17,
+  "episodes": 1,
+  "updates": 256,
+  "init_from_xy": false,
+  "altitude_m": 4.8,
+  "opening_m": 1.0,
+  "policy_lr": 3e-05,
+  "cnn_lr": 1e-05,
+  "batch": 256,
+  "envs": 8,
+  "n_steps": 256,
+  "track_min": 0.99,
+  "visibility_min": 0.96,
+  "device": "cuda",
+  "action_order": [
+    "forward",
+    "left",
+    "yaw_rate"
+  ],
+  "yaw_rate_max_radps": 1.5,
+  "episode_seconds": 25,
+  "car_speed_factor": 1.2,
+  "max_horizontal_mps": 1.6,
+  "tracking_metric": "rear_and_view_clear_v1"
+}

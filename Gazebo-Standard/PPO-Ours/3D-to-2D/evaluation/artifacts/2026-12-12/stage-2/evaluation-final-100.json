@@ -1,0 +1,81 @@
+{
+  "model": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/train/final.zip",
+  "cumulative_steps": 2097152,
+  "training_updates": 512,
+  "added_steps": 1048576,
+  "train_started": "2026-12-11T23:51:41+08:00",
+  "train_finished": "2026-12-12T01:25:09+08:00",
+  "seed_start": 34200,
+  "seed_end": 34299,
+  "overall": {
+    "episodes": 100,
+    "completed": 94,
+    "effective_tracking": 0.6227333333333334,
+    "visible": 0.7535,
+    "mean_tracking_error_m": 1.586668128310076,
+    "mean_occlusion_s": 1.774,
+    "collisions": 0,
+    "out_of_bounds": 6,
+    "height_violations": 0,
+    "target_collisions": 0,
+    "minimum_vertical_clearance_m": 1.8000000000000003
+  },
+  "by_planned_tunnel_passages": {
+    "0": {
+      "episodes": 32,
+      "completed": 30,
+      "effective_tracking": 0.8038541666666666,
+      "visible": 0.8690104166666667,
+      "mean_tracking_error_m": 1.1391434411565406,
+      "mean_occlusion_s": 0.0,
+      "collisions": 0,
+      "out_of_bounds": 2,
+      "height_violations": 0,
+      "target_collisions": 0,
+      "minimum_vertical_clearance_m": 1.8000000000000003
+    },
+    "1": {
+      "episodes": 36,
+      "completed": 34,
+      "effective_tracking": 0.6430555555555556,
+      "visible": 0.772824074074074,
+      "mean_tracking_error_m": 1.402972231780714,
+      "mean_occlusion_s": 1.9180555555555556,
+      "collisions": 0,
+      "out_of_bounds": 2,
+      "height_violations": 0,
+      "target_collisions": 0,
+      "minimum_vertical_clearance_m": 1.8000000000000003
+    },
+    "2": {
+      "episodes": 32,
+      "completed": 30,
+      "effective_tracking": 0.41875,
+      "visible": 0.61625,
+      "mean_tracking_error_m": 2.240850699059144,
+      "mean_occlusion_s": 3.3859375,
+      "collisions": 0,
+      "out_of_bounds": 2,
+      "height_violations": 0,
+      "target_collisions": 0,
+      "minimum_vertical_clearance_m": 1.8000000000000003
+    }
+  },
+  "example": {
+    "seed": 34259,
+    "steps": 600,
+    "completed": true,
+    "planned_tunnel_passages": 2,
+    "observed_tunnel_exits": 2,
+    "valid_rate": 0.375,
+    "visible_rate": 0.6433333333333333,
+    "occlusion_s": 2.3,
+    "collision": false,
+    "out_of_bounds": false,
+    "height_violation": false,
+    "target_collision": false,
+    "tracking_error_m": 1.6976486100715351,
+    "minimum_vertical_clearance_m": 1.8000000000000003,
+    "trace": "/root/autodl-tmp/results/3d-to-2d-stage2-resume512-7dBEZQMQ/evaluation/part-05/trace.csv"
+  }
+}

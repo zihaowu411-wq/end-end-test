@@ -1,0 +1,9 @@
+{
+  "round": 160,
+  "bytes": 5076354,
+  "sha256": "50e3df32b195df223b91acce65f5e0529076130d399d4797f9c9bd3969d231bb",
+  "model_and_adam": true,
+  "rng_file": "reports/cityenviron-b-open-half-pilot-seed17-run-2/checkpoints/round-0160.rng.pt",
+  "rng_sha256": "6fd34d9dbeb75536502cbf3c344b2348904e15320cd6bf37c706f8e664d7c638",
+  "exact_continuation_from_world_snapshot": false
+}

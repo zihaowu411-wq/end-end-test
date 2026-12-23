@@ -1,0 +1,12 @@
+{
+  "round": 640,
+  "transfer_round": 128,
+  "steps": 1310720,
+  "transfer_steps": 262144,
+  "updates": 1973,
+  "time": 1798047827.929964,
+  "elapsed": 1889.804,
+  "fps": 138.71,
+  "lr": 0.0001,
+  "sha256": "635df25dac398e885118223a27446487fdbfa007aced61c38554510fe57f5ff0"
+}

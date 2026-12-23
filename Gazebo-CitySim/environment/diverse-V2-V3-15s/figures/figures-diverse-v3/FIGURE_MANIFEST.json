@@ -1,0 +1,153 @@
+{
+  "source": "/root/autodl-tmp/citysim-b-dvat-official-parity-20261222/scenes-diverse-v3/train.npz",
+  "source_sha256": "91d08750d16f8e4ab073aa412fc7ff78aa014774103b6c5b2bca882ad7693275",
+  "records": [
+    {
+      "figure": "horizontal",
+      "index": 25,
+      "seed": 2530025,
+      "modes": [
+        "straight",
+        "constant",
+        "level"
+      ]
+    },
+    {
+      "figure": "horizontal",
+      "index": 26,
+      "seed": 2530026,
+      "modes": [
+        "small_turn",
+        "constant",
+        "level"
+      ]
+    },
+    {
+      "figure": "horizontal",
+      "index": 29,
+      "seed": 2530029,
+      "modes": [
+        "large_turn",
+        "constant",
+        "level"
+      ]
+    },
+    {
+      "figure": "horizontal",
+      "index": 14,
+      "seed": 2530014,
+      "modes": [
+        "smooth_curve",
+        "constant",
+        "level"
+      ]
+    },
+    {
+      "figure": "altitude",
+      "index": 25,
+      "seed": 2530025,
+      "modes": [
+        "straight",
+        "constant",
+        "level"
+      ]
+    },
+    {
+      "figure": "altitude",
+      "index": 19,
+      "seed": 2530019,
+      "modes": [
+        "straight",
+        "constant",
+        "rise"
+      ]
+    },
+    {
+      "figure": "altitude",
+      "index": 28,
+      "seed": 2530028,
+      "modes": [
+        "straight",
+        "constant",
+        "descend"
+      ]
+    },
+    {
+      "figure": "altitude",
+      "index": 18,
+      "seed": 2530018,
+      "modes": [
+        "straight",
+        "constant",
+        "sinusoid"
+      ]
+    },
+    {
+      "figure": "3d",
+      "index": 31,
+      "seed": 2530031,
+      "modes": [
+        "straight",
+        "variable",
+        "level"
+      ]
+    },
+    {
+      "figure": "3d",
+      "index": 21,
+      "seed": 2530021,
+      "modes": [
+        "small_turn",
+        "variable",
+        "rise"
+      ]
+    },
+    {
+      "figure": "3d",
+      "index": 22,
+      "seed": 2530022,
+      "modes": [
+        "large_turn",
+        "variable",
+        "descend"
+      ]
+    },
+    {
+      "figure": "3d",
+      "index": 17,
+      "seed": 2530017,
+      "modes": [
+        "smooth_curve",
+        "variable",
+        "sinusoid"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "file": "/root/autodl-tmp/citysim-b-dvat-official-parity-20261222/figures-diverse-v3/horizontal_modes_4K.png",
+      "sha256": "fb0800ad7cdd2e68d41e333090cd7de640c1fb7ad4500835f42ca5db6c1543b6",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "/root/autodl-tmp/citysim-b-dvat-official-parity-20261222/figures-diverse-v3/height_modes_4K.png",
+      "sha256": "b1d50de3a9c9537563fafe3f3331cc28ac2bf197d900cdf07c6d41be4522398e",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "/root/autodl-tmp/citysim-b-dvat-official-parity-20261222/figures-diverse-v3/three_dimensional_examples_4K.png",
+      "sha256": "0f81f699d18c5b3fffab361f4635e881d4c2f0f55e69d9ecfb43eba43fb6810c",
+      "pixels": [
+        3840,
+        2160
+      ]
+    }
+  ],
+  "status": "PLOT_VERIFIED"
+}

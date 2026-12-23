@@ -1,0 +1,78 @@
+{
+  "source_sha256": "4e08c9d5711b74e068319a72fd325896de866c4687814fd0161c87cdb52e16ee",
+  "geometry_sha256": "a403d4d94b28e2d05d1073e5203b87c32c2bbd87ef09c800c6121a087060ae70",
+  "records": [
+    {
+      "index": 0,
+      "seed": 2730000,
+      "modes": [
+        "straight",
+        "constant",
+        "level"
+      ],
+      "district": [
+        0.0,
+        23.5
+      ]
+    },
+    {
+      "index": 1,
+      "seed": 2730001,
+      "modes": [
+        "small_turn",
+        "variable",
+        "descend"
+      ],
+      "district": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "index": 2,
+      "seed": 2730002,
+      "modes": [
+        "large_turn",
+        "constant",
+        "sinusoid"
+      ],
+      "district": [
+        0.0,
+        -23.5
+      ]
+    },
+    {
+      "index": 3,
+      "seed": 2730003,
+      "modes": [
+        "smooth_curve",
+        "constant",
+        "level"
+      ],
+      "district": [
+        23.5,
+        23.5
+      ]
+    }
+  ],
+  "files": [
+    {
+      "file": "/root/autodl-tmp/citysim-b-dvat-official-parity-20261222/figures-diverse-v4-40s-preview/citysim_full_layout_40s_preview_4K.png",
+      "sha256": "e20e4cf524f05d40932b1cf92dc6a962610e70e97e74f0a9557fefe1cf973659",
+      "pixels": [
+        3840,
+        2160
+      ]
+    },
+    {
+      "file": "/root/autodl-tmp/citysim-b-dvat-official-parity-20261222/figures-diverse-v4-40s-preview/citysim_district_details_40s_preview_4K.png",
+      "sha256": "6c7c2d9364e6fa2b8776fc1bba13de91116178eb16ce58385dd3ae8ac5a4460c",
+      "pixels": [
+        3840,
+        2160
+      ]
+    }
+  ],
+  "status": "PLOT_VERIFIED",
+  "map_note": "Static simplified collision-box footprints; not a simulator screenshot."
+}
