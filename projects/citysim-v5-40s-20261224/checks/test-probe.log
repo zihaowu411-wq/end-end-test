@@ -1,0 +1,2 @@
+{"split": "test", "route": 40, "mode": "['large_turn' 'constant' 'descend']", "steps": 800, "seconds": 40.0, "target_pose_error_max": 1.0048591735576161e-14, "contacts": []}
+{"split": "test", "route": 86, "mode": "['smooth_curve' 'variable' 'descend']", "steps": 800, "seconds": 40.0, "target_pose_error_max": 1.464821375527116e-14, "contacts": []}

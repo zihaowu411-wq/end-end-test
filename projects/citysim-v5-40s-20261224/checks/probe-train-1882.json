@@ -1,0 +1,9 @@
+{
+  "split": "train",
+  "route": 1882,
+  "mode": "['smooth_curve' 'variable' 'sinusoid']",
+  "steps": 800,
+  "seconds": 40.0,
+  "target_pose_error_max": 1.1234667099445444e-14,
+  "contacts": []
+}

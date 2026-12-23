@@ -1,0 +1,9 @@
+{
+  "split": "train",
+  "route": 1287,
+  "mode": "['straight' 'constant' 'level']",
+  "steps": 800,
+  "seconds": 40.0,
+  "target_pose_error_max": 7.113229329843195e-15,
+  "contacts": []
+}

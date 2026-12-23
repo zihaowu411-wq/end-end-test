@@ -1,0 +1,9 @@
+{
+  "split": "train",
+  "route": 2838,
+  "mode": "['large_turn' 'constant' 'descend']",
+  "steps": 800,
+  "seconds": 40.0,
+  "target_pose_error_max": 1.4210854715202004e-14,
+  "contacts": []
+}

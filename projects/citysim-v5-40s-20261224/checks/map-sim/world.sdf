@@ -1,0 +1,1619 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.10">
+  <world name="one_pillar">
+    <physics name="fixed_step" type="ignored">
+      <max_step_size>0.002</max_step_size><real_time_factor>20</real_time_factor>
+    </physics>
+    <plugin filename="gz-sim-physics-system" name="gz::sim::systems::Physics" />
+    <plugin filename="gz-sim-user-commands-system" name="gz::sim::systems::UserCommands" />
+    <plugin filename="gz-sim-scene-broadcaster-system" name="gz::sim::systems::SceneBroadcaster"><dynamic_pose_hertz>1000</dynamic_pose_hertz></plugin>
+    <plugin filename="gz-sim-sensors-system" name="gz::sim::systems::Sensors"><render_engine>ogre2</render_engine></plugin>
+    <scene><ambient>0.59 0.6 0.64 1</ambient><background>0.56 0.71 0.83 1</background><shadows>true</shadows></scene>
+    <light name="sun" type="directional">
+      <cast_shadows>true</cast_shadows><pose>0 0 14 0 0 0</pose>
+      <diffuse>0.8 0.79 0.73 1</diffuse><specular>0.14 0.14 0.13 1</specular><direction>0.45 0.5 -1</direction>
+    </light>
+    <model name="overview">
+      <static>true</static><pose>0 0 640 0 1.5707963267948966 1.5707963267948966</pose>
+      <link name="mount">
+        <sensor name="overhead_rgb" type="camera">
+          <pose>0 0 0 0 0 0</pose><topic>/occlusion/overview/rgb</topic><always_on>true</always_on><update_rate>20</update_rate>
+          <camera>
+            <horizontal_fov>0.1621438250903279</horizontal_fov>
+            <image><width>3072</width><height>3072</height><format>R8G8B8</format></image>
+            <clip><near>1</near><far>810</far></clip>
+          </camera>
+        </sensor>
+      </link>
+    </model>
+  <model name="pursuer">
+    <pose>62 0 3 0 0 0</pose>
+    <link name="chassis">
+      <pose frame="">0 0 0 0 -0 0</pose>
+      <inertial>
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <mass>1.5</mass>
+        <inertia>
+          <ixx>0.0347563</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.07</iyy>
+          <iyz>0</iyz>
+          <izz>0.0977</izz>
+        </inertia>
+      </inertial>
+      <collision name="body_collision">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <box>
+            <size>0.47 0.47 0.11</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="base_link_inertia_visual">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.dae</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="tracking_color"><pose>0 0 0.065 0 0 0</pose><geometry><box><size>0.32 0.24 0.055</size></box></geometry><material><ambient>0.03 0.24 0.95 1</ambient><diffuse>0.03 0.24 0.95 1</diffuse></material></visual><sensor name="front_rgb" type="camera">
+          <pose>0.27 0 0 0 0 0</pose><topic>/occlusion/front/rgb</topic><always_on>true</always_on><update_rate>20</update_rate>
+          <camera>
+            <horizontal_fov>1.5707963267948966</horizontal_fov>
+            <image><width>224</width><height>224</height><format>R8G8B8</format></image>
+            <clip><near>0.05</near><far>80</far></clip>
+          </camera>
+        </sensor>
+      <sensor name="body_contacts" type="contact"><contact><collision>body_collision</collision><topic>/tracking/body_contacts</topic></contact></sensor><gravity>false</gravity></link>
+    <link name="rotor_0">
+      <pose frame="">0.13 -0.22 0.023 0 -0 0</pose>
+      <inertial>
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <mass>0.005</mass>
+        <inertia>
+          <ixx>9.75e-07</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>4.17041e-05</iyy>
+          <iyz>0</iyz>
+          <izz>4.26041e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name="rotor_0_collision">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.005</length>
+            <radius>0.1</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rotor_0_visual">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.1 0.1 0.1</scale>
+            <uri>/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_ccw.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Blue</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+        </material>
+      </visual>
+      <gravity>false</gravity>
+      <velocity_decay />
+    <sensor name="rotor_contact" type="contact"><contact><collision>rotor_0_collision</collision><topic>/tracking/body_contacts</topic></contact></sensor></link>
+    <joint name="rotor_0_joint" type="revolute">
+      <child>rotor_0</child>
+      <parent>chassis</parent>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-1e+16</lower>
+          <upper>1e+16</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+        <use_parent_model_frame>1</use_parent_model_frame>
+      </axis>
+    </joint>
+    <link name="rotor_1">
+      <pose frame="">-0.13 0.2 0.023 0 -0 0</pose>
+      <inertial>
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <mass>0.005</mass>
+        <inertia>
+          <ixx>9.75e-07</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>4.17041e-05</iyy>
+          <iyz>0</iyz>
+          <izz>4.26041e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name="rotor_1_collision">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.005</length>
+            <radius>0.1</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rotor_1_visual">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.1 0.1 0.1</scale>
+            <uri>/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_ccw.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+        </material>
+      </visual>
+      <gravity>false</gravity>
+      <velocity_decay />
+    <sensor name="rotor_contact" type="contact"><contact><collision>rotor_1_collision</collision><topic>/tracking/body_contacts</topic></contact></sensor></link>
+    <joint name="rotor_1_joint" type="revolute">
+      <child>rotor_1</child>
+      <parent>chassis</parent>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-1e+16</lower>
+          <upper>1e+16</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+        <use_parent_model_frame>1</use_parent_model_frame>
+      </axis>
+    </joint>
+    <link name="rotor_2">
+      <pose frame="">0.13 0.22 0.023 0 -0 0</pose>
+      <inertial>
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <mass>0.005</mass>
+        <inertia>
+          <ixx>9.75e-07</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>4.17041e-05</iyy>
+          <iyz>0</iyz>
+          <izz>4.26041e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name="rotor_2_collision">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.005</length>
+            <radius>0.1</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rotor_2_visual">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.1 0.1 0.1</scale>
+            <uri>/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_cw.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Blue</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+        </material>
+      </visual>
+      <gravity>false</gravity>
+      <velocity_decay />
+    <sensor name="rotor_contact" type="contact"><contact><collision>rotor_2_collision</collision><topic>/tracking/body_contacts</topic></contact></sensor></link>
+    <joint name="rotor_2_joint" type="revolute">
+      <child>rotor_2</child>
+      <parent>chassis</parent>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-1e+16</lower>
+          <upper>1e+16</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+        <use_parent_model_frame>1</use_parent_model_frame>
+      </axis>
+    </joint>
+    <link name="rotor_3">
+      <pose frame="">-0.13 -0.2 0.023 0 -0 0</pose>
+      <inertial>
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <mass>0.005</mass>
+        <inertia>
+          <ixx>9.75e-07</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>4.17041e-05</iyy>
+          <iyz>0</iyz>
+          <izz>4.26041e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name="rotor_3_collision">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.005</length>
+            <radius>0.1</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rotor_3_visual">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.1 0.1 0.1</scale>
+            <uri>/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_cw.dae</uri>
+          </mesh>
+        </geometry>
+        <material>
+          <script>
+            <name>Gazebo/Red</name>
+            <uri>file://media/materials/scripts/gazebo.material</uri>
+          </script>
+        </material>
+      </visual>
+      <gravity>false</gravity>
+      <velocity_decay />
+    <sensor name="rotor_contact" type="contact"><contact><collision>rotor_3_collision</collision><topic>/tracking/body_contacts</topic></contact></sensor></link>
+    <joint name="rotor_3_joint" type="revolute">
+      <child>rotor_3</child>
+      <parent>chassis</parent>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-1e+16</lower>
+          <upper>1e+16</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+        <use_parent_model_frame>1</use_parent_model_frame>
+      </axis>
+    </joint>
+  <plugin filename="gz-sim-velocity-control-system" name="gz::sim::systems::VelocityControl" /></model>
+<model name="target">
+    <pose>58 0 3 0 0 0</pose>
+    <link name="chassis">
+      <pose frame="">0 0 0 0 -0 0</pose>
+      <inertial>
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <mass>1.5</mass>
+        <inertia>
+          <ixx>0.0347563</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>0.07</iyy>
+          <iyz>0</iyz>
+          <izz>0.0977</izz>
+        </inertia>
+      </inertial>
+      <collision name="body_collision">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <box>
+            <size>0.47 0.47 0.11</size>
+          </box>
+        </geometry>
+      </collision>
+      <visual name="base_link_inertia_visual">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>1 1 1</scale>
+            <uri>/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/x3.dae</uri>
+          </mesh>
+        </geometry>
+      <material><ambient>0.95 0.04 0.02 1</ambient><diffuse>0.95 0.04 0.02 1</diffuse></material></visual>
+    <visual name="tracking_color"><pose>0 0 0.065 0 0 0</pose><geometry><box><size>0.32 0.24 0.055</size></box></geometry><material><ambient>0.95 0.04 0.02 1</ambient><diffuse>0.95 0.04 0.02 1</diffuse></material></visual><gravity>false</gravity></link>
+    <link name="rotor_0">
+      <pose frame="">0.13 -0.22 0.023 0 -0 0</pose>
+      <inertial>
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <mass>0.005</mass>
+        <inertia>
+          <ixx>9.75e-07</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>4.17041e-05</iyy>
+          <iyz>0</iyz>
+          <izz>4.26041e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name="rotor_0_collision">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.005</length>
+            <radius>0.1</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rotor_0_visual">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.1 0.1 0.1</scale>
+            <uri>/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_ccw.dae</uri>
+          </mesh>
+        </geometry>
+        <material><ambient>0.95 0.04 0.02 1</ambient><diffuse>0.95 0.04 0.02 1</diffuse></material></visual>
+      <gravity>false</gravity>
+      <velocity_decay />
+    </link>
+    <joint name="rotor_0_joint" type="revolute">
+      <child>rotor_0</child>
+      <parent>chassis</parent>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-1e+16</lower>
+          <upper>1e+16</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+        <use_parent_model_frame>1</use_parent_model_frame>
+      </axis>
+    </joint>
+    <link name="rotor_1">
+      <pose frame="">-0.13 0.2 0.023 0 -0 0</pose>
+      <inertial>
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <mass>0.005</mass>
+        <inertia>
+          <ixx>9.75e-07</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>4.17041e-05</iyy>
+          <iyz>0</iyz>
+          <izz>4.26041e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name="rotor_1_collision">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.005</length>
+            <radius>0.1</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rotor_1_visual">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.1 0.1 0.1</scale>
+            <uri>/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_ccw.dae</uri>
+          </mesh>
+        </geometry>
+        <material><ambient>0.95 0.04 0.02 1</ambient><diffuse>0.95 0.04 0.02 1</diffuse></material></visual>
+      <gravity>false</gravity>
+      <velocity_decay />
+    </link>
+    <joint name="rotor_1_joint" type="revolute">
+      <child>rotor_1</child>
+      <parent>chassis</parent>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-1e+16</lower>
+          <upper>1e+16</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+        <use_parent_model_frame>1</use_parent_model_frame>
+      </axis>
+    </joint>
+    <link name="rotor_2">
+      <pose frame="">0.13 0.22 0.023 0 -0 0</pose>
+      <inertial>
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <mass>0.005</mass>
+        <inertia>
+          <ixx>9.75e-07</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>4.17041e-05</iyy>
+          <iyz>0</iyz>
+          <izz>4.26041e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name="rotor_2_collision">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.005</length>
+            <radius>0.1</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rotor_2_visual">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.1 0.1 0.1</scale>
+            <uri>/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_cw.dae</uri>
+          </mesh>
+        </geometry>
+        <material><ambient>0.95 0.04 0.02 1</ambient><diffuse>0.95 0.04 0.02 1</diffuse></material></visual>
+      <gravity>false</gravity>
+      <velocity_decay />
+    </link>
+    <joint name="rotor_2_joint" type="revolute">
+      <child>rotor_2</child>
+      <parent>chassis</parent>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-1e+16</lower>
+          <upper>1e+16</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+        <use_parent_model_frame>1</use_parent_model_frame>
+      </axis>
+    </joint>
+    <link name="rotor_3">
+      <pose frame="">-0.13 -0.2 0.023 0 -0 0</pose>
+      <inertial>
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <mass>0.005</mass>
+        <inertia>
+          <ixx>9.75e-07</ixx>
+          <ixy>0</ixy>
+          <ixz>0</ixz>
+          <iyy>4.17041e-05</iyy>
+          <iyz>0</iyz>
+          <izz>4.26041e-05</izz>
+        </inertia>
+      </inertial>
+      <collision name="rotor_3_collision">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <cylinder>
+            <length>0.005</length>
+            <radius>0.1</radius>
+          </cylinder>
+        </geometry>
+        <surface>
+          <contact>
+            <ode />
+          </contact>
+          <friction>
+            <ode />
+          </friction>
+        </surface>
+      </collision>
+      <visual name="rotor_3_visual">
+        <pose frame="">0 0 0 0 -0 0</pose>
+        <geometry>
+          <mesh>
+            <scale>0.1 0.1 0.1</scale>
+            <uri>/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/gazebo-occlusion-one-pillar/visual-tracking/assets/x3/meshes/propeller_cw.dae</uri>
+          </mesh>
+        </geometry>
+        <material><ambient>0.95 0.04 0.02 1</ambient><diffuse>0.95 0.04 0.02 1</diffuse></material></visual>
+      <gravity>false</gravity>
+      <velocity_decay />
+    </link>
+    <joint name="rotor_3_joint" type="revolute">
+      <child>rotor_3</child>
+      <parent>chassis</parent>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit>
+          <lower>-1e+16</lower>
+          <upper>1e+16</upper>
+        </limit>
+        <dynamics>
+          <spring_reference>0</spring_reference>
+          <spring_stiffness>0</spring_stiffness>
+        </dynamics>
+        <use_parent_model_frame>1</use_parent_model_frame>
+      </axis>
+    </joint>
+  <plugin filename="gz-sim-velocity-control-system" name="gz::sim::systems::VelocityControl" /></model>
+<plugin filename="gz-sim-contact-system" name="gz::sim::systems::Contact" /><model name="city_block"><static>true</static><link name="streets"><visual name="street1visual"><geometry><box><size>145 145 0.12</size></box></geometry><material><ambient>0.068 0.075 0.080 1</ambient><diffuse>0.068 0.075 0.080 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0 0 -0.06 0 0 0</pose></visual><collision name="street1collision"><geometry><box><size>145 145 0.12</size></box></geometry><pose>0 0 -0.06 0 0 0</pose></collision><visual name="street2visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-35.25 -35.25 0.071 0 0 0</pose></visual><collision name="street2collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>-35.25 -35.25 0.071 0 0 0</pose></collision><collision name="salon_0"><pose>-39.25 -40.65 5.755313561550349 0 0 0.0</pose><geometry><box><size>8 5.2 11.226627123100696</size></box></geometry></collision><visual name="salon0">
+        <pose>-39.25 -41.52357540842515 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 0.9857094971712493</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_1"><pose>-31.25 -40.65 6.2763501617134745 0 0 0.0</pose><geometry><box><size>8 5.2 12.268700323426948</size></box></geometry></collision><visual name="thrift_shop1">
+        <pose>-31.25 -41.52357540800722 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.0772046042097314</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_2"><pose>-40.65 -35.25 6.5537009995273054 0 0 -1.5707963267948966</pose><geometry><box><size>5.6 5.2 12.82340199905461</size></box></geometry></collision><visual name="thrift_shop2">
+        <pose>-41.52357540800722 -35.25 0.142 0 0 -1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>0.7763792945965186 0.9573523678539841 1.1259079862467023</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_3"><pose>-39.25 -29.85 7.157805436673147 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 14.031610873346294</size></box></geometry></collision><visual name="salon3">
+        <pose>-39.25 -28.97642459157485 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 1.2319899776495635</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_4"><pose>-31.25 -29.85 6.2647593496398715 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 12.245518699279742</size></box></geometry></collision><visual name="law_office4">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 0.8793989669737792</scale></mesh>
+        </geometry>
+      <pose>-31.25 -29.85 0.142 0 0 3.141592653589793</pose></visual>
+    <collision name="salon_5"><pose>-29.85 -35.25 6.395978555394798 0 0 1.5707963267948966</pose><geometry><box><size>5.6 5.2 12.507957110789595</size></box></geometry></collision><visual name="salon5">
+        <pose>-28.97642459157485 -35.25 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 1.0982115981162777</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_6"><pose>-35.25 -26.67 3.62 0 0 0.0</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post6">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>-35.25 -26.67 0.14 0 0 0.0</pose></visual>
+    <collision name="hatchback_7"><pose>-39.41 -44.269999999999996 0.79 0 0 0.0</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback7">
+        <pose>-39.75 -44.269999999999996 0.025 0 0 1.57079632679</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street3visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-35.25 -11.75 0.071 0 0 0</pose></visual><collision name="street3collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>-35.25 -11.75 0.071 0 0 0</pose></collision><collision name="salon_8"><pose>-29.85 -15.75 6.5327394905392655 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 12.78147898107853</size></box></geometry></collision><visual name="salon8">
+        <pose>-28.97642459157485 -15.75 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 1.1222271018175694</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_9"><pose>-29.85 -7.75 8.02615642867569 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 15.76831285735138</size></box></geometry></collision><visual name="law_office9">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 1.132384701555335</scale></mesh>
+        </geometry>
+      <pose>-29.85 -7.75 0.142 0 0 1.5707963267948966</pose></visual>
+    <collision name="thrift_shop_10"><pose>-35.25 -17.15 6.642323440727296 0 0 0.0</pose><geometry><box><size>5.6 5.2 13.00064688145459</size></box></geometry></collision><visual name="thrift_shop10">
+        <pose>-35.25 -18.02357540800722 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>0.7763792945965186 0.9573523678539841 1.1414702706257</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_11"><pose>-40.65 -15.75 6.676999102026924 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 13.069998204053848</size></box></geometry></collision><visual name="salon11">
+        <pose>-41.52357540842515 -15.75 0.142 0 0 4.71238898038469</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 1.1475593886286317</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_12"><pose>-40.65 -7.75 6.67684766193667 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 13.06969532387334</size></box></geometry></collision><visual name="law_office12">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 0.938586339111325</scale></mesh>
+        </geometry>
+      <pose>-40.65 -7.75 0.142 0 0 4.71238898038469</pose></visual>
+    <collision name="thrift_shop_13"><pose>-35.25 -6.35 6.7480265528976355 0 0 3.141592653589793</pose><geometry><box><size>5.6 5.2 13.21205310579527</size></box></geometry></collision><visual name="thrift_shop13">
+        <pose>-35.25 -5.476424591992778 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>0.7763792945965186 0.9573523678539841 1.1600319562333867</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_14"><pose>-43.83 -11.75 3.62 0 0 1.5707963267948966</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post14">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>-43.83 -11.75 0.14 0 0 1.5707963267948966</pose></visual>
+    <collision name="hatchback_15"><pose>-26.23 -15.91 0.79 0 0 1.5707963267948966</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback15">
+        <pose>-26.23 -16.25 0.025 0 0 3.1415926535848966</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street4visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-35.25 11.75 0.071 0 0 0</pose></visual><collision name="street4collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>-35.25 11.75 0.071 0 0 0</pose></collision><collision name="thrift_shop_16"><pose>-39.25 6.35 7.143142915893537 0 0 0.0</pose><geometry><box><size>8 5.2 14.002285831787074</size></box></geometry></collision><visual name="thrift_shop16">
+        <pose>-39.25 5.476424591992778 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.2294152086069197</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_17"><pose>-31.25 6.35 6.871755149450622 0 0 0.0</pose><geometry><box><size>8 5.2 13.459510298901243</size></box></geometry></collision><visual name="thrift_shop17">
+        <pose>-31.25 5.476424591992778 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.181758954263453</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_18"><pose>-40.65 11.75 6.956779954059217 0 0 -1.5707963267948966</pose><geometry><box><size>5.6 5.2 13.629559908118432</size></box></geometry></collision><visual name="salon18">
+        <pose>-41.52357540842515 11.75 0.142 0 0 -1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 1.1966894861995085</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_19"><pose>-39.25 17.15 5.531462949897099 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 10.778925899794197</size></box></geometry></collision><visual name="thrift_shop19">
+        <pose>-39.25 18.02357540800722 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 0.9464008657479838</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_20"><pose>-31.25 17.15 6.485406686851698 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 12.686813373703396</size></box></geometry></collision><visual name="salon20">
+        <pose>-31.25 18.02357540842515 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 1.1139153633744934</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_21"><pose>-29.85 11.75 6.524795289488685 0 0 1.5707963267948966</pose><geometry><box><size>5.6 5.2 12.765590578977369</size></box></geometry></collision><visual name="salon21">
+        <pose>-28.97642459157485 11.75 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 1.1208320836456587</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_22"><pose>-35.25 20.33 3.62 0 0 0.0</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post22">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>-35.25 20.33 0.14 0 0 0.0</pose></visual>
+    <collision name="hatchback_23"><pose>-39.41 2.7300000000000004 0.79 0 0 0.0</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback23">
+        <pose>-39.75 2.7300000000000004 0.025 0 0 1.57079632679</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street5visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-35.25 35.25 0.071 0 0 0</pose></visual><collision name="street5collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>-35.25 35.25 0.071 0 0 0</pose></collision><collision name="salon_24"><pose>-29.85 31.25 7.336123292876751 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 14.388246585753501</size></box></geometry></collision><visual name="salon24">
+        <pose>-28.97642459157485 31.25 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 1.2633029628316284</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_25"><pose>-29.85 39.25 5.653993923915609 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 11.023987847831217</size></box></geometry></collision><visual name="salon25">
+        <pose>-28.97642459157485 39.25 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 0.96791755877846</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_26"><pose>-35.25 29.85 6.154029785627868 0 0 0.0</pose><geometry><box><size>5.6 5.2 12.024059571255735</size></box></geometry></collision><visual name="thrift_shop26">
+        <pose>-35.25 28.97642459199278 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>0.7763792945965186 0.9573523678539841 1.0557248926128187</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_27"><pose>-40.65 31.25 6.763526434395555 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 13.243052868791109</size></box></geometry></collision><visual name="thrift_shop27">
+        <pose>-41.52357540800722 31.25 0.142 0 0 4.71238898038469</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.1627537675539195</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_28"><pose>-40.65 39.25 8.916742285253374 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 17.54948457050675</size></box></geometry></collision><visual name="law_office28">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 1.2602976632695562</scale></mesh>
+        </geometry>
+      <pose>-40.65 39.25 0.142 0 0 4.71238898038469</pose></visual>
+    <collision name="thrift_shop_29"><pose>-35.25 40.65 6.902553387733513 0 0 3.141592653589793</pose><geometry><box><size>5.6 5.2 13.521106775467025</size></box></geometry></collision><visual name="thrift_shop29">
+        <pose>-35.25 41.52357540800722 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>0.7763792945965186 0.9573523678539841 1.187167188747187</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_30"><pose>-43.83 35.25 3.62 0 0 1.5707963267948966</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post30">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>-43.83 35.25 0.14 0 0 1.5707963267948966</pose></visual>
+    <collision name="hatchback_31"><pose>-26.23 31.09 0.79 0 0 1.5707963267948966</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback31">
+        <pose>-26.23 30.75 0.025 0 0 3.1415926535848966</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street6visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-11.75 -35.25 0.071 0 0 0</pose></visual><collision name="street6collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>-11.75 -35.25 0.071 0 0 0</pose></collision><collision name="thrift_shop_32"><pose>-6.35 -39.25 5.501811453063304 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 10.719622906126608</size></box></geometry></collision><visual name="thrift_shop32">
+        <pose>-5.476424591992778 -39.25 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 0.941194001439776</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_33"><pose>-6.35 -31.25 8.36214271572653 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 16.44028543145306</size></box></geometry></collision><visual name="law_office33">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 1.180641700871704</scale></mesh>
+        </geometry>
+      <pose>-6.35 -31.25 0.142 0 0 1.5707963267948966</pose></visual>
+    <collision name="law_office_34"><pose>-11.75 -40.65 7.944976294382371 0 0 0.0</pose><geometry><box><size>5.6 5.2 15.605952588764742</size></box></geometry></collision><visual name="law_office34">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>0.8182334011296885 0.9573523678539841 1.1207249706791678</scale></mesh>
+        </geometry>
+      <pose>-11.75 -40.65 0.142 0 0 0.0</pose></visual>
+    <collision name="salon_35"><pose>-17.15 -39.25 7.009528960599808 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 13.735057921199616</size></box></geometry></collision><visual name="salon35">
+        <pose>-18.02357540842515 -39.25 0.142 0 0 4.71238898038469</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 1.2059523210907503</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_36"><pose>-17.15 -31.25 7.435405285817246 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 14.58681057163449</size></box></geometry></collision><visual name="law_office36">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 1.047536365192278</scale></mesh>
+        </geometry>
+      <pose>-17.15 -31.25 0.142 0 0 4.71238898038469</pose></visual>
+    <collision name="law_office_37"><pose>-11.75 -29.85 6.980618810679273 0 0 3.141592653589793</pose><geometry><box><size>5.6 5.2 13.677237621358545</size></box></geometry></collision><visual name="law_office37">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>0.8182334011296885 0.9573523678539841 0.9822163462936905</scale></mesh>
+        </geometry>
+      <pose>-11.75 -29.85 0.142 0 0 3.141592653589793</pose></visual>
+    <collision name="lamp_post_38"><pose>-20.33 -35.25 3.62 0 0 1.5707963267948966</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post38">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>-20.33 -35.25 0.14 0 0 1.5707963267948966</pose></visual>
+    <collision name="hatchback_39"><pose>-2.7300000000000004 -39.41 0.79 0 0 1.5707963267948966</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback39">
+        <pose>-2.7300000000000004 -39.75 0.025 0 0 3.1415926535848966</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street7visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-11.75 -11.75 0.071 0 0 0</pose></visual><collision name="street7collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>-11.75 -11.75 0.071 0 0 0</pose></collision><collision name="law_office_40"><pose>-15.75 -17.15 7.525576125660063 0 0 0.0</pose><geometry><box><size>8 5.2 14.767152251320125</size></box></geometry></collision><visual name="law_office40">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 1.0604874120782863</scale></mesh>
+        </geometry>
+      <pose>-15.75 -17.15 0.142 0 0 0.0</pose></visual>
+    <collision name="thrift_shop_41"><pose>-7.75 -17.15 5.817185900442062 0 0 0.0</pose><geometry><box><size>8 5.2 11.350371800884123</size></box></geometry></collision><visual name="thrift_shop41">
+        <pose>-7.75 -18.02357540800722 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 0.9965744081349824</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_42"><pose>-17.15 -11.75 7.105717222589853 0 0 -1.5707963267948966</pose><geometry><box><size>5.6 5.2 13.927434445179705</size></box></geometry></collision><visual name="law_office42">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>0.8182334011296885 0.9573523678539841 1.0001839664338965</scale></mesh>
+        </geometry>
+      <pose>-17.15 -11.75 0.142 0 0 -1.5707963267948966</pose></visual>
+    <collision name="salon_43"><pose>-15.75 -6.35 4.9561494634391385 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 9.628298926878276</size></box></geometry></collision><visual name="salon43">
+        <pose>-15.75 -5.476424591574848 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 0.8453746249662931</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_44"><pose>-7.75 -6.35 6.5879021233160655 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 12.89180424663213</size></box></geometry></collision><visual name="thrift_shop44">
+        <pose>-7.75 -5.476424591992778 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.131913774479063</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_45"><pose>-6.35 -11.75 5.660207986391845 0 0 1.5707963267948966</pose><geometry><box><size>5.6 5.2 11.03641597278369</size></box></geometry></collision><visual name="salon45">
+        <pose>-5.476424591574848 -11.75 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 0.9690087610303346</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_46"><pose>-11.75 -3.17 3.62 0 0 0.0</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post46">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>-11.75 -3.17 0.14 0 0 0.0</pose></visual>
+    <collision name="hatchback_47"><pose>-15.91 -20.77 0.79 0 0 0.0</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback47">
+        <pose>-16.25 -20.77 0.025 0 0 1.57079632679</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street8visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-11.75 11.75 0.071 0 0 0</pose></visual><collision name="street8collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>-11.75 11.75 0.071 0 0 0</pose></collision><collision name="thrift_shop_48"><pose>-6.35 7.75 5.467499123772373 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 10.650998247544745</size></box></geometry></collision><visual name="thrift_shop48">
+        <pose>-5.476424591992778 7.75 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 0.9351686852907175</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_49"><pose>-6.35 15.75 7.211592573279523 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 14.139185146559045</size></box></geometry></collision><visual name="law_office49">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 1.0153906189752804</scale></mesh>
+        </geometry>
+      <pose>-6.35 15.75 0.142 0 0 1.5707963267948966</pose></visual>
+    <collision name="thrift_shop_50"><pose>-11.75 6.35 6.192838386432722 0 0 0.0</pose><geometry><box><size>5.6 5.2 12.101676772865444</size></box></geometry></collision><visual name="thrift_shop50">
+        <pose>-11.75 5.476424591992778 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>0.7763792945965186 0.9573523678539841 1.0625397633599833</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_51"><pose>-17.15 7.75 8.834123882392475 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 17.384247764784952</size></box></geometry></collision><visual name="law_office51">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 1.2484313569230276</scale></mesh>
+        </geometry>
+      <pose>-17.15 7.75 0.142 0 0 4.71238898038469</pose></visual>
+    <collision name="law_office_52"><pose>-17.15 15.75 8.26119042497034 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 16.238380849940683</size></box></geometry></collision><visual name="law_office52">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 1.1661421370092357</scale></mesh>
+        </geometry>
+      <pose>-17.15 15.75 0.142 0 0 4.71238898038469</pose></visual>
+    <collision name="law_office_53"><pose>-11.75 17.15 7.1602294627821275 0 0 3.141592653589793</pose><geometry><box><size>5.6 5.2 14.036458925564254</size></box></geometry></collision><visual name="law_office53">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>0.8182334011296885 0.9573523678539841 1.008013444121164</scale></mesh>
+        </geometry>
+      <pose>-11.75 17.15 0.142 0 0 3.141592653589793</pose></visual>
+    <collision name="lamp_post_54"><pose>-20.33 11.75 3.62 0 0 1.5707963267948966</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post54">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>-20.33 11.75 0.14 0 0 1.5707963267948966</pose></visual>
+    <collision name="hatchback_55"><pose>-2.7300000000000004 7.589999999999999 0.79 0 0 1.5707963267948966</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback55">
+        <pose>-2.7300000000000004 7.249999999999999 0.025 0 0 3.1415926535848966</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street9visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-11.75 35.25 0.071 0 0 0</pose></visual><collision name="street9collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>-11.75 35.25 0.071 0 0 0</pose></collision><collision name="salon_56"><pose>-15.75 29.85 5.664858679584431 0 0 0.0</pose><geometry><box><size>8 5.2 11.045717359168862</size></box></geometry></collision><visual name="salon56">
+        <pose>-15.75 28.97642459157485 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 0.9698254323953127</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_57"><pose>-7.75 29.85 5.876160949382492 0 0 0.0</pose><geometry><box><size>8 5.2 11.468321898764984</size></box></geometry></collision><visual name="thrift_shop57">
+        <pose>-7.75 28.97642459199278 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.0069305489775164</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_58"><pose>-17.15 35.25 5.327523316502013 0 0 -1.5707963267948966</pose><geometry><box><size>5.6 5.2 10.371046633004026</size></box></geometry></collision><visual name="salon58">
+        <pose>-18.02357540842515 35.25 0.142 0 0 -1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 0.9105886433800535</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_59"><pose>-15.75 40.65 7.89693346944395 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 15.5098669388879</size></box></geometry></collision><visual name="law_office59">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 1.1138246814127222</scale></mesh>
+        </geometry>
+      <pose>-15.75 40.65 0.142 0 0 3.141592653589793</pose></visual>
+    <collision name="salon_60"><pose>-7.75 40.65 5.4111372467309335 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 10.538274493461866</size></box></geometry></collision><visual name="salon60">
+        <pose>-7.75 41.52357540842515 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 0.9252714228504556</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_61"><pose>-6.35 35.25 5.84560194724708 0 0 1.5707963267948966</pose><geometry><box><size>5.6 5.2 11.40720389449416</size></box></geometry></collision><visual name="salon61">
+        <pose>-5.476424591574848 35.25 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 1.001564324857189</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_62"><pose>-11.75 43.83 3.62 0 0 0.0</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post62">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>-11.75 43.83 0.14 0 0 0.0</pose></visual>
+    <collision name="hatchback_63"><pose>-15.91 26.23 0.79 0 0 0.0</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback63">
+        <pose>-16.25 26.23 0.025 0 0 1.57079632679</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street10visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>11.75 -35.25 0.071 0 0 0</pose></visual><collision name="street10collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>11.75 -35.25 0.071 0 0 0</pose></collision><collision name="salon_64"><pose>7.75 -40.65 5.377836421704096 0 0 0.0</pose><geometry><box><size>8 5.2 10.471672843408191</size></box></geometry></collision><visual name="salon64">
+        <pose>7.75 -41.52357540842515 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 0.9194237289469057</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_65"><pose>15.75 -40.65 6.873144325150577 0 0 0.0</pose><geometry><box><size>8 5.2 13.462288650301153</size></box></geometry></collision><visual name="thrift_shop65">
+        <pose>15.75 -41.52357540800722 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.1820028963959688</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_66"><pose>6.35 -35.25 7.068953866860879 0 0 -1.5707963267948966</pose><geometry><box><size>5.6 5.2 13.853907733721757</size></box></geometry></collision><visual name="law_office66">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>0.8182334011296885 0.9573523678539841 0.9949037234577537</scale></mesh>
+        </geometry>
+      <pose>6.35 -35.25 0.142 0 0 -1.5707963267948966</pose></visual>
+    <collision name="law_office_67"><pose>7.75 -29.85 8.899045299931922 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 17.514090599863845</size></box></geometry></collision><visual name="law_office67">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 1.2577558827223343</scale></mesh>
+        </geometry>
+      <pose>7.75 -29.85 0.142 0 0 3.141592653589793</pose></visual>
+    <collision name="thrift_shop_68"><pose>15.75 -29.85 6.6706059507856175 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 13.057211901571234</size></box></geometry></collision><visual name="thrift_shop68">
+        <pose>15.75 -28.97642459199278 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.1464367380183802</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_69"><pose>17.15 -35.25 6.367616154858964 0 0 1.5707963267948966</pose><geometry><box><size>5.6 5.2 12.451232309717927</size></box></geometry></collision><visual name="salon69">
+        <pose>18.02357540842515 -35.25 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 1.0932311017901424</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_70"><pose>11.75 -26.67 3.62 0 0 0.0</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post70">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>11.75 -26.67 0.14 0 0 0.0</pose></visual>
+    <collision name="hatchback_71"><pose>7.59 -44.269999999999996 0.79 0 0 0.0</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback71">
+        <pose>7.25 -44.269999999999996 0.025 0 0 1.57079632679</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street11visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>11.75 -11.75 0.071 0 0 0</pose></visual><collision name="street11collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>11.75 -11.75 0.071 0 0 0</pose></collision><collision name="salon_72"><pose>17.15 -15.75 5.022128655399612 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 9.760257310799224</size></box></geometry></collision><visual name="salon72">
+        <pose>18.02357540842515 -15.75 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 0.8569607078419416</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_73"><pose>17.15 -7.75 5.166289672465079 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 10.048579344930157</size></box></geometry></collision><visual name="thrift_shop73">
+        <pose>18.02357540800722 -7.75 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 0.8822756812680921</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_74"><pose>11.75 -17.15 6.823520509611239 0 0 0.0</pose><geometry><box><size>5.6 5.2 13.363041019222477</size></box></geometry></collision><visual name="thrift_shop74">
+        <pose>11.75 -18.02357540800722 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>0.7763792945965186 0.9573523678539841 1.173288851522714</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_75"><pose>6.35 -15.75 7.172599581621464 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 14.061199163242927</size></box></geometry></collision><visual name="salon75">
+        <pose>5.476424591574848 -15.75 0.142 0 0 4.71238898038469</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 1.234587860169074</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_76"><pose>6.35 -7.75 5.777200652500179 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 11.270401305000357</size></box></geometry></collision><visual name="thrift_shop76">
+        <pose>5.476424591992778 -7.75 0.142 0 0 4.71238898038469</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 0.9895529157114992</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_77"><pose>11.75 -6.35 5.414664034670989 0 0 3.141592653589793</pose><geometry><box><size>5.6 5.2 10.545328069341977</size></box></geometry></collision><visual name="salon77">
+        <pose>11.75 -5.476424591574848 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 0.9258907341233611</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_78"><pose>3.17 -11.75 3.62 0 0 1.5707963267948966</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post78">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>3.17 -11.75 0.14 0 0 1.5707963267948966</pose></visual>
+    <collision name="hatchback_79"><pose>20.77 -15.91 0.79 0 0 1.5707963267948966</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback79">
+        <pose>20.77 -16.25 0.025 0 0 3.1415926535848966</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street12visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>11.75 11.75 0.071 0 0 0</pose></visual><collision name="street12collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>11.75 11.75 0.071 0 0 0</pose></collision><collision name="salon_80"><pose>7.75 6.35 4.949196231853009 0 0 0.0</pose><geometry><box><size>8 5.2 9.614392463706018</size></box></geometry></collision><visual name="salon80">
+        <pose>7.75 5.476424591574848 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 0.8441536230865077</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_81"><pose>15.75 6.35 7.074317787964171 0 0 0.0</pose><geometry><box><size>8 5.2 13.864635575928341</size></box></geometry></collision><visual name="salon81">
+        <pose>15.75 5.476424591574848 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 1.2173293734758308</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_82"><pose>6.35 11.75 6.7942020791196684 0 0 -1.5707963267948966</pose><geometry><box><size>5.6 5.2 13.304404158239336</size></box></geometry></collision><visual name="law_office82">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>0.8182334011296885 0.9573523678539841 0.9554417056784609</scale></mesh>
+        </geometry>
+      <pose>6.35 11.75 0.142 0 0 -1.5707963267948966</pose></visual>
+    <collision name="law_office_83"><pose>7.75 17.15 6.14956234635371 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 12.015124692707419</size></box></geometry></collision><visual name="law_office83">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 0.8628534651986223</scale></mesh>
+        </geometry>
+      <pose>7.75 17.15 0.142 0 0 3.141592653589793</pose></visual>
+    <collision name="salon_84"><pose>15.75 17.15 7.19733966463436 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 14.11067932926872</size></box></geometry></collision><visual name="salon84">
+        <pose>15.75 18.02357540842515 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 1.2389322700295278</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_85"><pose>17.15 11.75 6.092826451999849 0 0 1.5707963267948966</pose><geometry><box><size>5.6 5.2 11.901652903999697</size></box></geometry></collision><visual name="thrift_shop85">
+        <pose>18.02357540800722 11.75 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>0.7763792945965186 0.9573523678539841 1.0449774603601623</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_86"><pose>11.75 20.33 3.62 0 0 0.0</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post86">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>11.75 20.33 0.14 0 0 0.0</pose></visual>
+    <collision name="hatchback_87"><pose>7.59 2.7300000000000004 0.79 0 0 0.0</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback87">
+        <pose>7.25 2.7300000000000004 0.025 0 0 1.57079632679</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street13visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>11.75 35.25 0.071 0 0 0</pose></visual><collision name="street13collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>11.75 35.25 0.071 0 0 0</pose></collision><collision name="thrift_shop_88"><pose>17.15 31.25 5.207015387825931 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 10.13003077565186</size></box></geometry></collision><visual name="thrift_shop88">
+        <pose>18.02357540800722 31.25 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 0.8894272013052512</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_89"><pose>17.15 39.25 5.40156407878341 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 10.519128157566819</size></box></geometry></collision><visual name="thrift_shop89">
+        <pose>18.02357540800722 39.25 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 0.9235903547147779</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_90"><pose>11.75 29.85 5.534309152012182 0 0 0.0</pose><geometry><box><size>5.6 5.2 10.784618304024363</size></box></geometry></collision><visual name="salon90">
+        <pose>11.75 28.97642459157485 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 0.9469006647392467</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_91"><pose>6.35 31.25 8.93186874666517 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 17.57973749333034</size></box></geometry></collision><visual name="law_office91">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 1.2624702449079779</scale></mesh>
+        </geometry>
+      <pose>6.35 31.25 0.142 0 0 4.71238898038469</pose></visual>
+    <collision name="thrift_shop_92"><pose>6.35 39.25 5.0851286543509975 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 9.886257308701994</size></box></geometry></collision><visual name="thrift_shop92">
+        <pose>5.476424591992778 39.25 0.142 0 0 4.71238898038469</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 0.8680236382496647</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_93"><pose>11.75 40.65 7.04587730131855 0 0 3.141592653589793</pose><geometry><box><size>5.6 5.2 13.807754602637099</size></box></geometry></collision><visual name="salon93">
+        <pose>11.75 41.52357540842515 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 1.2123351650669534</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_94"><pose>3.17 35.25 3.62 0 0 1.5707963267948966</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post94">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>3.17 35.25 0.14 0 0 1.5707963267948966</pose></visual>
+    <collision name="hatchback_95"><pose>20.77 31.09 0.79 0 0 1.5707963267948966</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback95">
+        <pose>20.77 30.75 0.025 0 0 3.1415926535848966</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street14visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>35.25 -35.25 0.071 0 0 0</pose></visual><collision name="street14collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>35.25 -35.25 0.071 0 0 0</pose></collision><collision name="thrift_shop_96"><pose>40.65 -39.25 4.992146787602491 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 9.70029357520498</size></box></geometry></collision><visual name="thrift_shop96">
+        <pose>41.52357540800722 -39.25 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 0.8516958297077522</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_97"><pose>40.65 -31.25 7.266027471468119 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 14.248054942936237</size></box></geometry></collision><visual name="thrift_shop97">
+        <pose>41.52357540800722 -31.25 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.2509939912915768</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_98"><pose>35.25 -40.65 6.745807263476251 0 0 0.0</pose><geometry><box><size>5.6 5.2 13.2076145269525</size></box></geometry></collision><visual name="law_office98">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>0.8182334011296885 0.9573523678539841 0.9484908607320216</scale></mesh>
+        </geometry>
+      <pose>35.25 -40.65 0.142 0 0 0.0</pose></visual>
+    <collision name="salon_99"><pose>29.85 -39.25 6.569845458766773 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 12.855690917533545</size></box></geometry></collision><visual name="salon99">
+        <pose>28.97642459157485 -39.25 0.142 0 0 4.71238898038469</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 1.1287429867547876</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_100"><pose>29.85 -31.25 5.3898362532590065 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 10.495672506518012</size></box></geometry></collision><visual name="salon100">
+        <pose>28.97642459157485 -31.25 0.142 0 0 4.71238898038469</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 0.9215309242422393</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_101"><pose>35.25 -29.85 6.910995207754263 0 0 3.141592653589793</pose><geometry><box><size>5.6 5.2 13.537990415508526</size></box></geometry></collision><visual name="thrift_shop101">
+        <pose>35.25 -28.97642459199278 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>0.7763792945965186 0.9573523678539841 1.1886495898417673</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_102"><pose>26.67 -35.25 3.62 0 0 1.5707963267948966</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post102">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>26.67 -35.25 0.14 0 0 1.5707963267948966</pose></visual>
+    <collision name="hatchback_103"><pose>44.269999999999996 -39.41 0.79 0 0 1.5707963267948966</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback103">
+        <pose>44.269999999999996 -39.75 0.025 0 0 3.1415926535848966</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street15visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>35.25 -11.75 0.071 0 0 0</pose></visual><collision name="street15collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>35.25 -11.75 0.071 0 0 0</pose></collision><collision name="law_office_104"><pose>31.25 -17.15 6.432697400168856 0 0 0.0</pose><geometry><box><size>8 5.2 12.581394800337712</size></box></geometry></collision><visual name="law_office104">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 0.9035195537414865</scale></mesh>
+        </geometry>
+      <pose>31.25 -17.15 0.142 0 0 0.0</pose></visual>
+    <collision name="salon_105"><pose>39.25 -17.15 4.945300041666832 0 0 0.0</pose><geometry><box><size>8 5.2 9.606600083333664</size></box></geometry></collision><visual name="salon105">
+        <pose>39.25 -18.02357540842515 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 0.843469444013454</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_106"><pose>29.85 -11.75 7.69087535636657 0 0 -1.5707963267948966</pose><geometry><box><size>5.6 5.2 15.09775071273314</size></box></geometry></collision><visual name="law_office106">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>0.8182334011296885 0.9573523678539841 1.0842289907397786</scale></mesh>
+        </geometry>
+      <pose>29.85 -11.75 0.142 0 0 -1.5707963267948966</pose></visual>
+    <collision name="thrift_shop_107"><pose>31.25 -6.35 6.3963114337184015 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 12.508622867436802</size></box></geometry></collision><visual name="thrift_shop107">
+        <pose>31.25 -5.476424591992778 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.0982700522399216</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_108"><pose>39.25 -6.35 6.071080608171832 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 11.858161216343664</size></box></geometry></collision><visual name="thrift_shop108">
+        <pose>39.25 -5.476424591992778 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.0411588451072922</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_109"><pose>40.65 -11.75 5.648799321779283 0 0 1.5707963267948966</pose><geometry><box><size>5.6 5.2 11.013598643558565</size></box></geometry></collision><visual name="thrift_shop109">
+        <pose>41.52357540800722 -11.75 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>0.7763792945965186 0.9573523678539841 0.9670053758754995</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_110"><pose>35.25 -3.17 3.62 0 0 0.0</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post110">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>35.25 -3.17 0.14 0 0 0.0</pose></visual>
+    <collision name="hatchback_111"><pose>31.09 -20.77 0.79 0 0 0.0</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback111">
+        <pose>30.75 -20.77 0.025 0 0 1.57079632679</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street16visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>35.25 11.75 0.071 0 0 0</pose></visual><collision name="street16collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>35.25 11.75 0.071 0 0 0</pose></collision><collision name="salon_112"><pose>40.65 7.75 6.75210259569045 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 13.220205191380899</size></box></geometry></collision><visual name="salon112">
+        <pose>41.52357540842515 7.75 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 1.1607477177969798</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_113"><pose>40.65 15.75 5.392733247842296 0 0 1.5707963267948966</pose><geometry><box><size>8 5.2 10.501466495684591</size></box></geometry></collision><visual name="salon113">
+        <pose>41.52357540842515 15.75 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 0.9220396424962064</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_114"><pose>35.25 6.35 6.043379718569052 0 0 0.0</pose><geometry><box><size>5.6 5.2 11.802759437138103</size></box></geometry></collision><visual name="salon114">
+        <pose>35.25 5.476424591574848 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 1.0362945114722384</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_115"><pose>29.85 7.75 6.3054288212859495 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 12.326857642571898</size></box></geometry></collision><visual name="law_office115">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 0.8852402371120599</scale></mesh>
+        </geometry>
+      <pose>29.85 7.75 0.142 0 0 4.71238898038469</pose></visual>
+    <collision name="salon_116"><pose>29.85 15.75 6.04581625087 0 0 4.71238898038469</pose><geometry><box><size>8 5.2 11.807632501739999</size></box></geometry></collision><visual name="salon116">
+        <pose>28.97642459157485 15.75 0.142 0 0 4.71238898038469</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>1.1091132779950266 0.9667670004417652 1.0367223715949403</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_117"><pose>35.25 17.15 5.8999410155980945 0 0 3.141592653589793</pose><geometry><box><size>5.6 5.2 11.515882031196188</size></box></geometry></collision><visual name="salon117">
+        <pose>35.25 18.02357540842515 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 1.011106377898359</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_118"><pose>26.67 11.75 3.62 0 0 1.5707963267948966</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post118">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>26.67 11.75 0.14 0 0 1.5707963267948966</pose></visual>
+    <collision name="hatchback_119"><pose>44.269999999999996 7.589999999999999 0.79 0 0 1.5707963267948966</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback119">
+        <pose>44.269999999999996 7.249999999999999 0.025 0 0 3.1415926535848966</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street17visual"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><material><ambient>0.4 0.4 0.38 1</ambient><diffuse>0.4 0.4 0.38 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>35.25 35.25 0.071 0 0 0</pose></visual><collision name="street17collision"><geometry><box><size>17.8 17.8 0.142</size></box></geometry><pose>35.25 35.25 0.071 0 0 0</pose></collision><collision name="thrift_shop_120"><pose>31.25 29.85 7.305191124114215 0 0 0.0</pose><geometry><box><size>8 5.2 14.326382248228429</size></box></geometry></collision><visual name="thrift_shop120">
+        <pose>31.25 28.97642459199278 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.2578712098780458</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_121"><pose>39.25 29.85 5.027142068950146 0 0 0.0</pose><geometry><box><size>8 5.2 9.77028413790029</size></box></geometry></collision><visual name="thrift_shop121">
+        <pose>39.25 28.97642459199278 0.142 0 0 0.0</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 0.8578410736536535</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="salon_122"><pose>29.85 35.25 6.131149127888914 0 0 -1.5707963267948966</pose><geometry><box><size>5.6 5.2 11.978298255777828</size></box></geometry></collision><visual name="salon122">
+        <pose>28.97642459157485 35.25 0.142 0 0 -1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/salon/meshes/salon.dae</uri>
+          <scale>0.7763792945965186 0.9667670004417652 1.0517070016848473</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="thrift_shop_123"><pose>31.25 40.65 5.903764596698264 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 11.523529193396527</size></box></geometry></collision><visual name="thrift_shop123">
+        <pose>31.25 41.52357540800722 0.142 0 0 3.141592653589793</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>1.1091132779950266 0.9573523678539841 1.0117778066653993</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="law_office_124"><pose>39.25 40.65 6.1369578270645615 0 0 3.141592653589793</pose><geometry><box><size>8 5.2 11.989915654129122</size></box></geometry></collision><visual name="law_office124">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/law_office/meshes/law_office.dae</uri>
+          <scale>1.1689048587566977 0.9573523678539841 0.8610431047697529</scale></mesh>
+        </geometry>
+      <pose>39.25 40.65 0.142 0 0 3.141592653589793</pose></visual>
+    <collision name="thrift_shop_125"><pose>40.65 35.25 6.263493020455538 0 0 1.5707963267948966</pose><geometry><box><size>5.6 5.2 12.242986040911076</size></box></geometry></collision><visual name="thrift_shop125">
+        <pose>41.52357540800722 35.25 0.142 0 0 1.5707963267948966</pose>
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/thrift_shop/meshes/thrift_shop.dae</uri>
+          <scale>0.7763792945965186 0.9573523678539841 1.0749468635534407</scale></mesh>
+        </geometry>
+      </visual>
+    <collision name="lamp_post_126"><pose>35.25 43.83 3.62 0 0 0.0</pose><geometry><box><size>0.34 0.34 7.24</size></box></geometry></collision><visual name="lamp_post126">
+        <geometry>
+          <mesh>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/lamp_post/meshes/lamp_post.dae</uri>
+            <scale>3.0 3.0 3.0</scale>
+          </mesh>
+        </geometry>
+      <pose>35.25 43.83 0.14 0 0 0.0</pose></visual>
+    <collision name="hatchback_127"><pose>31.09 26.23 0.79 0 0 0.0</pose><geometry><box><size>4.01 2.14 1.58</size></box></geometry></collision><visual name="hatchback127">
+        <pose>30.75 26.23 0.025 0 0 1.57079632679</pose>
+        <geometry>
+          <mesh>
+            <scale>0.0254 0.0254 0.0254</scale>
+            <uri>file:///root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/extra/results/gz-f5-zeroshot-2KITAM/preview/osrf/hatchback/meshes/hatchback.obj</uri>
+          </mesh>
+        </geometry>
+      </visual>
+    <visual name="street18visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-40 -47.0 0.006 0 0 0</pose></visual><visual name="street19visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-47.0 -40 0.006 0 0 0</pose></visual><visual name="street20visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-36 -47.0 0.006 0 0 0</pose></visual><visual name="street21visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-47.0 -36 0.006 0 0 0</pose></visual><visual name="street22visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-32 -47.0 0.006 0 0 0</pose></visual><visual name="street23visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-47.0 -32 0.006 0 0 0</pose></visual><visual name="street24visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-16 -47.0 0.006 0 0 0</pose></visual><visual name="street25visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-47.0 -16 0.006 0 0 0</pose></visual><visual name="street26visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-12 -47.0 0.006 0 0 0</pose></visual><visual name="street27visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-47.0 -12 0.006 0 0 0</pose></visual><visual name="street28visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-8 -47.0 0.006 0 0 0</pose></visual><visual name="street29visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-47.0 -8 0.006 0 0 0</pose></visual><visual name="street30visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>8 -47.0 0.006 0 0 0</pose></visual><visual name="street31visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-47.0 8 0.006 0 0 0</pose></visual><visual name="street32visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>12 -47.0 0.006 0 0 0</pose></visual><visual name="street33visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-47.0 12 0.006 0 0 0</pose></visual><visual name="street34visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>16 -47.0 0.006 0 0 0</pose></visual><visual name="street35visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-47.0 16 0.006 0 0 0</pose></visual><visual name="street36visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>32 -47.0 0.006 0 0 0</pose></visual><visual name="street37visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-47.0 32 0.006 0 0 0</pose></visual><visual name="street38visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>36 -47.0 0.006 0 0 0</pose></visual><visual name="street39visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-47.0 36 0.006 0 0 0</pose></visual><visual name="street40visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>40 -47.0 0.006 0 0 0</pose></visual><visual name="street41visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-47.0 40 0.006 0 0 0</pose></visual><visual name="street42visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-40 -23.5 0.006 0 0 0</pose></visual><visual name="street43visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-23.5 -40 0.006 0 0 0</pose></visual><visual name="street44visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-36 -23.5 0.006 0 0 0</pose></visual><visual name="street45visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-23.5 -36 0.006 0 0 0</pose></visual><visual name="street46visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-32 -23.5 0.006 0 0 0</pose></visual><visual name="street47visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-23.5 -32 0.006 0 0 0</pose></visual><visual name="street48visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-16 -23.5 0.006 0 0 0</pose></visual><visual name="street49visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-23.5 -16 0.006 0 0 0</pose></visual><visual name="street50visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-12 -23.5 0.006 0 0 0</pose></visual><visual name="street51visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-23.5 -12 0.006 0 0 0</pose></visual><visual name="street52visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-8 -23.5 0.006 0 0 0</pose></visual><visual name="street53visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-23.5 -8 0.006 0 0 0</pose></visual><visual name="street54visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>8 -23.5 0.006 0 0 0</pose></visual><visual name="street55visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-23.5 8 0.006 0 0 0</pose></visual><visual name="street56visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>12 -23.5 0.006 0 0 0</pose></visual><visual name="street57visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-23.5 12 0.006 0 0 0</pose></visual><visual name="street58visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>16 -23.5 0.006 0 0 0</pose></visual><visual name="street59visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-23.5 16 0.006 0 0 0</pose></visual><visual name="street60visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>32 -23.5 0.006 0 0 0</pose></visual><visual name="street61visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-23.5 32 0.006 0 0 0</pose></visual><visual name="street62visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>36 -23.5 0.006 0 0 0</pose></visual><visual name="street63visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-23.5 36 0.006 0 0 0</pose></visual><visual name="street64visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>40 -23.5 0.006 0 0 0</pose></visual><visual name="street65visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-23.5 40 0.006 0 0 0</pose></visual><visual name="street66visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-40 0.0 0.006 0 0 0</pose></visual><visual name="street67visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0.0 -40 0.006 0 0 0</pose></visual><visual name="street68visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-36 0.0 0.006 0 0 0</pose></visual><visual name="street69visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0.0 -36 0.006 0 0 0</pose></visual><visual name="street70visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-32 0.0 0.006 0 0 0</pose></visual><visual name="street71visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0.0 -32 0.006 0 0 0</pose></visual><visual name="street72visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-16 0.0 0.006 0 0 0</pose></visual><visual name="street73visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0.0 -16 0.006 0 0 0</pose></visual><visual name="street74visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-12 0.0 0.006 0 0 0</pose></visual><visual name="street75visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0.0 -12 0.006 0 0 0</pose></visual><visual name="street76visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-8 0.0 0.006 0 0 0</pose></visual><visual name="street77visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0.0 -8 0.006 0 0 0</pose></visual><visual name="street78visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>8 0.0 0.006 0 0 0</pose></visual><visual name="street79visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0.0 8 0.006 0 0 0</pose></visual><visual name="street80visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>12 0.0 0.006 0 0 0</pose></visual><visual name="street81visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0.0 12 0.006 0 0 0</pose></visual><visual name="street82visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>16 0.0 0.006 0 0 0</pose></visual><visual name="street83visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0.0 16 0.006 0 0 0</pose></visual><visual name="street84visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>32 0.0 0.006 0 0 0</pose></visual><visual name="street85visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0.0 32 0.006 0 0 0</pose></visual><visual name="street86visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>36 0.0 0.006 0 0 0</pose></visual><visual name="street87visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0.0 36 0.006 0 0 0</pose></visual><visual name="street88visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>40 0.0 0.006 0 0 0</pose></visual><visual name="street89visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>0.0 40 0.006 0 0 0</pose></visual><visual name="street90visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-40 23.5 0.006 0 0 0</pose></visual><visual name="street91visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>23.5 -40 0.006 0 0 0</pose></visual><visual name="street92visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-36 23.5 0.006 0 0 0</pose></visual><visual name="street93visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>23.5 -36 0.006 0 0 0</pose></visual><visual name="street94visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-32 23.5 0.006 0 0 0</pose></visual><visual name="street95visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>23.5 -32 0.006 0 0 0</pose></visual><visual name="street96visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-16 23.5 0.006 0 0 0</pose></visual><visual name="street97visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>23.5 -16 0.006 0 0 0</pose></visual><visual name="street98visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-12 23.5 0.006 0 0 0</pose></visual><visual name="street99visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>23.5 -12 0.006 0 0 0</pose></visual><visual name="street100visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-8 23.5 0.006 0 0 0</pose></visual><visual name="street101visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>23.5 -8 0.006 0 0 0</pose></visual><visual name="street102visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>8 23.5 0.006 0 0 0</pose></visual><visual name="street103visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>23.5 8 0.006 0 0 0</pose></visual><visual name="street104visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>12 23.5 0.006 0 0 0</pose></visual><visual name="street105visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>23.5 12 0.006 0 0 0</pose></visual><visual name="street106visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>16 23.5 0.006 0 0 0</pose></visual><visual name="street107visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>23.5 16 0.006 0 0 0</pose></visual><visual name="street108visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>32 23.5 0.006 0 0 0</pose></visual><visual name="street109visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>23.5 32 0.006 0 0 0</pose></visual><visual name="street110visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>36 23.5 0.006 0 0 0</pose></visual><visual name="street111visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>23.5 36 0.006 0 0 0</pose></visual><visual name="street112visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>40 23.5 0.006 0 0 0</pose></visual><visual name="street113visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>23.5 40 0.006 0 0 0</pose></visual><visual name="street114visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-40 47.0 0.006 0 0 0</pose></visual><visual name="street115visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>47.0 -40 0.006 0 0 0</pose></visual><visual name="street116visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-36 47.0 0.006 0 0 0</pose></visual><visual name="street117visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>47.0 -36 0.006 0 0 0</pose></visual><visual name="street118visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-32 47.0 0.006 0 0 0</pose></visual><visual name="street119visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>47.0 -32 0.006 0 0 0</pose></visual><visual name="street120visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-16 47.0 0.006 0 0 0</pose></visual><visual name="street121visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>47.0 -16 0.006 0 0 0</pose></visual><visual name="street122visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-12 47.0 0.006 0 0 0</pose></visual><visual name="street123visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>47.0 -12 0.006 0 0 0</pose></visual><visual name="street124visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>-8 47.0 0.006 0 0 0</pose></visual><visual name="street125visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>47.0 -8 0.006 0 0 0</pose></visual><visual name="street126visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>8 47.0 0.006 0 0 0</pose></visual><visual name="street127visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>47.0 8 0.006 0 0 0</pose></visual><visual name="street128visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>12 47.0 0.006 0 0 0</pose></visual><visual name="street129visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>47.0 12 0.006 0 0 0</pose></visual><visual name="street130visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>16 47.0 0.006 0 0 0</pose></visual><visual name="street131visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>47.0 16 0.006 0 0 0</pose></visual><visual name="street132visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>32 47.0 0.006 0 0 0</pose></visual><visual name="street133visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>47.0 32 0.006 0 0 0</pose></visual><visual name="street134visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>36 47.0 0.006 0 0 0</pose></visual><visual name="street135visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>47.0 36 0.006 0 0 0</pose></visual><visual name="street136visual"><geometry><box><size>2.15 0.117 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>40 47.0 0.006 0 0 0</pose></visual><visual name="street137visual"><geometry><box><size>0.117 2.15 0.01</size></box></geometry><material><ambient>0.94 0.76 0.35 1</ambient><diffuse>0.94 0.76 0.35 1</diffuse><specular>0.02 0.02 0.02 1</specular></material><cast_shadows>false</cast_shadows><pose>47.0 40 0.006 0 0 0</pose></visual></link></model></world>
+</sdf>
