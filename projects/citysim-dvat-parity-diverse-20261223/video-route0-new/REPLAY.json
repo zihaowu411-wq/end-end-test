@@ -1,0 +1,43 @@
+{
+  "model_sha256": "192e792032b2731c74ec67e7b8bb76cd41d223ebd2c80e406c8d176e28cc57b0",
+  "replay": {
+    "route_id": 0,
+    "route_seed": 750000,
+    "scenario_sha256": "cd94fe46bb74bc0445219148dcbedaf46f3bfe2f939309237ce0ce578b0424bc",
+    "steps": 240,
+    "planned_steps": 240,
+    "success": true,
+    "safe_complete": true,
+    "etr": 1.0,
+    "visible": 1.0,
+    "occluded": 0.0,
+    "gap_mae_m": 0.20902043225783656,
+    "altitude_mae_m": 0.09663901704129262,
+    "collision": false,
+    "boundary": false,
+    "distance_event": false,
+    "early_stop": false,
+    "target_max_drift_m": 1.0048591735576161e-14
+  },
+  "original": {
+    "route_id": 0,
+    "route_seed": 750000,
+    "scenario_sha256": "cd94fe46bb74bc0445219148dcbedaf46f3bfe2f939309237ce0ce578b0424bc",
+    "steps": 240,
+    "planned_steps": 240,
+    "success": true,
+    "safe_complete": true,
+    "etr": 1.0,
+    "visible": 1.0,
+    "occluded": 0.0,
+    "gap_mae_m": 0.20902043225783656,
+    "altitude_mae_m": 0.09663901704129262,
+    "collision": false,
+    "boundary": false,
+    "distance_event": false,
+    "early_stop": false,
+    "target_max_drift_m": 1.0048591735576161e-14
+  },
+  "video_frames": 240,
+  "camera": "224x224 RGB source nearest-neighbor 672x672"
+}

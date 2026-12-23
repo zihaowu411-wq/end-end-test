@@ -1,0 +1,64 @@
+{
+  "status": "STATIC_DATA_ONLY_VERIFIED",
+  "source_hashes_before_after_equal": true,
+  "source_sha256": {
+    "/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/urban/boxes.json": "a403d4d94b28e2d05d1073e5203b87c32c2bbd87ef09c800c6121a087060ae70",
+    "/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/city.py": "d6b5f53fd22b28522c0d11ab83c13415f842426020a745ab1142c7a7861d3263",
+    "/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-source/urban_map.py": "86ebc7af1fdea375fc359c8f1e41e8462bcd67da9bebdd6b305addd13a45d1a4",
+    "/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-b/cityb.py": "c36ff9d9aa21ce505a0967495628394833b8b8df31b266b477db07057d37684b",
+    "/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-b/train.npz": "f68d48d9f210d3dbb654c360ba2cd416014a7690b28992d3a210e1d2e48ee06a",
+    "/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-b/val.npz": "6856172236afb819434bc1f8c30e34d8d336f77f8153724a22a3f5bc98e69de5",
+    "/root/autodl-tmp/dvat-citysim-audit-mUB9ZwUA/input/citysim-b/test.npz": "c7d362e48d2af842f4e372a547a97c94953fa841a6cf7bc3df96bc670156c5a7"
+  },
+  "data": {
+    "train": {
+      "count": 512,
+      "pose_shape": [
+        512,
+        301,
+        4
+      ],
+      "sample_interval_s": 0.05,
+      "elapsed_duration_s": 15.0,
+      "minimum_archived_geometric_clearance_m": 1.350592137700481,
+      "maximum_between_samples_horizontal_displacement_m": 0.04748716133563029,
+      "starts_blocked": 0,
+      "sampled_target_geometry_intersections": 0,
+      "sha256": "4285e58e9fb5e4dc9e832148c1a6fb00b2f1ecf25b5daa7adbd8cd21dc13d3bd"
+    },
+    "val": {
+      "count": 48,
+      "pose_shape": [
+        48,
+        301,
+        4
+      ],
+      "sample_interval_s": 0.05,
+      "elapsed_duration_s": 15.0,
+      "minimum_archived_geometric_clearance_m": 1.3531584814951254,
+      "maximum_between_samples_horizontal_displacement_m": 0.047471876697822386,
+      "starts_blocked": 0,
+      "sampled_target_geometry_intersections": 0,
+      "sha256": "6ae4e73346a6ce1b0ae4a1818a3a5d1f1cbd7d55a49b8b2e9148e576cc95b80d"
+    },
+    "test": {
+      "count": 100,
+      "pose_shape": [
+        100,
+        301,
+        4
+      ],
+      "sample_interval_s": 0.05,
+      "elapsed_duration_s": 15.0,
+      "minimum_archived_geometric_clearance_m": 1.3505602354153114,
+      "maximum_between_samples_horizontal_displacement_m": 0.04747872247399881,
+      "starts_blocked": 0,
+      "sampled_target_geometry_intersections": 0,
+      "sha256": "588d1b3e7117ce54fa0b1222333ea8981baf3169141dbd6592cf757565f519e9"
+    }
+  },
+  "scene_logic": "Existing B archived geometry/data functions only; 300 intervals/301 samples; new seeds; otherwise same archived settings.",
+  "disjoint_new_seed_and_full_record_hashes": true,
+  "old_prefix_and_seed_hash_overlap": false,
+  "limitations": "Pure synthetic passive scene data only. Static geometry at sampled positions, initial visibility and existing planar clearance; not actual vehicle control, flight, trajectory tracking performance, continuous-time collision proof, or simulator preflight. No model, control, algorithm, reward or simulation executed."
+}

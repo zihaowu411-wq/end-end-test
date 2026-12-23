@@ -1,0 +1,14 @@
+{
+  "revision": 2,
+  "owner_approval": "OWNER_APPROVED_PRIVATE_REFERENCE_OMITTED",
+  "status": "reduced-budget pilot; preparation only; not started",
+  "completed_training_episodes_total": 4500,
+  "episode_max_seconds": 15,
+  "envs": 6,
+  "interaction_rate_hz": 20,
+  "theoretical_interaction_upper_bound": 1350000,
+  "paper_budget_reference": "approximately 18000 total completed training episodes; 40s maximum",
+  "vision": "official 224x224, 90deg horizontal, three frames and official preprocessing",
+  "task": "CitySim B; no contact, safe open-area scripted target; preserve original task reward and 2m gap",
+  "notes": "do not use historical 12s route bank as full 15s episodes; new routes require independent geometry review and distinct train/validation/test splits; preserve historical model/checkpoint records; keep historical 12s test separately"
+}

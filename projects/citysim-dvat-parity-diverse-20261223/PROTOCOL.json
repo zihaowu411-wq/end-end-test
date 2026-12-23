@@ -1,0 +1,27 @@
+{
+  "experiment": "citysim-b-dvat-official-parity-20261222",
+  "scope": "unarmed cooperative scientific simulation only; no contact, no actual flight or deployment",
+  "source_revision": "b08161a6e169da635aa9aa33058dd4d4c81b6990",
+  "environment": "same CitySim Gazebo B scene, existing asset geometry",
+  "official": {
+    "image_width": 224,
+    "image_height": 224,
+    "horizontal_fov_deg": 90,
+    "frames": 3,
+    "episode_max_seconds": 40,
+    "completed_training_episodes_total": 18000,
+    "parallel_envs": 6,
+    "training_steps_per_second": 20,
+    "official_episode_target": "approximate paper number, not exact published stopping rule",
+    "preprocessing": "official public source representation",
+    "record_actual_steps": true
+  },
+  "task_adaptations": {
+    "desired_gap_m": 2,
+    "prior_approved_task_reward": "preserve task adaptation; no new reward",
+    "no_obstacle_B": true,
+    "trajectory_constraint": "only non-contact, open-area scripted target routes; confirm geometry and do not assume city asset implies avoidance",
+    "test_protocol": "keep prior B 100 test routes as separate historical benchmark; any new 40-second evaluation requires independently frozen validation/test sets and distinct scoring denominator"
+  },
+  "status": "prepared; no training launched"
+}
