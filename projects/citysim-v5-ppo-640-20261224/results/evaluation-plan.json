@@ -1,0 +1,1 @@
+{"supersedes":"transfer/config.json:validation_rounds","train_from":512,"train_to":640,"additional_rounds":128,"validation_rounds":[640],"validation_after_successful_training_only":true,"split":"val","routes":128,"test":false,"baseline":"paused; partial results only","launcher":"after128.py"}

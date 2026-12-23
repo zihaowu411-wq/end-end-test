@@ -1,0 +1,24 @@
+uploads/ppo-github.tgz: OK
+uploads/extra.tar.gz: OK
+uploads/v5.tar: OK
+V5 frozen data and code OK
+/root/autodl-tmp/citysim-v5-ppo-b512-QoDWEMtW/restored/citysim-source/urban/boxes.json: OK
+/root/autodl-tmp/citysim-v5-ppo-b512-QoDWEMtW/restored/citysim-source/urban/delivery/CitySim-300-archive.zip: OK
+/root/autodl-tmp/citysim-v5-ppo-b512-QoDWEMtW/restored/citysim-source/urban_map.py: OK
+/root/autodl-tmp/citysim-v5-ppo-b512-QoDWEMtW/restored/citysim-source/city.py: OK
+/root/autodl-tmp/citysim-v5-ppo-b512-QoDWEMtW/restored/citysim-source/test_street.py: OK
+train.npz: OK
+val.npz: OK
+test.npz: OK
+cityb.py: OK
+train_ppo_city_attempt2.py: OK
+train_dvat_city.py: OK
+train-ppo/final.zip: OK
+Files checked 78
+{'num_timesteps': 1048576, 'n_envs': 8, 'n_steps': 256, 'learning_rate': 0.0001, '_n_updates': 1591, 'batch_size': 64, 'n_epochs': 5, 'target_kl': 0.035}
+Runtime: 2.8.0+cu126 2.9.0 NVIDIA GeForce RTX 3090
+READY
+train {'shape': [4096, 801, 4], 'modes': 48, 'sha256': '54007d04072b789f5c74607da100de34a25a8cefeddd115e730ee299ea10c660'}
+val {'shape': [128, 801, 4], 'modes': 48, 'sha256': 'efc7433a946ee4e8013179de9e0519cb3bee640b9aac5f789fa5a9a321762024'}
+test {'shape': [100, 801, 4], 'modes': 32, 'sha256': '17a3acae283b5f770b8d31aa7d2564fc27a5f8c49d0152e5cc2061a97a6b5ece'}
+PREFLIGHT_OK

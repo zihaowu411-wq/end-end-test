@@ -1,0 +1,26 @@
+{
+  "round": 640,
+  "split": "val",
+  "seconds": 40,
+  "planned_frames": 800,
+  "required_frames": 760,
+  "model": "/root/autodl-tmp/citysim-v5-ppo-b512-QoDWEMtW/results/round-0640.zip",
+  "model_sha256": "635df25dac398e885118223a27446487fdbfa007aced61c38554510fe57f5ff0",
+  "count": 128,
+  "passed": 127,
+  "summary": {
+    "success": 0.9921875,
+    "safe_complete": 1,
+    "etr": 0.99884765625,
+    "visible": 1.0,
+    "occluded": 0.0,
+    "gap_mae_m": 0.09624885064648694,
+    "altitude_mae_m": 0.30196927976953225,
+    "collision": 0,
+    "boundary": 0,
+    "distance_event": 0,
+    "early_stop": 0,
+    "steps": 800
+  },
+  "bank_sha256": "efc7433a946ee4e8013179de9e0519cb3bee640b9aac5f789fa5a9a321762024"
+}

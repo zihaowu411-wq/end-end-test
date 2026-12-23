@@ -1,0 +1,16 @@
+{
+  "split": "val",
+  "bank_sha256": "efc7433a946ee4e8013179de9e0519cb3bee640b9aac5f789fa5a9a321762024",
+  "source": "/root/autodl-tmp/citysim-v5-ppo-b512-QoDWEMtW/v5/scenes",
+  "shape": [
+    128,
+    801,
+    4
+  ],
+  "width": 256,
+  "height": 144,
+  "hfov_deg": 69.99999997730912,
+  "steps": 800,
+  "hz": 20,
+  "seconds": 40
+}

@@ -1,0 +1,17 @@
+V5 VAL 640 6 16 horizon 800 bank efc7433a946ee4e8013179de9e0519cb3bee640b9aac5f789fa5a9a321762024
+640 VAL 6 smooth_curve/variable/rise 800 1 1.0
+640 VAL 14 small_turn/variable/sinusoid 800 1 1.0
+640 VAL 22 smooth_curve/constant/sinusoid 800 1 1.0
+640 VAL 30 smooth_curve/variable/sinusoid 800 1 1.0
+640 VAL 38 large_turn/constant/level 800 1 1.0
+640 VAL 46 large_turn/variable/level 800 1 1.0
+640 VAL 54 small_turn/variable/descend 800 1 1.0
+640 VAL 62 straight/constant/level 800 1 1.0
+640 VAL 70 s_curve/constant/sinusoid 800 1 1.0
+640 VAL 78 smooth_curve/constant/level 800 1 1.0
+640 VAL 86 s_curve/variable/rise 800 1 0.9587
+640 VAL 94 multi_turn/constant/rise 800 1 1.0
+640 VAL 102 smooth_curve/constant/descend 800 1 1.0
+640 VAL 110 smooth_curve/variable/rise 800 1 1.0
+640 VAL 118 small_turn/constant/sinusoid 800 1 1.0
+640 VAL 126 straight/variable/descend 800 1 1.0

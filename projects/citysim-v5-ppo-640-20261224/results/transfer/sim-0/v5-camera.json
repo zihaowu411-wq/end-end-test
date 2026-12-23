@@ -1,0 +1,16 @@
+{
+  "split": "train",
+  "bank_sha256": "54007d04072b789f5c74607da100de34a25a8cefeddd115e730ee299ea10c660",
+  "source": "/root/autodl-tmp/citysim-v5-ppo-b512-QoDWEMtW/v5/scenes",
+  "shape": [
+    4096,
+    801,
+    4
+  ],
+  "width": 256,
+  "height": 144,
+  "hfov_deg": 69.99999997730912,
+  "steps": 800,
+  "hz": 20,
+  "seconds": 40
+}
