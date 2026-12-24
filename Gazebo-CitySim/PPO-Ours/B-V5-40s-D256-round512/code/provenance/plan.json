@@ -1,0 +1,29 @@
+{
+  "experiment": "CitySim V5 B | D | CNN256 + Actor/Critic LSTM256",
+  "run_id": "V5-B-D256-224-F90-P8-0000-0512-20261225-014556-1qNkMh4I",
+  "root": "/root/autodl-tmp/citysim-runs/V5-B-D256-224-F90-P8-0000-0512-20261225-014556-1qNkMh4I",
+  "config_source": "V5-B-224-F90-P8-20261224-201626-ZeHjYtUa",
+  "parent_checkpoint": null,
+  "start_round": 0,
+  "end_round": 512,
+  "expected_steps": 1048576,
+  "seed": 17,
+  "learning_rate": 0.0001,
+  "features_dim": 256,
+  "lstm_hidden_size": 256,
+  "parameters": 1622081,
+  "camera_wh": [
+    224,
+    224
+  ],
+  "hfov_deg": 90,
+  "pool_hw": [
+    8,
+    8
+  ],
+  "checkpoint_interval": 16,
+  "train_bank_sha256": "54007d04072b789f5c74607da100de34a25a8cefeddd115e730ee299ea10c660",
+  "model_file": "results/round-{round:04d}.zip",
+  "final_checkpoint": "results/round-0512.zip",
+  "auto_eval": false
+}

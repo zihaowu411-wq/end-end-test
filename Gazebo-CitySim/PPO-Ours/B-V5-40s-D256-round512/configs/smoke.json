@@ -1,0 +1,38 @@
+{
+  "steps": 12,
+  "route": 880,
+  "split": "train",
+  "camera": {
+    "split": "train",
+    "bank_sha256": "54007d04072b789f5c74607da100de34a25a8cefeddd115e730ee299ea10c660",
+    "source": "/root/autodl-tmp/citysim-runs/V5-B-D256-224-F90-P8-0000-0512-20261225-014556-1qNkMh4I/v5/scenes",
+    "shape": [
+      4096,
+      801,
+      4
+    ],
+    "width": 224,
+    "height": 224,
+    "hfov_deg": 90.0,
+    "steps": 800,
+    "hz": 20,
+    "seconds": 40
+  },
+  "obs": [
+    3,
+    224,
+    224
+  ],
+  "pool": [
+    8,
+    8
+  ],
+  "features": 256,
+  "lstm_hidden_size": 256,
+  "params": 1622081,
+  "train_updates": 0,
+  "ppo_gamma": 0.9969894400953795,
+  "gae_lambda": 0.9847298018175751,
+  "torch": "2.8.0+cu126",
+  "gpu": "NVIDIA GeForce RTX 3090"
+}
