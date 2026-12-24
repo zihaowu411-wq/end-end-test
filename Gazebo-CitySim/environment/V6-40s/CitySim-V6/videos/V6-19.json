@@ -1,0 +1,49 @@
+{
+  "id": 19,
+  "fps": 20,
+  "model": "635df25dac398e885118223a27446487fdbfa007aced61c38554510fe57f5ff0",
+  "frames": 459,
+  "max_camera_delta_ns": 0,
+  "labels": [
+    [
+      23496000000,
+      "pursuer::rotor_2::rotor_2_collision",
+      "city_block::streets::salon_84"
+    ],
+    [
+      23498000000,
+      "pursuer::rotor_2::rotor_2_collision",
+      "city_block::streets::salon_84"
+    ],
+    [
+      23500000000,
+      "pursuer::rotor_2::rotor_2_collision",
+      "city_block::streets::salon_84"
+    ]
+  ],
+  "turn": [
+    314,
+    567
+  ],
+  "mode": "building_L",
+  "center": [
+    15.75,
+    17.15
+  ],
+  "half": [
+    4.0,
+    2.6000000000000005
+  ],
+  "corner": [
+    19.75,
+    19.75
+  ],
+  "object_name": "salon_84",
+  "focus_hit": true,
+  "collision": true,
+  "success": false,
+  "bank": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2",
+  "frames_encoded": 683,
+  "clip_frames": 124,
+  "contact": "旋翼擦墙"
+}

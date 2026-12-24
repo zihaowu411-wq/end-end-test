@@ -1,0 +1,49 @@
+{
+  "id": 13,
+  "fps": 20,
+  "model": "635df25dac398e885118223a27446487fdbfa007aced61c38554510fe57f5ff0",
+  "frames": 366,
+  "max_camera_delta_ns": 0,
+  "labels": [
+    [
+      129546000000,
+      "pursuer::chassis::body_collision",
+      "city_block::streets::v6_lamp_0_collision"
+    ],
+    [
+      129548000000,
+      "pursuer::chassis::body_collision",
+      "city_block::streets::v6_lamp_0_collision"
+    ],
+    [
+      129550000000,
+      "pursuer::chassis::body_collision",
+      "city_block::streets::v6_lamp_0_collision"
+    ]
+  ],
+  "turn": [
+    318,
+    406
+  ],
+  "mode": "corner_L",
+  "center": [
+    -23.5,
+    -23.5
+  ],
+  "half": [
+    0.17,
+    0.17
+  ],
+  "corner": [
+    -23.5,
+    -23.5
+  ],
+  "object_name": "v6_lamp_0_collision",
+  "focus_hit": true,
+  "collision": true,
+  "success": false,
+  "bank": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2",
+  "frames_encoded": 590,
+  "clip_frames": 124,
+  "contact": "机身撞杆"
+}

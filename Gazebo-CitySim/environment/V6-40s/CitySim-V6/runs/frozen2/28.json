@@ -1,0 +1,60 @@
+{
+  "split": "val",
+  "id": 28,
+  "reward_id": "original-c1-safe-effective-transverse",
+  "policy": "frozen",
+  "steps": 466,
+  "turn": [
+    273,
+    550
+  ],
+  "success": false,
+  "collision": true,
+  "focus_hit": true,
+  "mode": "building_R",
+  "object_name": "law_office_36",
+  "center": [
+    -17.15,
+    -31.25
+  ],
+  "half": [
+    2.600000000000001,
+    4.000000000000001
+  ],
+  "corner": [
+    -19.75,
+    -27.25
+  ],
+  "boundary": false,
+  "at_turn": true,
+  "valid": 465,
+  "occluded": 0,
+  "min_d": 0.323,
+  "closest_xy": [
+    -0.299,
+    0.121
+  ],
+  "drift": 7.105427357601002e-15,
+  "base_total": 124.81073056238904,
+  "reward_total": 124.81256129120891,
+  "time_limit": false,
+  "labels": [
+    [
+      69096000000,
+      "pursuer::rotor_0::rotor_0_collision",
+      "city_block::streets::law_office_36"
+    ],
+    [
+      69098000000,
+      "pursuer::rotor_0::rotor_0_collision",
+      "city_block::streets::law_office_36"
+    ],
+    [
+      69100000000,
+      "pursuer::rotor_0::rotor_0_collision",
+      "city_block::streets::law_office_36"
+    ]
+  ],
+  "site": 0,
+  "bank": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2"
+}

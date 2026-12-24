@@ -1,0 +1,44 @@
+{
+  "split": "val",
+  "id": 16,
+  "reward_id": "original-c1-safe-effective-transverse",
+  "policy": "witness",
+  "steps": 800,
+  "turn": [
+    283,
+    525
+  ],
+  "success": true,
+  "collision": false,
+  "focus_hit": false,
+  "mode": "building_R",
+  "object_name": "law_office_4",
+  "center": [
+    -31.25,
+    -29.85
+  ],
+  "half": [
+    4.0,
+    2.6000000000000005
+  ],
+  "corner": [
+    -27.25,
+    -27.25
+  ],
+  "boundary": false,
+  "at_turn": false,
+  "valid": 800,
+  "occluded": 0,
+  "min_d": 0.928,
+  "closest_xy": [
+    0.928,
+    0.012
+  ],
+  "drift": 7.105427357601002e-15,
+  "base_total": 231.49183744320638,
+  "reward_total": 238.3993727215651,
+  "time_limit": true,
+  "labels": [],
+  "site": 0,
+  "bank": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2"
+}

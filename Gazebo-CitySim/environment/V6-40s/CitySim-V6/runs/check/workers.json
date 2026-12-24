@@ -1,0 +1,22 @@
+{
+  "objects": [
+    "v6_lamp_1_collision",
+    "law_office_51"
+  ],
+  "model": "635df25dac398e885118223a27446487fdbfa007aced61c38554510fe57f5ff0",
+  "train_routes": [
+    0,
+    16
+  ],
+  "obs": [
+    2,
+    3,
+    144,
+    256
+  ],
+  "actions": [
+    2,
+    4
+  ],
+  "steps_per_worker": 12
+}

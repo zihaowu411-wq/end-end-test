@@ -1,0 +1,44 @@
+{
+  "split": "val",
+  "id": 27,
+  "reward_id": "original-c1-safe-effective-transverse",
+  "policy": "witness",
+  "steps": 800,
+  "turn": [
+    212,
+    471
+  ],
+  "success": true,
+  "collision": false,
+  "focus_hit": false,
+  "mode": "building_L",
+  "object_name": "thrift_shop_120",
+  "center": [
+    31.25,
+    29.85
+  ],
+  "half": [
+    4.0,
+    2.6
+  ],
+  "corner": [
+    27.25,
+    27.25
+  ],
+  "boundary": false,
+  "at_turn": false,
+  "valid": 800,
+  "occluded": 0,
+  "min_d": 0.928,
+  "closest_xy": [
+    -0.023,
+    -0.928
+  ],
+  "drift": 1.0658141036401503e-14,
+  "base_total": 230.8511136150264,
+  "reward_total": 239.50033406036204,
+  "time_limit": true,
+  "labels": [],
+  "site": 8,
+  "bank": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2"
+}

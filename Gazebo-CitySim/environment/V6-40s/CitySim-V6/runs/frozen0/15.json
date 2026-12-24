@@ -1,0 +1,60 @@
+{
+  "split": "val",
+  "id": 15,
+  "reward_id": "original-c1-safe-effective-transverse",
+  "policy": "frozen",
+  "steps": 470,
+  "turn": [
+    415,
+    509
+  ],
+  "success": false,
+  "collision": true,
+  "focus_hit": true,
+  "mode": "U_L",
+  "object_name": "v6_lamp_0_collision",
+  "center": [
+    -23.5,
+    -23.5
+  ],
+  "half": [
+    0.17,
+    0.17
+  ],
+  "corner": [
+    -23.5,
+    -23.5
+  ],
+  "boundary": false,
+  "at_turn": true,
+  "valid": 457,
+  "occluded": 13,
+  "min_d": 0.383,
+  "closest_xy": [
+    -0.359,
+    -0.131
+  ],
+  "drift": 7.105427357601002e-15,
+  "base_total": 126.78856959801556,
+  "reward_total": 126.8199869828893,
+  "time_limit": false,
+  "labels": [
+    [
+      176896000000,
+      "pursuer::chassis::body_collision",
+      "city_block::streets::v6_lamp_0_collision"
+    ],
+    [
+      176898000000,
+      "pursuer::chassis::body_collision",
+      "city_block::streets::v6_lamp_0_collision"
+    ],
+    [
+      176900000000,
+      "pursuer::chassis::body_collision",
+      "city_block::streets::v6_lamp_0_collision"
+    ]
+  ],
+  "site": 0,
+  "bank": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2"
+}

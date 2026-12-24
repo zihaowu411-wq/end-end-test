@@ -1,0 +1,44 @@
+{
+  "split": "val",
+  "id": 8,
+  "reward_id": "original-c1-safe-effective-transverse",
+  "policy": "witness",
+  "steps": 800,
+  "turn": [
+    329,
+    425
+  ],
+  "success": true,
+  "collision": false,
+  "focus_hit": false,
+  "mode": "corner_R",
+  "object_name": "v6_lamp_0_collision",
+  "center": [
+    -23.5,
+    -23.5
+  ],
+  "half": [
+    0.17,
+    0.17
+  ],
+  "corner": [
+    -23.5,
+    -23.5
+  ],
+  "boundary": false,
+  "at_turn": false,
+  "valid": 800,
+  "occluded": 0,
+  "min_d": 0.928,
+  "closest_xy": [
+    -0.904,
+    0.209
+  ],
+  "drift": 7.105427357601002e-15,
+  "base_total": 233.2440359648951,
+  "reward_total": 240.84304171386685,
+  "time_limit": true,
+  "labels": [],
+  "site": 0,
+  "bank": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2"
+}

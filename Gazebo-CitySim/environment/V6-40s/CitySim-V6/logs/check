@@ -1,0 +1,4 @@
+train 4096 Counter({'building_R': 1024, 'building_L': 1024, 'corner_R': 512, 'corner_L': 512, 'U_R': 512, 'U_L': 512}) PASS
+val 128 Counter({'building_R': 32, 'building_L': 32, 'corner_R': 16, 'corner_L': 16, 'U_R': 16, 'U_L': 16}) PASS
+test 100 Counter({'building_R': 25, 'building_L': 25, 'corner_R': 13, 'corner_L': 13, 'U_R': 12, 'U_L': 12}) PASS
+Verified 4324 unique scenarios, spatial splits, visibility, pursuit and witness feasibility.

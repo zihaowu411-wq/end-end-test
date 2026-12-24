@@ -1,0 +1,49 @@
+{
+  "id": 24,
+  "fps": 20,
+  "model": "635df25dac398e885118223a27446487fdbfa007aced61c38554510fe57f5ff0",
+  "frames": 402,
+  "max_camera_delta_ns": 0,
+  "labels": [
+    [
+      43996000000,
+      "pursuer::rotor_0::rotor_0_collision",
+      "city_block::streets::law_office_36"
+    ],
+    [
+      43998000000,
+      "pursuer::rotor_0::rotor_0_collision",
+      "city_block::streets::law_office_36"
+    ],
+    [
+      44000000000,
+      "pursuer::rotor_0::rotor_0_collision",
+      "city_block::streets::law_office_36"
+    ]
+  ],
+  "turn": [
+    212,
+    482
+  ],
+  "mode": "building_R",
+  "center": [
+    -17.15,
+    -31.25
+  ],
+  "half": [
+    2.600000000000001,
+    4.000000000000001
+  ],
+  "corner": [
+    -19.75,
+    -27.25
+  ],
+  "object_name": "law_office_36",
+  "focus_hit": true,
+  "collision": true,
+  "success": false,
+  "bank": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2",
+  "frames_encoded": 626,
+  "clip_frames": 124,
+  "contact": "旋翼擦墙"
+}

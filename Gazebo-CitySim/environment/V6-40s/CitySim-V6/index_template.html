@@ -1,0 +1,37 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CitySim V6 · 单障碍验证</title><style>
+*{box-sizing:border-box}body{margin:0;background:#0c1521;color:#e9f0f7;font:16px/1.6 system-ui,"Microsoft YaHei",sans-serif}
+main{width:min(1460px,96%);margin:20px auto 38px}header{letter-spacing:2px;color:#68dfbf;font:bold 15px monospace}h1{font-size:clamp(23px,2.6vw,36px);margin:8px 0}p{margin:8px 0 13px;color:#afc2d5}
+.grid{display:grid;grid-template-columns:minmax(0,2.6fr) minmax(285px,1fr);align-items:start;gap:18px}section,aside{background:#142434;border:1px solid #2a4259;border-radius:10px;overflow:hidden}
+video{display:block;width:100%;aspect-ratio:16/9;background:black}article,.tools{padding:13px 16px}h2{font-size:21px;margin:0}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}button,a{font:inherit;color:#dbecff;border-radius:6px;cursor:pointer}
+a{color:#7fe6ca}button,select{background:#21384c;border:1px solid #39566d;padding:7px 13px;color:#e1f0fa}button:hover,button.on{background:#28514f;color:white;border-color:#68dfbf}
+button.on{box-shadow:inset 3px 0 #68dfbf}#routes{padding:0 8px 12px;overflow:auto;max-height:clamp(470px,46vw,720px)}
+#routes button{width:100%;margin:3px 0;display:flex;align-items:center;justify-content:space-between;gap:6px;text-align:left;font-size:14px}
+small,footer{font-size:14px;color:#b1c0d0}footer{margin-top:20px}select{border-radius:5px;font-size:15px;width:100%}b{color:#ffcc76}#seek{margin-right:16px}
+@media(max-width:870px){.grid{grid-template-columns:1fr}main{width:96%}#routes{max-height:330px}nav button{font-size:14px}}
+</style><main><header>GAZEBO CITYSIM　/　V6　/　C1</header>
+<h1>路灯与建筑外角 · 单机三维追踪</h1>
+<p>第 640 轮冻结策略在 32 条验证路线中发生 COUNT_HERE 次碰撞。相同路线的已知轨迹参考控制均安全完成 40 秒。原始 C1 奖励，仅回放。</p>
+<nav id="nav"></nav><div class="grid"><section><video playsinline controls preload="metadata" id="player"></video><article>
+<h2 id="title"></h2><p id="desc"></p><button id="seek">碰撞前 3 秒</button><a id="open" target="_blank">单独打开视频</a>
+</article></section><aside><div class="tools"><select id="filter" aria-label="筛选碰撞"></select></div><div id="routes"></div></aside></div>
+<footer>蓝色为追捕机，红色为目标机。右上角是前视 RGB，右下角为按位姿绘制的轨迹及碰撞盒。视线判定根据目标中心及几何碰撞盒计算，画面仍可能显示部分目标。机身和旋翼同时出现在接触记录时归入机身类，可选“复合接触”查看。单片含原速、接触定格和最后 2 秒的四分之一速慢放。合集中每段为撞前 5 秒和 1.2 秒定格。<br>这是固定验证样本的环境检查，不能据此估计续训成功率或奖励的因果效果。视频与本页需保存在同一目录。<a href="paired.csv">下载逐局数据</a></footer>
+<script>
+const entries=DATA_HERE,clips=entries.filter(x=>x.collision),lists=PLAYLISTS_HERE;
+const el=id=>document.getElementById(id),v=el("player");
+let current;
+function show(x,go=true){
+ current=x;v.src=x.file;el("title").textContent=x.title;el("open").href=x.file;
+ el("desc").textContent=x.desc;el("seek").hidden=!x.time;document.querySelectorAll("button[data-file]").forEach(b=>b.classList.toggle("on",b.dataset.file===x.file));
+ if(go)v.play().catch(()=>{});
+}
+el("seek").onclick=()=>{v.currentTime=current.time-3;v.play().catch(()=>{})};
+function add(dst,x){let b=document.createElement("button");b.dataset.file=x.file;b.onclick=()=>show(x);b.textContent=x.label||x.title;
+ if(x.time){let s=document.createElement("small");s.textContent=x.time.toFixed(2)+" s";b.append(s)}el(dst).append(b)}
+lists.forEach(x=>add("nav",x));
+const keys=["全部碰撞","建筑","路灯","机身","旋翼","复合接触","左转","右转","掉头"];
+keys.forEach(k=>{let o=document.createElement("option");o.value=k;o.textContent=k+" · "+clips.filter(x=>k===keys[0]||x.tags.includes(k)).length;el("filter").append(o)});
+function redraw(){el("routes").replaceChildren();clips.filter(x=>el("filter").value===keys[0]||x.tags.includes(el("filter").value)).forEach(x=>add("routes",x))}
+el("filter").onchange=redraw;redraw();show(lists[0],false)
+</script></main></html>

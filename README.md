@@ -5,7 +5,7 @@
 | 环境 | 内容 | 入口 |
 | --- | --- | --- |
 | 普通 Gazebo | 自研 PPO、论文版 D-VAT、官方 D-VAT、GC-VAT；早期二维、3D追3D、3D追2D、B/C1/C2 与配对指标 | [Gazebo-Standard](Gazebo-Standard/) |
-| Gazebo CitySim | 普通12秒、官方配置15秒、V2–V5路线环境、PPO及官方D-VAT、零样本和配对评估 | [Gazebo-CitySim](Gazebo-CitySim/) |
+| Gazebo CitySim | 普通12秒、官方配置15秒、V2–V6路线环境、PPO及官方D-VAT、零样本和配对评估 | [Gazebo-CitySim](Gazebo-CitySim/) · [V6 单障碍](Gazebo-CitySim/environment/V6-40s/) |
 | UE5 CityEnviron | Project AirSim环境、独立自研PPO B阶段试训 | [UE5-CityEnviron](UE5-CityEnviron/) |
 
 每个实验 README 说明来源、训练状态、已公开结果及实际文件。模型、评估和视频以原始文件为准；未发布或未完成的实验不虚构结果。

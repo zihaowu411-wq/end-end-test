@@ -1,0 +1,44 @@
+{
+  "split": "val",
+  "id": 30,
+  "reward_id": "original-c1-safe-effective-transverse",
+  "policy": "witness",
+  "steps": 800,
+  "turn": [
+    243,
+    508
+  ],
+  "success": true,
+  "collision": false,
+  "focus_hit": false,
+  "mode": "building_R",
+  "object_name": "salon_84",
+  "center": [
+    15.75,
+    17.15
+  ],
+  "half": [
+    4.0,
+    2.6000000000000005
+  ],
+  "corner": [
+    19.75,
+    19.75
+  ],
+  "boundary": false,
+  "at_turn": false,
+  "valid": 800,
+  "occluded": 0,
+  "min_d": 0.928,
+  "closest_xy": [
+    0.928,
+    0.013
+  ],
+  "drift": 7.105427357601002e-15,
+  "base_total": 230.75875829797917,
+  "reward_total": 238.13197862827383,
+  "time_limit": true,
+  "labels": [],
+  "site": 8,
+  "bank": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2"
+}

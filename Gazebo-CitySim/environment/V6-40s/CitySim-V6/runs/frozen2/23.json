@@ -1,0 +1,60 @@
+{
+  "split": "val",
+  "id": 23,
+  "reward_id": "original-c1-safe-effective-transverse",
+  "policy": "frozen",
+  "steps": 421,
+  "turn": [
+    271,
+    530
+  ],
+  "success": false,
+  "collision": true,
+  "focus_hit": true,
+  "mode": "building_L",
+  "object_name": "salon_116",
+  "center": [
+    29.85,
+    15.75
+  ],
+  "half": [
+    2.600000000000001,
+    4.000000000000001
+  ],
+  "corner": [
+    27.25,
+    19.75
+  ],
+  "boundary": false,
+  "at_turn": true,
+  "valid": 419,
+  "occluded": 2,
+  "min_d": 1.034,
+  "closest_xy": [
+    0.977,
+    0.336
+  ],
+  "drift": 1.0658141036401503e-14,
+  "base_total": 109.8404923904797,
+  "reward_total": 109.84276487813617,
+  "time_limit": false,
+  "labels": [
+    [
+      45396000000,
+      "pursuer::rotor_2::rotor_2_collision",
+      "city_block::streets::salon_116"
+    ],
+    [
+      45398000000,
+      "pursuer::rotor_2::rotor_2_collision",
+      "city_block::streets::salon_116"
+    ],
+    [
+      45400000000,
+      "pursuer::rotor_2::rotor_2_collision",
+      "city_block::streets::salon_116"
+    ]
+  ],
+  "site": 8,
+  "bank": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2"
+}

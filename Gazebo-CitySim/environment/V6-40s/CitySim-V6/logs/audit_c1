@@ -1,0 +1,16 @@
+{
+  "model": "635df25dac398e885118223a27446487fdbfa007aced61c38554510fe57f5ff0",
+  "reward_id": "original-c1-safe-effective-transverse",
+  "gamma": 0.9969894400953795,
+  "frames": 39173,
+  "episodes": 64,
+  "max_abs_error": 0.0,
+  "timeouts": 32,
+  "collisions": 32,
+  "active_shaping_steps": 12464,
+  "modified_clearance_steps": 14395,
+  "files": {
+    "tracking_env.py": "b1338a3aa404293a4df09dfff40e514e3875e863402c08236337438ed579dc07",
+    "quad_tracking_env.py": "eb698f2cddc2462672dc25c3e9d0cd8211be8125aebce6e43fd48b779b5e351d"
+  }
+}

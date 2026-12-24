@@ -1,0 +1,60 @@
+{
+  "split": "val",
+  "id": 29,
+  "reward_id": "original-c1-safe-effective-transverse",
+  "policy": "frozen",
+  "steps": 456,
+  "turn": [
+    298,
+    563
+  ],
+  "success": false,
+  "collision": true,
+  "focus_hit": true,
+  "mode": "building_L",
+  "object_name": "salon_8",
+  "center": [
+    -29.85,
+    -15.75
+  ],
+  "half": [
+    2.6000000000000005,
+    4.0
+  ],
+  "corner": [
+    -27.25,
+    -19.75
+  ],
+  "boundary": false,
+  "at_turn": true,
+  "valid": 454,
+  "occluded": 2,
+  "min_d": 1.063,
+  "closest_xy": [
+    -1.011,
+    -0.327
+  ],
+  "drift": 7.105427357601002e-15,
+  "base_total": 120.02358342866931,
+  "reward_total": 120.02613613441243,
+  "time_limit": false,
+  "labels": [
+    [
+      67196000000,
+      "pursuer::rotor_2::rotor_2_collision",
+      "city_block::streets::salon_8"
+    ],
+    [
+      67198000000,
+      "pursuer::rotor_2::rotor_2_collision",
+      "city_block::streets::salon_8"
+    ],
+    [
+      67200000000,
+      "pursuer::rotor_2::rotor_2_collision",
+      "city_block::streets::salon_8"
+    ]
+  ],
+  "site": 0,
+  "bank": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2"
+}
