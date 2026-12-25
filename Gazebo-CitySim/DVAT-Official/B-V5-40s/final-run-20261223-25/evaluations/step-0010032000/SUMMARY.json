@@ -1,0 +1,30 @@
+{
+  "protocol": {
+    "dataset": "val",
+    "bank_sha256": "efc7433a946ee4e8013179de9e0519cb3bee640b9aac5f789fa5a9a321762024",
+    "actor_sha256": "d278748be3d43e347b9dd921dca3efc2b13965c493cd81a1b42c845a7b7c952e",
+    "planned_steps": 800,
+    "camera_width": 224,
+    "camera_height": 224,
+    "horizontal_fov_deg": 90,
+    "native_camera_metrics": true,
+    "trace_schema": "relative body coordinates X Y Z metres",
+    "count": 100
+  },
+  "count": 100,
+  "summary": {
+    "success": 0.01,
+    "safe_complete": 0.18,
+    "etr": 0.444425,
+    "visible": 0.6043125,
+    "occluded": 0.0,
+    "gap_mae_m": 0.35980949320004285,
+    "altitude_mae_m": 0.09571748474241083,
+    "collision": 0.49,
+    "boundary": 0.27,
+    "distance_event": 0.06,
+    "early_stop": 0.82,
+    "steps": 488.86
+  },
+  "model_sha256": "d278748be3d43e347b9dd921dca3efc2b13965c493cd81a1b42c845a7b7c952e"
+}

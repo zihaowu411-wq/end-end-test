@@ -1,0 +1,12 @@
+{
+  "dataset": "val",
+  "bank_sha256": "efc7433a946ee4e8013179de9e0519cb3bee640b9aac5f789fa5a9a321762024",
+  "actor_sha256": "68704a94f268d1a3990574134b1101e29bf2671bf64a9e888d856ba2caa2ecb8",
+  "planned_steps": 800,
+  "camera_width": 224,
+  "camera_height": 224,
+  "horizontal_fov_deg": 90,
+  "native_camera_metrics": true,
+  "trace_schema": "relative body coordinates X Y Z metres",
+  "count": 128
+}

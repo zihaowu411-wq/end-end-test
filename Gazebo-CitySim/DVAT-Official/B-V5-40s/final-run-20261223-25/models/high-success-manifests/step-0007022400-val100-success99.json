@@ -1,0 +1,662 @@
+{
+  "steps": 7022400,
+  "updates": 144900,
+  "success": 0.99,
+  "dataset": "val-first100",
+  "files": [
+    {
+      "file": "checkpoint/actor.pt",
+      "source": "/root/formal-v5-dot-continuous-20261223/step-0007022400/actor.pt",
+      "size": 50052131,
+      "sha256": "a5aad916e9fb4464c465ea91bdf01e1404499aaf3d2c53d1b9d1aec7091c8c35"
+    },
+    {
+      "file": "checkpoint/sac.zip",
+      "source": "/root/formal-v5-dot-continuous-20261223/step-0007022400/sac.zip",
+      "size": 168408076,
+      "sha256": "e8767b429fe353770e0ecdcec574f6d9a3f79f6928267c7e31e342e17409357c"
+    },
+    {
+      "file": "checkpoint/state.json",
+      "source": "/root/formal-v5-dot-continuous-20261223/step-0007022400/state.json",
+      "size": 435,
+      "sha256": "55f338a1ec81424c921d0dd41aade0872f5037f2d8f0ab08bf6ba6576b001b8b"
+    },
+    {
+      "file": "evaluation/SUMMARY.json",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/SUMMARY.json",
+      "size": 870,
+      "sha256": "4bbbc520c62e201022210fb047910d78a536abfca9633dd3eb8abc8bd7b54ee3"
+    },
+    {
+      "file": "evaluation/episodes/episodes.jsonl",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/episodes.jsonl",
+      "size": 45153,
+      "sha256": "4dee0dcc7f36453eb93e005dba229636ffa251da1c17e2fe991f094646068f6b"
+    },
+    {
+      "file": "evaluation/episodes/report.json",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/report.json",
+      "size": 56997,
+      "sha256": "0e72c9073448bb5287bd37439ff284734f512c91b29b1c7b6dfa2f4ebea200ce"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-000.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-000.npy",
+      "size": 19328,
+      "sha256": "0400198a1cdc4025c7e64984bb750854b5ac74069f726d4cdfb8f1d61334d2bf"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-001.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-001.npy",
+      "size": 19328,
+      "sha256": "7ca0b1d876ef9e7486518ed5db32c0eda38984cffdb6698fb16b5b7dd8b33ed3"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-002.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-002.npy",
+      "size": 19328,
+      "sha256": "77473c573aea8a333a7742d3c66414ea826a4e039545b4ba549bb9a2e04143fe"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-003.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-003.npy",
+      "size": 19328,
+      "sha256": "6f7ac74c2acde7a9de4ffae25ccc328a42dc8240f2ee40f3817afae39fc57e05"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-004.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-004.npy",
+      "size": 19328,
+      "sha256": "0446e10a8dba0fc41446e65062e778e703de6650ba0536dbcad4695a95fb553e"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-005.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-005.npy",
+      "size": 19328,
+      "sha256": "3d508d3c5c0f0eaa5ec284d233ab39d676823b1793eaaba8d6b8dfbddb0b148c"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-006.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-006.npy",
+      "size": 19328,
+      "sha256": "0dc016090dae0f79f0f8511b4c9bcd8155ec938c5fae97379ea464f681165771"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-007.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-007.npy",
+      "size": 19328,
+      "sha256": "345aa6d68d45ce0d04ac08eacc661cfbd6668cf189340f30ef6cc13c7bebee75"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-008.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-008.npy",
+      "size": 19328,
+      "sha256": "92ef461f012ed2e4fb8f7588ee2fe926875e63ee1833bd4d10497026e3385a73"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-009.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-009.npy",
+      "size": 19328,
+      "sha256": "38c8f6fc68dd373bb31ef44af543f7f7decfaa6f660050391ad3ed49763ebd6d"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-010.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-010.npy",
+      "size": 19328,
+      "sha256": "26ae4c3188585374ce296e79a31c43bd9b9c8decf7fd47d651ce2f808bfcc538"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-011.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-011.npy",
+      "size": 19328,
+      "sha256": "923682c231e1b6d69e02cf6af609b5ed60804e592ea770659da7fd2af2076009"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-012.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-012.npy",
+      "size": 19328,
+      "sha256": "1178147066daa230389fb7c145880a6dd7c22e56f877825166ac5309d8d3a8e0"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-013.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-013.npy",
+      "size": 19328,
+      "sha256": "e3e0ba44e49bcd2ce3515cd21842031c84492a81918456da59ba1a4c60f4219c"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-014.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-014.npy",
+      "size": 19328,
+      "sha256": "1db03ed30c08fc07ed134ff760be97396846cc0ccf631fffa8c1d5faf1b256cc"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-015.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-015.npy",
+      "size": 19328,
+      "sha256": "107fab1fa86b3b80640ed0e518542e32e738322c6e2a3b2201e1a1863d44a4da"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-016.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-016.npy",
+      "size": 19328,
+      "sha256": "1cf025fda4eaad0babfbfe1b8ff48f0f8265bebb07add82190ae2b4e485bd920"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-017.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-017.npy",
+      "size": 19328,
+      "sha256": "b68c624ad404a027b73efd93a34bba6ae1c5823af6725965479ba78438e0f7b6"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-018.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-018.npy",
+      "size": 19328,
+      "sha256": "8fb331abbd2e949ab1925c0f5d2db6f9035b7a9ba646832a27a8d8519806da3f"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-019.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-019.npy",
+      "size": 19328,
+      "sha256": "46694296bc26de2da1e30a3549a53b50f98953ee8e19998c7007f67ea4453c25"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-020.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-020.npy",
+      "size": 19328,
+      "sha256": "4ddf3202ba4d3bfdf58891de49754c22090a72f866f2d01816f5e5be8e6ce840"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-021.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-021.npy",
+      "size": 19328,
+      "sha256": "734976dcc415aa64d58ccde6a0852e9c7b16b0b22652e52595893bedefafc107"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-022.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-022.npy",
+      "size": 19328,
+      "sha256": "cb17543266ae8b147b198ee0d8a67a2fc1c0a56f25307d8e74ea68387b5e8631"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-023.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-023.npy",
+      "size": 19328,
+      "sha256": "cce478dea56de3e7d978d4f01677b6d19d0f525e2388c1bbd1ba6a66e2074a9b"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-024.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-024.npy",
+      "size": 19328,
+      "sha256": "f2f04c3d226a85c75ba2f5c8f05858289be910c8b3b397490664747625c887e7"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-025.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-025.npy",
+      "size": 19328,
+      "sha256": "2fb9158ab70f553a8ad4dd5c2d907c5f99c9732777cff3cf6e66ff9bb8e3a82d"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-026.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-026.npy",
+      "size": 19328,
+      "sha256": "ff3ebe48102e0eb9f738499c53efd7229543b51a27fbd4769460e817ce119169"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-027.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-027.npy",
+      "size": 19328,
+      "sha256": "a7837aaca463ed3f92dc664549d6139e0faa6d1f1d354f8604464bfb1b735098"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-028.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-028.npy",
+      "size": 19328,
+      "sha256": "3f0ceb2073c6999ae2a80dd4c7f06fb5f4a1f851c040cdb9b5a8d665c8819c00"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-029.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-029.npy",
+      "size": 19328,
+      "sha256": "e1c901bcf54764cb736656a53b9556e04c62d1b827aae1b101716c9e5446ccbb"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-030.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-030.npy",
+      "size": 19328,
+      "sha256": "c8b6d0bed9a9ad99a1f3c27f4ae24e861312a6360e7443e7b82199fbf94f35ba"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-031.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-031.npy",
+      "size": 19328,
+      "sha256": "39423795572c5fe2a0bef1732d3e38e767dffe0ec1f951b55e49ae29ec6e1081"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-032.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-032.npy",
+      "size": 19328,
+      "sha256": "e594c06e7db566cdd2f7407b6ac0c9ed2cf5e7b01757efc04f589220e412d969"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-033.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-033.npy",
+      "size": 19328,
+      "sha256": "435cd0337180bdef03db1f8c8bef48a25f4b70e4024cbb49ca6df89d4c22cc6a"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-034.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-034.npy",
+      "size": 19328,
+      "sha256": "25156ca9631335335e4da31e32fd1ccf35a5d0e9dc27daa329d0f5b860c1e1d6"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-035.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-035.npy",
+      "size": 19328,
+      "sha256": "a03a7ba6e97d6652451d1e6c6dc99a7cc851862a9438a299bc85883d09ef4d23"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-036.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-036.npy",
+      "size": 19328,
+      "sha256": "9d69c06dd2f166ff0176aad3aefe75813f8718f4fd2105b1fffd3ecf8e5ca7dd"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-037.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-037.npy",
+      "size": 19328,
+      "sha256": "bb7223686c84e5982df9cb2857c7b86a1717ad6b79a8affc3c7aa4b5761c7b70"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-038.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-038.npy",
+      "size": 19328,
+      "sha256": "50190c192e54faaef6d52cd46f9fffc0fc28dee75afa660964bc9ed98346e75e"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-039.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-039.npy",
+      "size": 19328,
+      "sha256": "f1bf5ec45d9e6d8af8eb238522c4165c2b11d3f8e3199a848c51e9a0c32c2d2f"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-040.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-040.npy",
+      "size": 19328,
+      "sha256": "67496fcd491c823e5fb0d6dd94a4fff55bcce4351fbf5ba2c5a8f02466072141"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-041.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-041.npy",
+      "size": 19328,
+      "sha256": "ef79705ccdff13c5b4213a29de62c2ef3ac03a007eb9ae5a4ed3b5dced26d8f1"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-042.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-042.npy",
+      "size": 19328,
+      "sha256": "4f0e32083daea631693f72f0c737e290b49392d9598a060641c7b54da46a8695"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-043.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-043.npy",
+      "size": 19328,
+      "sha256": "b507f424026d4f7240337e5940153ac669acf91bf9f19881ef9299d52b6ab1f8"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-044.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-044.npy",
+      "size": 19328,
+      "sha256": "e35aae0217b0886402fe4cd0d3bd9d34b5f53d81d8a8473abe5ffb0ba1dd8886"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-045.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-045.npy",
+      "size": 19328,
+      "sha256": "056325e45ddd1616afe04540c02a37a73101ad0fdd6a6769bc590deea3789c68"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-046.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-046.npy",
+      "size": 19328,
+      "sha256": "907560d90570cd51a18fb86609494f4657596479dfc46b02e3863c676b3ba3ee"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-047.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-047.npy",
+      "size": 19328,
+      "sha256": "1f7829ed509d972f731a8e4e47c3fe8bbe13fa31775d19542dd4b6827bc90e32"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-048.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-048.npy",
+      "size": 19328,
+      "sha256": "ce61a98cbaecbcd7d522c841a6d6491b2017ae2f2e6affe808ee59a0c8ba9d7a"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-049.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-049.npy",
+      "size": 19328,
+      "sha256": "ede6aab504715f04e97c51e63b912d44e726d95b092701f9920eae921ac8ad0b"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-050.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-050.npy",
+      "size": 19328,
+      "sha256": "babb4dd071ac69ba9a0c50c5df63a327aa03fb0ecf6386db3696030d708eec85"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-051.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-051.npy",
+      "size": 19328,
+      "sha256": "16b89d2c61c8449012d5f26e49f2a1d224f11ef6f4a8c3eb421ed8bcc18df52c"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-052.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-052.npy",
+      "size": 19328,
+      "sha256": "11f2d3616fbd935b40f48bf3a68b2321abf54d53d55223be40e2bc12d0cd6394"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-053.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-053.npy",
+      "size": 19328,
+      "sha256": "85f694a301c68962949d5565ed6a727bb7375e96d23d8eebf5515b7a149bbd93"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-054.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-054.npy",
+      "size": 19328,
+      "sha256": "0fe7f38c1c7b2ceb721d137d2a5941be9b7099cd12daa9e70117db53f22447b3"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-055.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-055.npy",
+      "size": 19328,
+      "sha256": "5307c6d1236d6fbc16ccbbb2281f88c11b19c3a7b1a6a2bb4bffdc7381bb7859"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-056.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-056.npy",
+      "size": 19328,
+      "sha256": "7f13273cd5e397225ac4a7ff0ae9cf659eab47c2865ae12b53e1139dedaaa491"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-057.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-057.npy",
+      "size": 19328,
+      "sha256": "0527065180aabb81aa5e492fe519f945ea588b462095bb0c6e8f3eea1661e7c8"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-058.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-058.npy",
+      "size": 19328,
+      "sha256": "9342e6a74f88e570d47700f42087afb6ec845b40e738916669bfc7ad031bd613"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-059.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-059.npy",
+      "size": 19328,
+      "sha256": "fbb7136555b775f145e0b6944d39490e67e1c8d32ec3fb197b814287f4ef36f8"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-060.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-060.npy",
+      "size": 19328,
+      "sha256": "2bbe9dcebee815a70d6d9d5e0c18247bd9cb24ea4f2ceab1f8125135f1f0b6c9"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-061.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-061.npy",
+      "size": 19328,
+      "sha256": "cbd58c8b5b17eed3d7a4232858e68cff2dab4267dacf50ed4190d1134c3666e8"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-062.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-062.npy",
+      "size": 19328,
+      "sha256": "aa1cd5b26bded36962a78f75157cd3901010150d9917c8f9e2513792eb3943cc"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-063.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-063.npy",
+      "size": 19328,
+      "sha256": "59f203156e3256d772eebe396fa1d5b3f809c88996856c4d228ac5f89ce2033e"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-064.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-064.npy",
+      "size": 19328,
+      "sha256": "3d48a34c94d0a18d2a6156b167f9fd353b395ac8195c411d6783b4cf51149be5"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-065.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-065.npy",
+      "size": 19328,
+      "sha256": "d3d9e68438b40eacb5eb66949b218507c0a98b4154b87a6edf6aa51730574702"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-066.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-066.npy",
+      "size": 19328,
+      "sha256": "44297f9799b12670c9ab7a05475436845a298190ce0674b2a5add841528bc4f9"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-067.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-067.npy",
+      "size": 19328,
+      "sha256": "0a87d78d86b57270190b5471b85b09e162c196e4452fc63fde4abc2bb43908f1"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-068.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-068.npy",
+      "size": 19328,
+      "sha256": "00dff538e48d63510a2ddf827091988c262b45cf58aff83ea1626fbc924d0308"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-069.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-069.npy",
+      "size": 19328,
+      "sha256": "61c497a5c83eb12344e1fba3147419a6f60494e97c045fe5592c29f8c4f87ac3"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-070.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-070.npy",
+      "size": 19328,
+      "sha256": "a46e86b67b08c6b91ef8f80217ee4129e65a7a5314fff6ea445ee5f538c22811"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-071.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-071.npy",
+      "size": 19328,
+      "sha256": "2d15fd48bd49d080387fbc13bfbb7fb5dd257b73fa4eb7e0a10dfb57a2cd1967"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-072.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-072.npy",
+      "size": 19328,
+      "sha256": "d795fe5f3153aa6d97c78f07a972d65154de582ddd7d0874405ddd1bfb7504a4"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-073.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-073.npy",
+      "size": 19328,
+      "sha256": "d739f48a01ba134cef6ba3044f4a9e4833e53e758fee8868f825f54347a3b517"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-074.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-074.npy",
+      "size": 18848,
+      "sha256": "ca0e034254aeb71bae9f20027579e58ae0853c0a71d00af4a8b0f717b3343370"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-075.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-075.npy",
+      "size": 19328,
+      "sha256": "81cabb47c4b8c87cbd6524e7c4bfa87793d34a77079886d373e18c3650fd000d"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-076.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-076.npy",
+      "size": 19328,
+      "sha256": "b1e51b6010348e76ceb4e7011172dbb86a987c2b82202294cd5676a8587599b3"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-077.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-077.npy",
+      "size": 19328,
+      "sha256": "21ef3a665ba9a2d5c189239d8316c5d71c7102b553177d6938ebf58a2e7b782c"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-078.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-078.npy",
+      "size": 19328,
+      "sha256": "98e5d0efeca5bd72a682d0829874a7b398e46487c592608db089add7f598298f"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-079.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-079.npy",
+      "size": 19328,
+      "sha256": "d59ea84d246b561ea432a72799da54f357d221876500060acdd391baa1ba3133"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-080.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-080.npy",
+      "size": 19328,
+      "sha256": "e7c60c68cd0c3f5451deedf9c38aabe250ac2d95f95f3168d5be0f3fb90b0937"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-081.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-081.npy",
+      "size": 19328,
+      "sha256": "425c4556e8f98929199b55531d58a44d1973ed9774c1e869f5b1c16acc6043a2"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-082.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-082.npy",
+      "size": 19328,
+      "sha256": "90a76487c5d6b173ab28ab99c2144b64057bc263ff159e9ea669f70d9ff4449a"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-083.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-083.npy",
+      "size": 19328,
+      "sha256": "df9452063afbff8789511ca4cbf313b23998de540abbfbd2d5a2f81e7847f2ba"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-084.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-084.npy",
+      "size": 19328,
+      "sha256": "70cec0eecabaa5b9cb264bd2ded4a7195ac9e6d9b3724d7525e10af0810df9f8"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-085.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-085.npy",
+      "size": 19328,
+      "sha256": "9e981435d6b68ae347ab6c9bbaf639dbecdbc4e4292b52e54359947e04aa9633"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-086.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-086.npy",
+      "size": 19328,
+      "sha256": "f35ef79422f4ff98e7ae057d0b9fafedef4548fcd012028ebf063afa84f19e4a"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-087.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-087.npy",
+      "size": 19328,
+      "sha256": "b9e38a4dbe0de373a8becf226a92c8759b2172c146e012e6347ee48cd692809f"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-088.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-088.npy",
+      "size": 19328,
+      "sha256": "f7e7c44dcec51b8cd742a1055c75dcf7920c8960c8466f087aaf2f4e767d4f42"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-089.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-089.npy",
+      "size": 19328,
+      "sha256": "4e6b16a139a3d22d428c434fd06cee7986fdd57c56202fb1cac2848629ef4f67"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-090.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-090.npy",
+      "size": 19328,
+      "sha256": "8e0dd17fb88faedec06c5c619c910ca7190a1c7da4f93ef3ee17d300389b0c43"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-091.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-091.npy",
+      "size": 19328,
+      "sha256": "baeb1384f2e43ff51eb63aa87d9d65548fa39092f729fe65f3e3337e7d29d520"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-092.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-092.npy",
+      "size": 19328,
+      "sha256": "244f459a6d6f1d187b23a8dcbb9ea0e54d3174c6f47b2d1ac516d644ecc58de8"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-093.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-093.npy",
+      "size": 19328,
+      "sha256": "418b03d5ecedc43de29534ff37179188cb20e711baaa338843055d7a919b3c90"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-094.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-094.npy",
+      "size": 19328,
+      "sha256": "1d0ede1a2115750ecb2e2885ec22d40c7ccdc5554cd754579bd43ccdabf48c69"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-095.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-095.npy",
+      "size": 19328,
+      "sha256": "31bcae35887bf27d6e2bec158136ce1b2b247fc7abbdbbf4143d37b2a68d40ea"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-096.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-096.npy",
+      "size": 19328,
+      "sha256": "43991dac6282caf49faa14426a213fa66a205bd6565039cd3100bc8fb6444372"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-097.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-097.npy",
+      "size": 19328,
+      "sha256": "6079701856d3e5f80b67dfea45226ef9ba668b50d98ca57ddd43bf7581dea08c"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-098.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-098.npy",
+      "size": 19328,
+      "sha256": "ccd6d010a961d40824150d9cc689ffb9d1936f0ad9a5273d1a4de639f8cb4cc6"
+    },
+    {
+      "file": "evaluation/episodes/traces/route-099.npy",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/episodes/traces/route-099.npy",
+      "size": 19328,
+      "sha256": "d9b635559bab119274020031e5893c527493d7b7a54ef6d03e9386165fbc79ee"
+    },
+    {
+      "file": "evaluation/protocol.json",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous7022400/protocol.json",
+      "size": 402,
+      "sha256": "b6731a9f76c6d74ac698aa70a1a89120745b291919a96127d754de0224cbae47"
+    },
+    {
+      "file": "evaluation/run.log",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/dot-val100-7022400.log",
+      "size": 120,
+      "sha256": "dd493812508e70ede136f9c318926d47372c82c0ce7b525c29ee78852c1288e7"
+    },
+    {
+      "file": "evaluation/scores.json",
+      "source": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/B-val-dot-continuous7022400-scores.json",
+      "size": 58630,
+      "sha256": "4c3e53f5ba510a4cb76f30982afda1249cfe2c0139fe74488b6b0384365479b4"
+    }
+  ]
+}

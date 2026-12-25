@@ -1,0 +1,9 @@
+{
+  "status": "stopped_by_user",
+  "date": "2026-12-25T12:58:48+08:00",
+  "last_complete_steps": 10232640,
+  "last_complete_updates": 211140,
+  "actor_sha256": "7a9800c62218ae924106f237098fb838136837b9e32a7eff01655d8342fe1dfe",
+  "independent_test_run": false,
+  "latest_replay_retained_on_server": true
+}

@@ -1,0 +1,446 @@
+{
+  "steps": 6019200,
+  "updates": 124200,
+  "validation_count": 100,
+  "validation_success": 0.98,
+  "source_checkpoint": "/root/formal-v5-dot-continuous-20261223/step-0006019200",
+  "source_evaluation": "/root/autodl-tmp/citysim-dvat-b-v5-40s-20261223/eval-val-B-dot-continuous6019200",
+  "files": {
+    "checkpoint/actor.pt": {
+      "size_bytes": 50052131,
+      "sha256": "522141246b23a35125a27979253692c479d85ec7b543000bf5f881d05edc5260"
+    },
+    "checkpoint/sac.zip": {
+      "size_bytes": 168407801,
+      "sha256": "7e321e5e6494b948395e18a317b23a28b8450cfe251275189a8d1e5da013a03e"
+    },
+    "checkpoint/state.json": {
+      "size_bytes": 435,
+      "sha256": "c3daa6f11135428bebb07f5322d72f527faa958e4a46570e28d14cfa49156098"
+    },
+    "evaluation/SUMMARY.json": {
+      "size_bytes": 872,
+      "sha256": "c5fe585816c46fb8088e6a64949b2916b4c675c781a9b665b098bc9a94857f5e"
+    },
+    "evaluation/protocol.json": {
+      "size_bytes": 402,
+      "sha256": "de4d812c528c459165ba9644285ca865aa8a241d30b76f57b77f643b511f27d6"
+    },
+    "evaluation/episodes/episodes.jsonl": {
+      "size_bytes": 45110,
+      "sha256": "76fbe9fccbaf5364688edc2d766ccddffe3f1be9537f879e742460a38fc60a9b"
+    },
+    "evaluation/episodes/report.json": {
+      "size_bytes": 56956,
+      "sha256": "75ff1a20afb1ad6ef1b0d8ee69309022d91aeb38de244c1f38e0d07af4d0effa"
+    },
+    "evaluation/episodes/traces/route-000.npy": {
+      "size_bytes": 19328,
+      "sha256": "c1c4d429591370acc6e89b9436ada2e74ecce7acbf0ee5400d3e5d5e01d5a17d"
+    },
+    "evaluation/episodes/traces/route-001.npy": {
+      "size_bytes": 19328,
+      "sha256": "47e85696e7b539f71d86a9c913dd30161dfad71b532036230a6731ef89f3285b"
+    },
+    "evaluation/episodes/traces/route-002.npy": {
+      "size_bytes": 19328,
+      "sha256": "191ad4a9a67ce16da985ee6570c825664595bf3a8b3fcefe7e57a8714984e14d"
+    },
+    "evaluation/episodes/traces/route-003.npy": {
+      "size_bytes": 19328,
+      "sha256": "ce8d64fe4d1f0e613f9bef650c005e9452516945a3dde042d8f072cfb52ee2ff"
+    },
+    "evaluation/episodes/traces/route-004.npy": {
+      "size_bytes": 19328,
+      "sha256": "17ff8f8f135a5cce3bd750bc19d41b2dd46b10844e246101f538935350844bda"
+    },
+    "evaluation/episodes/traces/route-005.npy": {
+      "size_bytes": 19328,
+      "sha256": "ca42bc9f0977003206fb42ef6fe8aa0625285a68e14c26e9c5f724a8dbeb552a"
+    },
+    "evaluation/episodes/traces/route-006.npy": {
+      "size_bytes": 19328,
+      "sha256": "4dea934e682e08f2b03230860a3ae252559e4b60f7884254b62aaed9e70de55a"
+    },
+    "evaluation/episodes/traces/route-007.npy": {
+      "size_bytes": 19328,
+      "sha256": "eaf5ca9bfe53482c6472ee683967b54a51e4fea5e23de59ba2279886ecab7d1c"
+    },
+    "evaluation/episodes/traces/route-008.npy": {
+      "size_bytes": 19328,
+      "sha256": "f96316f840d5188bd41a82a19cfc4ef648195ff0de40b958a3fe9a7ebdb425b4"
+    },
+    "evaluation/episodes/traces/route-009.npy": {
+      "size_bytes": 19328,
+      "sha256": "e6ad9907023c6fabbbc74858ff049c3878f6045c21c7a020b7252f0c412941a6"
+    },
+    "evaluation/episodes/traces/route-010.npy": {
+      "size_bytes": 19328,
+      "sha256": "c423fe4fd0c4ecc8f83c8e2a8601fbbd5ab68ee459d7eb9f2f4c482fbd0647e8"
+    },
+    "evaluation/episodes/traces/route-011.npy": {
+      "size_bytes": 19328,
+      "sha256": "21b9493158440876539ff809faa2dbabcbec1d97bbac1eace9e26d961fc0d4c5"
+    },
+    "evaluation/episodes/traces/route-012.npy": {
+      "size_bytes": 19328,
+      "sha256": "b06740225f2f2f654097721d718500c9144a6c275965c259e47c65e14303db46"
+    },
+    "evaluation/episodes/traces/route-013.npy": {
+      "size_bytes": 19328,
+      "sha256": "4f92811da8a12d70dd90325d982dc70dcec183fc5c18cd280da51b63247f5765"
+    },
+    "evaluation/episodes/traces/route-014.npy": {
+      "size_bytes": 19328,
+      "sha256": "fec81be7f718d36726b1180d3f107ffe24291b50c3f2234054977f7803029b4f"
+    },
+    "evaluation/episodes/traces/route-015.npy": {
+      "size_bytes": 19328,
+      "sha256": "0bc244a9460829bf50eb5aa0e42f9c2c05188d7bb79d6fcf30f6763531ad3f5f"
+    },
+    "evaluation/episodes/traces/route-016.npy": {
+      "size_bytes": 19328,
+      "sha256": "b5a98c306ec56700d40c6ceeca8246618843382305971ed864d4a432275c9123"
+    },
+    "evaluation/episodes/traces/route-017.npy": {
+      "size_bytes": 19328,
+      "sha256": "7ccd7683ea2f02ca54bc9d23b7f7bb57ec87c38013fd4973a5ca830f8b810f1b"
+    },
+    "evaluation/episodes/traces/route-018.npy": {
+      "size_bytes": 19328,
+      "sha256": "7a35a354f4214b3cfc667d6d096feed6a4699c3d17ff56e002489b6fb7138727"
+    },
+    "evaluation/episodes/traces/route-019.npy": {
+      "size_bytes": 19328,
+      "sha256": "9a7349eefd90f1dc957cad4b7924a09d20335eada14f4b066efa93414e0ff615"
+    },
+    "evaluation/episodes/traces/route-020.npy": {
+      "size_bytes": 19328,
+      "sha256": "053adc4d56c054936ef7ca61155572e64f438ec748f304d6f57d0900c80de2d1"
+    },
+    "evaluation/episodes/traces/route-021.npy": {
+      "size_bytes": 19328,
+      "sha256": "c29b7be81fbf51f0313a864e269dfb6113ed8ff4e07559c326d9b3ffc9e93bc1"
+    },
+    "evaluation/episodes/traces/route-022.npy": {
+      "size_bytes": 19328,
+      "sha256": "ccbc7c6c4f061e8aaee1127482bbe94bd27ecd01dda3553691e91262c950cdee"
+    },
+    "evaluation/episodes/traces/route-023.npy": {
+      "size_bytes": 19328,
+      "sha256": "9c12f2c0d9db9f7f908ceac58b45429d7003a125adec98eb0c6991650f2e0e28"
+    },
+    "evaluation/episodes/traces/route-024.npy": {
+      "size_bytes": 19328,
+      "sha256": "e29fa58f10a2430dee066045e8b9f01d2873eda0a9a61f4915838b83203c3f51"
+    },
+    "evaluation/episodes/traces/route-025.npy": {
+      "size_bytes": 19328,
+      "sha256": "235e2bebbd628e4cd11ce620ec1eb61b15da4244e176e8a6ee82c99b6293573a"
+    },
+    "evaluation/episodes/traces/route-026.npy": {
+      "size_bytes": 19328,
+      "sha256": "0b1104d887827848b3bb087377669e280ced8e325da34fd113a236bb6f32e0c0"
+    },
+    "evaluation/episodes/traces/route-027.npy": {
+      "size_bytes": 19328,
+      "sha256": "846c2699f374e45e111398e95933a575439301860244b727595369bddedaf0bd"
+    },
+    "evaluation/episodes/traces/route-028.npy": {
+      "size_bytes": 19328,
+      "sha256": "b2e709182eaa444e3ea0c1684c483e0c46580fce3b6cdc539bee54e4b1d2e4f2"
+    },
+    "evaluation/episodes/traces/route-029.npy": {
+      "size_bytes": 19328,
+      "sha256": "65b96c53087ba703fa93028921aa609936ee3a9eb2a41236225a23fede76a0f6"
+    },
+    "evaluation/episodes/traces/route-030.npy": {
+      "size_bytes": 19328,
+      "sha256": "55866db1966936719850c8d18386d303142ebfd4c7cc465b4fb6d38d77704386"
+    },
+    "evaluation/episodes/traces/route-031.npy": {
+      "size_bytes": 19328,
+      "sha256": "9793bc1f048e668a4c63d48e36bbf95d9d9420f4be5d8a5b859a411066b2a54b"
+    },
+    "evaluation/episodes/traces/route-032.npy": {
+      "size_bytes": 19328,
+      "sha256": "10f872377891f96e9caf96fbcf628050609232c77009297d6720824583432db3"
+    },
+    "evaluation/episodes/traces/route-033.npy": {
+      "size_bytes": 19328,
+      "sha256": "f4df3013e127aaf3d514d47f55fc892d33da059e05f1aefb27e2df3cc3f2d461"
+    },
+    "evaluation/episodes/traces/route-034.npy": {
+      "size_bytes": 19208,
+      "sha256": "2d82bfd44e0c6811c6c8026478bc4db7d8faa16570d64b8afb9bbd8229032f93"
+    },
+    "evaluation/episodes/traces/route-035.npy": {
+      "size_bytes": 19328,
+      "sha256": "e1354b3360bf80df55ce4fae981124fda54cb1e68fa472cdb4eba905c5350f74"
+    },
+    "evaluation/episodes/traces/route-036.npy": {
+      "size_bytes": 19328,
+      "sha256": "2ba8142ae61aa4cfab4c7ca8b5f87737d379f2ee237e97a0f003e57194e61026"
+    },
+    "evaluation/episodes/traces/route-037.npy": {
+      "size_bytes": 19328,
+      "sha256": "0481ac60fd58a63fda55e1736ae9d2d52d1237b3847e61b28e0fc48d4fc5df3c"
+    },
+    "evaluation/episodes/traces/route-038.npy": {
+      "size_bytes": 19328,
+      "sha256": "a13b1e0d8b89acf72c5fa91e8c2bca8d5fb1f467ef2b91f307d74cf17928998a"
+    },
+    "evaluation/episodes/traces/route-039.npy": {
+      "size_bytes": 19328,
+      "sha256": "9471431306a4cddf3a5d6b56d4f047b78fa1aa87cc31b92dc58a8fa1b245880d"
+    },
+    "evaluation/episodes/traces/route-040.npy": {
+      "size_bytes": 19328,
+      "sha256": "da693799115dbe6c2a827a336b4f4219a02f32227b1ca3f0f37d7c7c8c068d13"
+    },
+    "evaluation/episodes/traces/route-041.npy": {
+      "size_bytes": 19328,
+      "sha256": "75833a965e150a5b198e7db877ed740b23f90cebee483a3bf8c3afc9124fdba0"
+    },
+    "evaluation/episodes/traces/route-042.npy": {
+      "size_bytes": 19328,
+      "sha256": "ae90b025a41e6f14ef24a2cc5e96955c288c4f40a23ad051cde98b04a24c33de"
+    },
+    "evaluation/episodes/traces/route-043.npy": {
+      "size_bytes": 19328,
+      "sha256": "a391b281db2f8b9f572a1250bd4442838e3184c035d0a9d6506016d64faa01d0"
+    },
+    "evaluation/episodes/traces/route-044.npy": {
+      "size_bytes": 19328,
+      "sha256": "5126031f914a0bef306bbe90315b4c0fd0f7dbc15250aabb36fe71d6a8539c57"
+    },
+    "evaluation/episodes/traces/route-045.npy": {
+      "size_bytes": 19328,
+      "sha256": "ca0f117f0b98cc62236fe2890425bed9dc22a71e7f7fde04351e56da88822535"
+    },
+    "evaluation/episodes/traces/route-046.npy": {
+      "size_bytes": 19328,
+      "sha256": "9ac74d8aafbc67c9c38c9e711fcfb785a06101fc3f3ce65b7d2a6f5c1aed8c6e"
+    },
+    "evaluation/episodes/traces/route-047.npy": {
+      "size_bytes": 19328,
+      "sha256": "b79fd1d202794196550af6ee806a656d30c4ee64a01bccbd033fad9cd6d66ace"
+    },
+    "evaluation/episodes/traces/route-048.npy": {
+      "size_bytes": 19328,
+      "sha256": "54c953d012d1174b1c5c272b574ef561f84601fd24bf00b6b3569ed061ba4c10"
+    },
+    "evaluation/episodes/traces/route-049.npy": {
+      "size_bytes": 19328,
+      "sha256": "fb647f7f42f72962f57891f29a57e918fa49b103f48d3155acea5cbb7e3ed26d"
+    },
+    "evaluation/episodes/traces/route-050.npy": {
+      "size_bytes": 19328,
+      "sha256": "12ddaef4cfb1c7332cd9b15c09c33c02426a5877a50997520fd7e3f81d6c2d62"
+    },
+    "evaluation/episodes/traces/route-051.npy": {
+      "size_bytes": 19328,
+      "sha256": "24cd34d7b274952a2b4dee9072ca4dd27426beecec8df0a6903716f20173afdd"
+    },
+    "evaluation/episodes/traces/route-052.npy": {
+      "size_bytes": 19328,
+      "sha256": "267ab64a15354da10ebe66f962b68b83e88e19577a4b1afd450c004af82fc517"
+    },
+    "evaluation/episodes/traces/route-053.npy": {
+      "size_bytes": 19328,
+      "sha256": "6c3ed09710b65cc484ed3ac3dad940aa6f57fb9e67468227e22bd6446c92b23c"
+    },
+    "evaluation/episodes/traces/route-054.npy": {
+      "size_bytes": 19328,
+      "sha256": "bbff406db3bf2d38d35216ca02eb139d39907472a0bc1f86249d85790d1845cb"
+    },
+    "evaluation/episodes/traces/route-055.npy": {
+      "size_bytes": 19328,
+      "sha256": "5963df69276500df2e51ad1f83352b6226e9ed2e2d21dfedd8bb4044e0996743"
+    },
+    "evaluation/episodes/traces/route-056.npy": {
+      "size_bytes": 19328,
+      "sha256": "e0b368d74a0c21c1a8ecd15245e7aa1506dc17f27b31761e08bc341e1effe8f0"
+    },
+    "evaluation/episodes/traces/route-057.npy": {
+      "size_bytes": 19328,
+      "sha256": "bf5c7b3d3855153ba754d57ad5dc2b1ab92c288007079065cbe4257019daf45c"
+    },
+    "evaluation/episodes/traces/route-058.npy": {
+      "size_bytes": 19328,
+      "sha256": "935a5f6f2b4f3b01ae49c0e7b82febf81acafdda4685c5fb85d6a7a5d6c16846"
+    },
+    "evaluation/episodes/traces/route-059.npy": {
+      "size_bytes": 19328,
+      "sha256": "0a1c08240cc5369653e0122fb527255a71370289995dbb20aad1b2792641f5e6"
+    },
+    "evaluation/episodes/traces/route-060.npy": {
+      "size_bytes": 11168,
+      "sha256": "e7ab442a50a0a1658b47b302908d527d8b3a8e86e4b2fb7ba78856f808ba7c8e"
+    },
+    "evaluation/episodes/traces/route-061.npy": {
+      "size_bytes": 19328,
+      "sha256": "f67aefc21e4761baa1649f58fde6a55254b7e9ab615d5109038f229b82df0bc1"
+    },
+    "evaluation/episodes/traces/route-062.npy": {
+      "size_bytes": 19328,
+      "sha256": "f6bdc6131dc0e12aa2008d41e48c626001458e3fa8d27173acbf9c13d3f1be66"
+    },
+    "evaluation/episodes/traces/route-063.npy": {
+      "size_bytes": 19328,
+      "sha256": "fe59d5dc6198c97105d52b00c66ef60378ebaaf0f56291c7ad8e7980946f7c8a"
+    },
+    "evaluation/episodes/traces/route-064.npy": {
+      "size_bytes": 19328,
+      "sha256": "c1a9d7673b8665d9c255c114233b5257277ea9c92ef35b59c2413207c540b0e8"
+    },
+    "evaluation/episodes/traces/route-065.npy": {
+      "size_bytes": 19328,
+      "sha256": "0ff17aecc3bf003180fb88bcf673a6b08f376b7ad5f4bdc19d9e7961149276c7"
+    },
+    "evaluation/episodes/traces/route-066.npy": {
+      "size_bytes": 19328,
+      "sha256": "7e51eeff5849fd7b5b45c64903fa42124b66b0e76a9de98ec20a00df234157ea"
+    },
+    "evaluation/episodes/traces/route-067.npy": {
+      "size_bytes": 19328,
+      "sha256": "a5a393de21e31a83cbe418838006f58cafea5c0f8eb1bc08719f23a7b2eabf9b"
+    },
+    "evaluation/episodes/traces/route-068.npy": {
+      "size_bytes": 19328,
+      "sha256": "3f1e61a3b93080469df1784e87a74fc97e7100cc5473b42d745b6717179c4b98"
+    },
+    "evaluation/episodes/traces/route-069.npy": {
+      "size_bytes": 19328,
+      "sha256": "d72e60e4af843e01a6141a4579fa962db3a580bb272acf233bc79ada76bd06cf"
+    },
+    "evaluation/episodes/traces/route-070.npy": {
+      "size_bytes": 19328,
+      "sha256": "daa6abf1edc5ee10854d9a4beb4bba863e8ba4d5e2f13cb70b0291c298a123f3"
+    },
+    "evaluation/episodes/traces/route-071.npy": {
+      "size_bytes": 19328,
+      "sha256": "70c86d00956805243ef72b65dc7944d99385e778777317aafc75dd2e47736ab5"
+    },
+    "evaluation/episodes/traces/route-072.npy": {
+      "size_bytes": 19328,
+      "sha256": "bcf7e53f1dd1e9cac190f653f0057aec2eeb30637bfc68dd9df46268937c2c73"
+    },
+    "evaluation/episodes/traces/route-073.npy": {
+      "size_bytes": 19328,
+      "sha256": "e11621e97d924ecf741193e262170c9d519d21eda8f0442d7aa64672a433477a"
+    },
+    "evaluation/episodes/traces/route-074.npy": {
+      "size_bytes": 19328,
+      "sha256": "70a0de96b68bd1893261d13085f7d25aa22876b869a4f74555782cf95c1b0508"
+    },
+    "evaluation/episodes/traces/route-075.npy": {
+      "size_bytes": 19328,
+      "sha256": "61091bfd44ae53a9af766e19813ca589881e410c6660f4b52ba469914f028ddc"
+    },
+    "evaluation/episodes/traces/route-076.npy": {
+      "size_bytes": 19328,
+      "sha256": "07d529a093373841486063bce937ce4f2a365b28188f380996fe696090d9b080"
+    },
+    "evaluation/episodes/traces/route-077.npy": {
+      "size_bytes": 19328,
+      "sha256": "0c137644e0390908ff29103ae386db838b738f1939f1a01119cd9b9ce752c69d"
+    },
+    "evaluation/episodes/traces/route-078.npy": {
+      "size_bytes": 19328,
+      "sha256": "bfe579875bb1cc9ea994a89d7ff9123dd86d1d4dfeb334812feb9911d717219e"
+    },
+    "evaluation/episodes/traces/route-079.npy": {
+      "size_bytes": 19328,
+      "sha256": "133068477f99c8373ee9f8082067ee8a2351a42e7f86027fa155779c4d843ad8"
+    },
+    "evaluation/episodes/traces/route-080.npy": {
+      "size_bytes": 19328,
+      "sha256": "4d6e22b5487882d6c9ef79f24cfc854876f4988a463e9119f8eefcde335a6753"
+    },
+    "evaluation/episodes/traces/route-081.npy": {
+      "size_bytes": 19328,
+      "sha256": "e9d257471c0a358de2466d71eefe307b3dc54e9128656b4239a5089912e8c011"
+    },
+    "evaluation/episodes/traces/route-082.npy": {
+      "size_bytes": 19328,
+      "sha256": "7baf9ff40b879e878688653a39a147d78920156bda5878f7496e5a5857b21ddc"
+    },
+    "evaluation/episodes/traces/route-083.npy": {
+      "size_bytes": 19328,
+      "sha256": "9d736a74b27bc1f64fdca826d682d7a459d9b1ded654270c65b9f2c2c8057291"
+    },
+    "evaluation/episodes/traces/route-084.npy": {
+      "size_bytes": 19328,
+      "sha256": "c8fc4ad3ee25b05bba2049d704ce37beb99a5b439f8823b35025a18a87e2e93a"
+    },
+    "evaluation/episodes/traces/route-085.npy": {
+      "size_bytes": 19328,
+      "sha256": "8bb3e5dfcc5ffbdefc3756c6c0d498da2a8d914bce92908b6175301978c45072"
+    },
+    "evaluation/episodes/traces/route-086.npy": {
+      "size_bytes": 19328,
+      "sha256": "44ec56234e30b0741af9c043d76146d2cb78958fad36b65ac5e6f3c313c0a78e"
+    },
+    "evaluation/episodes/traces/route-087.npy": {
+      "size_bytes": 19328,
+      "sha256": "bf2c4f8c87965f4ace0afdb7183cb3a3c60bbe08606c1719d5eafe21a03bc572"
+    },
+    "evaluation/episodes/traces/route-088.npy": {
+      "size_bytes": 19328,
+      "sha256": "a259acbb272572c84ace3f2d7702c2848ad99517a4d357aa42a6177ab83e19b3"
+    },
+    "evaluation/episodes/traces/route-089.npy": {
+      "size_bytes": 19328,
+      "sha256": "07f506e07cd6f23bf5a369079a61eb91f98de0d6d3648797e9d54b553ae33413"
+    },
+    "evaluation/episodes/traces/route-090.npy": {
+      "size_bytes": 19328,
+      "sha256": "40a3fb1a99a0755d984f42f58f1aad5e3fe059403f427bcc3a89407db4ed618d"
+    },
+    "evaluation/episodes/traces/route-091.npy": {
+      "size_bytes": 19328,
+      "sha256": "0c0e680680794a509f26e97d8d5828f477050a7bc1d4d8a68c0138181d40e3f9"
+    },
+    "evaluation/episodes/traces/route-092.npy": {
+      "size_bytes": 19328,
+      "sha256": "3469930cb182c96732be952e1abdfccd1d10db20b0498eece3bdfc054b48f83d"
+    },
+    "evaluation/episodes/traces/route-093.npy": {
+      "size_bytes": 19328,
+      "sha256": "7dd4ce21b4adaca4e5842905ca8934bd89d82019ee48c0cf3745214532aed35e"
+    },
+    "evaluation/episodes/traces/route-094.npy": {
+      "size_bytes": 19328,
+      "sha256": "e058c9beef4ba7d26dc157c88c83883e81a117e1e0851dec58ee538d1ada99bd"
+    },
+    "evaluation/episodes/traces/route-095.npy": {
+      "size_bytes": 19328,
+      "sha256": "858ac34983948b63c0903c711c32af144086736a3a1ae61b58f4851e44bd37cf"
+    },
+    "evaluation/episodes/traces/route-096.npy": {
+      "size_bytes": 19328,
+      "sha256": "e63322508fb2cea4f5c02ab88480aa83f95460a5a0ef8ac527f71f34a1c9c467"
+    },
+    "evaluation/episodes/traces/route-097.npy": {
+      "size_bytes": 19328,
+      "sha256": "53c707ff4440b9f51d93665c1d37a904524936f8cafee3b6f1d406dc5d8056ca"
+    },
+    "evaluation/episodes/traces/route-098.npy": {
+      "size_bytes": 19328,
+      "sha256": "d2b9502b5d8c38a7a4a0f7068819bf614c732927d9a7d4a5b2ca7edf3713618c"
+    },
+    "evaluation/episodes/traces/route-099.npy": {
+      "size_bytes": 19328,
+      "sha256": "f6ba280e3a93053b56537d38594e92c4b788607b48c7b279eab9cd07c37ff75c"
+    },
+    "evaluation/B-val-dot-continuous6019200-scores.json": {
+      "size_bytes": 58610,
+      "sha256": "542bfdcc9ec09dc8b7d9909c279b999a456953e59e28cca5ca90b023375597e1"
+    },
+    "evaluation/run.log": {
+      "size_bytes": 120,
+      "sha256": "e3a7a7286f9ac266347d80dad0e19b54edd970157155a09ed3622b0351e97e77"
+    }
+  }
+}

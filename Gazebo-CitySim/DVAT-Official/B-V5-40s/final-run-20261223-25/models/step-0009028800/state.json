@@ -1,0 +1,12 @@
+{
+  "stage": "B",
+  "protocol": "D-VAT-Official-B-CitySim-VisualParity-20261222",
+  "num_envs": 6,
+  "steps": 9028800,
+  "local_steps": 10032,
+  "replay_sha256": "0aab60e8b18df0afe82e97e35d3dd6da48d2ad00d1d7072ff51e012805e65ddb",
+  "updates": 186300,
+  "source": "3119884796a9b69784a7784e86e57892c08274f779205d5b9e05c0d5639ed710",
+  "model_sha256": "ee688ec7670c4234f47a44794835c97adeeb9bd9b353b8b2216a0d712636ab9f",
+  "replay": true
+}

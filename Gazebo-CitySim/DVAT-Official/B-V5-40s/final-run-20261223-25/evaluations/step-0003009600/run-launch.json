@@ -1,0 +1,8 @@
+{
+  "checkpoint": "/root/formal-v5-dot-continuous-20261223/step-0003009600",
+  "steps": 3009600,
+  "updates": 62100,
+  "actor_sha256": "c1cc71d35ae4f5247e2ef697a314b53045dfe242f7faedf19c809a76c2946c9b",
+  "started": "2026-12-24T02:58:34.154468+08:00",
+  "protocol": "same previously approved validation first 100 routes, parallel nice 10"
+}
