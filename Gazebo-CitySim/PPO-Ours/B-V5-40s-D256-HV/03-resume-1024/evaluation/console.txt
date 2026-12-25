@@ -1,0 +1,7 @@
+2026-12-25T21:40:15+08:00 SCREENING {'attempt': 1, 'remaining': 896, 'workers': 14}
+2026-12-25T22:07:24+08:00 SCREEN_WORKERS_EXIT [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+2026-12-25T22:07:25+08:00 SELECTED {'winner': 1248, 'screen_success': 13, 'screen_etr': 0.7699107142857143}
+2026-12-25T22:07:25+08:00 CONFIRMING {'winner': 1248, 'validation_ids': [0, 99]}
+2026-12-25T22:07:25+08:00 VALIDATING 1248 1 8
+2026-12-25T22:11:00+08:00 SCORE 1248 42 /100 {'success': 0.42, 'safe_complete': 0.82, 'etr': 0.731475, 'visible': 0.8252875, 'occluded': 0.0, 'gap_mae_m': 1.5764101488712996, 'altitude_mae_m': 0.255902188555713, 'collision': 0.09, 'boundary': 0.09, 'distance_event': 0, 'early_stop': 0.18, 'steps': 752.3}
+2026-12-25T22:11:00+08:00 COMPLETE {'winner': 1248, 'success': 42, 'count': 100, 'summary': {'success': 0.42, 'safe_complete': 0.82, 'etr': 0.731475, 'visible': 0.8252875, 'occluded': 0.0, 'gap_mae_m': 1.5764101488712996, 'altitude_mae_m': 0.255902188555713, 'collision': 0.09, 'boundary': 0.09, 'distance_event': 0, 'early_stop': 0.18, 'steps': 752.3}}

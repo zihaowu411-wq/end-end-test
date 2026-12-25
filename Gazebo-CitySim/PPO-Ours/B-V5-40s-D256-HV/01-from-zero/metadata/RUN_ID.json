@@ -1,0 +1,54 @@
+{
+  "experiment": "CitySim V5 B | D256 | C1 horizontal + vertical centering only, no avoidance",
+  "run_id": "V5-B-D256-HV-224-F90-P8-0000-0512-20261225-123115-J6X43qLL",
+  "root": "/root/autodl-tmp/citysim-runs/V5-B-D256-HV-224-F90-P8-0000-0512-20261225-123115-J6X43qLL",
+  "config_source": "V5-B-D256-224-F90-P8-0000-0512-20261225-014556-1qNkMh4I",
+  "parent_checkpoint": null,
+  "start_round": 0,
+  "end_round": 512,
+  "expected_steps": 1048576,
+  "seed": 17,
+  "learning_rate": 0.0001,
+  "features_dim": 256,
+  "lstm_hidden_size": 256,
+  "parameters": 1622081,
+  "camera_wh": [
+    224,
+    224
+  ],
+  "hfov_deg": 90,
+  "pool_hw": [
+    8,
+    8
+  ],
+  "checkpoint_interval": 16,
+  "train_bank_sha256": "54007d04072b789f5c74607da100de34a25a8cefeddd115e730ee299ea10c660",
+  "model_file": "results/round-{round:04d}.zip",
+  "final_checkpoint": "results/round-0512.zip",
+  "auto_eval": false,
+  "base_config_sha256": "21f4996bc682350654b390cad3f967f02d3b505e812ac6ee378633a3b98a9db7",
+  "reward_variant": "V5-B-C1-centering",
+  "avoidance_shaping": false,
+  "initialization": {
+    "round": 0,
+    "parent": null,
+    "initialization": "random",
+    "seed": 17,
+    "parameters": 1622081,
+    "pool": [
+      8,
+      8
+    ],
+    "adam_state_entries": 0,
+    "updates": 0,
+    "learning_rate": 0.0001,
+    "network": "CNN+LSTM+Actor+Critic",
+    "timesteps": 0,
+    "device": "cuda",
+    "features_dim": 256,
+    "lstm_hidden_size": 256
+  },
+  "config_sha256": "c004457df1eaf3eeffd9fd9257f70867b7d0de97bc1ede881fe22e6aef62ffa6",
+  "code_manifest_sha256": "af9d50f2d265fb09b9de2b8a408562205d8c0419504d4ce84b6c8bebaa78c443",
+  "started_at": "2026-12-25T12:32:31+08:00"
+}
