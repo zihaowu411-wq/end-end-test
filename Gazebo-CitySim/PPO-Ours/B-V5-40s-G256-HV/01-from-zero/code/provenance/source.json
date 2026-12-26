@@ -1,0 +1,10 @@
+{
+  "repo": "https://github.com/zihaowu411-wq/end-end-test",
+  "commit": "833a8b89adb1452d44516a89398db300bbccaba4",
+  "base": "Gazebo-CitySim/PPO-Ours/B-V5-40s-D256-HV/01-from-zero",
+  "screen": "03-resume-1024",
+  "manifest_checked": 143,
+  "assets": "Isolated CitySim files checked against GitHub hashes",
+  "parent_checkpoint": null,
+  "encoder_reference": "V5-B-F256-HV-224-F90-P8-0000-0512-20261226-142853-lBWj0GtZ"
+}

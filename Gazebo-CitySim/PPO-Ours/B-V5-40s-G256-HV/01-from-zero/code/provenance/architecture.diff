@@ -1,0 +1,269 @@
+--- a/gazebo/gazebo-occlusion-one-pillar/visual-tracking/train.py
++++ b/gazebo/gazebo-occlusion-one-pillar/visual-tracking/train.py
+@@ -51,6 +51,58 @@
+ 
+     def forward(self, observation):
+         return self.network(observation)
++
++
++class MultiScaleFollowingCNN(BaseFeaturesExtractor):
++    """F: fuse second- and third-stage visual features before the LSTMs."""
++
++    def __init__(self, observation_space, features_dim=256):
++        super().__init__(observation_space, features_dim)
++        assert observation_space.shape == (3, 224, 224)
++        self.stem = nn.Sequential(
++            nn.Conv2d(3, 16, kernel_size=5, stride=2), nn.ReLU(),
++            nn.Conv2d(16, 24, kernel_size=3, stride=2), nn.ReLU(),
++        )
++        self.shallow = nn.Sequential(
++            nn.Conv2d(24, 8, kernel_size=1), nn.ReLU(),
++            nn.AdaptiveAvgPool2d((8, 8)), nn.Flatten(),
++        )
++        self.deep = nn.Sequential(
++            nn.Conv2d(24, 32, kernel_size=3, stride=2), nn.ReLU(),
++            nn.AdaptiveAvgPool2d((8, 8)), nn.Flatten(),
++        )
++        self.fusion = nn.Sequential(nn.Linear((8 + 32) * 8 * 8, features_dim), nn.ReLU())
++
++    def forward(self, observation):
++        shared = self.stem(observation)
++        flat = torch.cat((self.shallow(shared), self.deep(shared)), dim=1)
++        return self.fusion(flat)
++
++
++SPATIAL_G_CONFIG = dict(branches=['shallow','deep'], position='after_relu_before_pool', reduce=['mean','max'], kernel=7, padding=3, bias=False, gate='sigmoid', shared=False)
++
++
++class SpatialAttention(nn.Module):
++    """Generate one spatial mask from channel mean and maximum."""
++    def __init__(self):
++        super().__init__()
++        self.conv = nn.Conv2d(2, 1, kernel_size=7, padding=3, bias=False)
++
++    def mask(self, x):
++        mean = x.mean(dim=1, keepdim=True)
++        peak = x.max(dim=1, keepdim=True).values
++        return torch.sigmoid(self.conv(torch.cat((mean, peak), dim=1)))
++
++    def forward(self, x):
++        return x * self.mask(x)
++
++
++class SpatialMultiScaleFollowingCNN(MultiScaleFollowingCNN):
++    """G uses independent spatial attention in each F branch, before pooling."""
++    def __init__(self, observation_space, features_dim=256):
++        super().__init__(observation_space, features_dim)
++        self.shallow.insert(2, SpatialAttention())
++        self.deep.insert(2, SpatialAttention())
+ 
+ 
+ class FollowingState(BaseFeaturesExtractor):
+--- a/smoke.py
++++ b/smoke.py
+@@ -25,14 +25,55 @@
+   obs,info=env.reset(seed=17)
+   assert obs.shape==(3,224,224) and obs.dtype==np.uint8 and obs.std()>1
+   print('FIRST_FRAME',obs.shape,'std',float(obs.std()),'route',env.active_id)
+-  pi=CnnLstmPolicy(env.observation_space,env.action_space,lambda _:1e-4,features_extractor_class=train.FollowingCNN,features_extractor_kwargs=dict(features_dim=256),lstm_hidden_size=256,net_arch=dict(pi=[64],vf=[64]),log_std_init=-1.15).to('cuda')
++  pi=CnnLstmPolicy(env.observation_space,env.action_space,lambda _:1e-4,features_extractor_class=train.SpatialMultiScaleFollowingCNN,features_extractor_kwargs=dict(features_dim=256),lstm_hidden_size=256,net_arch=dict(pi=[64],vf=[64]),log_std_init=-1.15).to('cuda')
+   params=sum(p.numel() for p in pi.parameters())
+-  assert params==1622081 and pi.features_extractor.network[8].in_features==2048
++  assert params==1753549 and pi.features_extractor.fusion[0].in_features==2560
+   assert all((m.input_size,m.hidden_size,m.num_layers)==(256,256,1) for m in (pi.lstm_actor,pi.lstm_critic))
+   with torch.inference_mode():
+-   f=pi.features_extractor.network
++   f=pi.features_extractor
+    im=torch.as_tensor(obs,device='cuda').unsqueeze(0).float()/255.
+-   assert tuple(f[:7](im).shape)==(1,32,8,8) and tuple(f(im).shape)==(1,256)
++   base=f.stem(im)
++   assert tuple(base.shape)==(1,24,54,54)
++   assert tuple(f.shallow[0](base).shape)==(1,8,54,54)
++   assert tuple(f.deep[0](base).shape)==(1,32,26,26)
++   assert f.shallow[2] is not f.deep[2]
++   for branch,size in [(f.shallow,54),(f.deep,26)]:
++    assert type(branch[2]) is train.SpatialAttention and branch[3].output_size==(8,8)
++    x=branch[:2](base)
++    mask=branch[2].mask(x)
++    assert tuple(mask.shape)==(1,1,size,size)
++    assert torch.isfinite(mask).all() and mask.min()>=0 and mask.max()<=1 and mask.std()>0
++    assert torch.allclose(branch[2](x),x*mask,atol=1e-6)
++    print('G_ATTENTION_MASK',size,float(mask.min()),float(mask.max()),flush=True)
++   shallow,deep=f.shallow(base),f.deep(base)
++   assert (tuple(shallow.shape),tuple(deep.shape))==((1,512),(1,2048))
++   assert shallow.abs().max()>0 and deep.abs().max()>0
++   assert tuple(f(im).shape)==(1,256) and torch.equal(f(im),f.fusion(torch.cat((shallow,deep),1)))
++   print('G_SHAPES_VERIFIED',base.shape,shallow.shape,deep.shape,f(im).shape)
++  sample=torch.as_tensor(obs.copy(),device='cuda').unsqueeze(0).float()/255.
++  pi.zero_grad(set_to_none=True)
++  f(sample).square().mean().backward()
++  for part in (f.shallow,f.deep):
++   grad=part[2].conv.weight.grad
++   assert grad is not None and torch.isfinite(grad).all() and grad.abs().max()>0
++   print('G_GRADIENT_OK',float(grad.norm()),flush=True)
++  pi.zero_grad(set_to_none=True)
++  import io
++  from stable_baselines3.common.vec_env import DummyVecEnv
++  tmp=io.BytesIO()
++  mini=RecurrentPPO('CnnLstmPolicy',DummyVecEnv([lambda:env]),n_steps=4,batch_size=4,seed=17,device='cuda',
++      policy_kwargs=dict(features_extractor_class=train.SpatialMultiScaleFollowingCNN,features_extractor_kwargs=dict(features_dim=256),
++                         lstm_hidden_size=256,net_arch=dict(pi=[64],vf=[64]),log_std_init=-1.15))
++  mini.save(tmp)
++  tmp.seek(0)
++  restored=RecurrentPPO.load(tmp,device='cuda')
++  assert type(restored.policy.features_extractor) is train.SpatialMultiScaleFollowingCNN
++  assert all(torch.equal(v,restored.policy.state_dict()[k]) for k,v in mini.policy.state_dict().items())
++  a0=mini.predict(obs,deterministic=True)[0]
++  a1=restored.predict(obs,deterministic=True)[0]
++  assert np.allclose(a0,a1,rtol=0,atol=1e-6) and np.isfinite(a1).all()
++  print('G_SAVE_LOAD_OK',a1,flush=True)
++  del restored,mini,tmp
+   state=None
+   for i in range(12):
+    old=env.image_stamp
+@@ -48,7 +89,7 @@
+    expected=0.3*(0.8*int(inf['valid'])+0.2*(0.4*dist+0.3*hor+0.3*vert)) if inf['visible'] else 0.
+    assert math.isclose(r,expected,rel_tol=0,abs_tol=1e-10)
+    if i==11:print('HV_REWARD_OK',r,inf['vertical_center_score'],inf['safety_factor'])
+-  data=dict(steps=12,route=int(env.active_id),split=env.split,camera=read(R/'smoke/worker0/v5-camera.json'),obs=list(obs.shape),pool=[8,8],features=256,lstm_hidden_size=256,params=params,train_updates=0,ppo_gamma=train.GAMMA,gae_lambda=train.GAE_LAMBDA,torch=torch.__version__,gpu=torch.cuda.get_device_name(0))
++  data=dict(visual_encoder="SpatialMultiScaleFollowingCNN",spatial_attention=train.SPATIAL_G_CONFIG,branch_dims=[512,2048],save_reload=True,steps=12,route=int(env.active_id),split=env.split,camera=read(R/'smoke/worker0/v5-camera.json'),obs=list(obs.shape),pool=[8,8],features=256,lstm_hidden_size=256,params=params,train_updates=0,ppo_gamma=train.GAMMA,gae_lambda=train.GAE_LAMBDA,torch=torch.__version__,gpu=torch.cuda.get_device_name(0))
+   emit(R/'smoke'/'verified.json',data)
+   print('SMOKE_VERIFIED',data)
+  finally: env.close()
+--- a/train40.py
++++ b/train40.py
+@@ -1,4 +1,4 @@
+-"""V5 40 s from scratch, native 224x224 RGB, 90 deg FOV, 8x8 adaptive pooling."""
++"""V5 G256 spatial multiscale 40 s from scratch, native 224x224 RGB, 90 deg FOV, 8x8 adaptive pooling."""
+ from pathlib import Path
+ from functools import partial
+ from time import monotonic
+@@ -28,8 +28,17 @@
+   if n==START+1:
+    assert all(0<int(v['step'])<=self.n_epochs*(UNIT//self.batch_size) for v in opt.state.values())
+    assert any(not torch.equal(t.detach().cpu(),before[k]) for k,t in self.policy.state_dict().items())
++   for branch in ('shallow','deep'):
++    key='features_extractor.'+branch+'.0.weight'
++    now=self.policy.state_dict()[key].detach().cpu()
++    assert torch.isfinite(now).all() and not torch.equal(now,before[key])
++    print('G_BRANCH_UPDATED',branch,(now-before[key]).abs().max().item(),flush=True)
++    att='features_extractor.'+branch+'.2.conv.weight'
++    updated=self.policy.state_dict()[att].detach().cpu()
++    assert torch.isfinite(updated).all() and not torch.equal(updated,before[att])
++    print('G_ATTENTION_UPDATED',branch,(updated-before[att]).abs().max().item(),flush=True)
+    print('FIRST_UPDATE_VERIFIED',max(int(v['step']) for v in opt.state.values()),flush=True)
+-   assert torch.isfinite(self.policy.features_extractor.network[8].weight).all()
++   assert torch.isfinite(self.policy.features_extractor.fusion[0].weight).all()
+   if n%16==0 or n==END:
+    assert all(torch.isfinite(t).all() for t in self.policy.parameters())
+    p=source(n)
+@@ -75,7 +84,7 @@
+ def main():
+  global before
+  assert read(S/'banks.json')['banks']['train']['sha256']==META['files']['train']['sha256']
+- assert read(R/'smoke/verified.json')['params']==1622081
++ assert read(R/'smoke/verified.json')['params']==1753549
+  assert torch.cuda.is_available()
+  torch.set_num_threads(2);torch.set_num_interop_threads(1)
+  assert N*256==UNIT
+@@ -84,7 +93,7 @@
+  config=read(B/'train-ppo/config.json')
+  config['flight'].pop('target_altitude_period_s',None)
+  config['flight'].pop('target_altitude_amplitude_m',None)
+- config.update(output=str(D),resume=None,steps=(END-START)*UNIT,seed=17,environments=N,learning_rate=LR,
++ config.update(visual_encoder='SpatialMultiScaleFollowingCNN',spatial_attention=train.SPATIAL_G_CONFIG,branch_dims=[512,2048],fusion_in=2560,output=str(D),resume=None,steps=(END-START)*UNIT,seed=17,environments=N,learning_rate=LR,
+   source_round=None,end_round=END,source_sha256=None,initialization='random',checkpoint_interval=16,version="CitySim V5",route_bank=str(V/'train.npz'),
+   routes=read(S/'banks.json'),horizon=H,seconds=40,validation_routes=128,
+   validation_split='val',validation_min_frames=MIN_FRAMES,source_world_template=str(Path(os.environ['src']).parent/'one_pillar.sdf'),
+@@ -102,7 +111,7 @@
+  try:
+   env.seed(17)
+   kw=dict(net_arch=dict(pi=[64],vf=[64]),log_std_init=-1.15,
+-          features_extractor_class=train.FollowingCNN,features_extractor_kwargs=dict(features_dim=256),lstm_hidden_size=256)
++          features_extractor_class=train.SpatialMultiScaleFollowingCNN,features_extractor_kwargs=dict(features_dim=256),lstm_hidden_size=256)
+   model=PPO40("CnnLstmPolicy",env,n_steps=256,batch_size=64,n_epochs=5,learning_rate=LR,
+               gamma=train.GAMMA,gae_lambda=train.GAE_LAMBDA,clip_range=.2,ent_coef=.005,
+               target_kl=.035,policy_kwargs=kw,seed=17,device="cuda",
+@@ -114,16 +123,23 @@
+   assert isinstance(opt,torch.optim.Adam) and not opt.state and model._n_updates==0
+   assert model.device.type=="cuda"
+   params=sum(x.numel() for x in model.policy.parameters())
+-  assert params==1622081 and model.policy.features_extractor.network[8].in_features==2048
++  assert params==1753549 and model.policy.features_extractor.fusion[0].in_features==2560
+   net=model.policy
++  enc=net.features_extractor
++  assert type(enc) is train.SpatialMultiScaleFollowingCNN
++  assert enc.shallow[2] is not enc.deep[2]
++  for path in (enc.shallow,enc.deep):
++   assert isinstance(path[2],train.SpatialAttention)
++   assert path[2].conv.weight.shape==(1,2,7,7)
++   assert path[3].output_size==(8,8)
+   assert net.share_features_extractor and not net.shared_lstm and net.enable_critic_lstm
+-  assert tuple(net.features_extractor.network[8].weight.shape)==(256,2048)
++  assert tuple(net.features_extractor.fusion[0].weight.shape)==(256,2560)
+   assert all((m.input_size,m.hidden_size,m.num_layers)==(256,256,1) for m in (net.lstm_actor,net.lstm_critic))
+   assert tuple(net.action_net.weight.shape)==(4,64) and tuple(net.value_net.weight.shape)==(1,64)
+   before={k:t.detach().cpu().clone() for k,t in model.policy.state_dict().items()}
+   audit=dict(round=0,parent=None,initialization='random',seed=17,parameters=params,pool=[8,8],
+       adam_state_entries=len(opt.state),updates=model._n_updates,learning_rate=LR,
+-      network='CNN+LSTM+Actor+Critic',timesteps=model.num_timesteps,device=str(model.device))
++      network='G256-SpatialMultiScaleCNN+LSTM+Actor+Critic',timesteps=model.num_timesteps,device=str(model.device))
+   audit.update(features_dim=256,lstm_hidden_size=256)
+   emit(D/'initialization.json',audit)
+   job=read(R/'provenance/plan.json')
+--- a/screen.py
++++ b/screen.py
+@@ -11,7 +11,7 @@
+ SCREEN=S/'screen-28'
+ NUM=14
+ assert R==Path(os.environ['runroot']) and R==Path(P['root'])
+-assert ROUNDS==list(range(1040,1537,16))
++assert ROUNDS==list(range(16,513,16))
+ assert P['screen_ids']==[100,127] and P['eval_ids']==[0,99]
+ assert len(set(ev.hashes))==128 and len(set(ev.seeds))==128
+ assert P['order']==['success','etr','safe_complete','-collision','visible','-round']
+@@ -40,13 +40,16 @@
+  torch.set_num_interop_threads(1)
+  env=None
+  try:
+-  for n in ([1024] if probe else ROUNDS):
++  for n in ([ROUNDS[0]] if probe else ROUNDS):
+    ids=[100] if probe else [i for i in IDS[rank::NUM] if not file(n,i).exists()]
+    if not ids:continue
+    ev.stopped()
+    sha=checked(n)
+    model=RecurrentPPO.load(source(n),device='cuda')
+    assert model.num_timesteps==n*UNIT and model.policy.lstm_actor.hidden_size==256
++   assert model.policy.features_extractor.fusion[0].in_features==2560
++   assert model.policy.features_extractor.__class__.__name__=='SpatialMultiScaleFollowingCNN'
++   assert sum(t.numel() for t in model.policy.parameters())==1753549
+    if env is None:
+     env=CityV5PPO((L if probe else SCREEN)/f'sim-{rank}-{os.getpid()}','val')
+    for i in ids:
+@@ -108,7 +111,7 @@
+  return best
+ def main():
+  assert (S/'training/completed').is_file() and (L/'train.exit').read_text().strip()=='0'
+- assert checkpoint(1536)==ev.sha(S/'training/final.zip')
++ assert checkpoint(512)==ev.sha(S/'training/final.zip')
+  assert ev.read(S/'training/config.json')==ev.read(R/'provenance/expected-config.json')
+  with (L/'validation.lock').open('a') as lock:
+   fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
+--- a/pipeline.sh
++++ b/pipeline.sh
+@@ -5,13 +5,13 @@
+ exec 8>logs/pipeline.lock
+ flock -n 8 || exit 2
+ test -f logs/preflight.ok
+-test "$(cat logs/probe.exit)" = 0
++test "$(cat logs/smoke.exit)" = 0
+ echo $$ > logs/pipeline.pid
+ trap 'rc=$?; echo "$rc" > logs/pipeline.exit; date -Is > logs/pipeline.end' EXIT
+ date -Is >logs/pipeline.start
+ sha256sum --quiet -c logs/code.sha256
+ if [ ! -e results/training ]; then
+- echo "TRAINING 1024 -> 1536 $(date -Is)"
++ echo "TRAINING G256 0 -> 512 $(date -Is)"
+  bash train.sh >logs/train.log 2>&1
+ fi
+ test "$(cat logs/train.exit)" = 0

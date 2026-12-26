@@ -1,0 +1,107 @@
+{
+  "experiment": "CitySim V5 B | G256 multiscale spatial attention | C1 horizontal + vertical centering only, no avoidance",
+  "run_id": "V5-B-G256-HV-224-F90-P8-0000-0512-20261226-175223-Lv5qsf2m",
+  "root": "/root/autodl-tmp/citysim-runs/V5-B-G256-HV-224-F90-P8-0000-0512-20261226-175223-Lv5qsf2m",
+  "config_source": "V5-B-D256-HV-224-F90-P8-0000-0512-20261225-123115-J6X43qLL",
+  "parent_checkpoint": null,
+  "start_round": 0,
+  "end_round": 512,
+  "expected_steps": 1048576,
+  "seed": 17,
+  "learning_rate": 0.0001,
+  "features_dim": 256,
+  "lstm_hidden_size": 256,
+  "parameters": 1753549,
+  "camera_wh": [
+    224,
+    224
+  ],
+  "hfov_deg": 90,
+  "pool_hw": [
+    8,
+    8
+  ],
+  "checkpoint_interval": 16,
+  "train_bank_sha256": "54007d04072b789f5c74607da100de34a25a8cefeddd115e730ee299ea10c660",
+  "model_file": "results/round-{round:04d}.zip",
+  "final_checkpoint": "results/round-0512.zip",
+  "auto_eval": true,
+  "base_config_sha256": "c004457df1eaf3eeffd9fd9257f70867b7d0de97bc1ede881fe22e6aef62ffa6",
+  "reward_variant": "V5-B-C1-centering",
+  "avoidance_shaping": false,
+  "screen_rounds": [
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112,
+    128,
+    144,
+    160,
+    176,
+    192,
+    208,
+    224,
+    240,
+    256,
+    272,
+    288,
+    304,
+    320,
+    336,
+    352,
+    368,
+    384,
+    400,
+    416,
+    432,
+    448,
+    464,
+    480,
+    496,
+    512
+  ],
+  "screen_ids": [
+    100,
+    127
+  ],
+  "eval_ids": [
+    0,
+    99
+  ],
+  "validation_split": "val",
+  "order": [
+    "success",
+    "etr",
+    "safe_complete",
+    "-collision",
+    "visible",
+    "-round"
+  ],
+  "base_commit": "833a8b89adb1452d44516a89398db300bbccaba4",
+  "reference_run": "V5-B-F256-HV-224-F90-P8-0000-0512-20261226-142853-lBWj0GtZ",
+  "visual_encoder": "SpatialMultiScaleFollowingCNN",
+  "branch_dims": [
+    512,
+    2048
+  ],
+  "fusion_in": 2560,
+  "spatial_attention": {
+    "branches": [
+      "shallow",
+      "deep"
+    ],
+    "position": "after_relu_before_pool",
+    "reduce": [
+      "mean",
+      "max"
+    ],
+    "kernel": 7,
+    "padding": 3,
+    "bias": false,
+    "gate": "sigmoid",
+    "shared": false
+  }
+}

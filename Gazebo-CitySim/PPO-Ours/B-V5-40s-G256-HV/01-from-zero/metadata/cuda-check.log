@@ -1,0 +1,5 @@
+minus3.25 host=0 cuda_mismatches=0
+random1 host=0 cuda_mismatches=0
+random2 host=0 cuda_mismatches=0
+random3 host=0 cuda_mismatches=0
+CUDA_ROUNDTRIP OK

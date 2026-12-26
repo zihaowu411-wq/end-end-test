@@ -1,0 +1,23 @@
+--- a/gazebo/cityb.py
++++ b/gazebo/cityb.py
+@@ -3,7 +3,6 @@
+ import numpy as np
+ from tracking_env import Pose
+ from urban_map import Urban, geo, blocked, envelope, S, near
+-from dvat.environment import OfficialTracking
+ ROOT=Path(__file__).resolve().parent
+ def distance(xy,boxes):
+     c,s,u,v=[boxes[:,j,None] for j in (3,4,5,6)]
+@@ -84,12 +83,5 @@
+         x["city_route_id"]=getattr(self,"active_id",-1)
+         return x
+ 
+-class CityDvat(OfficialTracking,CityBCore):
+-    pass
+-
+-def make(kind,directory,split="train",rtf=30):
+-    cls=CityDvat if kind=="dvat" else CityBCore
+-    return cls(S.parent/"one_pillar.sdf",Path(directory),stage="B",rtf=rtf,tracking_reward="safe-effective-tracking",target_gap_m=2.,camera_resolution=(256,144),split=split)
+-
+ if __name__=="__main__":
+     build_bank()

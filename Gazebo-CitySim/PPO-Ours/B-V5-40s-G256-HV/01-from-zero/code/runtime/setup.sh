@@ -1,0 +1,9 @@
+#!/bin/bash
+export CITYSIM_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
+export py=/opt/gazebo-visual-tracking/venv/bin/python
+export TORCH_HOME="$CITYSIM_ROOT/torch"
+export OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 LP_NUM_THREADS=1 LIBGL_ALWAYS_SOFTWARE=0
+export PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION=python PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+export V5="$(dirname "$CITYSIM_ROOT")/v5/scenes"
+export CITYSIM_OUTPUT="$(dirname "$CITYSIM_ROOT")/results"
+unset PYTHONOPTIMIZE PYTHONHOME
