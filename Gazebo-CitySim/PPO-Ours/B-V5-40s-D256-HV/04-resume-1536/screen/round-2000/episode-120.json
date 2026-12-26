@@ -1,0 +1,22 @@
+{
+  "route_mode": "large_turn/constant/descend",
+  "route_id": 120,
+  "route_seed": 4110120,
+  "scenario_sha256": "070bcf0a801c510e8d2252a188135f7839c552be2bbd51f171aae6d75a847301",
+  "steps": 145,
+  "success": false,
+  "safe_complete": false,
+  "etr": 0.02375,
+  "visible": 0.17625,
+  "occluded": 0.0,
+  "gap_mae_m": 1.2535714655583847,
+  "altitude_mae_m": 0.6429291158045325,
+  "collision": false,
+  "boundary": true,
+  "distance_event": false,
+  "early_stop": true,
+  "target_max_drift_m": 8.95090418262362e-16,
+  "model_sha256": "e18f20116b16b62d67f86adfc8971b23bdcd0448c68adaea76dcb93dc8acf811",
+  "bank_sha256": "efc7433a946ee4e8013179de9e0519cb3bee640b9aac5f789fa5a9a321762024",
+  "round": 2000
+}

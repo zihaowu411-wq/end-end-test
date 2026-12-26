@@ -1,0 +1,24 @@
+{
+  "start_round": 1536,
+  "target_round": 2048,
+  "total_timesteps": 4194304,
+  "initial_timesteps": 3145728,
+  "observation_shape": [
+    8,
+    3,
+    224,
+    224
+  ],
+  "worker_routes": [
+    203,
+    3961,
+    1132,
+    1676,
+    4089,
+    637,
+    189,
+    672
+  ],
+  "optimizer_step": 171243,
+  "at": 1798300595.0812829
+}

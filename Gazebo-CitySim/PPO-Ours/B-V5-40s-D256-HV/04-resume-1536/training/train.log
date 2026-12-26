@@ -1,0 +1,1540 @@
+INITIALIZATION {'round': 1536, 'parent': '35f115f47a31f201bf498ce785b1bf87b5279371cd54d69430c44018b13c5d5f', 'initialization': 'resume', 'seed': 17, 'parameters': 1622081, 'pool': [8, 8], 'restored_weights': True, 'restored_adam': True, 'adam_step': 171243, 'optimizer_reset': False, 'adam_state_entries': 25, 'updates': 5774, 'learning_rate': 0.0001, 'network': 'CNN+LSTM+Actor+Critic', 'timesteps': 3145728, 'device': 'cuda', 'features_dim': 256, 'lstm_hidden_size': 256}
+START V5 8 x 800 TRAIN [4100203, 4103961, 4101132, 4101676, 4104089, 4100637, 4100189, 4100672] ['straight/variable/level', 'large_turn/variable/sinusoid', 'straight/constant/descend', 'smooth_curve/variable/sinusoid', 'large_turn/constant/level', 's_curve/constant/level', 'small_turn/variable/level', 'straight/variable/sinusoid']
+COLLECT 3146752 episodes 0
+COLLECT 3147776 episodes 3
+FIRST_UPDATE_VERIFIED 171281
+V5 POST UPDATE {"round": 1537, "steps": 3147776, "transfer_steps": 2048, "updates": 5776, "time": 1798300611.048997, "elapsed": 15.959, "fps": 128.33, "lr": 0.0001}
+COLLECT 3148800 episodes 3
+COLLECT 3149824 episodes 6
+V5 POST UPDATE {"round": 1538, "steps": 3149824, "transfer_steps": 4096, "updates": 5778, "time": 1798300625.5164921, "elapsed": 30.426, "fps": 134.62, "lr": 0.0001}
+COLLECT 3150848 episodes 6
+COLLECT 3151872 episodes 8
+V5 POST UPDATE {"round": 1539, "steps": 3151872, "transfer_steps": 6144, "updates": 5779, "time": 1798300639.2700264, "elapsed": 44.18, "fps": 139.07, "lr": 0.0001}
+COLLECT 3152896 episodes 15
+COLLECT 3153920 episodes 16
+V5 POST UPDATE {"round": 1540, "steps": 3153920, "transfer_steps": 8192, "updates": 5782, "time": 1798300655.2269497, "elapsed": 60.137, "fps": 136.22, "lr": 0.0001}
+COLLECT 3154944 episodes 17
+COLLECT 3155968 episodes 19
+V5 POST UPDATE {"round": 1541, "steps": 3155968, "transfer_steps": 10240, "updates": 5785, "time": 1798300671.2715292, "elapsed": 76.181, "fps": 134.42, "lr": 0.0001}
+COLLECT 3156992 episodes 20
+COLLECT 3158016 episodes 21
+V5 POST UPDATE {"round": 1542, "steps": 3158016, "transfer_steps": 12288, "updates": 5786, "time": 1798300685.4609973, "elapsed": 90.371, "fps": 135.97, "lr": 0.0001}
+COLLECT 3159040 episodes 27
+COLLECT 3160064 episodes 29
+V5 POST UPDATE {"round": 1543, "steps": 3160064, "transfer_steps": 14336, "updates": 5787, "time": 1798300700.4731505, "elapsed": 105.383, "fps": 136.04, "lr": 0.0001}
+COLLECT 3161088 episodes 30
+COLLECT 3162112 episodes 33
+V5 POST UPDATE {"round": 1544, "steps": 3162112, "transfer_steps": 16384, "updates": 5789, "time": 1798300715.8576202, "elapsed": 120.767, "fps": 135.67, "lr": 0.0001}
+COLLECT 3163136 episodes 34
+COLLECT 3164160 episodes 35
+V5 POST UPDATE {"round": 1545, "steps": 3164160, "transfer_steps": 18432, "updates": 5790, "time": 1798300729.7577686, "elapsed": 134.668, "fps": 136.87, "lr": 0.0001}
+COLLECT 3165184 episodes 38
+COLLECT 3166208 episodes 39
+V5 POST UPDATE {"round": 1546, "steps": 3166208, "transfer_steps": 20480, "updates": 5791, "time": 1798300744.0968869, "elapsed": 149.007, "fps": 137.44, "lr": 0.0001}
+COLLECT 3167232 episodes 39
+COLLECT 3168256 episodes 42
+V5 POST UPDATE {"round": 1547, "steps": 3168256, "transfer_steps": 22528, "updates": 5793, "time": 1798300759.2513835, "elapsed": 164.161, "fps": 137.23, "lr": 0.0001}
+COLLECT 3169280 episodes 42
+COLLECT 3170304 episodes 44
+V5 POST UPDATE {"round": 1548, "steps": 3170304, "transfer_steps": 24576, "updates": 5795, "time": 1798300774.0502186, "elapsed": 178.96, "fps": 137.33, "lr": 0.0001}
+COLLECT 3171328 episodes 45
+COLLECT 3172352 episodes 48
+V5 POST UPDATE {"round": 1549, "steps": 3172352, "transfer_steps": 26624, "updates": 5796, "time": 1798300788.2066767, "elapsed": 193.116, "fps": 137.86, "lr": 0.0001}
+COLLECT 3173376 episodes 48
+COLLECT 3174400 episodes 48
+V5 POST UPDATE {"round": 1550, "steps": 3174400, "transfer_steps": 28672, "updates": 5798, "time": 1798300802.0276117, "elapsed": 206.937, "fps": 138.55, "lr": 0.0001}
+COLLECT 3175424 episodes 50
+COLLECT 3176448 episodes 53
+V5 POST UPDATE {"round": 1551, "steps": 3176448, "transfer_steps": 30720, "updates": 5800, "time": 1798300816.3114805, "elapsed": 221.221, "fps": 138.87, "lr": 0.0001}
+COLLECT 3177472 episodes 55
+COLLECT 3178496 episodes 56
+V5 POST UPDATE {"round": 1552, "steps": 3178496, "transfer_steps": 32768, "updates": 5802, "time": 1798300830.6670263, "elapsed": 235.577, "fps": 139.1, "lr": 0.0001, "sha256": "519e9c0ebe43f076c35080c4678cdf88aa7f8241079a54b14fce8fcae25b2c7e"}
+COLLECT 3179520 episodes 57
+COLLECT 3180544 episodes 57
+V5 POST UPDATE {"round": 1553, "steps": 3180544, "transfer_steps": 34816, "updates": 5805, "time": 1798300846.2177737, "elapsed": 251.128, "fps": 138.64, "lr": 0.0001}
+COLLECT 3181568 episodes 60
+COLLECT 3182592 episodes 62
+V5 POST UPDATE {"round": 1554, "steps": 3182592, "transfer_steps": 36864, "updates": 5806, "time": 1798300861.2466407, "elapsed": 266.156, "fps": 138.51, "lr": 0.0001}
+COLLECT 3183616 episodes 64
+COLLECT 3184640 episodes 67
+V5 POST UPDATE {"round": 1555, "steps": 3184640, "transfer_steps": 38912, "updates": 5808, "time": 1798300876.9053435, "elapsed": 281.815, "fps": 138.08, "lr": 0.0001}
+COLLECT 3185664 episodes 68
+COLLECT 3186688 episodes 68
+V5 POST UPDATE {"round": 1556, "steps": 3186688, "transfer_steps": 40960, "updates": 5810, "time": 1798300891.3073168, "elapsed": 296.217, "fps": 138.28, "lr": 0.0001}
+COLLECT 3187712 episodes 70
+COLLECT 3188736 episodes 70
+V5 POST UPDATE {"round": 1557, "steps": 3188736, "transfer_steps": 43008, "updates": 5812, "time": 1798300905.8287232, "elapsed": 310.739, "fps": 138.41, "lr": 0.0001}
+COLLECT 3189760 episodes 72
+COLLECT 3190784 episodes 75
+V5 POST UPDATE {"round": 1558, "steps": 3190784, "transfer_steps": 45056, "updates": 5814, "time": 1798300921.5120854, "elapsed": 326.422, "fps": 138.03, "lr": 0.0001}
+COLLECT 3191808 episodes 76
+COLLECT 3192832 episodes 77
+V5 POST UPDATE {"round": 1559, "steps": 3192832, "transfer_steps": 47104, "updates": 5815, "time": 1798300935.499678, "elapsed": 340.409, "fps": 138.37, "lr": 0.0001}
+COLLECT 3193856 episodes 79
+COLLECT 3194880 episodes 79
+V5 POST UPDATE {"round": 1560, "steps": 3194880, "transfer_steps": 49152, "updates": 5816, "time": 1798300949.5715704, "elapsed": 354.481, "fps": 138.66, "lr": 0.0001}
+COLLECT 3195904 episodes 81
+COLLECT 3196928 episodes 82
+V5 POST UPDATE {"round": 1561, "steps": 3196928, "transfer_steps": 51200, "updates": 5819, "time": 1798300965.148608, "elapsed": 370.058, "fps": 138.36, "lr": 0.0001}
+COLLECT 3197952 episodes 85
+COLLECT 3198976 episodes 85
+V5 POST UPDATE {"round": 1562, "steps": 3198976, "transfer_steps": 53248, "updates": 5820, "time": 1798300979.6518455, "elapsed": 384.562, "fps": 138.46, "lr": 0.0001}
+COLLECT 3200000 episodes 86
+COLLECT 3201024 episodes 88
+V5 POST UPDATE {"round": 1563, "steps": 3201024, "transfer_steps": 55296, "updates": 5822, "time": 1798300994.2842762, "elapsed": 399.194, "fps": 138.52, "lr": 0.0001}
+COLLECT 3202048 episodes 90
+COLLECT 3203072 episodes 90
+V5 POST UPDATE {"round": 1564, "steps": 3203072, "transfer_steps": 57344, "updates": 5824, "time": 1798301008.7526672, "elapsed": 413.662, "fps": 138.63, "lr": 0.0001}
+COLLECT 3204096 episodes 93
+COLLECT 3205120 episodes 94
+V5 POST UPDATE {"round": 1565, "steps": 3205120, "transfer_steps": 59392, "updates": 5826, "time": 1798301023.5797539, "elapsed": 428.49, "fps": 138.61, "lr": 0.0001}
+COLLECT 3206144 episodes 94
+COLLECT 3207168 episodes 95
+V5 POST UPDATE {"round": 1566, "steps": 3207168, "transfer_steps": 61440, "updates": 5828, "time": 1798301038.012107, "elapsed": 442.922, "fps": 138.72, "lr": 0.0001}
+COLLECT 3208192 episodes 98
+COLLECT 3209216 episodes 99
+V5 POST UPDATE {"round": 1567, "steps": 3209216, "transfer_steps": 63488, "updates": 5829, "time": 1798301052.5709822, "elapsed": 457.481, "fps": 138.78, "lr": 0.0001}
+COLLECT 3210240 episodes 101
+COLLECT 3211264 episodes 102
+V5 POST UPDATE {"round": 1568, "steps": 3211264, "transfer_steps": 65536, "updates": 5831, "time": 1798301067.2102559, "elapsed": 472.12, "fps": 138.81, "lr": 0.0001, "sha256": "3cccc0d71a0f1920a2d5970d5d44467d9645392981860b918a65bde8bf597a6b"}
+COLLECT 3212288 episodes 103
+COLLECT 3213312 episodes 104
+V5 POST UPDATE {"round": 1569, "steps": 3213312, "transfer_steps": 67584, "updates": 5836, "time": 1798301085.5162103, "elapsed": 490.426, "fps": 137.81, "lr": 0.0001}
+COLLECT 3214336 episodes 105
+COLLECT 3215360 episodes 107
+V5 POST UPDATE {"round": 1570, "steps": 3215360, "transfer_steps": 69632, "updates": 5837, "time": 1798301099.663536, "elapsed": 504.573, "fps": 138.0, "lr": 0.0001}
+COLLECT 3216384 episodes 109
+COLLECT 3217408 episodes 111
+V5 POST UPDATE {"round": 1571, "steps": 3217408, "transfer_steps": 71680, "updates": 5839, "time": 1798301115.1974566, "elapsed": 520.107, "fps": 137.82, "lr": 0.0001}
+COLLECT 3218432 episodes 113
+COLLECT 3219456 episodes 114
+V5 POST UPDATE {"round": 1572, "steps": 3219456, "transfer_steps": 73728, "updates": 5840, "time": 1798301129.4620543, "elapsed": 534.372, "fps": 137.97, "lr": 0.0001}
+COLLECT 3220480 episodes 115
+COLLECT 3221504 episodes 116
+V5 POST UPDATE {"round": 1573, "steps": 3221504, "transfer_steps": 75776, "updates": 5842, "time": 1798301144.354644, "elapsed": 549.264, "fps": 137.96, "lr": 0.0001}
+COLLECT 3222528 episodes 117
+COLLECT 3223552 episodes 119
+V5 POST UPDATE {"round": 1574, "steps": 3223552, "transfer_steps": 77824, "updates": 5844, "time": 1798301159.488481, "elapsed": 564.398, "fps": 137.89, "lr": 0.0001}
+COLLECT 3224576 episodes 119
+COLLECT 3225600 episodes 121
+V5 POST UPDATE {"round": 1575, "steps": 3225600, "transfer_steps": 79872, "updates": 5845, "time": 1798301173.113756, "elapsed": 578.024, "fps": 138.18, "lr": 0.0001}
+COLLECT 3226624 episodes 123
+COLLECT 3227648 episodes 124
+V5 POST UPDATE {"round": 1576, "steps": 3227648, "transfer_steps": 81920, "updates": 5847, "time": 1798301188.2182567, "elapsed": 593.128, "fps": 138.12, "lr": 0.0001}
+COLLECT 3228672 episodes 125
+COLLECT 3229696 episodes 126
+V5 POST UPDATE {"round": 1577, "steps": 3229696, "transfer_steps": 83968, "updates": 5848, "time": 1798301202.202531, "elapsed": 607.112, "fps": 138.31, "lr": 0.0001}
+COLLECT 3230720 episodes 128
+COLLECT 3231744 episodes 130
+V5 POST UPDATE {"round": 1578, "steps": 3231744, "transfer_steps": 86016, "updates": 5851, "time": 1798301218.3787496, "elapsed": 623.289, "fps": 138.0, "lr": 0.0001}
+COLLECT 3232768 episodes 131
+COLLECT 3233792 episodes 133
+V5 POST UPDATE {"round": 1579, "steps": 3233792, "transfer_steps": 88064, "updates": 5853, "time": 1798301233.2923062, "elapsed": 638.202, "fps": 137.99, "lr": 0.0001}
+COLLECT 3234816 episodes 135
+COLLECT 3235840 episodes 135
+V5 POST UPDATE {"round": 1580, "steps": 3235840, "transfer_steps": 90112, "updates": 5855, "time": 1798301248.244394, "elapsed": 653.154, "fps": 137.96, "lr": 0.0001}
+COLLECT 3236864 episodes 137
+COLLECT 3237888 episodes 138
+V5 POST UPDATE {"round": 1581, "steps": 3237888, "transfer_steps": 92160, "updates": 5857, "time": 1798301263.4501565, "elapsed": 668.36, "fps": 137.89, "lr": 0.0001}
+COLLECT 3238912 episodes 140
+COLLECT 3239936 episodes 141
+V5 POST UPDATE {"round": 1582, "steps": 3239936, "transfer_steps": 94208, "updates": 5859, "time": 1798301278.0553885, "elapsed": 682.965, "fps": 137.94, "lr": 0.0001}
+COLLECT 3240960 episodes 143
+COLLECT 3241984 episodes 144
+V5 POST UPDATE {"round": 1583, "steps": 3241984, "transfer_steps": 96256, "updates": 5861, "time": 1798301293.3807425, "elapsed": 698.291, "fps": 137.85, "lr": 0.0001}
+COLLECT 3243008 episodes 146
+COLLECT 3244032 episodes 146
+V5 POST UPDATE {"round": 1584, "steps": 3244032, "transfer_steps": 98304, "updates": 5862, "time": 1798301307.3955886, "elapsed": 712.305, "fps": 138.01, "lr": 0.0001, "sha256": "387c6140765ae49879f844e97d674f8c212664e16bfbbc9ba12823e1645e7264"}
+COLLECT 3245056 episodes 148
+COLLECT 3246080 episodes 149
+V5 POST UPDATE {"round": 1585, "steps": 3246080, "transfer_steps": 100352, "updates": 5864, "time": 1798301322.298685, "elapsed": 727.208, "fps": 138.0, "lr": 0.0001}
+COLLECT 3247104 episodes 151
+COLLECT 3248128 episodes 153
+V5 POST UPDATE {"round": 1586, "steps": 3248128, "transfer_steps": 102400, "updates": 5865, "time": 1798301336.8047645, "elapsed": 741.715, "fps": 138.06, "lr": 0.0001}
+COLLECT 3249152 episodes 154
+COLLECT 3250176 episodes 154
+V5 POST UPDATE {"round": 1587, "steps": 3250176, "transfer_steps": 104448, "updates": 5867, "time": 1798301351.2151356, "elapsed": 756.125, "fps": 138.14, "lr": 0.0001}
+COLLECT 3251200 episodes 154
+COLLECT 3252224 episodes 157
+V5 POST UPDATE {"round": 1588, "steps": 3252224, "transfer_steps": 106496, "updates": 5869, "time": 1798301365.9686038, "elapsed": 770.878, "fps": 138.15, "lr": 0.0001}
+COLLECT 3253248 episodes 159
+COLLECT 3254272 episodes 160
+V5 POST UPDATE {"round": 1589, "steps": 3254272, "transfer_steps": 108544, "updates": 5872, "time": 1798301381.6773732, "elapsed": 786.587, "fps": 137.99, "lr": 0.0001}
+COLLECT 3255296 episodes 162
+COLLECT 3256320 episodes 163
+V5 POST UPDATE {"round": 1590, "steps": 3256320, "transfer_steps": 110592, "updates": 5875, "time": 1798301397.4895046, "elapsed": 802.399, "fps": 137.83, "lr": 0.0001}
+COLLECT 3257344 episodes 163
+COLLECT 3258368 episodes 165
+V5 POST UPDATE {"round": 1591, "steps": 3258368, "transfer_steps": 112640, "updates": 5877, "time": 1798301411.8485086, "elapsed": 816.758, "fps": 137.91, "lr": 0.0001}
+COLLECT 3259392 episodes 167
+COLLECT 3260416 episodes 170
+V5 POST UPDATE {"round": 1592, "steps": 3260416, "transfer_steps": 114688, "updates": 5879, "time": 1798301427.5134351, "elapsed": 832.423, "fps": 137.78, "lr": 0.0001}
+COLLECT 3261440 episodes 172
+COLLECT 3262464 episodes 173
+V5 POST UPDATE {"round": 1593, "steps": 3262464, "transfer_steps": 116736, "updates": 5880, "time": 1798301442.022374, "elapsed": 846.932, "fps": 137.83, "lr": 0.0001}
+COLLECT 3263488 episodes 173
+COLLECT 3264512 episodes 175
+V5 POST UPDATE {"round": 1594, "steps": 3264512, "transfer_steps": 118784, "updates": 5881, "time": 1798301456.1368833, "elapsed": 861.047, "fps": 137.95, "lr": 0.0001}
+COLLECT 3265536 episodes 176
+COLLECT 3266560 episodes 178
+V5 POST UPDATE {"round": 1595, "steps": 3266560, "transfer_steps": 120832, "updates": 5883, "time": 1798301471.158327, "elapsed": 876.068, "fps": 137.93, "lr": 0.0001}
+COLLECT 3267584 episodes 180
+COLLECT 3268608 episodes 181
+V5 POST UPDATE {"round": 1596, "steps": 3268608, "transfer_steps": 122880, "updates": 5885, "time": 1798301486.2926579, "elapsed": 891.202, "fps": 137.88, "lr": 0.0001}
+COLLECT 3269632 episodes 181
+COLLECT 3270656 episodes 183
+V5 POST UPDATE {"round": 1597, "steps": 3270656, "transfer_steps": 124928, "updates": 5886, "time": 1798301500.497172, "elapsed": 905.407, "fps": 137.98, "lr": 0.0001}
+COLLECT 3271680 episodes 185
+COLLECT 3272704 episodes 187
+V5 POST UPDATE {"round": 1598, "steps": 3272704, "transfer_steps": 126976, "updates": 5887, "time": 1798301515.0284142, "elapsed": 919.938, "fps": 138.03, "lr": 0.0001}
+COLLECT 3273728 episodes 188
+COLLECT 3274752 episodes 189
+V5 POST UPDATE {"round": 1599, "steps": 3274752, "transfer_steps": 129024, "updates": 5888, "time": 1798301528.8345468, "elapsed": 933.744, "fps": 138.18, "lr": 0.0001}
+COLLECT 3275776 episodes 189
+COLLECT 3276800 episodes 190
+V5 POST UPDATE {"round": 1600, "steps": 3276800, "transfer_steps": 131072, "updates": 5890, "time": 1798301543.1524959, "elapsed": 948.062, "fps": 138.25, "lr": 0.0001, "sha256": "85e5ee52968c4782677937962901761a28cc9ac1a79d4d0444036b2307b32609"}
+COLLECT 3277824 episodes 194
+COLLECT 3278848 episodes 196
+V5 POST UPDATE {"round": 1601, "steps": 3278848, "transfer_steps": 133120, "updates": 5891, "time": 1798301558.2487762, "elapsed": 963.159, "fps": 138.21, "lr": 0.0001}
+COLLECT 3279872 episodes 196
+COLLECT 3280896 episodes 198
+V5 POST UPDATE {"round": 1602, "steps": 3280896, "transfer_steps": 135168, "updates": 5892, "time": 1798301572.5760906, "elapsed": 977.486, "fps": 138.28, "lr": 0.0001}
+COLLECT 3281920 episodes 198
+COLLECT 3282944 episodes 199
+V5 POST UPDATE {"round": 1603, "steps": 3282944, "transfer_steps": 137216, "updates": 5893, "time": 1798301585.9749959, "elapsed": 990.885, "fps": 138.48, "lr": 0.0001}
+COLLECT 3283968 episodes 200
+COLLECT 3284992 episodes 203
+V5 POST UPDATE {"round": 1604, "steps": 3284992, "transfer_steps": 139264, "updates": 5895, "time": 1798301601.2190952, "elapsed": 1006.129, "fps": 138.42, "lr": 0.0001}
+COLLECT 3286016 episodes 204
+COLLECT 3287040 episodes 205
+V5 POST UPDATE {"round": 1605, "steps": 3287040, "transfer_steps": 141312, "updates": 5897, "time": 1798301615.6414986, "elapsed": 1020.551, "fps": 138.47, "lr": 0.0001}
+COLLECT 3288064 episodes 206
+COLLECT 3289088 episodes 207
+V5 POST UPDATE {"round": 1606, "steps": 3289088, "transfer_steps": 143360, "updates": 5899, "time": 1798301630.1412401, "elapsed": 1035.051, "fps": 138.51, "lr": 0.0001}
+COLLECT 3290112 episodes 209
+COLLECT 3291136 episodes 214
+V5 POST UPDATE {"round": 1607, "steps": 3291136, "transfer_steps": 145408, "updates": 5900, "time": 1798301645.01564, "elapsed": 1049.925, "fps": 138.49, "lr": 0.0001}
+COLLECT 3292160 episodes 215
+COLLECT 3293184 episodes 216
+V5 POST UPDATE {"round": 1608, "steps": 3293184, "transfer_steps": 147456, "updates": 5901, "time": 1798301659.198389, "elapsed": 1064.108, "fps": 138.57, "lr": 0.0001}
+COLLECT 3294208 episodes 217
+COLLECT 3295232 episodes 218
+V5 POST UPDATE {"round": 1609, "steps": 3295232, "transfer_steps": 149504, "updates": 5905, "time": 1798301676.2220814, "elapsed": 1081.132, "fps": 138.28, "lr": 0.0001}
+COLLECT 3296256 episodes 219
+COLLECT 3297280 episodes 221
+V5 POST UPDATE {"round": 1610, "steps": 3297280, "transfer_steps": 151552, "updates": 5907, "time": 1798301691.3658187, "elapsed": 1096.276, "fps": 138.24, "lr": 0.0001}
+COLLECT 3298304 episodes 224
+COLLECT 3299328 episodes 225
+V5 POST UPDATE {"round": 1611, "steps": 3299328, "transfer_steps": 153600, "updates": 5909, "time": 1798301706.2154927, "elapsed": 1111.125, "fps": 138.24, "lr": 0.0001}
+COLLECT 3300352 episodes 225
+COLLECT 3301376 episodes 227
+V5 POST UPDATE {"round": 1612, "steps": 3301376, "transfer_steps": 155648, "updates": 5910, "time": 1798301720.253022, "elapsed": 1125.163, "fps": 138.33, "lr": 0.0001}
+COLLECT 3302400 episodes 228
+COLLECT 3303424 episodes 229
+V5 POST UPDATE {"round": 1613, "steps": 3303424, "transfer_steps": 157696, "updates": 5912, "time": 1798301734.7014294, "elapsed": 1139.611, "fps": 138.38, "lr": 0.0001}
+COLLECT 3304448 episodes 233
+COLLECT 3305472 episodes 234
+V5 POST UPDATE {"round": 1614, "steps": 3305472, "transfer_steps": 159744, "updates": 5916, "time": 1798301752.4025242, "elapsed": 1157.312, "fps": 138.03, "lr": 0.0001}
+COLLECT 3306496 episodes 235
+COLLECT 3307520 episodes 236
+V5 POST UPDATE {"round": 1615, "steps": 3307520, "transfer_steps": 161792, "updates": 5917, "time": 1798301766.6528986, "elapsed": 1171.563, "fps": 138.1, "lr": 0.0001}
+COLLECT 3308544 episodes 236
+COLLECT 3309568 episodes 237
+V5 POST UPDATE {"round": 1616, "steps": 3309568, "transfer_steps": 163840, "updates": 5920, "time": 1798301782.0651326, "elapsed": 1186.975, "fps": 138.03, "lr": 0.0001, "sha256": "6f7b2ab50836873ec01b035b6032357dafee6fe16680386d9295901d47bf050c"}
+COLLECT 3310592 episodes 240
+COLLECT 3311616 episodes 243
+V5 POST UPDATE {"round": 1617, "steps": 3311616, "transfer_steps": 165888, "updates": 5925, "time": 1798301801.3932505, "elapsed": 1206.303, "fps": 137.52, "lr": 0.0001}
+COLLECT 3312640 episodes 244
+COLLECT 3313664 episodes 245
+V5 POST UPDATE {"round": 1618, "steps": 3313664, "transfer_steps": 167936, "updates": 5926, "time": 1798301815.6708083, "elapsed": 1220.581, "fps": 137.59, "lr": 0.0001}
+COLLECT 3314688 episodes 245
+COLLECT 3315712 episodes 246
+V5 POST UPDATE {"round": 1619, "steps": 3315712, "transfer_steps": 169984, "updates": 5928, "time": 1798301830.1823277, "elapsed": 1235.092, "fps": 137.63, "lr": 0.0001}
+COLLECT 3316736 episodes 247
+COLLECT 3317760 episodes 251
+V5 POST UPDATE {"round": 1620, "steps": 3317760, "transfer_steps": 172032, "updates": 5931, "time": 1798301846.64727, "elapsed": 1251.557, "fps": 137.45, "lr": 0.0001}
+COLLECT 3318784 episodes 252
+COLLECT 3319808 episodes 253
+V5 POST UPDATE {"round": 1621, "steps": 3319808, "transfer_steps": 174080, "updates": 5933, "time": 1798301861.2435467, "elapsed": 1266.153, "fps": 137.49, "lr": 0.0001}
+COLLECT 3320832 episodes 254
+COLLECT 3321856 episodes 255
+V5 POST UPDATE {"round": 1622, "steps": 3321856, "transfer_steps": 176128, "updates": 5936, "time": 1798301876.6298447, "elapsed": 1281.54, "fps": 137.43, "lr": 0.0001}
+COLLECT 3322880 episodes 256
+COLLECT 3323904 episodes 259
+V5 POST UPDATE {"round": 1623, "steps": 3323904, "transfer_steps": 178176, "updates": 5938, "time": 1798301892.0614357, "elapsed": 1296.971, "fps": 137.38, "lr": 0.0001}
+COLLECT 3324928 episodes 262
+COLLECT 3325952 episodes 262
+V5 POST UPDATE {"round": 1624, "steps": 3325952, "transfer_steps": 180224, "updates": 5941, "time": 1798301908.423819, "elapsed": 1313.334, "fps": 137.23, "lr": 0.0001}
+COLLECT 3326976 episodes 264
+COLLECT 3328000 episodes 265
+V5 POST UPDATE {"round": 1625, "steps": 3328000, "transfer_steps": 182272, "updates": 5945, "time": 1798301926.1503718, "elapsed": 1331.06, "fps": 136.94, "lr": 0.0001}
+COLLECT 3329024 episodes 266
+COLLECT 3330048 episodes 267
+V5 POST UPDATE {"round": 1626, "steps": 3330048, "transfer_steps": 184320, "updates": 5948, "time": 1798301942.1297815, "elapsed": 1347.04, "fps": 136.83, "lr": 0.0001}
+COLLECT 3331072 episodes 269
+COLLECT 3332096 episodes 271
+V5 POST UPDATE {"round": 1627, "steps": 3332096, "transfer_steps": 186368, "updates": 5951, "time": 1798301957.9879963, "elapsed": 1362.898, "fps": 136.74, "lr": 0.0001}
+COLLECT 3333120 episodes 272
+COLLECT 3334144 episodes 274
+V5 POST UPDATE {"round": 1628, "steps": 3334144, "transfer_steps": 188416, "updates": 5954, "time": 1798301973.963791, "elapsed": 1378.874, "fps": 136.64, "lr": 0.0001}
+COLLECT 3335168 episodes 274
+COLLECT 3336192 episodes 275
+V5 POST UPDATE {"round": 1629, "steps": 3336192, "transfer_steps": 190464, "updates": 5955, "time": 1798301988.2197187, "elapsed": 1393.13, "fps": 136.72, "lr": 0.0001}
+COLLECT 3337216 episodes 277
+COLLECT 3338240 episodes 279
+V5 POST UPDATE {"round": 1630, "steps": 3338240, "transfer_steps": 192512, "updates": 5957, "time": 1798302003.9012034, "elapsed": 1408.811, "fps": 136.65, "lr": 0.0001}
+COLLECT 3339264 episodes 280
+COLLECT 3340288 episodes 282
+V5 POST UPDATE {"round": 1631, "steps": 3340288, "transfer_steps": 194560, "updates": 5960, "time": 1798302019.6311154, "elapsed": 1424.541, "fps": 136.58, "lr": 0.0001}
+COLLECT 3341312 episodes 282
+COLLECT 3342336 episodes 282
+V5 POST UPDATE {"round": 1632, "steps": 3342336, "transfer_steps": 196608, "updates": 5962, "time": 1798302034.3854926, "elapsed": 1439.295, "fps": 136.6, "lr": 0.0001, "sha256": "b401ced26ccecb9dc5a107352f87547187b8253aaf08f089849b2d80a75fd206"}
+COLLECT 3343360 episodes 284
+COLLECT 3344384 episodes 287
+V5 POST UPDATE {"round": 1633, "steps": 3344384, "transfer_steps": 198656, "updates": 5966, "time": 1798302052.2606122, "elapsed": 1457.17, "fps": 136.33, "lr": 0.0001}
+COLLECT 3345408 episodes 287
+COLLECT 3346432 episodes 290
+V5 POST UPDATE {"round": 1634, "steps": 3346432, "transfer_steps": 200704, "updates": 5967, "time": 1798302066.746669, "elapsed": 1471.656, "fps": 136.38, "lr": 0.0001}
+COLLECT 3347456 episodes 290
+COLLECT 3348480 episodes 290
+V5 POST UPDATE {"round": 1635, "steps": 3348480, "transfer_steps": 202752, "updates": 5968, "time": 1798302080.6193323, "elapsed": 1485.529, "fps": 136.48, "lr": 0.0001}
+COLLECT 3349504 episodes 291
+COLLECT 3350528 episodes 295
+V5 POST UPDATE {"round": 1636, "steps": 3350528, "transfer_steps": 204800, "updates": 5970, "time": 1798302095.530176, "elapsed": 1500.44, "fps": 136.49, "lr": 0.0001}
+COLLECT 3351552 episodes 296
+COLLECT 3352576 episodes 298
+V5 POST UPDATE {"round": 1637, "steps": 3352576, "transfer_steps": 206848, "updates": 5972, "time": 1798302110.5621166, "elapsed": 1515.472, "fps": 136.49, "lr": 0.0001}
+COLLECT 3353600 episodes 299
+COLLECT 3354624 episodes 299
+V5 POST UPDATE {"round": 1638, "steps": 3354624, "transfer_steps": 208896, "updates": 5974, "time": 1798302124.9995847, "elapsed": 1529.909, "fps": 136.54, "lr": 0.0001}
+COLLECT 3355648 episodes 300
+COLLECT 3356672 episodes 302
+V5 POST UPDATE {"round": 1639, "steps": 3356672, "transfer_steps": 210944, "updates": 5975, "time": 1798302139.4142148, "elapsed": 1544.324, "fps": 136.59, "lr": 0.0001}
+COLLECT 3357696 episodes 304
+COLLECT 3358720 episodes 306
+V5 POST UPDATE {"round": 1640, "steps": 3358720, "transfer_steps": 212992, "updates": 5979, "time": 1798302156.266147, "elapsed": 1561.176, "fps": 136.43, "lr": 0.0001}
+COLLECT 3359744 episodes 307
+COLLECT 3360768 episodes 307
+V5 POST UPDATE {"round": 1641, "steps": 3360768, "transfer_steps": 215040, "updates": 5981, "time": 1798302171.3610275, "elapsed": 1576.271, "fps": 136.42, "lr": 0.0001}
+COLLECT 3361792 episodes 308
+COLLECT 3362816 episodes 311
+V5 POST UPDATE {"round": 1642, "steps": 3362816, "transfer_steps": 217088, "updates": 5982, "time": 1798302185.2326334, "elapsed": 1590.142, "fps": 136.52, "lr": 0.0001}
+COLLECT 3363840 episodes 313
+COLLECT 3364864 episodes 314
+V5 POST UPDATE {"round": 1643, "steps": 3364864, "transfer_steps": 219136, "updates": 5984, "time": 1798302199.829939, "elapsed": 1604.74, "fps": 136.56, "lr": 0.0001}
+COLLECT 3365888 episodes 315
+COLLECT 3366912 episodes 315
+V5 POST UPDATE {"round": 1644, "steps": 3366912, "transfer_steps": 221184, "updates": 5986, "time": 1798302215.1097517, "elapsed": 1620.02, "fps": 136.53, "lr": 0.0001}
+COLLECT 3367936 episodes 316
+COLLECT 3368960 episodes 319
+V5 POST UPDATE {"round": 1645, "steps": 3368960, "transfer_steps": 223232, "updates": 5987, "time": 1798302229.6637585, "elapsed": 1634.574, "fps": 136.57, "lr": 0.0001}
+COLLECT 3369984 episodes 320
+COLLECT 3371008 episodes 321
+V5 POST UPDATE {"round": 1646, "steps": 3371008, "transfer_steps": 225280, "updates": 5988, "time": 1798302243.5142648, "elapsed": 1648.424, "fps": 136.66, "lr": 0.0001}
+COLLECT 3372032 episodes 324
+COLLECT 3373056 episodes 324
+V5 POST UPDATE {"round": 1647, "steps": 3373056, "transfer_steps": 227328, "updates": 5989, "time": 1798302257.8989508, "elapsed": 1662.809, "fps": 136.71, "lr": 0.0001}
+COLLECT 3374080 episodes 324
+COLLECT 3375104 episodes 327
+V5 POST UPDATE {"round": 1648, "steps": 3375104, "transfer_steps": 229376, "updates": 5991, "time": 1798302272.8039804, "elapsed": 1677.714, "fps": 136.72, "lr": 0.0001, "sha256": "615689dab6bed66763352be43fdaa52acfc259157204d3f22da4fb405351c2ec"}
+COLLECT 3376128 episodes 329
+COLLECT 3377152 episodes 331
+V5 POST UPDATE {"round": 1649, "steps": 3377152, "transfer_steps": 231424, "updates": 5992, "time": 1798302287.6493738, "elapsed": 1692.559, "fps": 136.73, "lr": 0.0001}
+COLLECT 3378176 episodes 332
+COLLECT 3379200 episodes 333
+V5 POST UPDATE {"round": 1650, "steps": 3379200, "transfer_steps": 233472, "updates": 5993, "time": 1798302301.7183695, "elapsed": 1706.628, "fps": 136.8, "lr": 0.0001}
+COLLECT 3380224 episodes 333
+COLLECT 3381248 episodes 334
+V5 POST UPDATE {"round": 1651, "steps": 3381248, "transfer_steps": 235520, "updates": 5995, "time": 1798302316.1568336, "elapsed": 1721.067, "fps": 136.85, "lr": 0.0001}
+COLLECT 3382272 episodes 337
+COLLECT 3383296 episodes 339
+V5 POST UPDATE {"round": 1652, "steps": 3383296, "transfer_steps": 237568, "updates": 5997, "time": 1798302331.2265174, "elapsed": 1736.136, "fps": 136.84, "lr": 0.0001}
+COLLECT 3384320 episodes 340
+COLLECT 3385344 episodes 341
+V5 POST UPDATE {"round": 1653, "steps": 3385344, "transfer_steps": 239616, "updates": 5998, "time": 1798302345.8074386, "elapsed": 1750.717, "fps": 136.87, "lr": 0.0001}
+COLLECT 3386368 episodes 342
+COLLECT 3387392 episodes 343
+V5 POST UPDATE {"round": 1654, "steps": 3387392, "transfer_steps": 241664, "updates": 5999, "time": 1798302359.6366162, "elapsed": 1764.546, "fps": 136.96, "lr": 0.0001}
+COLLECT 3388416 episodes 347
+COLLECT 3389440 episodes 349
+V5 POST UPDATE {"round": 1655, "steps": 3389440, "transfer_steps": 243712, "updates": 6001, "time": 1798302375.9780602, "elapsed": 1780.888, "fps": 136.85, "lr": 0.0001}
+COLLECT 3390464 episodes 349
+COLLECT 3391488 episodes 350
+V5 POST UPDATE {"round": 1656, "steps": 3391488, "transfer_steps": 245760, "updates": 6002, "time": 1798302389.6006603, "elapsed": 1794.51, "fps": 136.95, "lr": 0.0001}
+COLLECT 3392512 episodes 350
+COLLECT 3393536 episodes 351
+V5 POST UPDATE {"round": 1657, "steps": 3393536, "transfer_steps": 247808, "updates": 6003, "time": 1798302403.4823437, "elapsed": 1808.392, "fps": 137.03, "lr": 0.0001}
+COLLECT 3394560 episodes 354
+COLLECT 3395584 episodes 356
+V5 POST UPDATE {"round": 1658, "steps": 3395584, "transfer_steps": 249856, "updates": 6005, "time": 1798302418.727351, "elapsed": 1823.637, "fps": 137.01, "lr": 0.0001}
+COLLECT 3396608 episodes 357
+COLLECT 3397632 episodes 358
+V5 POST UPDATE {"round": 1659, "steps": 3397632, "transfer_steps": 251904, "updates": 6006, "time": 1798302433.029138, "elapsed": 1837.939, "fps": 137.06, "lr": 0.0001}
+COLLECT 3398656 episodes 358
+COLLECT 3399680 episodes 359
+V5 POST UPDATE {"round": 1660, "steps": 3399680, "transfer_steps": 253952, "updates": 6007, "time": 1798302447.183251, "elapsed": 1852.093, "fps": 137.12, "lr": 0.0001}
+COLLECT 3400704 episodes 361
+COLLECT 3401728 episodes 364
+V5 POST UPDATE {"round": 1661, "steps": 3401728, "transfer_steps": 256000, "updates": 6009, "time": 1798302462.1768432, "elapsed": 1867.087, "fps": 137.11, "lr": 0.0001}
+COLLECT 3402752 episodes 365
+COLLECT 3403776 episodes 366
+V5 POST UPDATE {"round": 1662, "steps": 3403776, "transfer_steps": 258048, "updates": 6010, "time": 1798302476.2638323, "elapsed": 1881.174, "fps": 137.17, "lr": 0.0001}
+COLLECT 3404800 episodes 366
+COLLECT 3405824 episodes 367
+V5 POST UPDATE {"round": 1663, "steps": 3405824, "transfer_steps": 260096, "updates": 6012, "time": 1798302491.3349102, "elapsed": 1896.245, "fps": 137.16, "lr": 0.0001}
+COLLECT 3406848 episodes 368
+COLLECT 3407872 episodes 372
+V5 POST UPDATE {"round": 1664, "steps": 3407872, "transfer_steps": 262144, "updates": 6014, "time": 1798302506.7834547, "elapsed": 1911.693, "fps": 137.13, "lr": 0.0001, "sha256": "dda44bef03edc6ae042f45c5231417d943767f7b851e3017e85ef67da437865e"}
+COLLECT 3408896 episodes 373
+COLLECT 3409920 episodes 374
+V5 POST UPDATE {"round": 1665, "steps": 3409920, "transfer_steps": 264192, "updates": 6015, "time": 1798302521.0785005, "elapsed": 1925.988, "fps": 137.17, "lr": 0.0001}
+COLLECT 3410944 episodes 374
+COLLECT 3411968 episodes 375
+V5 POST UPDATE {"round": 1666, "steps": 3411968, "transfer_steps": 266240, "updates": 6016, "time": 1798302534.7892666, "elapsed": 1939.699, "fps": 137.26, "lr": 0.0001}
+COLLECT 3412992 episodes 377
+COLLECT 3414016 episodes 380
+V5 POST UPDATE {"round": 1667, "steps": 3414016, "transfer_steps": 268288, "updates": 6017, "time": 1798302549.5162148, "elapsed": 1954.426, "fps": 137.27, "lr": 0.0001}
+COLLECT 3415040 episodes 381
+COLLECT 3416064 episodes 382
+V5 POST UPDATE {"round": 1668, "steps": 3416064, "transfer_steps": 270336, "updates": 6018, "time": 1798302563.546916, "elapsed": 1968.457, "fps": 137.33, "lr": 0.0001}
+COLLECT 3417088 episodes 383
+COLLECT 3418112 episodes 385
+V5 POST UPDATE {"round": 1669, "steps": 3418112, "transfer_steps": 272384, "updates": 6019, "time": 1798302577.439677, "elapsed": 1982.349, "fps": 137.4, "lr": 0.0001}
+COLLECT 3419136 episodes 385
+COLLECT 3420160 episodes 387
+V5 POST UPDATE {"round": 1670, "steps": 3420160, "transfer_steps": 274432, "updates": 6021, "time": 1798302592.6377952, "elapsed": 1997.548, "fps": 137.38, "lr": 0.0001}
+COLLECT 3421184 episodes 388
+COLLECT 3422208 episodes 390
+V5 POST UPDATE {"round": 1671, "steps": 3422208, "transfer_steps": 276480, "updates": 6022, "time": 1798302606.7117403, "elapsed": 2011.622, "fps": 137.44, "lr": 0.0001}
+COLLECT 3423232 episodes 393
+COLLECT 3424256 episodes 393
+V5 POST UPDATE {"round": 1672, "steps": 3424256, "transfer_steps": 278528, "updates": 6024, "time": 1798302621.6131225, "elapsed": 2026.523, "fps": 137.44, "lr": 0.0001}
+COLLECT 3425280 episodes 393
+COLLECT 3426304 episodes 395
+V5 POST UPDATE {"round": 1673, "steps": 3426304, "transfer_steps": 280576, "updates": 6025, "time": 1798302635.5026126, "elapsed": 2040.412, "fps": 137.51, "lr": 0.0001}
+COLLECT 3427328 episodes 396
+COLLECT 3428352 episodes 397
+V5 POST UPDATE {"round": 1674, "steps": 3428352, "transfer_steps": 282624, "updates": 6026, "time": 1798302649.6048286, "elapsed": 2054.515, "fps": 137.56, "lr": 0.0001}
+COLLECT 3429376 episodes 401
+COLLECT 3430400 episodes 401
+V5 POST UPDATE {"round": 1675, "steps": 3430400, "transfer_steps": 284672, "updates": 6027, "time": 1798302663.2668374, "elapsed": 2068.177, "fps": 137.64, "lr": 0.0001}
+COLLECT 3431424 episodes 401
+COLLECT 3432448 episodes 403
+V5 POST UPDATE {"round": 1676, "steps": 3432448, "transfer_steps": 286720, "updates": 6029, "time": 1798302677.9639523, "elapsed": 2082.874, "fps": 137.66, "lr": 0.0001}
+COLLECT 3433472 episodes 405
+COLLECT 3434496 episodes 406
+V5 POST UPDATE {"round": 1677, "steps": 3434496, "transfer_steps": 288768, "updates": 6031, "time": 1798302693.1936638, "elapsed": 2098.103, "fps": 137.63, "lr": 0.0001}
+COLLECT 3435520 episodes 409
+COLLECT 3436544 episodes 409
+V5 POST UPDATE {"round": 1678, "steps": 3436544, "transfer_steps": 290816, "updates": 6032, "time": 1798302707.8100064, "elapsed": 2112.72, "fps": 137.65, "lr": 0.0001}
+COLLECT 3437568 episodes 410
+COLLECT 3438592 episodes 411
+V5 POST UPDATE {"round": 1679, "steps": 3438592, "transfer_steps": 292864, "updates": 6033, "time": 1798302721.8350325, "elapsed": 2126.745, "fps": 137.71, "lr": 0.0001}
+COLLECT 3439616 episodes 414
+COLLECT 3440640 episodes 415
+V5 POST UPDATE {"round": 1680, "steps": 3440640, "transfer_steps": 294912, "updates": 6036, "time": 1798302737.6426795, "elapsed": 2142.552, "fps": 137.65, "lr": 0.0001, "sha256": "70e2acbf89393a21d77edddfa40752c9b99e24d0fb504462530efcae5a1ac757"}
+COLLECT 3441664 episodes 416
+COLLECT 3442688 episodes 417
+V5 POST UPDATE {"round": 1681, "steps": 3442688, "transfer_steps": 296960, "updates": 6037, "time": 1798302751.5650926, "elapsed": 2156.475, "fps": 137.71, "lr": 0.0001}
+COLLECT 3443712 episodes 418
+COLLECT 3444736 episodes 418
+V5 POST UPDATE {"round": 1682, "steps": 3444736, "transfer_steps": 299008, "updates": 6040, "time": 1798302767.5461469, "elapsed": 2172.456, "fps": 137.64, "lr": 0.0001}
+COLLECT 3445760 episodes 421
+COLLECT 3446784 episodes 422
+V5 POST UPDATE {"round": 1683, "steps": 3446784, "transfer_steps": 301056, "updates": 6042, "time": 1798302782.9059381, "elapsed": 2187.816, "fps": 137.61, "lr": 0.0001}
+COLLECT 3447808 episodes 424
+COLLECT 3448832 episodes 425
+V5 POST UPDATE {"round": 1684, "steps": 3448832, "transfer_steps": 303104, "updates": 6044, "time": 1798302797.2787294, "elapsed": 2202.189, "fps": 137.64, "lr": 0.0001}
+COLLECT 3449856 episodes 425
+COLLECT 3450880 episodes 426
+V5 POST UPDATE {"round": 1685, "steps": 3450880, "transfer_steps": 305152, "updates": 6047, "time": 1798302813.123859, "elapsed": 2218.034, "fps": 137.58, "lr": 0.0001}
+COLLECT 3451904 episodes 429
+COLLECT 3452928 episodes 430
+V5 POST UPDATE {"round": 1686, "steps": 3452928, "transfer_steps": 307200, "updates": 6048, "time": 1798302827.9291868, "elapsed": 2232.839, "fps": 137.58, "lr": 0.0001}
+COLLECT 3453952 episodes 431
+COLLECT 3454976 episodes 434
+V5 POST UPDATE {"round": 1687, "steps": 3454976, "transfer_steps": 309248, "updates": 6050, "time": 1798302842.903885, "elapsed": 2247.814, "fps": 137.58, "lr": 0.0001}
+COLLECT 3456000 episodes 434
+COLLECT 3457024 episodes 436
+V5 POST UPDATE {"round": 1688, "steps": 3457024, "transfer_steps": 311296, "updates": 6052, "time": 1798302858.0059557, "elapsed": 2262.916, "fps": 137.56, "lr": 0.0001}
+COLLECT 3458048 episodes 437
+COLLECT 3459072 episodes 438
+V5 POST UPDATE {"round": 1689, "steps": 3459072, "transfer_steps": 313344, "updates": 6053, "time": 1798302871.8569047, "elapsed": 2276.767, "fps": 137.63, "lr": 0.0001}
+COLLECT 3460096 episodes 440
+COLLECT 3461120 episodes 443
+V5 POST UPDATE {"round": 1690, "steps": 3461120, "transfer_steps": 315392, "updates": 6054, "time": 1798302887.0571163, "elapsed": 2291.967, "fps": 137.61, "lr": 0.0001}
+COLLECT 3462144 episodes 443
+COLLECT 3463168 episodes 444
+V5 POST UPDATE {"round": 1691, "steps": 3463168, "transfer_steps": 317440, "updates": 6055, "time": 1798302901.3198612, "elapsed": 2306.23, "fps": 137.64, "lr": 0.0001}
+COLLECT 3464192 episodes 445
+COLLECT 3465216 episodes 447
+V5 POST UPDATE {"round": 1692, "steps": 3465216, "transfer_steps": 319488, "updates": 6056, "time": 1798302915.5015924, "elapsed": 2320.411, "fps": 137.69, "lr": 0.0001}
+COLLECT 3466240 episodes 448
+COLLECT 3467264 episodes 450
+V5 POST UPDATE {"round": 1693, "steps": 3467264, "transfer_steps": 321536, "updates": 6058, "time": 1798302930.8124342, "elapsed": 2335.722, "fps": 137.66, "lr": 0.0001}
+COLLECT 3468288 episodes 451
+COLLECT 3469312 episodes 452
+V5 POST UPDATE {"round": 1694, "steps": 3469312, "transfer_steps": 323584, "updates": 6059, "time": 1798302944.7673495, "elapsed": 2349.677, "fps": 137.71, "lr": 0.0001}
+COLLECT 3470336 episodes 453
+COLLECT 3471360 episodes 454
+V5 POST UPDATE {"round": 1695, "steps": 3471360, "transfer_steps": 325632, "updates": 6061, "time": 1798302959.9337742, "elapsed": 2364.844, "fps": 137.7, "lr": 0.0001}
+COLLECT 3472384 episodes 456
+COLLECT 3473408 episodes 458
+V5 POST UPDATE {"round": 1696, "steps": 3473408, "transfer_steps": 327680, "updates": 6062, "time": 1798302973.798924, "elapsed": 2378.709, "fps": 137.76, "lr": 0.0001, "sha256": "b26152798779873ab69b8781d4b1c8f75f4b6c84a5e82e7fed87405a32a896d1"}
+COLLECT 3474432 episodes 460
+COLLECT 3475456 episodes 461
+V5 POST UPDATE {"round": 1697, "steps": 3475456, "transfer_steps": 329728, "updates": 6063, "time": 1798302987.761209, "elapsed": 2392.671, "fps": 137.81, "lr": 0.0001}
+COLLECT 3476480 episodes 462
+COLLECT 3477504 episodes 463
+V5 POST UPDATE {"round": 1698, "steps": 3477504, "transfer_steps": 331776, "updates": 6065, "time": 1798303002.3393993, "elapsed": 2407.249, "fps": 137.82, "lr": 0.0001}
+COLLECT 3478528 episodes 465
+COLLECT 3479552 episodes 467
+V5 POST UPDATE {"round": 1699, "steps": 3479552, "transfer_steps": 333824, "updates": 6067, "time": 1798303017.3208218, "elapsed": 2422.231, "fps": 137.82, "lr": 0.0001}
+COLLECT 3480576 episodes 468
+COLLECT 3481600 episodes 470
+V5 POST UPDATE {"round": 1700, "steps": 3481600, "transfer_steps": 335872, "updates": 6068, "time": 1798303031.4080372, "elapsed": 2436.318, "fps": 137.86, "lr": 0.0001}
+COLLECT 3482624 episodes 472
+COLLECT 3483648 episodes 473
+V5 POST UPDATE {"round": 1701, "steps": 3483648, "transfer_steps": 337920, "updates": 6069, "time": 1798303045.9364045, "elapsed": 2450.846, "fps": 137.88, "lr": 0.0001}
+COLLECT 3484672 episodes 475
+COLLECT 3485696 episodes 475
+V5 POST UPDATE {"round": 1702, "steps": 3485696, "transfer_steps": 339968, "updates": 6070, "time": 1798303060.2230687, "elapsed": 2465.133, "fps": 137.91, "lr": 0.0001}
+COLLECT 3486720 episodes 476
+COLLECT 3487744 episodes 477
+V5 POST UPDATE {"round": 1703, "steps": 3487744, "transfer_steps": 342016, "updates": 6073, "time": 1798303075.5998616, "elapsed": 2480.51, "fps": 137.88, "lr": 0.0001}
+COLLECT 3488768 episodes 480
+COLLECT 3489792 episodes 481
+V5 POST UPDATE {"round": 1704, "steps": 3489792, "transfer_steps": 344064, "updates": 6075, "time": 1798303090.80481, "elapsed": 2495.715, "fps": 137.86, "lr": 0.0001}
+COLLECT 3490816 episodes 482
+COLLECT 3491840 episodes 483
+V5 POST UPDATE {"round": 1705, "steps": 3491840, "transfer_steps": 346112, "updates": 6078, "time": 1798303106.2927175, "elapsed": 2511.203, "fps": 137.83, "lr": 0.0001}
+COLLECT 3492864 episodes 484
+COLLECT 3493888 episodes 486
+V5 POST UPDATE {"round": 1706, "steps": 3493888, "transfer_steps": 348160, "updates": 6079, "time": 1798303120.3590846, "elapsed": 2525.269, "fps": 137.87, "lr": 0.0001}
+COLLECT 3494912 episodes 489
+COLLECT 3495936 episodes 490
+V5 POST UPDATE {"round": 1707, "steps": 3495936, "transfer_steps": 350208, "updates": 6081, "time": 1798303136.1408184, "elapsed": 2541.051, "fps": 137.82, "lr": 0.0001}
+COLLECT 3496960 episodes 490
+COLLECT 3497984 episodes 492
+V5 POST UPDATE {"round": 1708, "steps": 3497984, "transfer_steps": 352256, "updates": 6082, "time": 1798303150.1365805, "elapsed": 2555.046, "fps": 137.87, "lr": 0.0001}
+COLLECT 3499008 episodes 492
+COLLECT 3500032 episodes 494
+V5 POST UPDATE {"round": 1709, "steps": 3500032, "transfer_steps": 354304, "updates": 6085, "time": 1798303165.758623, "elapsed": 2570.668, "fps": 137.83, "lr": 0.0001}
+COLLECT 3501056 episodes 495
+COLLECT 3502080 episodes 497
+V5 POST UPDATE {"round": 1710, "steps": 3502080, "transfer_steps": 356352, "updates": 6086, "time": 1798303179.7025669, "elapsed": 2584.612, "fps": 137.87, "lr": 0.0001}
+COLLECT 3503104 episodes 498
+COLLECT 3504128 episodes 500
+V5 POST UPDATE {"round": 1711, "steps": 3504128, "transfer_steps": 358400, "updates": 6087, "time": 1798303194.3122041, "elapsed": 2599.222, "fps": 137.89, "lr": 0.0001}
+COLLECT 3505152 episodes 501
+COLLECT 3506176 episodes 502
+V5 POST UPDATE {"round": 1712, "steps": 3506176, "transfer_steps": 360448, "updates": 6088, "time": 1798303208.3992274, "elapsed": 2613.309, "fps": 137.93, "lr": 0.0001, "sha256": "be5783870ac590ab374fb020228936663e35532cc392d872ae04e13d3417e59f"}
+COLLECT 3507200 episodes 503
+COLLECT 3508224 episodes 505
+V5 POST UPDATE {"round": 1713, "steps": 3508224, "transfer_steps": 362496, "updates": 6089, "time": 1798303223.320519, "elapsed": 2628.23, "fps": 137.92, "lr": 0.0001}
+COLLECT 3509248 episodes 506
+COLLECT 3510272 episodes 509
+V5 POST UPDATE {"round": 1714, "steps": 3510272, "transfer_steps": 364544, "updates": 6090, "time": 1798303238.1967313, "elapsed": 2643.107, "fps": 137.92, "lr": 0.0001}
+COLLECT 3511296 episodes 510
+COLLECT 3512320 episodes 510
+V5 POST UPDATE {"round": 1715, "steps": 3512320, "transfer_steps": 366592, "updates": 6091, "time": 1798303252.4611087, "elapsed": 2657.371, "fps": 137.95, "lr": 0.0001}
+COLLECT 3513344 episodes 512
+COLLECT 3514368 episodes 515
+V5 POST UPDATE {"round": 1716, "steps": 3514368, "transfer_steps": 368640, "updates": 6093, "time": 1798303267.904379, "elapsed": 2672.814, "fps": 137.92, "lr": 0.0001}
+COLLECT 3515392 episodes 515
+COLLECT 3516416 episodes 519
+V5 POST UPDATE {"round": 1717, "steps": 3516416, "transfer_steps": 370688, "updates": 6094, "time": 1798303282.698104, "elapsed": 2687.608, "fps": 137.92, "lr": 0.0001}
+COLLECT 3517440 episodes 520
+COLLECT 3518464 episodes 521
+V5 POST UPDATE {"round": 1718, "steps": 3518464, "transfer_steps": 372736, "updates": 6095, "time": 1798303296.253919, "elapsed": 2701.164, "fps": 137.99, "lr": 0.0001}
+COLLECT 3519488 episodes 522
+COLLECT 3520512 episodes 523
+V5 POST UPDATE {"round": 1719, "steps": 3520512, "transfer_steps": 374784, "updates": 6096, "time": 1798303310.3403244, "elapsed": 2715.25, "fps": 138.03, "lr": 0.0001}
+COLLECT 3521536 episodes 524
+COLLECT 3522560 episodes 526
+V5 POST UPDATE {"round": 1720, "steps": 3522560, "transfer_steps": 376832, "updates": 6098, "time": 1798303325.0483413, "elapsed": 2729.958, "fps": 138.04, "lr": 0.0001}
+COLLECT 3523584 episodes 527
+COLLECT 3524608 episodes 528
+V5 POST UPDATE {"round": 1721, "steps": 3524608, "transfer_steps": 378880, "updates": 6100, "time": 1798303339.8516865, "elapsed": 2744.761, "fps": 138.04, "lr": 0.0001}
+COLLECT 3525632 episodes 531
+COLLECT 3526656 episodes 531
+V5 POST UPDATE {"round": 1722, "steps": 3526656, "transfer_steps": 380928, "updates": 6101, "time": 1798303354.424812, "elapsed": 2759.335, "fps": 138.05, "lr": 0.0001}
+COLLECT 3527680 episodes 532
+COLLECT 3528704 episodes 534
+V5 POST UPDATE {"round": 1723, "steps": 3528704, "transfer_steps": 382976, "updates": 6102, "time": 1798303369.2233262, "elapsed": 2774.133, "fps": 138.05, "lr": 0.0001}
+COLLECT 3529728 episodes 535
+COLLECT 3530752 episodes 536
+V5 POST UPDATE {"round": 1724, "steps": 3530752, "transfer_steps": 385024, "updates": 6103, "time": 1798303383.4853978, "elapsed": 2788.395, "fps": 138.08, "lr": 0.0001}
+COLLECT 3531776 episodes 539
+COLLECT 3532800 episodes 540
+V5 POST UPDATE {"round": 1725, "steps": 3532800, "transfer_steps": 387072, "updates": 6105, "time": 1798303399.2353442, "elapsed": 2804.145, "fps": 138.04, "lr": 0.0001}
+COLLECT 3533824 episodes 541
+COLLECT 3534848 episodes 542
+V5 POST UPDATE {"round": 1726, "steps": 3534848, "transfer_steps": 389120, "updates": 6106, "time": 1798303413.02027, "elapsed": 2817.93, "fps": 138.09, "lr": 0.0001}
+COLLECT 3535872 episodes 544
+COLLECT 3536896 episodes 545
+V5 POST UPDATE {"round": 1727, "steps": 3536896, "transfer_steps": 391168, "updates": 6108, "time": 1798303428.1571128, "elapsed": 2833.067, "fps": 138.07, "lr": 0.0001}
+COLLECT 3537920 episodes 547
+COLLECT 3538944 episodes 548
+V5 POST UPDATE {"round": 1728, "steps": 3538944, "transfer_steps": 393216, "updates": 6112, "time": 1798303444.8833268, "elapsed": 2849.793, "fps": 137.98, "lr": 0.0001, "sha256": "ea6c9c6ef05be4d65ae77112b99bd924b186d7106b7d56a3e395ac01ab0bd605"}
+COLLECT 3539968 episodes 549
+COLLECT 3540992 episodes 550
+V5 POST UPDATE {"round": 1729, "steps": 3540992, "transfer_steps": 395264, "updates": 6115, "time": 1798303461.1293762, "elapsed": 2866.039, "fps": 137.91, "lr": 0.0001}
+COLLECT 3542016 episodes 552
+COLLECT 3543040 episodes 553
+V5 POST UPDATE {"round": 1730, "steps": 3543040, "transfer_steps": 397312, "updates": 6117, "time": 1798303475.9058852, "elapsed": 2880.816, "fps": 137.92, "lr": 0.0001}
+COLLECT 3544064 episodes 554
+COLLECT 3545088 episodes 556
+V5 POST UPDATE {"round": 1731, "steps": 3545088, "transfer_steps": 399360, "updates": 6119, "time": 1798303490.7386959, "elapsed": 2895.648, "fps": 137.92, "lr": 0.0001}
+COLLECT 3546112 episodes 557
+COLLECT 3547136 episodes 557
+V5 POST UPDATE {"round": 1732, "steps": 3547136, "transfer_steps": 401408, "updates": 6122, "time": 1798303506.7182562, "elapsed": 2911.628, "fps": 137.86, "lr": 0.0001}
+COLLECT 3548160 episodes 559
+COLLECT 3549184 episodes 560
+V5 POST UPDATE {"round": 1733, "steps": 3549184, "transfer_steps": 403456, "updates": 6123, "time": 1798303520.864694, "elapsed": 2925.774, "fps": 137.9, "lr": 0.0001}
+COLLECT 3550208 episodes 561
+COLLECT 3551232 episodes 564
+V5 POST UPDATE {"round": 1734, "steps": 3551232, "transfer_steps": 405504, "updates": 6124, "time": 1798303534.9942582, "elapsed": 2939.904, "fps": 137.93, "lr": 0.0001}
+COLLECT 3552256 episodes 565
+COLLECT 3553280 episodes 565
+V5 POST UPDATE {"round": 1735, "steps": 3553280, "transfer_steps": 407552, "updates": 6125, "time": 1798303548.2009585, "elapsed": 2953.111, "fps": 138.01, "lr": 0.0001}
+COLLECT 3554304 episodes 567
+COLLECT 3555328 episodes 568
+V5 POST UPDATE {"round": 1736, "steps": 3555328, "transfer_steps": 409600, "updates": 6127, "time": 1798303563.8527918, "elapsed": 2968.763, "fps": 137.97, "lr": 0.0001}
+COLLECT 3556352 episodes 569
+COLLECT 3557376 episodes 571
+V5 POST UPDATE {"round": 1737, "steps": 3557376, "transfer_steps": 411648, "updates": 6128, "time": 1798303578.3028176, "elapsed": 2983.213, "fps": 137.99, "lr": 0.0001}
+COLLECT 3558400 episodes 573
+COLLECT 3559424 episodes 574
+V5 POST UPDATE {"round": 1738, "steps": 3559424, "transfer_steps": 413696, "updates": 6130, "time": 1798303593.9427228, "elapsed": 2998.853, "fps": 137.95, "lr": 0.0001}
+COLLECT 3560448 episodes 575
+COLLECT 3561472 episodes 576
+V5 POST UPDATE {"round": 1739, "steps": 3561472, "transfer_steps": 415744, "updates": 6132, "time": 1798303609.3118818, "elapsed": 3014.222, "fps": 137.93, "lr": 0.0001}
+COLLECT 3562496 episodes 577
+COLLECT 3563520 episodes 579
+V5 POST UPDATE {"round": 1740, "steps": 3563520, "transfer_steps": 417792, "updates": 6135, "time": 1798303625.1404796, "elapsed": 3030.05, "fps": 137.88, "lr": 0.0001}
+COLLECT 3564544 episodes 580
+COLLECT 3565568 episodes 582
+V5 POST UPDATE {"round": 1741, "steps": 3565568, "transfer_steps": 419840, "updates": 6138, "time": 1798303641.4032104, "elapsed": 3046.313, "fps": 137.82, "lr": 0.0001}
+COLLECT 3566592 episodes 584
+COLLECT 3567616 episodes 584
+V5 POST UPDATE {"round": 1742, "steps": 3567616, "transfer_steps": 421888, "updates": 6139, "time": 1798303655.326994, "elapsed": 3060.237, "fps": 137.86, "lr": 0.0001}
+COLLECT 3568640 episodes 585
+COLLECT 3569664 episodes 586
+V5 POST UPDATE {"round": 1743, "steps": 3569664, "transfer_steps": 423936, "updates": 6141, "time": 1798303670.0532167, "elapsed": 3074.963, "fps": 137.87, "lr": 0.0001}
+COLLECT 3570688 episodes 588
+COLLECT 3571712 episodes 590
+V5 POST UPDATE {"round": 1744, "steps": 3571712, "transfer_steps": 425984, "updates": 6142, "time": 1798303684.5547802, "elapsed": 3089.465, "fps": 137.88, "lr": 0.0001, "sha256": "ddaf8d4c5626d3884507d48ae089a6aedb8b31d1d902c2d6d7bf00c8473eaa4e"}
+COLLECT 3572736 episodes 591
+COLLECT 3573760 episodes 592
+V5 POST UPDATE {"round": 1745, "steps": 3573760, "transfer_steps": 428032, "updates": 6146, "time": 1798303701.289195, "elapsed": 3106.199, "fps": 137.8, "lr": 0.0001}
+COLLECT 3574784 episodes 592
+COLLECT 3575808 episodes 593
+V5 POST UPDATE {"round": 1746, "steps": 3575808, "transfer_steps": 430080, "updates": 6149, "time": 1798303717.5989752, "elapsed": 3122.509, "fps": 137.74, "lr": 0.0001}
+COLLECT 3576832 episodes 596
+COLLECT 3577856 episodes 599
+V5 POST UPDATE {"round": 1747, "steps": 3577856, "transfer_steps": 432128, "updates": 6150, "time": 1798303732.4234793, "elapsed": 3137.333, "fps": 137.74, "lr": 0.0001}
+COLLECT 3578880 episodes 600
+COLLECT 3579904 episodes 602
+V5 POST UPDATE {"round": 1748, "steps": 3579904, "transfer_steps": 434176, "updates": 6152, "time": 1798303747.7065022, "elapsed": 3152.616, "fps": 137.72, "lr": 0.0001}
+COLLECT 3580928 episodes 602
+COLLECT 3581952 episodes 602
+V5 POST UPDATE {"round": 1749, "steps": 3581952, "transfer_steps": 436224, "updates": 6153, "time": 1798303761.0622685, "elapsed": 3165.972, "fps": 137.79, "lr": 0.0001}
+COLLECT 3582976 episodes 604
+COLLECT 3584000 episodes 607
+V5 POST UPDATE {"round": 1750, "steps": 3584000, "transfer_steps": 438272, "updates": 6155, "time": 1798303776.3001173, "elapsed": 3181.21, "fps": 137.77, "lr": 0.0001}
+COLLECT 3585024 episodes 608
+COLLECT 3586048 episodes 610
+V5 POST UPDATE {"round": 1751, "steps": 3586048, "transfer_steps": 440320, "updates": 6156, "time": 1798303790.164213, "elapsed": 3195.074, "fps": 137.81, "lr": 0.0001}
+COLLECT 3587072 episodes 610
+COLLECT 3588096 episodes 610
+V5 POST UPDATE {"round": 1752, "steps": 3588096, "transfer_steps": 442368, "updates": 6157, "time": 1798303803.328492, "elapsed": 3208.238, "fps": 137.89, "lr": 0.0001}
+COLLECT 3589120 episodes 612
+COLLECT 3590144 episodes 614
+V5 POST UPDATE {"round": 1753, "steps": 3590144, "transfer_steps": 444416, "updates": 6159, "time": 1798303818.5465326, "elapsed": 3223.456, "fps": 137.87, "lr": 0.0001}
+COLLECT 3591168 episodes 616
+COLLECT 3592192 episodes 618
+V5 POST UPDATE {"round": 1754, "steps": 3592192, "transfer_steps": 446464, "updates": 6162, "time": 1798303835.0853057, "elapsed": 3239.995, "fps": 137.8, "lr": 0.0001}
+COLLECT 3593216 episodes 619
+COLLECT 3594240 episodes 619
+V5 POST UPDATE {"round": 1755, "steps": 3594240, "transfer_steps": 448512, "updates": 6163, "time": 1798303848.6609988, "elapsed": 3253.571, "fps": 137.85, "lr": 0.0001}
+COLLECT 3595264 episodes 620
+COLLECT 3596288 episodes 623
+V5 POST UPDATE {"round": 1756, "steps": 3596288, "transfer_steps": 450560, "updates": 6164, "time": 1798303862.8466551, "elapsed": 3267.756, "fps": 137.88, "lr": 0.0001}
+COLLECT 3597312 episodes 624
+COLLECT 3598336 episodes 626
+V5 POST UPDATE {"round": 1757, "steps": 3598336, "transfer_steps": 452608, "updates": 6165, "time": 1798303877.2309327, "elapsed": 3282.141, "fps": 137.9, "lr": 0.0001}
+COLLECT 3599360 episodes 626
+COLLECT 3600384 episodes 627
+V5 POST UPDATE {"round": 1758, "steps": 3600384, "transfer_steps": 454656, "updates": 6166, "time": 1798303890.6423304, "elapsed": 3295.967, "fps": 137.94, "lr": 0.0001}
+COLLECT 3601408 episodes 627
+COLLECT 3602432 episodes 630
+V5 POST UPDATE {"round": 1759, "steps": 3602432, "transfer_steps": 456704, "updates": 6167, "time": 1798303905.059548, "elapsed": 3310.384, "fps": 137.96, "lr": 0.0001}
+COLLECT 3603456 episodes 632
+COLLECT 3604480 episodes 633
+V5 POST UPDATE {"round": 1760, "steps": 3604480, "transfer_steps": 458752, "updates": 6168, "time": 1798303919.0913942, "elapsed": 3324.416, "fps": 137.99, "lr": 0.0001, "sha256": "1fc2500fcfe2a255c96fe351b9fb50eff56dd187014a2cf9a3e91f579f18d4d6"}
+COLLECT 3605504 episodes 636
+COLLECT 3606528 episodes 636
+V5 POST UPDATE {"round": 1761, "steps": 3606528, "transfer_steps": 460800, "updates": 6169, "time": 1798303933.5390825, "elapsed": 3338.864, "fps": 138.01, "lr": 0.0001}
+COLLECT 3607552 episodes 636
+COLLECT 3608576 episodes 637
+V5 POST UPDATE {"round": 1762, "steps": 3608576, "transfer_steps": 462848, "updates": 6171, "time": 1798303948.0175076, "elapsed": 3353.342, "fps": 138.03, "lr": 0.0001}
+COLLECT 3609600 episodes 640
+COLLECT 3610624 episodes 641
+V5 POST UPDATE {"round": 1763, "steps": 3610624, "transfer_steps": 464896, "updates": 6172, "time": 1798303962.086598, "elapsed": 3367.411, "fps": 138.06, "lr": 0.0001}
+COLLECT 3611648 episodes 644
+COLLECT 3612672 episodes 644
+V5 POST UPDATE {"round": 1764, "steps": 3612672, "transfer_steps": 466944, "updates": 6173, "time": 1798303976.1212888, "elapsed": 3381.446, "fps": 138.09, "lr": 0.0001}
+COLLECT 3613696 episodes 644
+COLLECT 3614720 episodes 645
+V5 POST UPDATE {"round": 1765, "steps": 3614720, "transfer_steps": 468992, "updates": 6174, "time": 1798303989.892977, "elapsed": 3395.218, "fps": 138.13, "lr": 0.0001}
+COLLECT 3615744 episodes 647
+COLLECT 3616768 episodes 650
+V5 POST UPDATE {"round": 1766, "steps": 3616768, "transfer_steps": 471040, "updates": 6175, "time": 1798304004.4714706, "elapsed": 3409.796, "fps": 138.14, "lr": 0.0001}
+COLLECT 3617792 episodes 652
+COLLECT 3618816 episodes 652
+V5 POST UPDATE {"round": 1767, "steps": 3618816, "transfer_steps": 473088, "updates": 6176, "time": 1798304018.6507168, "elapsed": 3423.975, "fps": 138.17, "lr": 0.0001}
+COLLECT 3619840 episodes 652
+COLLECT 3620864 episodes 652
+V5 POST UPDATE {"round": 1768, "steps": 3620864, "transfer_steps": 475136, "updates": 6177, "time": 1798304032.726641, "elapsed": 3438.051, "fps": 138.2, "lr": 0.0001}
+COLLECT 3621888 episodes 656
+COLLECT 3622912 episodes 658
+V5 POST UPDATE {"round": 1769, "steps": 3622912, "transfer_steps": 477184, "updates": 6178, "time": 1798304047.3382566, "elapsed": 3452.663, "fps": 138.21, "lr": 0.0001}
+COLLECT 3623936 episodes 659
+COLLECT 3624960 episodes 661
+V5 POST UPDATE {"round": 1770, "steps": 3624960, "transfer_steps": 479232, "updates": 6180, "time": 1798304062.3756201, "elapsed": 3467.7, "fps": 138.2, "lr": 0.0001}
+COLLECT 3625984 episodes 661
+COLLECT 3627008 episodes 662
+V5 POST UPDATE {"round": 1771, "steps": 3627008, "transfer_steps": 481280, "updates": 6181, "time": 1798304076.2902267, "elapsed": 3481.615, "fps": 138.23, "lr": 0.0001}
+COLLECT 3628032 episodes 664
+COLLECT 3629056 episodes 665
+V5 POST UPDATE {"round": 1772, "steps": 3629056, "transfer_steps": 483328, "updates": 6184, "time": 1798304092.9697442, "elapsed": 3498.294, "fps": 138.16, "lr": 0.0001}
+COLLECT 3630080 episodes 667
+COLLECT 3631104 episodes 668
+V5 POST UPDATE {"round": 1773, "steps": 3631104, "transfer_steps": 485376, "updates": 6187, "time": 1798304109.2577515, "elapsed": 3514.582, "fps": 138.1, "lr": 0.0001}
+COLLECT 3632128 episodes 669
+COLLECT 3633152 episodes 670
+V5 POST UPDATE {"round": 1774, "steps": 3633152, "transfer_steps": 487424, "updates": 6189, "time": 1798304123.9764953, "elapsed": 3529.301, "fps": 138.11, "lr": 0.0001}
+COLLECT 3634176 episodes 672
+COLLECT 3635200 episodes 674
+V5 POST UPDATE {"round": 1775, "steps": 3635200, "transfer_steps": 489472, "updates": 6190, "time": 1798304138.361308, "elapsed": 3543.686, "fps": 138.13, "lr": 0.0001}
+COLLECT 3636224 episodes 676
+COLLECT 3637248 episodes 676
+V5 POST UPDATE {"round": 1776, "steps": 3637248, "transfer_steps": 491520, "updates": 6192, "time": 1798304152.685443, "elapsed": 3558.01, "fps": 138.14, "lr": 0.0001, "sha256": "b42ad9ca6712e8621166e87eadfce47d382abf822c526315cf7e757ce99f3787"}
+COLLECT 3638272 episodes 677
+COLLECT 3639296 episodes 678
+V5 POST UPDATE {"round": 1777, "steps": 3639296, "transfer_steps": 493568, "updates": 6193, "time": 1798304166.7231693, "elapsed": 3572.048, "fps": 138.18, "lr": 0.0001}
+COLLECT 3640320 episodes 679
+COLLECT 3641344 episodes 682
+V5 POST UPDATE {"round": 1778, "steps": 3641344, "transfer_steps": 495616, "updates": 6195, "time": 1798304181.7723207, "elapsed": 3587.097, "fps": 138.17, "lr": 0.0001}
+COLLECT 3642368 episodes 684
+COLLECT 3643392 episodes 684
+V5 POST UPDATE {"round": 1779, "steps": 3643392, "transfer_steps": 497664, "updates": 6197, "time": 1798304196.1268144, "elapsed": 3601.452, "fps": 138.18, "lr": 0.0001}
+COLLECT 3644416 episodes 685
+COLLECT 3645440 episodes 687
+V5 POST UPDATE {"round": 1780, "steps": 3645440, "transfer_steps": 499712, "updates": 6200, "time": 1798304212.2568429, "elapsed": 3617.582, "fps": 138.13, "lr": 0.0001}
+COLLECT 3646464 episodes 688
+COLLECT 3647488 episodes 691
+V5 POST UPDATE {"round": 1781, "steps": 3647488, "transfer_steps": 501760, "updates": 6201, "time": 1798304226.5346851, "elapsed": 3631.859, "fps": 138.16, "lr": 0.0001}
+COLLECT 3648512 episodes 693
+COLLECT 3649536 episodes 693
+V5 POST UPDATE {"round": 1782, "steps": 3649536, "transfer_steps": 503808, "updates": 6203, "time": 1798304241.4430323, "elapsed": 3646.768, "fps": 138.15, "lr": 0.0001}
+COLLECT 3650560 episodes 694
+COLLECT 3651584 episodes 694
+V5 POST UPDATE {"round": 1783, "steps": 3651584, "transfer_steps": 505856, "updates": 6206, "time": 1798304256.782002, "elapsed": 3662.107, "fps": 138.13, "lr": 0.0001}
+COLLECT 3652608 episodes 696
+COLLECT 3653632 episodes 699
+V5 POST UPDATE {"round": 1784, "steps": 3653632, "transfer_steps": 507904, "updates": 6207, "time": 1798304271.622773, "elapsed": 3676.948, "fps": 138.13, "lr": 0.0001}
+COLLECT 3654656 episodes 701
+COLLECT 3655680 episodes 702
+V5 POST UPDATE {"round": 1785, "steps": 3655680, "transfer_steps": 509952, "updates": 6209, "time": 1798304287.0315366, "elapsed": 3692.356, "fps": 138.11, "lr": 0.0001}
+COLLECT 3656704 episodes 703
+COLLECT 3657728 episodes 704
+V5 POST UPDATE {"round": 1786, "steps": 3657728, "transfer_steps": 512000, "updates": 6210, "time": 1798304301.522537, "elapsed": 3706.847, "fps": 138.12, "lr": 0.0001}
+COLLECT 3658752 episodes 705
+COLLECT 3659776 episodes 707
+V5 POST UPDATE {"round": 1787, "steps": 3659776, "transfer_steps": 514048, "updates": 6211, "time": 1798304315.7639577, "elapsed": 3721.089, "fps": 138.14, "lr": 0.0001}
+COLLECT 3660800 episodes 710
+COLLECT 3661824 episodes 710
+V5 POST UPDATE {"round": 1788, "steps": 3661824, "transfer_steps": 516096, "updates": 6212, "time": 1798304330.1426108, "elapsed": 3735.467, "fps": 138.16, "lr": 0.0001}
+COLLECT 3662848 episodes 711
+COLLECT 3663872 episodes 713
+V5 POST UPDATE {"round": 1789, "steps": 3663872, "transfer_steps": 518144, "updates": 6214, "time": 1798304345.5429292, "elapsed": 3750.868, "fps": 138.14, "lr": 0.0001}
+COLLECT 3664896 episodes 714
+COLLECT 3665920 episodes 715
+V5 POST UPDATE {"round": 1790, "steps": 3665920, "transfer_steps": 520192, "updates": 6216, "time": 1798304361.057032, "elapsed": 3766.382, "fps": 138.11, "lr": 0.0001}
+COLLECT 3666944 episodes 717
+COLLECT 3667968 episodes 718
+V5 POST UPDATE {"round": 1791, "steps": 3667968, "transfer_steps": 522240, "updates": 6218, "time": 1798304376.65706, "elapsed": 3781.982, "fps": 138.09, "lr": 0.0001}
+COLLECT 3668992 episodes 719
+COLLECT 3670016 episodes 721
+V5 POST UPDATE {"round": 1792, "steps": 3670016, "transfer_steps": 524288, "updates": 6219, "time": 1798304390.8430777, "elapsed": 3796.168, "fps": 138.11, "lr": 0.0001, "sha256": "6f231b3f7ab3776a9057b40d625b34319e9788012356b36af2e3312ef0d8687c"}
+COLLECT 3671040 episodes 722
+COLLECT 3672064 episodes 723
+V5 POST UPDATE {"round": 1793, "steps": 3672064, "transfer_steps": 526336, "updates": 6222, "time": 1798304406.8880317, "elapsed": 3812.213, "fps": 138.07, "lr": 0.0001}
+COLLECT 3673088 episodes 724
+COLLECT 3674112 episodes 726
+V5 POST UPDATE {"round": 1794, "steps": 3674112, "transfer_steps": 528384, "updates": 6223, "time": 1798304421.286984, "elapsed": 3826.612, "fps": 138.08, "lr": 0.0001}
+COLLECT 3675136 episodes 727
+COLLECT 3676160 episodes 729
+V5 POST UPDATE {"round": 1795, "steps": 3676160, "transfer_steps": 530432, "updates": 6225, "time": 1798304436.006732, "elapsed": 3841.331, "fps": 138.09, "lr": 0.0001}
+COLLECT 3677184 episodes 730
+COLLECT 3678208 episodes 731
+V5 POST UPDATE {"round": 1796, "steps": 3678208, "transfer_steps": 532480, "updates": 6226, "time": 1798304450.4388525, "elapsed": 3855.764, "fps": 138.1, "lr": 0.0001}
+COLLECT 3679232 episodes 733
+COLLECT 3680256 episodes 735
+V5 POST UPDATE {"round": 1797, "steps": 3680256, "transfer_steps": 534528, "updates": 6229, "time": 1798304466.572145, "elapsed": 3871.897, "fps": 138.05, "lr": 0.0001}
+COLLECT 3681280 episodes 736
+COLLECT 3682304 episodes 737
+V5 POST UPDATE {"round": 1798, "steps": 3682304, "transfer_steps": 536576, "updates": 6231, "time": 1798304481.1984186, "elapsed": 3886.523, "fps": 138.06, "lr": 0.0001}
+COLLECT 3683328 episodes 738
+COLLECT 3684352 episodes 738
+V5 POST UPDATE {"round": 1799, "steps": 3684352, "transfer_steps": 538624, "updates": 6234, "time": 1798304496.596239, "elapsed": 3901.921, "fps": 138.04, "lr": 0.0001}
+COLLECT 3685376 episodes 740
+COLLECT 3686400 episodes 743
+V5 POST UPDATE {"round": 1800, "steps": 3686400, "transfer_steps": 540672, "updates": 6235, "time": 1798304511.5185533, "elapsed": 3916.843, "fps": 138.04, "lr": 0.0001}
+COLLECT 3687424 episodes 745
+COLLECT 3688448 episodes 746
+V5 POST UPDATE {"round": 1801, "steps": 3688448, "transfer_steps": 542720, "updates": 6237, "time": 1798304526.6000988, "elapsed": 3931.925, "fps": 138.03, "lr": 0.0001}
+COLLECT 3689472 episodes 747
+COLLECT 3690496 episodes 747
+V5 POST UPDATE {"round": 1802, "steps": 3690496, "transfer_steps": 544768, "updates": 6238, "time": 1798304540.8323982, "elapsed": 3946.157, "fps": 138.05, "lr": 0.0001}
+COLLECT 3691520 episodes 748
+COLLECT 3692544 episodes 750
+V5 POST UPDATE {"round": 1803, "steps": 3692544, "transfer_steps": 546816, "updates": 6239, "time": 1798304555.232869, "elapsed": 3960.558, "fps": 138.07, "lr": 0.0001}
+COLLECT 3693568 episodes 752
+COLLECT 3694592 episodes 755
+V5 POST UPDATE {"round": 1804, "steps": 3694592, "transfer_steps": 548864, "updates": 6241, "time": 1798304570.748223, "elapsed": 3976.073, "fps": 138.04, "lr": 0.0001}
+COLLECT 3695616 episodes 756
+COLLECT 3696640 episodes 756
+V5 POST UPDATE {"round": 1805, "steps": 3696640, "transfer_steps": 550912, "updates": 6242, "time": 1798304584.2201734, "elapsed": 3989.545, "fps": 138.09, "lr": 0.0001}
+COLLECT 3697664 episodes 757
+COLLECT 3698688 episodes 759
+V5 POST UPDATE {"round": 1806, "steps": 3698688, "transfer_steps": 552960, "updates": 6243, "time": 1798304598.4481869, "elapsed": 4003.773, "fps": 138.11, "lr": 0.0001}
+COLLECT 3699712 episodes 761
+COLLECT 3700736 episodes 763
+V5 POST UPDATE {"round": 1807, "steps": 3700736, "transfer_steps": 555008, "updates": 6244, "time": 1798304612.4323845, "elapsed": 4017.757, "fps": 138.14, "lr": 0.0001}
+COLLECT 3701760 episodes 764
+COLLECT 3702784 episodes 764
+V5 POST UPDATE {"round": 1808, "steps": 3702784, "transfer_steps": 557056, "updates": 6246, "time": 1798304627.0499563, "elapsed": 4032.375, "fps": 138.15, "lr": 0.0001, "sha256": "ab02b36be241482d6427afa9833447f4ae83314dbb6a2fff094ec6a75a82448f"}
+COLLECT 3703808 episodes 765
+COLLECT 3704832 episodes 767
+V5 POST UPDATE {"round": 1809, "steps": 3704832, "transfer_steps": 559104, "updates": 6248, "time": 1798304642.1225688, "elapsed": 4047.447, "fps": 138.14, "lr": 0.0001}
+COLLECT 3705856 episodes 769
+COLLECT 3706880 episodes 771
+V5 POST UPDATE {"round": 1810, "steps": 3706880, "transfer_steps": 561152, "updates": 6251, "time": 1798304658.6083136, "elapsed": 4063.933, "fps": 138.08, "lr": 0.0001}
+COLLECT 3707904 episodes 772
+COLLECT 3708928 episodes 772
+V5 POST UPDATE {"round": 1811, "steps": 3708928, "transfer_steps": 563200, "updates": 6252, "time": 1798304672.8648856, "elapsed": 4078.19, "fps": 138.1, "lr": 0.0001}
+COLLECT 3709952 episodes 773
+COLLECT 3710976 episodes 774
+V5 POST UPDATE {"round": 1812, "steps": 3710976, "transfer_steps": 565248, "updates": 6253, "time": 1798304687.149057, "elapsed": 4092.474, "fps": 138.12, "lr": 0.0001}
+COLLECT 3712000 episodes 776
+COLLECT 3713024 episodes 779
+V5 POST UPDATE {"round": 1813, "steps": 3713024, "transfer_steps": 567296, "updates": 6255, "time": 1798304702.6131797, "elapsed": 4107.938, "fps": 138.1, "lr": 0.0001}
+COLLECT 3714048 episodes 780
+COLLECT 3715072 episodes 782
+V5 POST UPDATE {"round": 1814, "steps": 3715072, "transfer_steps": 569344, "updates": 6257, "time": 1798304717.6920176, "elapsed": 4123.017, "fps": 138.09, "lr": 0.0001}
+COLLECT 3716096 episodes 782
+COLLECT 3717120 episodes 783
+V5 POST UPDATE {"round": 1815, "steps": 3717120, "transfer_steps": 571392, "updates": 6258, "time": 1798304731.731114, "elapsed": 4137.056, "fps": 138.12, "lr": 0.0001}
+COLLECT 3718144 episodes 785
+COLLECT 3719168 episodes 786
+V5 POST UPDATE {"round": 1816, "steps": 3719168, "transfer_steps": 573440, "updates": 6259, "time": 1798304746.2153175, "elapsed": 4151.54, "fps": 138.13, "lr": 0.0001}
+COLLECT 3720192 episodes 789
+COLLECT 3721216 episodes 789
+V5 POST UPDATE {"round": 1817, "steps": 3721216, "transfer_steps": 575488, "updates": 6262, "time": 1798304762.4648566, "elapsed": 4167.79, "fps": 138.08, "lr": 0.0001}
+COLLECT 3722240 episodes 791
+COLLECT 3723264 episodes 792
+V5 POST UPDATE {"round": 1818, "steps": 3723264, "transfer_steps": 577536, "updates": 6263, "time": 1798304777.1491451, "elapsed": 4182.474, "fps": 138.08, "lr": 0.0001}
+COLLECT 3724288 episodes 796
+COLLECT 3725312 episodes 797
+V5 POST UPDATE {"round": 1819, "steps": 3725312, "transfer_steps": 579584, "updates": 6264, "time": 1798304792.218443, "elapsed": 4197.543, "fps": 138.08, "lr": 0.0001}
+COLLECT 3726336 episodes 797
+COLLECT 3727360 episodes 797
+V5 POST UPDATE {"round": 1820, "steps": 3727360, "transfer_steps": 581632, "updates": 6266, "time": 1798304805.8098524, "elapsed": 4211.135, "fps": 138.12, "lr": 0.0001}
+COLLECT 3728384 episodes 799
+COLLECT 3729408 episodes 800
+V5 POST UPDATE {"round": 1821, "steps": 3729408, "transfer_steps": 583680, "updates": 6268, "time": 1798304821.355819, "elapsed": 4226.681, "fps": 138.09, "lr": 0.0001}
+COLLECT 3730432 episodes 802
+COLLECT 3731456 episodes 804
+V5 POST UPDATE {"round": 1822, "steps": 3731456, "transfer_steps": 585728, "updates": 6270, "time": 1798304837.177605, "elapsed": 4242.502, "fps": 138.06, "lr": 0.0001}
+COLLECT 3732480 episodes 805
+COLLECT 3733504 episodes 805
+V5 POST UPDATE {"round": 1823, "steps": 3733504, "transfer_steps": 587776, "updates": 6271, "time": 1798304850.6554315, "elapsed": 4255.98, "fps": 138.11, "lr": 0.0001}
+COLLECT 3734528 episodes 807
+COLLECT 3735552 episodes 807
+V5 POST UPDATE {"round": 1824, "steps": 3735552, "transfer_steps": 589824, "updates": 6272, "time": 1798304864.4949296, "elapsed": 4269.82, "fps": 138.14, "lr": 0.0001, "sha256": "6e7837d8b967ecbd14272c8b1fb5c519968e00cd1336dec9b9cf96ddd7765313"}
+COLLECT 3736576 episodes 809
+COLLECT 3737600 episodes 812
+V5 POST UPDATE {"round": 1825, "steps": 3737600, "transfer_steps": 591872, "updates": 6274, "time": 1798304880.3934872, "elapsed": 4285.718, "fps": 138.1, "lr": 0.0001}
+COLLECT 3738624 episodes 813
+COLLECT 3739648 episodes 813
+V5 POST UPDATE {"round": 1826, "steps": 3739648, "transfer_steps": 593920, "updates": 6276, "time": 1798304895.5205479, "elapsed": 4300.845, "fps": 138.09, "lr": 0.0001}
+COLLECT 3740672 episodes 815
+COLLECT 3741696 episodes 815
+V5 POST UPDATE {"round": 1827, "steps": 3741696, "transfer_steps": 595968, "updates": 6278, "time": 1798304910.70578, "elapsed": 4316.031, "fps": 138.08, "lr": 0.0001}
+COLLECT 3742720 episodes 818
+COLLECT 3743744 episodes 821
+V5 POST UPDATE {"round": 1828, "steps": 3743744, "transfer_steps": 598016, "updates": 6279, "time": 1798304925.382387, "elapsed": 4330.707, "fps": 138.09, "lr": 0.0001}
+COLLECT 3744768 episodes 821
+COLLECT 3745792 episodes 822
+V5 POST UPDATE {"round": 1829, "steps": 3745792, "transfer_steps": 600064, "updates": 6281, "time": 1798304939.7367911, "elapsed": 4345.062, "fps": 138.1, "lr": 0.0001}
+COLLECT 3746816 episodes 822
+COLLECT 3747840 episodes 824
+V5 POST UPDATE {"round": 1830, "steps": 3747840, "transfer_steps": 602112, "updates": 6282, "time": 1798304953.7763371, "elapsed": 4359.101, "fps": 138.13, "lr": 0.0001}
+COLLECT 3748864 episodes 826
+COLLECT 3749888 episodes 829
+V5 POST UPDATE {"round": 1831, "steps": 3749888, "transfer_steps": 604160, "updates": 6284, "time": 1798304969.7249796, "elapsed": 4375.05, "fps": 138.09, "lr": 0.0001}
+COLLECT 3750912 episodes 829
+COLLECT 3751936 episodes 830
+V5 POST UPDATE {"round": 1832, "steps": 3751936, "transfer_steps": 606208, "updates": 6285, "time": 1798304983.3795037, "elapsed": 4388.704, "fps": 138.13, "lr": 0.0001}
+COLLECT 3752960 episodes 831
+COLLECT 3753984 episodes 833
+V5 POST UPDATE {"round": 1833, "steps": 3753984, "transfer_steps": 608256, "updates": 6286, "time": 1798304997.4418995, "elapsed": 4402.767, "fps": 138.15, "lr": 0.0001}
+COLLECT 3755008 episodes 834
+COLLECT 3756032 episodes 837
+V5 POST UPDATE {"round": 1834, "steps": 3756032, "transfer_steps": 610304, "updates": 6287, "time": 1798305012.2123275, "elapsed": 4417.537, "fps": 138.15, "lr": 0.0001}
+COLLECT 3757056 episodes 837
+COLLECT 3758080 episodes 838
+V5 POST UPDATE {"round": 1835, "steps": 3758080, "transfer_steps": 612352, "updates": 6288, "time": 1798305025.9561486, "elapsed": 4431.281, "fps": 138.19, "lr": 0.0001}
+COLLECT 3759104 episodes 839
+COLLECT 3760128 episodes 842
+V5 POST UPDATE {"round": 1836, "steps": 3760128, "transfer_steps": 614400, "updates": 6291, "time": 1798305042.3487377, "elapsed": 4447.673, "fps": 138.14, "lr": 0.0001}
+COLLECT 3761152 episodes 842
+COLLECT 3762176 episodes 846
+V5 POST UPDATE {"round": 1837, "steps": 3762176, "transfer_steps": 616448, "updates": 6292, "time": 1798305057.3943076, "elapsed": 4462.719, "fps": 138.13, "lr": 0.0001}
+COLLECT 3763200 episodes 847
+COLLECT 3764224 episodes 849
+V5 POST UPDATE {"round": 1838, "steps": 3764224, "transfer_steps": 618496, "updates": 6293, "time": 1798305071.6008036, "elapsed": 4476.926, "fps": 138.15, "lr": 0.0001}
+COLLECT 3765248 episodes 849
+COLLECT 3766272 episodes 851
+V5 POST UPDATE {"round": 1839, "steps": 3766272, "transfer_steps": 620544, "updates": 6294, "time": 1798305085.997255, "elapsed": 4491.322, "fps": 138.17, "lr": 0.0001}
+COLLECT 3767296 episodes 851
+COLLECT 3768320 episodes 853
+V5 POST UPDATE {"round": 1840, "steps": 3768320, "transfer_steps": 622592, "updates": 6295, "time": 1798305099.9196901, "elapsed": 4505.244, "fps": 138.19, "lr": 0.0001, "sha256": "fd82c069999d008003a4a54f1602e5245e3971e569aeb198cce259a637009e2b"}
+COLLECT 3769344 episodes 855
+COLLECT 3770368 episodes 857
+V5 POST UPDATE {"round": 1841, "steps": 3770368, "transfer_steps": 624640, "updates": 6296, "time": 1798305114.8081374, "elapsed": 4520.133, "fps": 138.19, "lr": 0.0001}
+COLLECT 3771392 episodes 857
+COLLECT 3772416 episodes 857
+V5 POST UPDATE {"round": 1842, "steps": 3772416, "transfer_steps": 626688, "updates": 6297, "time": 1798305128.8480017, "elapsed": 4534.173, "fps": 138.21, "lr": 0.0001}
+COLLECT 3773440 episodes 859
+COLLECT 3774464 episodes 861
+V5 POST UPDATE {"round": 1843, "steps": 3774464, "transfer_steps": 628736, "updates": 6299, "time": 1798305144.2767372, "elapsed": 4549.601, "fps": 138.2, "lr": 0.0001}
+COLLECT 3775488 episodes 862
+COLLECT 3776512 episodes 863
+V5 POST UPDATE {"round": 1844, "steps": 3776512, "transfer_steps": 630784, "updates": 6302, "time": 1798305160.5792103, "elapsed": 4565.904, "fps": 138.15, "lr": 0.0001}
+COLLECT 3777536 episodes 865
+COLLECT 3778560 episodes 865
+V5 POST UPDATE {"round": 1845, "steps": 3778560, "transfer_steps": 632832, "updates": 6303, "time": 1798305174.2097232, "elapsed": 4579.534, "fps": 138.19, "lr": 0.0001}
+COLLECT 3779584 episodes 867
+COLLECT 3780608 episodes 868
+V5 POST UPDATE {"round": 1846, "steps": 3780608, "transfer_steps": 634880, "updates": 6304, "time": 1798305188.1973994, "elapsed": 4593.522, "fps": 138.21, "lr": 0.0001}
+COLLECT 3781632 episodes 870
+COLLECT 3782656 episodes 872
+V5 POST UPDATE {"round": 1847, "steps": 3782656, "transfer_steps": 636928, "updates": 6306, "time": 1798305203.3765035, "elapsed": 4608.701, "fps": 138.2, "lr": 0.0001}
+COLLECT 3783680 episodes 874
+COLLECT 3784704 episodes 875
+V5 POST UPDATE {"round": 1848, "steps": 3784704, "transfer_steps": 638976, "updates": 6308, "time": 1798305218.2363017, "elapsed": 4623.561, "fps": 138.2, "lr": 0.0001}
+COLLECT 3785728 episodes 877
+COLLECT 3786752 episodes 877
+V5 POST UPDATE {"round": 1849, "steps": 3786752, "transfer_steps": 641024, "updates": 6310, "time": 1798305232.6428792, "elapsed": 4637.968, "fps": 138.21, "lr": 0.0001}
+COLLECT 3787776 episodes 878
+COLLECT 3788800 episodes 880
+V5 POST UPDATE {"round": 1850, "steps": 3788800, "transfer_steps": 643072, "updates": 6311, "time": 1798305246.9677532, "elapsed": 4652.292, "fps": 138.23, "lr": 0.0001}
+COLLECT 3789824 episodes 882
+COLLECT 3790848 episodes 882
+V5 POST UPDATE {"round": 1851, "steps": 3790848, "transfer_steps": 645120, "updates": 6316, "time": 1798305264.1124635, "elapsed": 4669.437, "fps": 138.16, "lr": 0.0001}
+COLLECT 3791872 episodes 885
+COLLECT 3792896 episodes 885
+V5 POST UPDATE {"round": 1852, "steps": 3792896, "transfer_steps": 647168, "updates": 6318, "time": 1798305278.6790557, "elapsed": 4684.004, "fps": 138.17, "lr": 0.0001}
+COLLECT 3793920 episodes 886
+COLLECT 3794944 episodes 887
+V5 POST UPDATE {"round": 1853, "steps": 3794944, "transfer_steps": 649216, "updates": 6319, "time": 1798305292.3820195, "elapsed": 4697.707, "fps": 138.2, "lr": 0.0001}
+COLLECT 3795968 episodes 890
+COLLECT 3796992 episodes 890
+V5 POST UPDATE {"round": 1854, "steps": 3796992, "transfer_steps": 651264, "updates": 6321, "time": 1798305307.3849595, "elapsed": 4712.71, "fps": 138.19, "lr": 0.0001}
+COLLECT 3798016 episodes 891
+COLLECT 3799040 episodes 893
+V5 POST UPDATE {"round": 1855, "steps": 3799040, "transfer_steps": 653312, "updates": 6323, "time": 1798305322.2667358, "elapsed": 4727.591, "fps": 138.19, "lr": 0.0001}
+COLLECT 3800064 episodes 894
+COLLECT 3801088 episodes 894
+V5 POST UPDATE {"round": 1856, "steps": 3801088, "transfer_steps": 655360, "updates": 6326, "time": 1798305337.8454502, "elapsed": 4743.17, "fps": 138.17, "lr": 0.0001, "sha256": "279372ed586119d70422dfaa80838fba733ba0d2309f801c6144f59b0131f528"}
+COLLECT 3802112 episodes 896
+COLLECT 3803136 episodes 899
+V5 POST UPDATE {"round": 1857, "steps": 3803136, "transfer_steps": 657408, "updates": 6329, "time": 1798305354.5820618, "elapsed": 4759.907, "fps": 138.11, "lr": 0.0001}
+COLLECT 3804160 episodes 899
+COLLECT 3805184 episodes 901
+V5 POST UPDATE {"round": 1858, "steps": 3805184, "transfer_steps": 659456, "updates": 6330, "time": 1798305368.230591, "elapsed": 4773.555, "fps": 138.15, "lr": 0.0001}
+COLLECT 3806208 episodes 902
+COLLECT 3807232 episodes 902
+V5 POST UPDATE {"round": 1859, "steps": 3807232, "transfer_steps": 661504, "updates": 6333, "time": 1798305383.3251467, "elapsed": 4788.65, "fps": 138.14, "lr": 0.0001}
+COLLECT 3808256 episodes 904
+COLLECT 3809280 episodes 907
+V5 POST UPDATE {"round": 1860, "steps": 3809280, "transfer_steps": 663552, "updates": 6334, "time": 1798305398.3641908, "elapsed": 4803.689, "fps": 138.13, "lr": 0.0001}
+COLLECT 3810304 episodes 908
+COLLECT 3811328 episodes 911
+V5 POST UPDATE {"round": 1861, "steps": 3811328, "transfer_steps": 665600, "updates": 6335, "time": 1798305412.641166, "elapsed": 4817.966, "fps": 138.15, "lr": 0.0001}
+COLLECT 3812352 episodes 911
+COLLECT 3813376 episodes 912
+V5 POST UPDATE {"round": 1862, "steps": 3813376, "transfer_steps": 667648, "updates": 6339, "time": 1798305428.567785, "elapsed": 4833.893, "fps": 138.12, "lr": 0.0001}
+COLLECT 3814400 episodes 913
+COLLECT 3815424 episodes 915
+V5 POST UPDATE {"round": 1863, "steps": 3815424, "transfer_steps": 669696, "updates": 6341, "time": 1798305444.1679075, "elapsed": 4849.493, "fps": 138.1, "lr": 0.0001}
+COLLECT 3816448 episodes 915
+COLLECT 3817472 episodes 919
+V5 POST UPDATE {"round": 1864, "steps": 3817472, "transfer_steps": 671744, "updates": 6342, "time": 1798305458.9985914, "elapsed": 4864.323, "fps": 138.1, "lr": 0.0001}
+COLLECT 3818496 episodes 919
+COLLECT 3819520 episodes 920
+V5 POST UPDATE {"round": 1865, "steps": 3819520, "transfer_steps": 673792, "updates": 6343, "time": 1798305473.0310144, "elapsed": 4878.356, "fps": 138.12, "lr": 0.0001}
+COLLECT 3820544 episodes 921
+COLLECT 3821568 episodes 922
+V5 POST UPDATE {"round": 1866, "steps": 3821568, "transfer_steps": 675840, "updates": 6344, "time": 1798305486.7446482, "elapsed": 4892.069, "fps": 138.15, "lr": 0.0001}
+COLLECT 3822592 episodes 923
+COLLECT 3823616 episodes 926
+V5 POST UPDATE {"round": 1867, "steps": 3823616, "transfer_steps": 677888, "updates": 6346, "time": 1798305501.540624, "elapsed": 4906.865, "fps": 138.15, "lr": 0.0001}
+COLLECT 3824640 episodes 927
+COLLECT 3825664 episodes 928
+V5 POST UPDATE {"round": 1868, "steps": 3825664, "transfer_steps": 679936, "updates": 6347, "time": 1798305515.8383572, "elapsed": 4921.163, "fps": 138.17, "lr": 0.0001}
+COLLECT 3826688 episodes 928
+COLLECT 3827712 episodes 929
+V5 POST UPDATE {"round": 1869, "steps": 3827712, "transfer_steps": 681984, "updates": 6348, "time": 1798305529.2644339, "elapsed": 4934.589, "fps": 138.2, "lr": 0.0001}
+COLLECT 3828736 episodes 931
+COLLECT 3829760 episodes 933
+V5 POST UPDATE {"round": 1870, "steps": 3829760, "transfer_steps": 684032, "updates": 6350, "time": 1798305544.7906797, "elapsed": 4950.115, "fps": 138.19, "lr": 0.0001}
+COLLECT 3830784 episodes 935
+COLLECT 3831808 episodes 936
+V5 POST UPDATE {"round": 1871, "steps": 3831808, "transfer_steps": 686080, "updates": 6354, "time": 1798305561.265187, "elapsed": 4966.59, "fps": 138.14, "lr": 0.0001}
+COLLECT 3832832 episodes 936
+COLLECT 3833856 episodes 938
+V5 POST UPDATE {"round": 1872, "steps": 3833856, "transfer_steps": 688128, "updates": 6356, "time": 1798305575.816131, "elapsed": 4981.141, "fps": 138.15, "lr": 0.0001, "sha256": "47aee611970c0681dbdee43603f15c1ea758624c533f7cc16a45da8c1876998c"}
+COLLECT 3834880 episodes 939
+COLLECT 3835904 episodes 940
+V5 POST UPDATE {"round": 1873, "steps": 3835904, "transfer_steps": 690176, "updates": 6357, "time": 1798305589.5732362, "elapsed": 4994.898, "fps": 138.18, "lr": 0.0001}
+COLLECT 3836928 episodes 943
+COLLECT 3837952 episodes 943
+V5 POST UPDATE {"round": 1874, "steps": 3837952, "transfer_steps": 692224, "updates": 6358, "time": 1798305603.6973417, "elapsed": 5009.022, "fps": 138.2, "lr": 0.0001}
+COLLECT 3838976 episodes 944
+COLLECT 3840000 episodes 946
+V5 POST UPDATE {"round": 1875, "steps": 3840000, "transfer_steps": 694272, "updates": 6359, "time": 1798305618.2652555, "elapsed": 5023.59, "fps": 138.2, "lr": 0.0001}
+COLLECT 3841024 episodes 947
+COLLECT 3842048 episodes 947
+V5 POST UPDATE {"round": 1876, "steps": 3842048, "transfer_steps": 696320, "updates": 6360, "time": 1798305631.7501194, "elapsed": 5037.075, "fps": 138.24, "lr": 0.0001}
+COLLECT 3843072 episodes 951
+COLLECT 3844096 episodes 951
+V5 POST UPDATE {"round": 1877, "steps": 3844096, "transfer_steps": 698368, "updates": 6362, "time": 1798305646.8586793, "elapsed": 5052.183, "fps": 138.23, "lr": 0.0001}
+COLLECT 3845120 episodes 952
+COLLECT 3846144 episodes 953
+V5 POST UPDATE {"round": 1878, "steps": 3846144, "transfer_steps": 700416, "updates": 6363, "time": 1798305660.7272792, "elapsed": 5066.052, "fps": 138.26, "lr": 0.0001}
+COLLECT 3847168 episodes 955
+COLLECT 3848192 episodes 955
+V5 POST UPDATE {"round": 1879, "steps": 3848192, "transfer_steps": 702464, "updates": 6364, "time": 1798305674.65978, "elapsed": 5079.985, "fps": 138.28, "lr": 0.0001}
+COLLECT 3849216 episodes 958
+COLLECT 3850240 episodes 959
+V5 POST UPDATE {"round": 1880, "steps": 3850240, "transfer_steps": 704512, "updates": 6365, "time": 1798305689.870052, "elapsed": 5095.195, "fps": 138.27, "lr": 0.0001}
+COLLECT 3851264 episodes 960
+COLLECT 3852288 episodes 960
+V5 POST UPDATE {"round": 1881, "steps": 3852288, "transfer_steps": 706560, "updates": 6369, "time": 1798305706.0568132, "elapsed": 5111.382, "fps": 138.23, "lr": 0.0001}
+COLLECT 3853312 episodes 962
+COLLECT 3854336 episodes 963
+V5 POST UPDATE {"round": 1882, "steps": 3854336, "transfer_steps": 708608, "updates": 6371, "time": 1798305721.5619764, "elapsed": 5126.887, "fps": 138.21, "lr": 0.0001}
+COLLECT 3855360 episodes 965
+COLLECT 3856384 episodes 967
+V5 POST UPDATE {"round": 1883, "steps": 3856384, "transfer_steps": 710656, "updates": 6372, "time": 1798305736.2586794, "elapsed": 5141.583, "fps": 138.22, "lr": 0.0001}
+COLLECT 3857408 episodes 968
+COLLECT 3858432 episodes 968
+V5 POST UPDATE {"round": 1884, "steps": 3858432, "transfer_steps": 712704, "updates": 6374, "time": 1798305751.1490242, "elapsed": 5156.474, "fps": 138.22, "lr": 0.0001}
+COLLECT 3859456 episodes 970
+COLLECT 3860480 episodes 971
+V5 POST UPDATE {"round": 1885, "steps": 3860480, "transfer_steps": 714752, "updates": 6375, "time": 1798305764.924193, "elapsed": 5170.249, "fps": 138.24, "lr": 0.0001}
+COLLECT 3861504 episodes 972
+COLLECT 3862528 episodes 975
+V5 POST UPDATE {"round": 1886, "steps": 3862528, "transfer_steps": 716800, "updates": 6377, "time": 1798305780.4634423, "elapsed": 5185.788, "fps": 138.22, "lr": 0.0001}
+COLLECT 3863552 episodes 975
+COLLECT 3864576 episodes 976
+V5 POST UPDATE {"round": 1887, "steps": 3864576, "transfer_steps": 718848, "updates": 6378, "time": 1798305794.5491884, "elapsed": 5199.874, "fps": 138.24, "lr": 0.0001}
+COLLECT 3865600 episodes 978
+COLLECT 3866624 episodes 979
+V5 POST UPDATE {"round": 1888, "steps": 3866624, "transfer_steps": 720896, "updates": 6379, "time": 1798305809.454649, "elapsed": 5214.779, "fps": 138.24, "lr": 0.0001, "sha256": "faca857efd33690168ace194c48c0ce795a3f0651615ae1fcaa3f532b15db834"}
+COLLECT 3867648 episodes 979
+COLLECT 3868672 episodes 983
+V5 POST UPDATE {"round": 1889, "steps": 3868672, "transfer_steps": 722944, "updates": 6381, "time": 1798305825.4607842, "elapsed": 5230.786, "fps": 138.21, "lr": 0.0001}
+COLLECT 3869696 episodes 984
+COLLECT 3870720 episodes 984
+V5 POST UPDATE {"round": 1890, "steps": 3870720, "transfer_steps": 724992, "updates": 6382, "time": 1798305839.3859906, "elapsed": 5244.711, "fps": 138.23, "lr": 0.0001}
+COLLECT 3871744 episodes 985
+COLLECT 3872768 episodes 987
+V5 POST UPDATE {"round": 1891, "steps": 3872768, "transfer_steps": 727040, "updates": 6383, "time": 1798305853.5955892, "elapsed": 5258.92, "fps": 138.25, "lr": 0.0001}
+COLLECT 3873792 episodes 987
+COLLECT 3874816 episodes 990
+V5 POST UPDATE {"round": 1892, "steps": 3874816, "transfer_steps": 729088, "updates": 6386, "time": 1798305869.5598907, "elapsed": 5274.885, "fps": 138.22, "lr": 0.0001}
+COLLECT 3875840 episodes 992
+COLLECT 3876864 episodes 992
+V5 POST UPDATE {"round": 1893, "steps": 3876864, "transfer_steps": 731136, "updates": 6388, "time": 1798305883.8799238, "elapsed": 5289.205, "fps": 138.23, "lr": 0.0001}
+COLLECT 3877888 episodes 992
+COLLECT 3878912 episodes 996
+V5 POST UPDATE {"round": 1894, "steps": 3878912, "transfer_steps": 733184, "updates": 6389, "time": 1798305898.2297008, "elapsed": 5303.554, "fps": 138.24, "lr": 0.0001}
+COLLECT 3879936 episodes 996
+COLLECT 3880960 episodes 998
+V5 POST UPDATE {"round": 1895, "steps": 3880960, "transfer_steps": 735232, "updates": 6390, "time": 1798305912.049578, "elapsed": 5317.374, "fps": 138.27, "lr": 0.0001}
+COLLECT 3881984 episodes 1000
+COLLECT 3883008 episodes 1000
+V5 POST UPDATE {"round": 1896, "steps": 3883008, "transfer_steps": 737280, "updates": 6391, "time": 1798305926.0917575, "elapsed": 5331.416, "fps": 138.29, "lr": 0.0001}
+COLLECT 3884032 episodes 1001
+COLLECT 3885056 episodes 1004
+V5 POST UPDATE {"round": 1897, "steps": 3885056, "transfer_steps": 739328, "updates": 6393, "time": 1798305941.823549, "elapsed": 5347.148, "fps": 138.27, "lr": 0.0001}
+COLLECT 3886080 episodes 1004
+COLLECT 3887104 episodes 1005
+V5 POST UPDATE {"round": 1898, "steps": 3887104, "transfer_steps": 741376, "updates": 6394, "time": 1798305955.29154, "elapsed": 5360.616, "fps": 138.3, "lr": 0.0001}
+COLLECT 3888128 episodes 1008
+COLLECT 3889152 episodes 1009
+V5 POST UPDATE {"round": 1899, "steps": 3889152, "transfer_steps": 743424, "updates": 6395, "time": 1798305969.675725, "elapsed": 5375.0, "fps": 138.31, "lr": 0.0001}
+COLLECT 3890176 episodes 1010
+COLLECT 3891200 episodes 1014
+V5 POST UPDATE {"round": 1900, "steps": 3891200, "transfer_steps": 745472, "updates": 6396, "time": 1798305984.3651214, "elapsed": 5389.69, "fps": 138.31, "lr": 0.0001}
+COLLECT 3892224 episodes 1014
+COLLECT 3893248 episodes 1014
+V5 POST UPDATE {"round": 1901, "steps": 3893248, "transfer_steps": 747520, "updates": 6397, "time": 1798305997.9444673, "elapsed": 5403.269, "fps": 138.35, "lr": 0.0001}
+COLLECT 3894272 episodes 1016
+COLLECT 3895296 episodes 1018
+V5 POST UPDATE {"round": 1902, "steps": 3895296, "transfer_steps": 749568, "updates": 6399, "time": 1798306012.879589, "elapsed": 5418.204, "fps": 138.34, "lr": 0.0001}
+COLLECT 3896320 episodes 1018
+COLLECT 3897344 episodes 1020
+V5 POST UPDATE {"round": 1903, "steps": 3897344, "transfer_steps": 751616, "updates": 6400, "time": 1798306026.8438466, "elapsed": 5432.169, "fps": 138.36, "lr": 0.0001}
+COLLECT 3898368 episodes 1022
+COLLECT 3899392 episodes 1023
+V5 POST UPDATE {"round": 1904, "steps": 3899392, "transfer_steps": 753664, "updates": 6401, "time": 1798306040.578333, "elapsed": 5445.903, "fps": 138.39, "lr": 0.0001, "sha256": "58cd4cb8ba4f78b40cd0f8595281988c50104014780d4c0dd8087b4f246ecd36"}
+COLLECT 3900416 episodes 1024
+COLLECT 3901440 episodes 1027
+V5 POST UPDATE {"round": 1905, "steps": 3901440, "transfer_steps": 755712, "updates": 6402, "time": 1798306055.5513391, "elapsed": 5460.876, "fps": 138.39, "lr": 0.0001}
+COLLECT 3902464 episodes 1027
+COLLECT 3903488 episodes 1028
+V5 POST UPDATE {"round": 1906, "steps": 3903488, "transfer_steps": 757760, "updates": 6403, "time": 1798306069.163511, "elapsed": 5474.488, "fps": 138.42, "lr": 0.0001}
+COLLECT 3904512 episodes 1030
+COLLECT 3905536 episodes 1031
+V5 POST UPDATE {"round": 1907, "steps": 3905536, "transfer_steps": 759808, "updates": 6404, "time": 1798306083.4469645, "elapsed": 5488.772, "fps": 138.43, "lr": 0.0001}
+COLLECT 3906560 episodes 1032
+COLLECT 3907584 episodes 1033
+V5 POST UPDATE {"round": 1908, "steps": 3907584, "transfer_steps": 761856, "updates": 6406, "time": 1798306097.7765663, "elapsed": 5503.101, "fps": 138.44, "lr": 0.0001}
+COLLECT 3908608 episodes 1035
+COLLECT 3909632 episodes 1036
+V5 POST UPDATE {"round": 1909, "steps": 3909632, "transfer_steps": 763904, "updates": 6408, "time": 1798306112.7027078, "elapsed": 5518.027, "fps": 138.44, "lr": 0.0001}
+COLLECT 3910656 episodes 1038
+COLLECT 3911680 episodes 1038
+V5 POST UPDATE {"round": 1910, "steps": 3911680, "transfer_steps": 765952, "updates": 6410, "time": 1798306126.9902186, "elapsed": 5532.315, "fps": 138.45, "lr": 0.0001}
+COLLECT 3912704 episodes 1040
+COLLECT 3913728 episodes 1042
+V5 POST UPDATE {"round": 1911, "steps": 3913728, "transfer_steps": 768000, "updates": 6411, "time": 1798306141.5986147, "elapsed": 5546.923, "fps": 138.46, "lr": 0.0001}
+COLLECT 3914752 episodes 1043
+COLLECT 3915776 episodes 1044
+V5 POST UPDATE {"round": 1912, "steps": 3915776, "transfer_steps": 770048, "updates": 6413, "time": 1798306156.3565397, "elapsed": 5561.681, "fps": 138.46, "lr": 0.0001}
+COLLECT 3916800 episodes 1047
+COLLECT 3917824 episodes 1047
+V5 POST UPDATE {"round": 1913, "steps": 3917824, "transfer_steps": 772096, "updates": 6414, "time": 1798306170.3966286, "elapsed": 5575.721, "fps": 138.47, "lr": 0.0001}
+COLLECT 3918848 episodes 1048
+COLLECT 3919872 episodes 1050
+V5 POST UPDATE {"round": 1914, "steps": 3919872, "transfer_steps": 774144, "updates": 6416, "time": 1798306185.3820405, "elapsed": 5590.707, "fps": 138.47, "lr": 0.0001}
+COLLECT 3920896 episodes 1051
+COLLECT 3921920 episodes 1052
+V5 POST UPDATE {"round": 1915, "steps": 3921920, "transfer_steps": 776192, "updates": 6418, "time": 1798306200.3044496, "elapsed": 5605.629, "fps": 138.47, "lr": 0.0001}
+COLLECT 3922944 episodes 1054
+COLLECT 3923968 episodes 1056
+V5 POST UPDATE {"round": 1916, "steps": 3923968, "transfer_steps": 778240, "updates": 6419, "time": 1798306214.9271958, "elapsed": 5620.252, "fps": 138.47, "lr": 0.0001}
+COLLECT 3924992 episodes 1057
+COLLECT 3926016 episodes 1058
+V5 POST UPDATE {"round": 1917, "steps": 3926016, "transfer_steps": 780288, "updates": 6420, "time": 1798306229.193648, "elapsed": 5634.518, "fps": 138.48, "lr": 0.0001}
+COLLECT 3927040 episodes 1059
+COLLECT 3928064 episodes 1059
+V5 POST UPDATE {"round": 1918, "steps": 3928064, "transfer_steps": 782336, "updates": 6423, "time": 1798306244.1879938, "elapsed": 5649.513, "fps": 138.48, "lr": 0.0001}
+COLLECT 3929088 episodes 1061
+COLLECT 3930112 episodes 1063
+V5 POST UPDATE {"round": 1919, "steps": 3930112, "transfer_steps": 784384, "updates": 6425, "time": 1798306259.2082462, "elapsed": 5664.533, "fps": 138.47, "lr": 0.0001}
+COLLECT 3931136 episodes 1065
+COLLECT 3932160 episodes 1066
+V5 POST UPDATE {"round": 1920, "steps": 3932160, "transfer_steps": 786432, "updates": 6427, "time": 1798306274.058665, "elapsed": 5679.383, "fps": 138.47, "lr": 0.0001, "sha256": "0dfab460ba422435508af5aa5f24c7c52f6e6d004777e1077260218c9624a632"}
+COLLECT 3933184 episodes 1068
+COLLECT 3934208 episodes 1069
+V5 POST UPDATE {"round": 1921, "steps": 3934208, "transfer_steps": 788480, "updates": 6429, "time": 1798306288.8872454, "elapsed": 5694.212, "fps": 138.47, "lr": 0.0001}
+COLLECT 3935232 episodes 1070
+COLLECT 3936256 episodes 1072
+V5 POST UPDATE {"round": 1922, "steps": 3936256, "transfer_steps": 790528, "updates": 6431, "time": 1798306304.0027788, "elapsed": 5709.328, "fps": 138.46, "lr": 0.0001}
+COLLECT 3937280 episodes 1072
+COLLECT 3938304 episodes 1073
+V5 POST UPDATE {"round": 1923, "steps": 3938304, "transfer_steps": 792576, "updates": 6432, "time": 1798306317.6371248, "elapsed": 5722.962, "fps": 138.49, "lr": 0.0001}
+COLLECT 3939328 episodes 1075
+COLLECT 3940352 episodes 1078
+V5 POST UPDATE {"round": 1924, "steps": 3940352, "transfer_steps": 794624, "updates": 6433, "time": 1798306331.9226124, "elapsed": 5737.247, "fps": 138.5, "lr": 0.0001}
+COLLECT 3941376 episodes 1079
+COLLECT 3942400 episodes 1080
+V5 POST UPDATE {"round": 1925, "steps": 3942400, "transfer_steps": 796672, "updates": 6435, "time": 1798306346.5001786, "elapsed": 5751.825, "fps": 138.51, "lr": 0.0001}
+COLLECT 3943424 episodes 1080
+COLLECT 3944448 episodes 1082
+V5 POST UPDATE {"round": 1926, "steps": 3944448, "transfer_steps": 798720, "updates": 6437, "time": 1798306361.937586, "elapsed": 5767.262, "fps": 138.49, "lr": 0.0001}
+COLLECT 3945472 episodes 1083
+COLLECT 3946496 episodes 1085
+V5 POST UPDATE {"round": 1927, "steps": 3946496, "transfer_steps": 800768, "updates": 6439, "time": 1798306376.681907, "elapsed": 5782.007, "fps": 138.49, "lr": 0.0001}
+COLLECT 3947520 episodes 1087
+COLLECT 3948544 episodes 1088
+V5 POST UPDATE {"round": 1928, "steps": 3948544, "transfer_steps": 802816, "updates": 6440, "time": 1798306391.2964282, "elapsed": 5796.621, "fps": 138.5, "lr": 0.0001}
+COLLECT 3949568 episodes 1088
+COLLECT 3950592 episodes 1089
+V5 POST UPDATE {"round": 1929, "steps": 3950592, "transfer_steps": 804864, "updates": 6442, "time": 1798306405.8456926, "elapsed": 5811.17, "fps": 138.5, "lr": 0.0001}
+COLLECT 3951616 episodes 1091
+COLLECT 3952640 episodes 1092
+V5 POST UPDATE {"round": 1930, "steps": 3952640, "transfer_steps": 806912, "updates": 6445, "time": 1798306421.3176355, "elapsed": 5826.642, "fps": 138.49, "lr": 0.0001}
+COLLECT 3953664 episodes 1094
+COLLECT 3954688 episodes 1096
+V5 POST UPDATE {"round": 1931, "steps": 3954688, "transfer_steps": 808960, "updates": 6448, "time": 1798306437.4624906, "elapsed": 5842.787, "fps": 138.45, "lr": 0.0001}
+COLLECT 3955712 episodes 1096
+COLLECT 3956736 episodes 1097
+V5 POST UPDATE {"round": 1932, "steps": 3956736, "transfer_steps": 811008, "updates": 6449, "time": 1798306451.292605, "elapsed": 5856.617, "fps": 138.48, "lr": 0.0001}
+COLLECT 3957760 episodes 1099
+COLLECT 3958784 episodes 1100
+V5 POST UPDATE {"round": 1933, "steps": 3958784, "transfer_steps": 813056, "updates": 6452, "time": 1798306467.1248517, "elapsed": 5872.45, "fps": 138.45, "lr": 0.0001}
+COLLECT 3959808 episodes 1102
+COLLECT 3960832 episodes 1103
+V5 POST UPDATE {"round": 1934, "steps": 3960832, "transfer_steps": 815104, "updates": 6454, "time": 1798306481.9168112, "elapsed": 5887.242, "fps": 138.45, "lr": 0.0001}
+COLLECT 3961856 episodes 1104
+COLLECT 3962880 episodes 1104
+V5 POST UPDATE {"round": 1935, "steps": 3962880, "transfer_steps": 817152, "updates": 6456, "time": 1798306496.5109875, "elapsed": 5901.836, "fps": 138.46, "lr": 0.0001}
+COLLECT 3963904 episodes 1106
+COLLECT 3964928 episodes 1107
+V5 POST UPDATE {"round": 1936, "steps": 3964928, "transfer_steps": 819200, "updates": 6457, "time": 1798306510.377421, "elapsed": 5915.702, "fps": 138.48, "lr": 0.0001, "sha256": "892e993a51589d8410687e388a9a12811b668010cf71df1f9ca6659b07043914"}
+COLLECT 3965952 episodes 1110
+COLLECT 3966976 episodes 1111
+V5 POST UPDATE {"round": 1937, "steps": 3966976, "transfer_steps": 821248, "updates": 6458, "time": 1798306524.5112355, "elapsed": 5929.836, "fps": 138.49, "lr": 0.0001}
+COLLECT 3968000 episodes 1112
+COLLECT 3969024 episodes 1112
+V5 POST UPDATE {"round": 1938, "steps": 3969024, "transfer_steps": 823296, "updates": 6459, "time": 1798306538.1949954, "elapsed": 5943.52, "fps": 138.52, "lr": 0.0001}
+COLLECT 3970048 episodes 1114
+COLLECT 3971072 episodes 1115
+V5 POST UPDATE {"round": 1939, "steps": 3971072, "transfer_steps": 825344, "updates": 6460, "time": 1798306552.7444599, "elapsed": 5958.069, "fps": 138.53, "lr": 0.0001}
+COLLECT 3972096 episodes 1117
+COLLECT 3973120 episodes 1119
+V5 POST UPDATE {"round": 1940, "steps": 3973120, "transfer_steps": 827392, "updates": 6462, "time": 1798306567.5815816, "elapsed": 5972.906, "fps": 138.52, "lr": 0.0001}
+COLLECT 3974144 episodes 1120
+COLLECT 3975168 episodes 1120
+V5 POST UPDATE {"round": 1941, "steps": 3975168, "transfer_steps": 829440, "updates": 6463, "time": 1798306581.5376835, "elapsed": 5986.862, "fps": 138.54, "lr": 0.0001}
+COLLECT 3976192 episodes 1121
+COLLECT 3977216 episodes 1124
+V5 POST UPDATE {"round": 1942, "steps": 3977216, "transfer_steps": 831488, "updates": 6465, "time": 1798306597.3825667, "elapsed": 6002.707, "fps": 138.52, "lr": 0.0001}
+COLLECT 3978240 episodes 1125
+COLLECT 3979264 episodes 1126
+V5 POST UPDATE {"round": 1943, "steps": 3979264, "transfer_steps": 833536, "updates": 6467, "time": 1798306612.5190804, "elapsed": 6017.844, "fps": 138.51, "lr": 0.0001}
+COLLECT 3980288 episodes 1129
+COLLECT 3981312 episodes 1130
+V5 POST UPDATE {"round": 1944, "steps": 3981312, "transfer_steps": 835584, "updates": 6469, "time": 1798306628.384107, "elapsed": 6033.709, "fps": 138.49, "lr": 0.0001}
+COLLECT 3982336 episodes 1131
+COLLECT 3983360 episodes 1133
+V5 POST UPDATE {"round": 1945, "steps": 3983360, "transfer_steps": 837632, "updates": 6470, "time": 1798306642.4962764, "elapsed": 6047.821, "fps": 138.5, "lr": 0.0001}
+COLLECT 3984384 episodes 1134
+COLLECT 3985408 episodes 1135
+V5 POST UPDATE {"round": 1946, "steps": 3985408, "transfer_steps": 839680, "updates": 6471, "time": 1798306656.4410112, "elapsed": 6061.766, "fps": 138.52, "lr": 0.0001}
+COLLECT 3986432 episodes 1138
+COLLECT 3987456 episodes 1139
+V5 POST UPDATE {"round": 1947, "steps": 3987456, "transfer_steps": 841728, "updates": 6472, "time": 1798306670.8086329, "elapsed": 6076.133, "fps": 138.53, "lr": 0.0001}
+COLLECT 3988480 episodes 1139
+COLLECT 3989504 episodes 1141
+V5 POST UPDATE {"round": 1948, "steps": 3989504, "transfer_steps": 843776, "updates": 6473, "time": 1798306684.5709205, "elapsed": 6089.896, "fps": 138.55, "lr": 0.0001}
+COLLECT 3990528 episodes 1143
+COLLECT 3991552 episodes 1144
+V5 POST UPDATE {"round": 1949, "steps": 3991552, "transfer_steps": 845824, "updates": 6474, "time": 1798306698.685268, "elapsed": 6104.01, "fps": 138.57, "lr": 0.0001}
+COLLECT 3992576 episodes 1147
+COLLECT 3993600 episodes 1147
+V5 POST UPDATE {"round": 1950, "steps": 3993600, "transfer_steps": 847872, "updates": 6476, "time": 1798306713.8176067, "elapsed": 6119.142, "fps": 138.56, "lr": 0.0001}
+COLLECT 3994624 episodes 1147
+COLLECT 3995648 episodes 1149
+V5 POST UPDATE {"round": 1951, "steps": 3995648, "transfer_steps": 849920, "updates": 6478, "time": 1798306728.4216607, "elapsed": 6133.746, "fps": 138.56, "lr": 0.0001}
+COLLECT 3996672 episodes 1152
+COLLECT 3997696 episodes 1154
+V5 POST UPDATE {"round": 1952, "steps": 3997696, "transfer_steps": 851968, "updates": 6479, "time": 1798306743.1771243, "elapsed": 6148.502, "fps": 138.57, "lr": 0.0001, "sha256": "3aeddeea7da7430375cdb119268338ef04d876be00e6ffb2129537408ef95aec"}
+COLLECT 3998720 episodes 1155
+COLLECT 3999744 episodes 1156
+V5 POST UPDATE {"round": 1953, "steps": 3999744, "transfer_steps": 854016, "updates": 6480, "time": 1798306757.4573462, "elapsed": 6162.782, "fps": 138.58, "lr": 0.0001}
+COLLECT 4000768 episodes 1156
+COLLECT 4001792 episodes 1157
+V5 POST UPDATE {"round": 1954, "steps": 4001792, "transfer_steps": 856064, "updates": 6481, "time": 1798306771.385083, "elapsed": 6176.71, "fps": 138.6, "lr": 0.0001}
+COLLECT 4002816 episodes 1159
+COLLECT 4003840 episodes 1162
+V5 POST UPDATE {"round": 1955, "steps": 4003840, "transfer_steps": 858112, "updates": 6483, "time": 1798306786.7403061, "elapsed": 6192.065, "fps": 138.58, "lr": 0.0001}
+COLLECT 4004864 episodes 1162
+COLLECT 4005888 episodes 1164
+V5 POST UPDATE {"round": 1956, "steps": 4005888, "transfer_steps": 860160, "updates": 6485, "time": 1798306801.306334, "elapsed": 6206.631, "fps": 138.59, "lr": 0.0001}
+COLLECT 4006912 episodes 1164
+COLLECT 4007936 episodes 1165
+V5 POST UPDATE {"round": 1957, "steps": 4007936, "transfer_steps": 862208, "updates": 6487, "time": 1798306815.6072614, "elapsed": 6220.932, "fps": 138.6, "lr": 0.0001}
+COLLECT 4008960 episodes 1166
+COLLECT 4009984 episodes 1171
+V5 POST UPDATE {"round": 1958, "steps": 4009984, "transfer_steps": 864256, "updates": 6488, "time": 1798306831.0659611, "elapsed": 6236.391, "fps": 138.58, "lr": 0.0001}
+COLLECT 4011008 episodes 1171
+COLLECT 4012032 episodes 1172
+V5 POST UPDATE {"round": 1959, "steps": 4012032, "transfer_steps": 866304, "updates": 6489, "time": 1798306845.067079, "elapsed": 6250.392, "fps": 138.6, "lr": 0.0001}
+COLLECT 4013056 episodes 1172
+COLLECT 4014080 episodes 1173
+V5 POST UPDATE {"round": 1960, "steps": 4014080, "transfer_steps": 868352, "updates": 6490, "time": 1798306858.7427197, "elapsed": 6264.067, "fps": 138.62, "lr": 0.0001}
+COLLECT 4015104 episodes 1175
+COLLECT 4016128 episodes 1178
+V5 POST UPDATE {"round": 1961, "steps": 4016128, "transfer_steps": 870400, "updates": 6491, "time": 1798306873.117385, "elapsed": 6278.442, "fps": 138.63, "lr": 0.0001}
+COLLECT 4017152 episodes 1179
+COLLECT 4018176 episodes 1180
+V5 POST UPDATE {"round": 1962, "steps": 4018176, "transfer_steps": 872448, "updates": 6492, "time": 1798306886.786004, "elapsed": 6292.111, "fps": 138.66, "lr": 0.0001}
+COLLECT 4019200 episodes 1180
+COLLECT 4020224 episodes 1182
+V5 POST UPDATE {"round": 1963, "steps": 4020224, "transfer_steps": 874496, "updates": 6493, "time": 1798306900.5775325, "elapsed": 6305.902, "fps": 138.68, "lr": 0.0001}
+COLLECT 4021248 episodes 1183
+COLLECT 4022272 episodes 1187
+V5 POST UPDATE {"round": 1964, "steps": 4022272, "transfer_steps": 876544, "updates": 6494, "time": 1798306914.7997544, "elapsed": 6320.124, "fps": 138.69, "lr": 0.0001}
+COLLECT 4023296 episodes 1190
+COLLECT 4024320 episodes 1190
+V5 POST UPDATE {"round": 1965, "steps": 4024320, "transfer_steps": 878592, "updates": 6495, "time": 1798306928.4582973, "elapsed": 6333.783, "fps": 138.72, "lr": 0.0001}
+COLLECT 4025344 episodes 1191
+COLLECT 4026368 episodes 1191
+V5 POST UPDATE {"round": 1966, "steps": 4026368, "transfer_steps": 880640, "updates": 6496, "time": 1798306942.098306, "elapsed": 6347.423, "fps": 138.74, "lr": 0.0001}
+COLLECT 4027392 episodes 1193
+COLLECT 4028416 episodes 1196
+V5 POST UPDATE {"round": 1967, "steps": 4028416, "transfer_steps": 882688, "updates": 6497, "time": 1798306956.4724333, "elapsed": 6361.797, "fps": 138.75, "lr": 0.0001}
+COLLECT 4029440 episodes 1198
+COLLECT 4030464 episodes 1198
+V5 POST UPDATE {"round": 1968, "steps": 4030464, "transfer_steps": 884736, "updates": 6498, "time": 1798306970.322166, "elapsed": 6375.647, "fps": 138.77, "lr": 0.0001, "sha256": "e58f4c210052d6e1244fa5226e24e36e5114fd825fc92510be83b5f8eb3c09ac"}
+COLLECT 4031488 episodes 1201
+COLLECT 4032512 episodes 1204
+V5 POST UPDATE {"round": 1969, "steps": 4032512, "transfer_steps": 886784, "updates": 6499, "time": 1798306985.2040968, "elapsed": 6390.529, "fps": 138.77, "lr": 0.0001}
+COLLECT 4033536 episodes 1206
+COLLECT 4034560 episodes 1209
+V5 POST UPDATE {"round": 1970, "steps": 4034560, "transfer_steps": 888832, "updates": 6500, "time": 1798306999.7487798, "elapsed": 6405.074, "fps": 138.77, "lr": 0.0001}
+COLLECT 4035584 episodes 1212
+COLLECT 4036608 episodes 1216
+V5 POST UPDATE {"round": 1971, "steps": 4036608, "transfer_steps": 890880, "updates": 6501, "time": 1798307014.749702, "elapsed": 6420.074, "fps": 138.76, "lr": 0.0001}
+COLLECT 4037632 episodes 1218
+COLLECT 4038656 episodes 1218
+V5 POST UPDATE {"round": 1972, "steps": 4038656, "transfer_steps": 892928, "updates": 6502, "time": 1798307028.592098, "elapsed": 6433.917, "fps": 138.78, "lr": 0.0001}
+COLLECT 4039680 episodes 1221
+COLLECT 4040704 episodes 1227
+V5 POST UPDATE {"round": 1973, "steps": 4040704, "transfer_steps": 894976, "updates": 6503, "time": 1798307044.0184278, "elapsed": 6449.343, "fps": 138.77, "lr": 0.0001}
+COLLECT 4041728 episodes 1230
+COLLECT 4042752 episodes 1234
+V5 POST UPDATE {"round": 1974, "steps": 4042752, "transfer_steps": 897024, "updates": 6504, "time": 1798307059.3209224, "elapsed": 6464.646, "fps": 138.76, "lr": 0.0001}
+COLLECT 4043776 episodes 1235
+COLLECT 4044800 episodes 1239
+V5 POST UPDATE {"round": 1975, "steps": 4044800, "transfer_steps": 899072, "updates": 6505, "time": 1798307073.6015935, "elapsed": 6478.926, "fps": 138.77, "lr": 0.0001}
+COLLECT 4045824 episodes 1239
+COLLECT 4046848 episodes 1242
+V5 POST UPDATE {"round": 1976, "steps": 4046848, "transfer_steps": 901120, "updates": 6506, "time": 1798307088.027627, "elapsed": 6493.352, "fps": 138.78, "lr": 0.0001}
+COLLECT 4047872 episodes 1242
+COLLECT 4048896 episodes 1245
+V5 POST UPDATE {"round": 1977, "steps": 4048896, "transfer_steps": 903168, "updates": 6507, "time": 1798307101.9619918, "elapsed": 6507.287, "fps": 138.79, "lr": 0.0001}
+COLLECT 4049920 episodes 1250
+COLLECT 4050944 episodes 1254
+V5 POST UPDATE {"round": 1978, "steps": 4050944, "transfer_steps": 905216, "updates": 6508, "time": 1798307117.2234461, "elapsed": 6522.548, "fps": 138.78, "lr": 0.0001}
+COLLECT 4051968 episodes 1256
+COLLECT 4052992 episodes 1258
+V5 POST UPDATE {"round": 1979, "steps": 4052992, "transfer_steps": 907264, "updates": 6509, "time": 1798307131.366384, "elapsed": 6536.691, "fps": 138.8, "lr": 0.0001}
+COLLECT 4054016 episodes 1262
+COLLECT 4055040 episodes 1268
+V5 POST UPDATE {"round": 1980, "steps": 4055040, "transfer_steps": 909312, "updates": 6510, "time": 1798307146.3743978, "elapsed": 6551.699, "fps": 138.79, "lr": 0.0001}
+COLLECT 4056064 episodes 1272
+COLLECT 4057088 episodes 1273
+V5 POST UPDATE {"round": 1981, "steps": 4057088, "transfer_steps": 911360, "updates": 6511, "time": 1798307161.3308184, "elapsed": 6566.656, "fps": 138.79, "lr": 0.0001}
+COLLECT 4058112 episodes 1276
+COLLECT 4059136 episodes 1277
+V5 POST UPDATE {"round": 1982, "steps": 4059136, "transfer_steps": 913408, "updates": 6512, "time": 1798307175.639342, "elapsed": 6580.964, "fps": 138.8, "lr": 0.0001}
+COLLECT 4060160 episodes 1278
+COLLECT 4061184 episodes 1279
+V5 POST UPDATE {"round": 1983, "steps": 4061184, "transfer_steps": 915456, "updates": 6513, "time": 1798307189.157501, "elapsed": 6594.482, "fps": 138.82, "lr": 0.0001}
+COLLECT 4062208 episodes 1287
+COLLECT 4063232 episodes 1288
+V5 POST UPDATE {"round": 1984, "steps": 4063232, "transfer_steps": 917504, "updates": 6514, "time": 1798307204.652573, "elapsed": 6609.977, "fps": 138.81, "lr": 0.0001, "sha256": "1c8375ac47abf18696301201212696d81cf94e4fb6d2ea10f7fa9523c1f98844"}
+COLLECT 4064256 episodes 1291
+COLLECT 4065280 episodes 1292
+V5 POST UPDATE {"round": 1985, "steps": 4065280, "transfer_steps": 919552, "updates": 6515, "time": 1798307219.5794733, "elapsed": 6624.904, "fps": 138.8, "lr": 0.0001}
+COLLECT 4066304 episodes 1295
+COLLECT 4067328 episodes 1299
+V5 POST UPDATE {"round": 1986, "steps": 4067328, "transfer_steps": 921600, "updates": 6516, "time": 1798307235.1255796, "elapsed": 6640.45, "fps": 138.79, "lr": 0.0001}
+COLLECT 4068352 episodes 1303
+COLLECT 4069376 episodes 1305
+V5 POST UPDATE {"round": 1987, "steps": 4069376, "transfer_steps": 923648, "updates": 6517, "time": 1798307249.6553915, "elapsed": 6654.98, "fps": 138.79, "lr": 0.0001}
+COLLECT 4070400 episodes 1308
+COLLECT 4071424 episodes 1312
+V5 POST UPDATE {"round": 1988, "steps": 4071424, "transfer_steps": 925696, "updates": 6518, "time": 1798307264.572067, "elapsed": 6669.897, "fps": 138.79, "lr": 0.0001}
+COLLECT 4072448 episodes 1315
+COLLECT 4073472 episodes 1321
+V5 POST UPDATE {"round": 1989, "steps": 4073472, "transfer_steps": 927744, "updates": 6519, "time": 1798307279.7668703, "elapsed": 6685.092, "fps": 138.78, "lr": 0.0001}
+COLLECT 4074496 episodes 1326
+COLLECT 4075520 episodes 1331
+V5 POST UPDATE {"round": 1990, "steps": 4075520, "transfer_steps": 929792, "updates": 6520, "time": 1798307295.0960212, "elapsed": 6700.421, "fps": 138.77, "lr": 0.0001}
+COLLECT 4076544 episodes 1335
+COLLECT 4077568 episodes 1339
+V5 POST UPDATE {"round": 1991, "steps": 4077568, "transfer_steps": 931840, "updates": 6521, "time": 1798307310.1587799, "elapsed": 6715.484, "fps": 138.76, "lr": 0.0001}
+COLLECT 4078592 episodes 1342
+COLLECT 4079616 episodes 1344
+V5 POST UPDATE {"round": 1992, "steps": 4079616, "transfer_steps": 933888, "updates": 6522, "time": 1798307324.6803002, "elapsed": 6730.005, "fps": 138.76, "lr": 0.0001}
+COLLECT 4080640 episodes 1350
+COLLECT 4081664 episodes 1354
+V5 POST UPDATE {"round": 1993, "steps": 4081664, "transfer_steps": 935936, "updates": 6523, "time": 1798307340.1187305, "elapsed": 6745.443, "fps": 138.75, "lr": 0.0001}
+COLLECT 4082688 episodes 1357
+COLLECT 4083712 episodes 1363
+V5 POST UPDATE {"round": 1994, "steps": 4083712, "transfer_steps": 937984, "updates": 6524, "time": 1798307356.062451, "elapsed": 6761.387, "fps": 138.73, "lr": 0.0001}
+COLLECT 4084736 episodes 1368
+COLLECT 4085760 episodes 1371
+V5 POST UPDATE {"round": 1995, "steps": 4085760, "transfer_steps": 940032, "updates": 6525, "time": 1798307370.9366906, "elapsed": 6776.261, "fps": 138.72, "lr": 0.0001}
+COLLECT 4086784 episodes 1377
+COLLECT 4087808 episodes 1381
+V5 POST UPDATE {"round": 1996, "steps": 4087808, "transfer_steps": 942080, "updates": 6526, "time": 1798307386.5817347, "elapsed": 6791.906, "fps": 138.71, "lr": 0.0001}
+COLLECT 4088832 episodes 1384
+COLLECT 4089856 episodes 1389
+V5 POST UPDATE {"round": 1997, "steps": 4089856, "transfer_steps": 944128, "updates": 6527, "time": 1798307402.11842, "elapsed": 6807.443, "fps": 138.69, "lr": 0.0001}
+COLLECT 4090880 episodes 1395
+COLLECT 4091904 episodes 1400
+V5 POST UPDATE {"round": 1998, "steps": 4091904, "transfer_steps": 946176, "updates": 6528, "time": 1798307418.2757852, "elapsed": 6823.601, "fps": 138.66, "lr": 0.0001}
+COLLECT 4092928 episodes 1407
+COLLECT 4093952 episodes 1415
+V5 POST UPDATE {"round": 1999, "steps": 4093952, "transfer_steps": 948224, "updates": 6529, "time": 1798307434.5946527, "elapsed": 6839.919, "fps": 138.63, "lr": 0.0001}
+COLLECT 4094976 episodes 1422
+COLLECT 4096000 episodes 1431
+V5 POST UPDATE {"round": 2000, "steps": 4096000, "transfer_steps": 950272, "updates": 6531, "time": 1798307453.0686324, "elapsed": 6858.393, "fps": 138.56, "lr": 0.0001, "sha256": "e18f20116b16b62d67f86adfc8971b23bdcd0448c68adaea76dcb93dc8acf811"}
+COLLECT 4097024 episodes 1435
+COLLECT 4098048 episodes 1441
+V5 POST UPDATE {"round": 2001, "steps": 4098048, "transfer_steps": 952320, "updates": 6533, "time": 1798307469.7084324, "elapsed": 6875.033, "fps": 138.52, "lr": 0.0001}
+COLLECT 4099072 episodes 1448
+COLLECT 4100096 episodes 1454
+V5 POST UPDATE {"round": 2002, "steps": 4100096, "transfer_steps": 954368, "updates": 6534, "time": 1798307485.8601832, "elapsed": 6891.185, "fps": 138.49, "lr": 0.0001}
+COLLECT 4101120 episodes 1458
+COLLECT 4102144 episodes 1462
+V5 POST UPDATE {"round": 2003, "steps": 4102144, "transfer_steps": 956416, "updates": 6536, "time": 1798307502.268185, "elapsed": 6907.593, "fps": 138.46, "lr": 0.0001}
+COLLECT 4103168 episodes 1466
+COLLECT 4104192 episodes 1469
+V5 POST UPDATE {"round": 2004, "steps": 4104192, "transfer_steps": 958464, "updates": 6537, "time": 1798307517.8000333, "elapsed": 6923.125, "fps": 138.44, "lr": 0.0001}
+COLLECT 4105216 episodes 1473
+COLLECT 4106240 episodes 1481
+V5 POST UPDATE {"round": 2005, "steps": 4106240, "transfer_steps": 960512, "updates": 6538, "time": 1798307533.9938228, "elapsed": 6939.319, "fps": 138.42, "lr": 0.0001}
+COLLECT 4107264 episodes 1484
+COLLECT 4108288 episodes 1489
+V5 POST UPDATE {"round": 2006, "steps": 4108288, "transfer_steps": 962560, "updates": 6539, "time": 1798307548.8884017, "elapsed": 6954.213, "fps": 138.41, "lr": 0.0001}
+COLLECT 4109312 episodes 1491
+COLLECT 4110336 episodes 1494
+V5 POST UPDATE {"round": 2007, "steps": 4110336, "transfer_steps": 964608, "updates": 6540, "time": 1798307563.170795, "elapsed": 6968.496, "fps": 138.42, "lr": 0.0001}
+COLLECT 4111360 episodes 1495
+COLLECT 4112384 episodes 1497
+V5 POST UPDATE {"round": 2008, "steps": 4112384, "transfer_steps": 966656, "updates": 6542, "time": 1798307577.8297482, "elapsed": 6983.154, "fps": 138.43, "lr": 0.0001}
+COLLECT 4113408 episodes 1499
+COLLECT 4114432 episodes 1501
+V5 POST UPDATE {"round": 2009, "steps": 4114432, "transfer_steps": 968704, "updates": 6543, "time": 1798307592.6234221, "elapsed": 6997.948, "fps": 138.43, "lr": 0.0001}
+COLLECT 4115456 episodes 1504
+COLLECT 4116480 episodes 1506
+V5 POST UPDATE {"round": 2010, "steps": 4116480, "transfer_steps": 970752, "updates": 6544, "time": 1798307607.7248383, "elapsed": 7013.05, "fps": 138.42, "lr": 0.0001}
+COLLECT 4117504 episodes 1506
+COLLECT 4118528 episodes 1507
+V5 POST UPDATE {"round": 2011, "steps": 4118528, "transfer_steps": 972800, "updates": 6545, "time": 1798307621.7010906, "elapsed": 7027.026, "fps": 138.44, "lr": 0.0001}
+COLLECT 4119552 episodes 1511
+COLLECT 4120576 episodes 1513
+V5 POST UPDATE {"round": 2012, "steps": 4120576, "transfer_steps": 974848, "updates": 6546, "time": 1798307636.5685415, "elapsed": 7041.893, "fps": 138.44, "lr": 0.0001}
+COLLECT 4121600 episodes 1515
+COLLECT 4122624 episodes 1518
+V5 POST UPDATE {"round": 2013, "steps": 4122624, "transfer_steps": 976896, "updates": 6547, "time": 1798307651.2185557, "elapsed": 7056.543, "fps": 138.44, "lr": 0.0001}
+COLLECT 4123648 episodes 1520
+COLLECT 4124672 episodes 1523
+V5 POST UPDATE {"round": 2014, "steps": 4124672, "transfer_steps": 978944, "updates": 6548, "time": 1798307665.5480108, "elapsed": 7070.873, "fps": 138.45, "lr": 0.0001}
+COLLECT 4125696 episodes 1527
+COLLECT 4126720 episodes 1529
+V5 POST UPDATE {"round": 2015, "steps": 4126720, "transfer_steps": 980992, "updates": 6549, "time": 1798307680.604715, "elapsed": 7085.929, "fps": 138.44, "lr": 0.0001}
+COLLECT 4127744 episodes 1531
+COLLECT 4128768 episodes 1533
+V5 POST UPDATE {"round": 2016, "steps": 4128768, "transfer_steps": 983040, "updates": 6551, "time": 1798307696.186572, "elapsed": 7101.511, "fps": 138.43, "lr": 0.0001, "sha256": "6cbe4b88b58f364a4a52704088266c559c273f5d8b83568551896bca78b9dc33"}
+COLLECT 4129792 episodes 1539
+COLLECT 4130816 episodes 1541
+V5 POST UPDATE {"round": 2017, "steps": 4130816, "transfer_steps": 985088, "updates": 6552, "time": 1798307711.2275853, "elapsed": 7116.552, "fps": 138.42, "lr": 0.0001}
+COLLECT 4131840 episodes 1544
+COLLECT 4132864 episodes 1548
+V5 POST UPDATE {"round": 2018, "steps": 4132864, "transfer_steps": 987136, "updates": 6554, "time": 1798307727.6226263, "elapsed": 7132.947, "fps": 138.39, "lr": 0.0001}
+COLLECT 4133888 episodes 1552
+COLLECT 4134912 episodes 1553
+V5 POST UPDATE {"round": 2019, "steps": 4134912, "transfer_steps": 989184, "updates": 6555, "time": 1798307742.0955539, "elapsed": 7147.42, "fps": 138.4, "lr": 0.0001}
+COLLECT 4135936 episodes 1556
+COLLECT 4136960 episodes 1560
+V5 POST UPDATE {"round": 2020, "steps": 4136960, "transfer_steps": 991232, "updates": 6557, "time": 1798307757.8869636, "elapsed": 7163.212, "fps": 138.38, "lr": 0.0001}
+COLLECT 4137984 episodes 1563
+COLLECT 4139008 episodes 1566
+V5 POST UPDATE {"round": 2021, "steps": 4139008, "transfer_steps": 993280, "updates": 6558, "time": 1798307773.2671838, "elapsed": 7178.592, "fps": 138.37, "lr": 0.0001}
+COLLECT 4140032 episodes 1567
+COLLECT 4141056 episodes 1569
+V5 POST UPDATE {"round": 2022, "steps": 4141056, "transfer_steps": 995328, "updates": 6559, "time": 1798307787.248932, "elapsed": 7192.574, "fps": 138.38, "lr": 0.0001}
+COLLECT 4142080 episodes 1572
+COLLECT 4143104 episodes 1576
+V5 POST UPDATE {"round": 2023, "steps": 4143104, "transfer_steps": 997376, "updates": 6560, "time": 1798307801.6734676, "elapsed": 7206.998, "fps": 138.39, "lr": 0.0001}
+COLLECT 4144128 episodes 1578
+COLLECT 4145152 episodes 1580
+V5 POST UPDATE {"round": 2024, "steps": 4145152, "transfer_steps": 999424, "updates": 6561, "time": 1798307815.9375665, "elapsed": 7221.262, "fps": 138.4, "lr": 0.0001}
+COLLECT 4146176 episodes 1583
+COLLECT 4147200 episodes 1584
+V5 POST UPDATE {"round": 2025, "steps": 4147200, "transfer_steps": 1001472, "updates": 6562, "time": 1798307830.7249126, "elapsed": 7236.05, "fps": 138.4, "lr": 0.0001}
+COLLECT 4148224 episodes 1585
+COLLECT 4149248 episodes 1587
+V5 POST UPDATE {"round": 2026, "steps": 4149248, "transfer_steps": 1003520, "updates": 6564, "time": 1798307845.7300942, "elapsed": 7251.055, "fps": 138.4, "lr": 0.0001}
+COLLECT 4150272 episodes 1589
+COLLECT 4151296 episodes 1592
+V5 POST UPDATE {"round": 2027, "steps": 4151296, "transfer_steps": 1005568, "updates": 6566, "time": 1798307861.0630298, "elapsed": 7266.388, "fps": 138.39, "lr": 0.0001}
+COLLECT 4152320 episodes 1595
+COLLECT 4153344 episodes 1596
+V5 POST UPDATE {"round": 2028, "steps": 4153344, "transfer_steps": 1007616, "updates": 6568, "time": 1798307876.4581912, "elapsed": 7281.783, "fps": 138.37, "lr": 0.0001}
+COLLECT 4154368 episodes 1597
+COLLECT 4155392 episodes 1599
+V5 POST UPDATE {"round": 2029, "steps": 4155392, "transfer_steps": 1009664, "updates": 6569, "time": 1798307890.662731, "elapsed": 7295.987, "fps": 138.39, "lr": 0.0001}
+COLLECT 4156416 episodes 1600
+COLLECT 4157440 episodes 1600
+V5 POST UPDATE {"round": 2030, "steps": 4157440, "transfer_steps": 1011712, "updates": 6570, "time": 1798307904.8850205, "elapsed": 7310.21, "fps": 138.4, "lr": 0.0001}
+COLLECT 4158464 episodes 1603
+COLLECT 4159488 episodes 1604
+V5 POST UPDATE {"round": 2031, "steps": 4159488, "transfer_steps": 1013760, "updates": 6571, "time": 1798307919.5994723, "elapsed": 7324.924, "fps": 138.4, "lr": 0.0001}
+COLLECT 4160512 episodes 1607
+COLLECT 4161536 episodes 1607
+V5 POST UPDATE {"round": 2032, "steps": 4161536, "transfer_steps": 1015808, "updates": 6573, "time": 1798307934.946073, "elapsed": 7340.271, "fps": 138.39, "lr": 0.0001, "sha256": "1c180d5c0fa67a4dbbfa415f0e1b9d06299b29d1d197ea1d87437cd10ec5c93c"}
+COLLECT 4162560 episodes 1607
+COLLECT 4163584 episodes 1608
+V5 POST UPDATE {"round": 2033, "steps": 4163584, "transfer_steps": 1017856, "updates": 6575, "time": 1798307949.6680443, "elapsed": 7354.993, "fps": 138.39, "lr": 0.0001}
+COLLECT 4164608 episodes 1612
+COLLECT 4165632 episodes 1613
+V5 POST UPDATE {"round": 2034, "steps": 4165632, "transfer_steps": 1019904, "updates": 6576, "time": 1798307964.5475426, "elapsed": 7369.872, "fps": 138.39, "lr": 0.0001}
+COLLECT 4166656 episodes 1616
+COLLECT 4167680 episodes 1619
+V5 POST UPDATE {"round": 2035, "steps": 4167680, "transfer_steps": 1021952, "updates": 6577, "time": 1798307980.084658, "elapsed": 7385.409, "fps": 138.37, "lr": 0.0001}
+COLLECT 4168704 episodes 1619
+COLLECT 4169728 episodes 1621
+V5 POST UPDATE {"round": 2036, "steps": 4169728, "transfer_steps": 1024000, "updates": 6579, "time": 1798307994.7244363, "elapsed": 7400.049, "fps": 138.38, "lr": 0.0001}
+COLLECT 4170752 episodes 1624
+COLLECT 4171776 episodes 1625
+V5 POST UPDATE {"round": 2037, "steps": 4171776, "transfer_steps": 1026048, "updates": 6580, "time": 1798308009.2111032, "elapsed": 7414.536, "fps": 138.38, "lr": 0.0001}
+COLLECT 4172800 episodes 1628
+COLLECT 4173824 episodes 1630
+V5 POST UPDATE {"round": 2038, "steps": 4173824, "transfer_steps": 1028096, "updates": 6581, "time": 1798308024.15827, "elapsed": 7429.483, "fps": 138.38, "lr": 0.0001}
+COLLECT 4174848 episodes 1630
+COLLECT 4175872 episodes 1631
+V5 POST UPDATE {"round": 2039, "steps": 4175872, "transfer_steps": 1030144, "updates": 6582, "time": 1798308038.0615253, "elapsed": 7443.386, "fps": 138.4, "lr": 0.0001}
+COLLECT 4176896 episodes 1634
+COLLECT 4177920 episodes 1635
+V5 POST UPDATE {"round": 2040, "steps": 4177920, "transfer_steps": 1032192, "updates": 6583, "time": 1798308052.5995095, "elapsed": 7457.924, "fps": 138.4, "lr": 0.0001}
+COLLECT 4178944 episodes 1638
+COLLECT 4179968 episodes 1640
+V5 POST UPDATE {"round": 2041, "steps": 4179968, "transfer_steps": 1034240, "updates": 6584, "time": 1798308067.7383122, "elapsed": 7473.063, "fps": 138.4, "lr": 0.0001}
+COLLECT 4180992 episodes 1641
+COLLECT 4182016 episodes 1641
+V5 POST UPDATE {"round": 2042, "steps": 4182016, "transfer_steps": 1036288, "updates": 6586, "time": 1798308082.2142563, "elapsed": 7487.539, "fps": 138.4, "lr": 0.0001}
+COLLECT 4183040 episodes 1644
+COLLECT 4184064 episodes 1647
+V5 POST UPDATE {"round": 2043, "steps": 4184064, "transfer_steps": 1038336, "updates": 6587, "time": 1798308097.6144903, "elapsed": 7502.939, "fps": 138.39, "lr": 0.0001}
+COLLECT 4185088 episodes 1648
+COLLECT 4186112 episodes 1650
+V5 POST UPDATE {"round": 2044, "steps": 4186112, "transfer_steps": 1040384, "updates": 6588, "time": 1798308111.880743, "elapsed": 7517.205, "fps": 138.4, "lr": 0.0001}
+COLLECT 4187136 episodes 1652
+COLLECT 4188160 episodes 1655
+V5 POST UPDATE {"round": 2045, "steps": 4188160, "transfer_steps": 1042432, "updates": 6590, "time": 1798308127.5618935, "elapsed": 7532.887, "fps": 138.38, "lr": 0.0001}
+COLLECT 4189184 episodes 1657
+COLLECT 4190208 episodes 1661
+V5 POST UPDATE {"round": 2046, "steps": 4190208, "transfer_steps": 1044480, "updates": 6592, "time": 1798308143.3825119, "elapsed": 7548.707, "fps": 138.37, "lr": 0.0001}
+COLLECT 4191232 episodes 1661
+COLLECT 4192256 episodes 1664
+V5 POST UPDATE {"round": 2047, "steps": 4192256, "transfer_steps": 1046528, "updates": 6593, "time": 1798308158.02272, "elapsed": 7563.347, "fps": 138.37, "lr": 0.0001}
+COLLECT 4193280 episodes 1665
+COLLECT 4194304 episodes 1667
+V5 POST UPDATE {"round": 2048, "steps": 4194304, "transfer_steps": 1048576, "updates": 6596, "time": 1798308174.1621792, "elapsed": 7579.487, "fps": 138.34, "lr": 0.0001, "sha256": "0d980ef702027c273876a71b2f0cd13e8dc8e9d3a53b935714ddc3cd8820e552"}
+TRAIN_FINISHED 2048

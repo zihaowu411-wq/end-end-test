@@ -1,0 +1,130 @@
+[
+  {
+    "state": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 93654096607058390042186803374022624939,
+        "inc": 78856291631749604729656725519709880197
+      },
+      "has_uint32": 0,
+      "uinteger": 2897862210
+    },
+    "worker": 0,
+    "checked": 184,
+    "valid": true,
+    "interrupted": 754,
+    "next_id": 203
+  },
+  {
+    "state": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 180621652183796515996418540578455824392,
+        "inc": 61103650459218955061752147258824541677
+      },
+      "has_uint32": 0,
+      "uinteger": 1727245832
+    },
+    "worker": 1,
+    "checked": 189,
+    "valid": true,
+    "interrupted": 3945,
+    "next_id": 3961
+  },
+  {
+    "state": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 279042917358887358413703938209256492801,
+        "inc": 11861434698229354628237755175169039591
+      },
+      "has_uint32": 1,
+      "uinteger": 1233128468
+    },
+    "worker": 2,
+    "checked": 186,
+    "valid": true,
+    "interrupted": 3153,
+    "next_id": 1132
+  },
+  {
+    "state": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 3578013406611181511379469891882014439,
+        "inc": 72763549156770659863042999813056722643
+      },
+      "has_uint32": 1,
+      "uinteger": 3326209457
+    },
+    "worker": 3,
+    "checked": 185,
+    "valid": true,
+    "interrupted": 638,
+    "next_id": 1676
+  },
+  {
+    "state": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 228484082686744955525047788819927702931,
+        "inc": 309141390015141504862174807861076180645
+      },
+      "has_uint32": 0,
+      "uinteger": 1896797738
+    },
+    "worker": 4,
+    "checked": 192,
+    "valid": true,
+    "interrupted": 672,
+    "next_id": 4089
+  },
+  {
+    "state": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 21910068268461475288035575847006627801,
+        "inc": 188221490827988801950180874055372779863
+      },
+      "has_uint32": 1,
+      "uinteger": 2241673778
+    },
+    "worker": 5,
+    "checked": 185,
+    "valid": true,
+    "interrupted": 3634,
+    "next_id": 637
+  },
+  {
+    "state": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 97048998817318875438732219491621482166,
+        "inc": 18438579778062455872196599375400725907
+      },
+      "has_uint32": 0,
+      "uinteger": 2728304410
+    },
+    "worker": 6,
+    "checked": 182,
+    "valid": true,
+    "interrupted": 1885,
+    "next_id": 189
+  },
+  {
+    "state": {
+      "bit_generator": "PCG64",
+      "state": {
+        "state": 314505213265161134744032785433146451075,
+        "inc": 14503878986101793044376121114264460843
+      },
+      "has_uint32": 0,
+      "uinteger": 2356426191
+    },
+    "worker": 7,
+    "checked": 189,
+    "valid": true,
+    "interrupted": 2506,
+    "next_id": 672
+  }
+]
