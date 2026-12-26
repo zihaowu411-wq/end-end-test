@@ -1,0 +1,23 @@
+{
+  "round": 512,
+  "parent": "71805196e18016a824e05812f7f3d060b48064f37f36eb4d2d4c32dea069a46a",
+  "initialization": "resume",
+  "seed": 17,
+  "parameters": 1753353,
+  "pool": [
+    8,
+    8
+  ],
+  "restored_weights": true,
+  "restored_adam": true,
+  "adam_step": 77598,
+  "optimizer_reset": false,
+  "adam_state_entries": 27,
+  "updates": 2455,
+  "learning_rate": 0.0001,
+  "network": "F256-MultiScaleCNN+LSTM+Actor+Critic",
+  "timesteps": 1048576,
+  "device": "cuda",
+  "features_dim": 256,
+  "lstm_hidden_size": 256
+}

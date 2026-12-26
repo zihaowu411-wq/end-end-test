@@ -1,0 +1,126 @@
+{
+  "split": "val",
+  "order": [
+    "success",
+    "etr",
+    "safe_complete",
+    "-collision",
+    "visible",
+    "-round"
+  ],
+  "checked": 1,
+  "selection": {
+    "round": 400,
+    "model_sha256": "ac07eda0d139238d6cf4939f93a75982a98ae563846265593261c751b3e70a7e",
+    "count": 28,
+    "passed": 1,
+    "summary": {
+      "success": 0.03571428571428571,
+      "safe_complete": 0.9285714285714286,
+      "etr": 0.30723214285714284,
+      "visible": 0.5902232142857143,
+      "occluded": 0.0,
+      "gap_mae_m": 2.9786048574495476,
+      "altitude_mae_m": 0.5038675490272191,
+      "collision": 0.07142857142857142,
+      "boundary": 0,
+      "distance_event": 0,
+      "early_stop": 0.07142857142857142,
+      "steps": 761.3928571428571
+    }
+  },
+  "selection_ids": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "best_among_evaluated": {
+    "round": 400,
+    "split": "val",
+    "seconds": 40,
+    "planned_frames": 800,
+    "required_frames": 760,
+    "model": "/root/autodl-tmp/citysim-runs/V5-B-F256-HV-224-F90-P8-0000-0512-20261226-142853-lBWj0GtZ/results/round-0400.zip",
+    "model_sha256": "ac07eda0d139238d6cf4939f93a75982a98ae563846265593261c751b3e70a7e",
+    "count": 100,
+    "route_range": [
+      0,
+      99
+    ],
+    "val_bank_size": 128,
+    "passed": 0,
+    "summary": {
+      "success": 0,
+      "safe_complete": 0.93,
+      "etr": 0.27985,
+      "visible": 0.58815,
+      "occluded": 0.0,
+      "gap_mae_m": 3.5073510547922546,
+      "altitude_mae_m": 0.5126821179187512,
+      "collision": 0.07,
+      "boundary": 0,
+      "distance_event": 0,
+      "early_stop": 0.07,
+      "steps": 774.99
+    },
+    "bank_sha256": "efc7433a946ee4e8013179de9e0519cb3bee640b9aac5f789fa5a9a321762024"
+  },
+  "validation": [
+    {
+      "round": 400,
+      "split": "val",
+      "seconds": 40,
+      "planned_frames": 800,
+      "required_frames": 760,
+      "model": "/root/autodl-tmp/citysim-runs/V5-B-F256-HV-224-F90-P8-0000-0512-20261226-142853-lBWj0GtZ/results/round-0400.zip",
+      "model_sha256": "ac07eda0d139238d6cf4939f93a75982a98ae563846265593261c751b3e70a7e",
+      "count": 100,
+      "route_range": [
+        0,
+        99
+      ],
+      "val_bank_size": 128,
+      "passed": 0,
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.93,
+        "etr": 0.27985,
+        "visible": 0.58815,
+        "occluded": 0.0,
+        "gap_mae_m": 3.5073510547922546,
+        "altitude_mae_m": 0.5126821179187512,
+        "collision": 0.07,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.07,
+        "steps": 774.99
+      },
+      "bank_sha256": "efc7433a946ee4e8013179de9e0519cb3bee640b9aac5f789fa5a9a321762024"
+    }
+  ]
+}

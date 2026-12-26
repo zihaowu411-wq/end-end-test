@@ -1,0 +1,122 @@
+--- a/train40.py
++++ b/train40.py
+@@ -1,4 +1,4 @@
+-"""V5 40 s continuation from round 512, native 224x224 RGB, 90 deg FOV, 8x8 adaptive pooling."""
++"""V5 F256 multi-scale 40 s continuation from round 512, native 224x224 RGB, 90 deg FOV, 8x8 adaptive pooling."""
+ from pathlib import Path
+ from functools import partial
+ from time import monotonic
+@@ -15,7 +15,7 @@
+ LR=1e-4
+ N=8
+ D=S/'training'
+-PARENT_HASH='f7a9b27a86cbf1867ab0493f11c96b2251009b335333c55efdb55bc922fd9633'
++PARENT_HASH='71805196e18016a824e05812f7f3d060b48064f37f36eb4d2d4c32dea069a46a'
+ SAMPLERS=read(R/'parent/routes_resume.json')
+ def resumed_factory(dest,i):
+  e=train_factory(dest,i)
+@@ -35,8 +35,13 @@
+   if n==START+1:
+    assert all(old_step<int(v['step'])<=old_step+self.n_epochs*(UNIT//self.batch_size) for v in opt.state.values())
+    assert any(not torch.equal(t.detach().cpu(),before[k]) for k,t in self.policy.state_dict().items())
++   for branch in ('shallow','deep'):
++    key='features_extractor.'+branch+'.0.weight'
++    now=self.policy.state_dict()[key].detach().cpu()
++    assert torch.isfinite(now).all()
++    print('F_BRANCH_UPDATE',branch,(now-before[key]).abs().max().item(),flush=True)
+    print('FIRST_UPDATE_VERIFIED',max(int(v['step']) for v in opt.state.values()),flush=True)
+-   assert torch.isfinite(self.policy.features_extractor.network[8].weight).all()
++   assert torch.isfinite(self.policy.features_extractor.fusion[0].weight).all()
+   if n%16==0 or n==END:
+    assert all(torch.isfinite(t).all() for t in self.policy.parameters())
+    p=source(n)
+@@ -87,7 +92,7 @@
+ def main():
+  global before,old_step
+  assert read(S/'banks.json')['banks']['train']['sha256']==META['files']['train']['sha256']
+- assert checked(START)==PARENT_HASH and read(R/'parent/RUN_ID.json')['initialization']['parameters']==1622081
++ assert checked(START)==PARENT_HASH and read(R/'parent/RUN_ID.json')['initialization']['parameters']==1753353
+  assert torch.cuda.is_available()
+  torch.set_num_threads(2);torch.set_num_interop_threads(1)
+  assert N*256==UNIT
+@@ -127,10 +132,12 @@
+   assert isinstance(opt,torch.optim.Adam) and opt.state and opt.param_groups[0]['lr']==LR
+   assert model.device.type=="cuda"
+   params=sum(x.numel() for x in model.policy.parameters())
+-  assert params==1622081 and model.policy.features_extractor.network[8].in_features==2048
++  assert params==1753353 and model.policy.features_extractor.fusion[0].in_features==2560
+   net=model.policy
++  assert type(net.features_extractor) is train.MultiScaleFollowingCNN
++  assert net.features_extractor.shallow[2].output_size==net.features_extractor.deep[2].output_size==(8,8)
+   assert net.share_features_extractor and not net.shared_lstm and net.enable_critic_lstm
+-  assert tuple(net.features_extractor.network[8].weight.shape)==(256,2048)
++  assert tuple(net.features_extractor.fusion[0].weight.shape)==(256,2560)
+   assert all((m.input_size,m.hidden_size,m.num_layers)==(256,256,1) for m in (net.lstm_actor,net.lstm_critic))
+   assert tuple(net.action_net.weight.shape)==(4,64) and tuple(net.value_net.weight.shape)==(1,64)
+   before={k:t.detach().cpu().clone() for k,t in model.policy.state_dict().items()}
+@@ -145,11 +152,11 @@
+    assert prev.keys()==now['state'][k].keys()
+    assert all(torch.equal(t,now['state'][k][j].detach().cpu()) for j,t in prev.items())
+   old_step=max(int(v['step']) for v in opt.state.values())
+-  assert old_step==71484 and all(int(x['step'])==old_step for x in opt.state.values())
++  assert old_step==77598 and all(int(x['step'])==old_step for x in opt.state.values())
+   audit=dict(round=START,parent=PARENT_HASH,initialization='resume',seed=17,parameters=params,pool=[8,8],
+       restored_weights=True,restored_adam=True,adam_step=old_step,optimizer_reset=False,
+       adam_state_entries=len(opt.state),updates=model._n_updates,learning_rate=LR,
+-      network='CNN+LSTM+Actor+Critic',timesteps=model.num_timesteps,device=str(model.device))
++      network='F256-MultiScaleCNN+LSTM+Actor+Critic',timesteps=model.num_timesteps,device=str(model.device))
+   audit.update(features_dim=256,lstm_hidden_size=256)
+   emit(D/'initialization.json',audit)
+   job=read(R/'provenance/plan.json')
+--- a/resume_check.py
++++ b/resume_check.py
+@@ -8,25 +8,33 @@
+ assert digest(R/'parent/config.json')==read(R/'parent/RUN_ID.json')['config_sha256']
+ torch.set_num_threads(1)
+ m=PPO40.load(source(START),device='cuda',force_reset=True)
+-assert (m.seed,m.num_timesteps,m._n_updates,m.n_envs,m.n_steps,m.batch_size)==(17,1048576,2307,8,256,64)
++assert (m.seed,m.num_timesteps,m._n_updates,m.n_envs,m.n_steps,m.batch_size)==(17,1048576,2455,8,256,64)
+ assert m.learning_rate==LR and m.clip_range(1.)==.2
+ assert m.observation_space.shape==(3,224,224)
+-assert (m.policy.features_extractor.network[6].output_size,m.policy.lstm_actor.hidden_size)==((8,8),256)
++assert (m.policy.features_extractor.deep[2].output_size,m.policy.lstm_actor.hidden_size)==((8,8),256)
+ with zipfile.ZipFile(source(START)) as z:
+  o=torch.load(io.BytesIO(z.read('policy.optimizer.pth')),weights_only=True,map_location='cpu')
+ now=m.policy.optimizer.state_dict()
+ assert now['param_groups']==o['param_groups'] and now['state'].keys()==o['state'].keys()
+ assert all(torch.equal(t,now['state'][k][j].detach().cpu()) for k,v in o['state'].items() for j,t in v.items())
+-assert {int(x["step"]) for x in now["state"].values()}=={71484}
++assert {int(x["step"]) for x in now["state"].values()}=={77598}
+ assert torch.cuda.is_available()
++f=m.policy.features_extractor
++assert type(f) is train.MultiScaleFollowingCNN and f.shallow[2].output_size==(8,8)
++assert f.shallow[0].out_channels==8 and f.deep[0].out_channels==32
++with zipfile.ZipFile(source(START)) as z:
++ weights=torch.load(io.BytesIO(z.read('policy.pth')),weights_only=True,map_location='cpu')
++actual=m.policy.state_dict()
++assert weights.keys()==actual.keys() and all(torch.equal(weights[k],actual[k].detach().cpu()) for k in weights)
++print('WEIGHTS_AND_ADAM_VERIFIED',len(weights),len(now['state']),flush=True)
+ 
+ import tracking_env
+ conf=read(R/'parent/config.json')
+ assert conf['reward']==tracking_env.safe_tracking_reward_config(2.,vertical_center=True)
+ assert conf['stage']=='B' and not conf['transverse_clearance_shaping'] and not conf['clearance_penalty']
+-assert (m.policy.features_extractor.network[8].in_features,m.policy.features_extractor.network[8].out_features)==(2048,256)
+-assert sum(t.numel() for t in m.policy.parameters())==1622081
+-assert all(x['valid'] for x in SAMPLERS) and sum(x['checked'] for x in SAMPLERS)==1550
++assert (m.policy.features_extractor.fusion[0].in_features,m.policy.features_extractor.fusion[0].out_features)==(2560,256)
++assert sum(t.numel() for t in m.policy.parameters())==1753353
++assert all(x['valid'] for x in SAMPLERS) and sum(x['checked'] for x in SAMPLERS)==1464
+ assert read(R/'provenance/plan.json')['parent_sha256']==PARENT_HASH
+ print('CHECKPOINT_OK',m.num_timesteps,m._n_updates,m.learning_rate,END*UNIT,PARENT_HASH,flush=True)
+ (R/'logs/preflight.ok').touch()
+--- a/screen.py
++++ b/screen.py
+@@ -47,6 +47,7 @@
+    sha=checked(n)
+    model=RecurrentPPO.load(source(n),device='cuda')
+    assert model.num_timesteps==n*UNIT and model.policy.lstm_actor.hidden_size==256
++   assert model.policy.features_extractor.fusion[0].in_features==2560
+    if env is None:
+     env=CityV5PPO((L if probe else SCREEN)/f'sim-{rank}-{os.getpid()}','val')
+    for i in ids:
