@@ -1,0 +1,381 @@
+{
+  "split": "val",
+  "ids": [
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117,
+    118,
+    119,
+    120,
+    121,
+    122,
+    123,
+    124,
+    125,
+    126,
+    127
+  ],
+  "order": [
+    "success",
+    "etr",
+    "safe_complete",
+    "-collision",
+    "visible",
+    "-round"
+  ],
+  "rounds": [
+    2064,
+    2080,
+    2096,
+    2112,
+    2128,
+    2144,
+    2160,
+    2176,
+    2192,
+    2208,
+    2224,
+    2240,
+    2256,
+    2272,
+    2288,
+    2304
+  ],
+  "ranked": [
+    {
+      "round": 2112,
+      "model_sha256": "4b550063fbea905bee98affd78ad7ab81adb447482ea002c74de596542eb81e3",
+      "count": 28,
+      "passed": 16,
+      "summary": {
+        "success": 0.5714285714285714,
+        "safe_complete": 0.7142857142857143,
+        "etr": 0.880625,
+        "visible": 0.9114732142857143,
+        "occluded": 0.0,
+        "gap_mae_m": 0.1625889858985886,
+        "altitude_mae_m": 0.016372940977760937,
+        "collision": 0.2857142857142857,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.2857142857142857,
+        "steps": 729.1785714285714
+      }
+    },
+    {
+      "round": 2144,
+      "model_sha256": "38bf22fb25b7f32c5883957a2c5be61c0da31963ac0d64aa76e0d3a351544652",
+      "count": 28,
+      "passed": 14,
+      "summary": {
+        "success": 0.5,
+        "safe_complete": 0.6071428571428571,
+        "etr": 0.8120982142857143,
+        "visible": 0.8370982142857143,
+        "occluded": 0.0,
+        "gap_mae_m": 0.19211846862071685,
+        "altitude_mae_m": 0.020850344217677275,
+        "collision": 0.39285714285714285,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.39285714285714285,
+        "steps": 669.6785714285714
+      }
+    },
+    {
+      "round": 2160,
+      "model_sha256": "b00368650a7b20b10c1bb62454625090f09068012460ea7a06b7eae20a468aaa",
+      "count": 28,
+      "passed": 13,
+      "summary": {
+        "success": 0.4642857142857143,
+        "safe_complete": 0.6785714285714286,
+        "etr": 0.8287946428571429,
+        "visible": 0.8529910714285714,
+        "occluded": 0.0,
+        "gap_mae_m": 0.196574774738622,
+        "altitude_mae_m": 0.027068202442158868,
+        "collision": 0.32142857142857145,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.32142857142857145,
+        "steps": 682.3928571428571
+      }
+    },
+    {
+      "round": 2096,
+      "model_sha256": "9ada8ae6ea5d20e1078f6a1e0460e4ffe4127b453ce74c663a4bc6b64b92bc25",
+      "count": 28,
+      "passed": 12,
+      "summary": {
+        "success": 0.42857142857142855,
+        "safe_complete": 0.6785714285714286,
+        "etr": 0.8250446428571429,
+        "visible": 0.8740625,
+        "occluded": 0.0,
+        "gap_mae_m": 0.2605297753925448,
+        "altitude_mae_m": 0.07415280116750457,
+        "collision": 0.32142857142857145,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.32142857142857145,
+        "steps": 702
+      }
+    },
+    {
+      "round": 2176,
+      "model_sha256": "8b1f47e71ee3441643e8dc4db80f63c5298b7e7a29ea3ba963ae25acdb36b530",
+      "count": 28,
+      "passed": 10,
+      "summary": {
+        "success": 0.35714285714285715,
+        "safe_complete": 0.5357142857142857,
+        "etr": 0.7675892857142858,
+        "visible": 0.8021875,
+        "occluded": 4.464285714285714e-05,
+        "gap_mae_m": 0.21685656906225328,
+        "altitude_mae_m": 0.02473775938702702,
+        "collision": 0.4642857142857143,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.4642857142857143,
+        "steps": 641.7857142857143
+      }
+    },
+    {
+      "round": 2192,
+      "model_sha256": "5407a0f8582e80b85fd7c063357dd03d722d2f87d9d364c5bc922264d705f89c",
+      "count": 28,
+      "passed": 5,
+      "summary": {
+        "success": 0.17857142857142858,
+        "safe_complete": 0.5,
+        "etr": 0.7314732142857143,
+        "visible": 0.7786160714285715,
+        "occluded": 0.0,
+        "gap_mae_m": 0.2338897896151246,
+        "altitude_mae_m": 0.022449715326275158,
+        "collision": 0.5,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.5,
+        "steps": 622.8928571428571
+      }
+    },
+    {
+      "round": 2128,
+      "model_sha256": "ede02159a5ca079053e034336b4324da9cd65eeef37bb9ee7a431c8c780a92d0",
+      "count": 28,
+      "passed": 3,
+      "summary": {
+        "success": 0.10714285714285714,
+        "safe_complete": 0.6071428571428571,
+        "etr": 0.7523214285714286,
+        "visible": 0.8277678571428572,
+        "occluded": 0.0,
+        "gap_mae_m": 0.28387563098836344,
+        "altitude_mae_m": 0.03307642127506601,
+        "collision": 0.39285714285714285,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.39285714285714285,
+        "steps": 662.2142857142857
+      }
+    },
+    {
+      "round": 2208,
+      "model_sha256": "223f7f6bd9f827f7735361b377fb5ee49ac723173b2bd29c6e971bd1d0274a4d",
+      "count": 28,
+      "passed": 0,
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.35714285714285715,
+        "etr": 0.5792857142857143,
+        "visible": 0.6979910714285714,
+        "occluded": 0.0,
+        "gap_mae_m": 0.5227182140482551,
+        "altitude_mae_m": 0.11006329135283315,
+        "collision": 0.5714285714285714,
+        "boundary": 0.07142857142857142,
+        "distance_event": 0,
+        "early_stop": 0.6428571428571429,
+        "steps": 589.4285714285714
+      }
+    },
+    {
+      "round": 2080,
+      "model_sha256": "a5ba49c773c5fe8ff90d974ce2fcabd0b42ada0c9741e636dc1431fca39f54ba",
+      "count": 28,
+      "passed": 0,
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.32142857142857145,
+        "etr": 0.30642857142857144,
+        "visible": 0.6241964285714285,
+        "occluded": 0.0,
+        "gap_mae_m": 0.706274230656856,
+        "altitude_mae_m": 0.15189767837057117,
+        "collision": 0.6785714285714286,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.6785714285714286,
+        "steps": 517.6428571428571
+      }
+    },
+    {
+      "round": 2064,
+      "model_sha256": "0ae20fc602874f9eb17d930b3be1a75cd175d908f2dfb8b167997a59545f8457",
+      "count": 28,
+      "passed": 0,
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.42857142857142855,
+        "etr": 0.23883928571428573,
+        "visible": 0.7142857142857143,
+        "occluded": 0.002142857142857143,
+        "gap_mae_m": 1.1824883698247475,
+        "altitude_mae_m": 0.15312857109460337,
+        "collision": 0.5714285714285714,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.5714285714285714,
+        "steps": 617
+      }
+    },
+    {
+      "round": 2224,
+      "model_sha256": "77545502ef61aa79546f05804936e1926a259e1befa8166a67647ba19af6a02e",
+      "count": 28,
+      "passed": 0,
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.14285714285714285,
+        "etr": 0.04392857142857143,
+        "visible": 0.3997767857142857,
+        "occluded": 0.0036160714285714286,
+        "gap_mae_m": 2.7600266464205383,
+        "altitude_mae_m": 0.42390854747454043,
+        "collision": 0.6071428571428571,
+        "boundary": 0.25,
+        "distance_event": 0,
+        "early_stop": 0.8571428571428571,
+        "steps": 363.67857142857144
+      }
+    },
+    {
+      "round": 2272,
+      "model_sha256": "70a5c442fb62dc7bde128b36a6986de202475f1938078091a62ad7df4a82f9c2",
+      "count": 28,
+      "passed": 0,
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.39285714285714285,
+        "etr": 0.041875,
+        "visible": 0.6906696428571428,
+        "occluded": 0.0036607142857142854,
+        "gap_mae_m": 3.5208700204950185,
+        "altitude_mae_m": 0.43492793840004873,
+        "collision": 0.39285714285714285,
+        "boundary": 0.21428571428571427,
+        "distance_event": 0,
+        "early_stop": 0.6071428571428571,
+        "steps": 591.2142857142857
+      }
+    },
+    {
+      "round": 2304,
+      "model_sha256": "7a56f1ce36c557ca80024472bbfb96a44b511d2835597c7659b79e8be1005576",
+      "count": 28,
+      "passed": 0,
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.25,
+        "etr": 0.02732142857142857,
+        "visible": 0.575,
+        "occluded": 0.00125,
+        "gap_mae_m": 2.7555688216916403,
+        "altitude_mae_m": 0.3168948668795296,
+        "collision": 0.6428571428571429,
+        "boundary": 0.10714285714285714,
+        "distance_event": 0,
+        "early_stop": 0.75,
+        "steps": 466.42857142857144
+      }
+    },
+    {
+      "round": 2240,
+      "model_sha256": "2b61fb273d50cc8fc4ee62c7e9d299caf5bfbd3f78bd9d4b523230f3e4d32908",
+      "count": 28,
+      "passed": 0,
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.14285714285714285,
+        "etr": 0.02517857142857143,
+        "visible": 0.40799107142857144,
+        "occluded": 0.004642857142857143,
+        "gap_mae_m": 3.712300455166903,
+        "altitude_mae_m": 0.5242062504781644,
+        "collision": 0.5714285714285714,
+        "boundary": 0.2857142857142857,
+        "distance_event": 0,
+        "early_stop": 0.8571428571428571,
+        "steps": 448.0357142857143
+      }
+    },
+    {
+      "round": 2288,
+      "model_sha256": "8e7146f9ac3dbe1750deb5f80200a8899132577d74961858d697121388aa5647",
+      "count": 28,
+      "passed": 0,
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.10714285714285714,
+        "etr": 0.022946428571428572,
+        "visible": 0.48611607142857144,
+        "occluded": 4.464285714285714e-05,
+        "gap_mae_m": 3.014568494624387,
+        "altitude_mae_m": 0.4550227886129166,
+        "collision": 0.5357142857142857,
+        "boundary": 0.35714285714285715,
+        "distance_event": 0,
+        "early_stop": 0.8928571428571429,
+        "steps": 400.75
+      }
+    },
+    {
+      "round": 2256,
+      "model_sha256": "d5b935e65c3f98bcbbff9d712f2d025cc3d4855c609680c124594d4ed3b54e00",
+      "count": 28,
+      "passed": 0,
+      "summary": {
+        "success": 0,
+        "safe_complete": 0.07142857142857142,
+        "etr": 0.018348214285714287,
+        "visible": 0.38785714285714284,
+        "occluded": 0.012946428571428572,
+        "gap_mae_m": 4.071688512957979,
+        "altitude_mae_m": 0.5453112529770274,
+        "collision": 0.6428571428571429,
+        "boundary": 0.2857142857142857,
+        "distance_event": 0,
+        "early_stop": 0.9285714285714286,
+        "steps": 388.10714285714283
+      }
+    }
+  ]
+}

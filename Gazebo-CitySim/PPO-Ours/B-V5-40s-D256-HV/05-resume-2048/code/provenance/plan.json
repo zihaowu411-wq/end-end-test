@@ -1,0 +1,71 @@
+{
+  "experiment": "CitySim V5 B | D256 | C1 horizontal + vertical centering only, no avoidance",
+  "run_id": "V5-B-D256-HV-224-F90-P8-2048-2304-20261227-131253-VPAO9h6p",
+  "root": "/root/autodl-tmp/citysim-runs/V5-B-D256-HV-224-F90-P8-2048-2304-20261227-131253-VPAO9h6p",
+  "config_source": "V5-B-D256-HV-224-F90-P8-1536-2048-20261226-235529-sfWtJEGv",
+  "parent_checkpoint": "/root/autodl-tmp/citysim-runs/V5-B-D256-HV-224-F90-P8-2048-2304-20261227-131253-VPAO9h6p/results/round-2048.zip",
+  "start_round": 2048,
+  "end_round": 2304,
+  "expected_steps": 4718592,
+  "seed": 17,
+  "learning_rate": 0.0001,
+  "features_dim": 256,
+  "lstm_hidden_size": 256,
+  "parameters": 1622081,
+  "camera_wh": [
+    224,
+    224
+  ],
+  "hfov_deg": 90,
+  "pool_hw": [
+    8,
+    8
+  ],
+  "checkpoint_interval": 16,
+  "train_bank_sha256": "54007d04072b789f5c74607da100de34a25a8cefeddd115e730ee299ea10c660",
+  "model_file": "results/round-{round:04d}.zip",
+  "final_checkpoint": "results/round-2304.zip",
+  "auto_eval": true,
+  "base_config_sha256": "492f2eefcb8fc62d1e8e176440b502e093f883a0e07ab945b588b09cdb5144a9",
+  "reward_variant": "V5-B-C1-centering",
+  "avoidance_shaping": false,
+  "parent_run": "V5-B-D256-HV-224-F90-P8-1536-2048-20261226-235529-sfWtJEGv",
+  "extra_steps": 524288,
+  "optimizer_reset": false,
+  "parent_sha256": "0d980ef702027c273876a71b2f0cd13e8dc8e9d3a53b935714ddc3cd8820e552",
+  "screen_rounds": [
+    2064,
+    2080,
+    2096,
+    2112,
+    2128,
+    2144,
+    2160,
+    2176,
+    2192,
+    2208,
+    2224,
+    2240,
+    2256,
+    2272,
+    2288,
+    2304
+  ],
+  "validation_split": "val",
+  "screen_ids": [
+    100,
+    127
+  ],
+  "eval_ids": [
+    0,
+    99
+  ],
+  "order": [
+    "success",
+    "etr",
+    "safe_complete",
+    "-collision",
+    "visible",
+    "-round"
+  ]
+}

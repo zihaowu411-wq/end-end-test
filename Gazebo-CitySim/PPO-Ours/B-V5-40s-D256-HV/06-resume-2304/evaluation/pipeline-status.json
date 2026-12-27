@@ -1,0 +1,21 @@
+{
+  "phase": "COMPLETE",
+  "time": 1798369827.31194,
+  "winner": 2784,
+  "success": 32,
+  "count": 100,
+  "summary": {
+    "success": 0.32,
+    "safe_complete": 0.52,
+    "etr": 0.633225,
+    "visible": 0.7064125,
+    "occluded": 0.00265,
+    "gap_mae_m": 0.8322100557644233,
+    "altitude_mae_m": 0.1930505417967686,
+    "collision": 0.47,
+    "boundary": 0.01,
+    "distance_event": 0,
+    "early_stop": 0.48,
+    "steps": 648.87
+  }
+}

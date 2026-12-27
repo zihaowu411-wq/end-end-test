@@ -1,0 +1,7 @@
+2026-12-27T14:13:57+08:00 SCREENING {'attempt': 1, 'remaining': 448, 'workers': 14}
+2026-12-27T14:25:51+08:00 SCREEN_WORKERS_EXIT [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+2026-12-27T14:25:51+08:00 SELECTED {'winner': 2112, 'screen_success': 16, 'screen_etr': 0.880625}
+2026-12-27T14:25:51+08:00 CONFIRMING {'winner': 2112, 'validation_ids': [0, 99]}
+2026-12-27T14:25:51+08:00 VALIDATING 2112 1 8
+2026-12-27T14:29:34+08:00 SCORE 2112 56 /100 {'success': 0.56, 'safe_complete': 0.74, 'etr': 0.8739, 'visible': 0.913725, 'occluded': 0.0, 'gap_mae_m': 0.18916222509484668, 'altitude_mae_m': 0.018787371548242757, 'collision': 0.26, 'boundary': 0, 'distance_event': 0, 'early_stop': 0.26, 'steps': 730.98}
+2026-12-27T14:29:34+08:00 COMPLETE {'winner': 2112, 'success': 56, 'count': 100, 'summary': {'success': 0.56, 'safe_complete': 0.74, 'etr': 0.8739, 'visible': 0.913725, 'occluded': 0.0, 'gap_mae_m': 0.18916222509484668, 'altitude_mae_m': 0.018787371548242757, 'collision': 0.26, 'boundary': 0, 'distance_event': 0, 'early_stop': 0.26, 'steps': 730.98}}
