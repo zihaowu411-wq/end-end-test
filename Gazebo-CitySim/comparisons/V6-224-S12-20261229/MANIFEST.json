@@ -2363,6 +2363,130 @@
   "v6/routes/val.npz": {
    "size": 2249839,
    "sha256": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2"
+  },
+  "raw/depth.tar": {
+   "size": 41164800,
+   "sha256": "0a09544843281c61aa9769074c00033f986b73e8a27e78d1fbf847b97ad58c66"
+  },
+  "raw/heatmaps.tar.gz": {
+   "size": 79497951,
+   "sha256": "aa88aeced772684c9b9c07eccf262e65c1222a47235997f64261def74dd15852"
+  },
+  "raw/intervene.tar.gz": {
+   "size": 25263792,
+   "sha256": "5cef75245a1e6fb0993c55ef55326b9d7eb0e043148126728fe9842ebbeb983a"
+  },
+  "raw/counterfactual-01.tar.gz": {
+   "size": 147154603,
+   "sha256": "352546e80bdd38eb123d7aec3a2e517a3bbfaea045945154c81961e6cebd4b7e"
+  },
+  "raw/counterfactual-02.tar.gz": {
+   "size": 146740184,
+   "sha256": "7aa5f01362cc7dd332584f465e154b8cbf36cc490c8f0e9065cc2fd04e4d31f8"
+  },
+  "raw/counterfactual-03.tar.gz": {
+   "size": 146721435,
+   "sha256": "8f660918ef8730b39ed2e1c53feb9d6940d264040b54685d6a227478b7dba31e"
+  },
+  "raw/counterfactual-04.tar.gz": {
+   "size": 145793069,
+   "sha256": "75b0ee71067f3aeb305acef14074a54c0c71045cc1a5c5aa0d406a51a321517d"
+  },
+  "raw/counterfactual-05.tar.gz": {
+   "size": 148410853,
+   "sha256": "d45702c24c9d09646e4e2059e7e0b8b71e91b06485c497daa89d898406cb04e7"
+  },
+  "raw/features-train.tar.gz": {
+   "size": 97690910,
+   "sha256": "aca0ba97c469533bf2068b8e6d784d55f8e4711247bc860b033a8add12c50589"
+  },
+  "raw/rgb-train-01.tar": {
+   "size": 97945600,
+   "sha256": "fc266b530dff49416ada81774be07e7176ef297ae76e56e697783c67222d5ee5"
+  },
+  "raw/rgb-train-02.tar": {
+   "size": 111267840,
+   "sha256": "69957d6f9ca68dd53732f4008f1aca3f0966dc072cfa87ba80922379aacb5cf0"
+  },
+  "raw/rgb-train-03.tar": {
+   "size": 106127360,
+   "sha256": "db214cb14dd8084347a73231d8742b5a3035df72d65a9150ca7f4a45ae308d85"
+  },
+  "raw/rgb-train-04.tar": {
+   "size": 99502080,
+   "sha256": "3048b3d0a021b7adeb3c958880366b1593f817c0cdc12b803d0d96dfe20918d1"
+  },
+  "raw/rgb-train-05.tar": {
+   "size": 98375680,
+   "sha256": "788199dc57d790d762af17d579c383ee9ecfd1d215f24fbffd2a28baa483c4b2"
+  },
+  "raw/rgb-train-06.tar": {
+   "size": 107796480,
+   "sha256": "6f071b4ec17b6bc0db0a8416cc5ee42a2bef74f80fb09b76978bde0d4bf2cfd1"
+  },
+  "raw/rgb-train-07.tar": {
+   "size": 91719680,
+   "sha256": "ace753b6b750ca3aa99794ad27280f1f6663ce29fa33656e23dfe4206a9db8ab"
+  },
+  "raw/rgb-train-08.tar": {
+   "size": 100055040,
+   "sha256": "beb8648919fb53f2fbbc5d270c7c0d83a0d3cec9321825a3149dc06b54a6deb0"
+  },
+  "raw/features-val.tar.gz": {
+   "size": 153000337,
+   "sha256": "e156d99265d0d9016aaa484475de5c5479db2a36f61f339e7e5e62ba9469f1d4"
+  },
+  "raw/rgb-val-01.tar": {
+   "size": 110028800,
+   "sha256": "5f06bf30edbc47f5bfaf9575322ccd07974dbfc4b12947307bed1f1705ff48a3"
+  },
+  "raw/rgb-val-02.tar": {
+   "size": 114063360,
+   "sha256": "eb02a4c21ff3bcef67d0ea1d2e6158ccfc4e6168f9a42c5a0efd053715bc4bc5"
+  },
+  "raw/rgb-val-03.tar": {
+   "size": 110458880,
+   "sha256": "14087c75b3cba09c3bd581fbcc68e2ae2e0d98fd27931f3156b2cf5907169a51"
+  },
+  "raw/rgb-val-04.tar": {
+   "size": 104970240,
+   "sha256": "7166154cced557233df6bb47632b320876566546c98c607a8fb4b94cf917dac7"
+  },
+  "raw/rgb-val-05.tar": {
+   "size": 102031360,
+   "sha256": "e60389dc53c5eb99a42ec87ad32aad9260528c1956cbad256a204579c8d8bae2"
+  },
+  "raw/rgb-val-06.tar": {
+   "size": 103147520,
+   "sha256": "e4ec895640a82d3c1ff39d618c1b68b3f3f23c5c7b096887667ae4a023366839"
+  },
+  "raw/rgb-val-07.tar": {
+   "size": 119234560,
+   "sha256": "d40ad64296c82d18081dafcf1ff18e97a116a86719543be6049527ce7b8e0cf1"
+  },
+  "raw/rgb-val-08.tar": {
+   "size": 113244160,
+   "sha256": "66cc9265b8b061a75abc1c971350fbb1645bbe15a82846fe4036d7d5caa179ed"
+  },
+  "raw/rgb-val-09.tar": {
+   "size": 104458240,
+   "sha256": "fb04cd264782a42975ce9468ad49c41d42bc79d95e0d6df44097c2cf7382074f"
+  },
+  "raw/rgb-val-10.tar": {
+   "size": 112230400,
+   "sha256": "a0a72920d6323dbeeab3886cab609792d64d3019aedbc37824b2a97b30ac817f"
+  },
+  "raw/rgb-val-11.tar": {
+   "size": 112527360,
+   "sha256": "48803a01da30084e0c752ee1e43719624f1a51f83d2b5cdc2498085b73ff5bd1"
+  },
+  "raw/rgb-val-12.tar": {
+   "size": 106782720,
+   "sha256": "6638cbe0c1e24b05606da4e5c034e61a9ef87373d59a0063019d29454b99b9ba"
+  },
+  "raw/rgb-val-13.tar": {
+   "size": 61593600,
+   "sha256": "437b465884a997769c5479f02b223199475e2e7639c1e724926f987ee30f4770"
   }
  }
 }

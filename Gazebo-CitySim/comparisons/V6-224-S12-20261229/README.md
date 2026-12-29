@@ -38,3 +38,17 @@ bash reproduce.sh /absolute/new/replay-directory
 ```
 
 `results/*-C-*/` 和 `paired/` 每局保存一份 NPZ。轨迹的列顺序、评估口径、干预顺序和探针阈值见 [完整汇总](results/final.json) 中的 `protocol`。复现可能因硬件、渲染及数值差异产生偏差。
+## 原始数据
+
+[raw/](raw/) 包含 31 份 Git LFS 数据包，共 3,318,998,894 字节。使用 FFmpeg 无损 RGB 编码存放连续观测，每条轨迹编码后均已逐字节解码比对。文件名中的 train / val 标识路线库划分。共有 63,818 帧，含 64 条拟合及校准路线和 100 条验证路线。原始 RGB 按 uint8、帧×3×224×224 保存。
+
+在归档目录内执行 `python3 restore.py --extract` 可校验并解包。解包需要 NumPy 和 FFmpeg。结果文件的风险标签对应指定障碍物接触，部署策略不读取诊断所用真值。所有回放均在仿真中完成。
+
+| 包名 | 内容 |
+|---|---|
+| rgb-* | 逐局无损 RGB 和解码校验信息 |
+| counterfactual-* | 固定位姿的场景干预序列 |
+| depth | 同步深度与 RGB |
+| features-* | 冻结网络特征、随机对照和探针标签 |
+| heatmaps | 区域遮挡、Grad-CAM 和动作输出 |
+| intervene | 干预场景的特征与路线映射 |
