@@ -1,0 +1,120 @@
+{
+  "val": {
+    "count": 128,
+    "sites": [
+      0,
+      8
+    ],
+    "sha256": "bacdb397bce536448d140d18ed851274709fc727dc3337079c43bc55937e5be2",
+    "minimum": {
+      "body_gap_m": 0.04837090281869566,
+      "ray_gap_m": 0.04,
+      "tracking_min_m": 1.6967795324112942,
+      "tracking_max_m": 2.000000000000003,
+      "max_abs_action": 0.5196674013073863,
+      "pursuit_distance_m": 0.19219335098570411,
+      "pursuit_hit_step": 347.0,
+      "target_vxy_max": 0.7425317818565855,
+      "target_vz_max": 0.3233801027552996,
+      "other_scene_gap_m": 0.06270117506561101
+    },
+    "maximum": {
+      "body_gap_m": 0.3979929390160748,
+      "ray_gap_m": 0.41598458006453876,
+      "tracking_min_m": 1.7895070690867392,
+      "tracking_max_m": 2.424811027131746,
+      "max_abs_action": 0.8657206791573506,
+      "pursuit_distance_m": 0.39486173927956486,
+      "pursuit_hit_step": 479.0,
+      "target_vxy_max": 0.9369137804473338,
+      "target_vz_max": 0.6006711640601559,
+      "other_scene_gap_m": 1.093921189915061
+    }
+  },
+  "test": {
+    "count": 100,
+    "sites": [
+      2,
+      4,
+      6
+    ],
+    "sha256": "5089f44231eab694e77c547341bfae16c2175c83742f2d9e5577b6c9a275fe9a",
+    "minimum": {
+      "body_gap_m": 0.05728485862320987,
+      "ray_gap_m": 0.04,
+      "tracking_min_m": 1.696567226513165,
+      "tracking_max_m": 2.0000000000000013,
+      "max_abs_action": 0.5362850128061859,
+      "pursuit_distance_m": 0.19411886763959352,
+      "pursuit_hit_step": 334.0,
+      "target_vxy_max": 0.7230502099427977,
+      "target_vz_max": 0.3248550428991859,
+      "other_scene_gap_m": 0.050693627930310736
+    },
+    "maximum": {
+      "body_gap_m": 0.41413505217289215,
+      "ray_gap_m": 0.4396260744006114,
+      "tracking_min_m": 1.7900755438893121,
+      "tracking_max_m": 2.413872064213363,
+      "max_abs_action": 0.8601279785851885,
+      "pursuit_distance_m": 0.3945759318579216,
+      "pursuit_hit_step": 483.0,
+      "target_vxy_max": 0.9328880725809467,
+      "target_vz_max": 0.5643346113041758,
+      "other_scene_gap_m": 1.093921189915061
+    }
+  },
+  "train": {
+    "count": 4096,
+    "sites": [
+      1,
+      3,
+      5,
+      7
+    ],
+    "sha256": "ad4cc6a97fde85a709a482983174b9a87cbfef346bf44f5dc0359273a5e5242e",
+    "minimum": {
+      "body_gap_m": 0.04701555306659827,
+      "ray_gap_m": 0.04,
+      "tracking_min_m": 1.6936051659034708,
+      "tracking_max_m": 2.000000000000001,
+      "max_abs_action": 0.5108037402757377,
+      "pursuit_distance_m": 0.1905477791152954,
+      "pursuit_hit_step": 331.0,
+      "target_vxy_max": 0.7202416452767726,
+      "target_vz_max": 0.31515560991138614,
+      "other_scene_gap_m": 0.04050215539275426
+    },
+    "maximum": {
+      "body_gap_m": 0.43074591650636773,
+      "ray_gap_m": 0.45411080217724376,
+      "tracking_min_m": 1.7901420527915008,
+      "tracking_max_m": 2.430367124460364,
+      "max_abs_action": 0.8768469086786252,
+      "pursuit_distance_m": 0.39499879880177396,
+      "pursuit_hit_step": 486.0,
+      "target_vxy_max": 0.9459066563703554,
+      "target_vz_max": 0.6046551486157714,
+      "other_scene_gap_m": 1.093921189915061
+    }
+  },
+  "geometry_sha256": "be8c3952e8c6b481d89208de5657c1449934c18e21e3dc3ff900800fb22b28b5",
+  "obstacles": "lamp+building",
+  "facades_sha256": "a7cd834c18f894277034c6e6d6738838ec272d13ae525898e96d724aaefa0a5a",
+  "version": "V6",
+  "hz": 20,
+  "steps": 800,
+  "params": "site,q,sign,R,angle_deg,ox_or_entry,oy_or_exit,v,t0,amplitude_or_offset,period,mod,phase",
+  "metrics": [
+    "body_gap_m",
+    "ray_gap_m",
+    "tracking_min_m",
+    "tracking_max_m",
+    "max_abs_action",
+    "pursuit_distance_m",
+    "pursuit_hit_step",
+    "target_vxy_max",
+    "target_vz_max",
+    "other_scene_gap_m"
+  ]
+}

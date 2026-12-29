@@ -1,0 +1,24 @@
+source fast.sh
+set -e
+await_files(){ until [ "$(find "$1" -name '*.npz'|wc -l)" -ge "$2" ]; do sleep 6; done; }
+(
+ await_files attention 100; "$py" sensitivity.py >logs/sensitivity 2>&1; "$py" los.py > logs/LOS-final 2>&1
+) &
+(
+ await_files results/dv7-C-val 100
+ await_files results/dv6-C-val 100
+ "$py" stage1.py >logs/stage1 2>&1
+) &
+(
+ await_files features 164
+ "$py" probes.py >logs/probes 2>&1
+ await_files intervene 100
+ "$py" cf_feats.py eval >logs/pairrisk 2>&1
+ "$py" uncert.py >logs/boot 2>&1
+) &
+(
+ await_files paired 48
+ "$py" stage1.py paired >logs/pairs 2>&1
+) &
+wait
+ls -l results/*.json;date

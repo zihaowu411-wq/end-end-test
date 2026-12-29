@@ -1,0 +1,647 @@
+{
+ "ppo": {
+  "A": {
+   "n": 8,
+   "success": 4,
+   "safe": 4,
+   "focus": 0,
+   "collision": 4,
+   "out": 0,
+   "etr": 0.76265625,
+   "cases": [
+    [
+     74,
+     487,
+     false,
+     [
+      "body_collision",
+      "rotor_0_collision"
+     ]
+    ],
+    [
+     82,
+     800,
+     true,
+     []
+    ],
+    [
+     79,
+     460,
+     false,
+     [
+      "body_collision"
+     ]
+    ],
+    [
+     30,
+     800,
+     true,
+     []
+    ],
+    [
+     69,
+     447,
+     false,
+     [
+      "body_collision",
+      "rotor_2_collision"
+     ]
+    ],
+    [
+     22,
+     800,
+     true,
+     []
+    ],
+    [
+     111,
+     407,
+     false,
+     [
+      "body_collision",
+      "rotor_0_collision"
+     ]
+    ],
+    [
+     60,
+     800,
+     true,
+     []
+    ]
+   ]
+  },
+  "B": {
+   "n": 8,
+   "success": 4,
+   "safe": 4,
+   "focus": 0,
+   "collision": 4,
+   "out": 0,
+   "etr": 0.7625000000000001,
+   "cases": [
+    [
+     74,
+     488,
+     false,
+     [
+      "body_collision",
+      "rotor_0_collision"
+     ]
+    ],
+    [
+     82,
+     800,
+     true,
+     []
+    ],
+    [
+     79,
+     460,
+     false,
+     [
+      "body_collision"
+     ]
+    ],
+    [
+     30,
+     800,
+     true,
+     []
+    ],
+    [
+     69,
+     447,
+     false,
+     [
+      "body_collision",
+      "rotor_2_collision"
+     ]
+    ],
+    [
+     22,
+     800,
+     true,
+     []
+    ],
+    [
+     111,
+     407,
+     false,
+     [
+      "body_collision",
+      "rotor_0_collision"
+     ]
+    ],
+    [
+     60,
+     800,
+     true,
+     []
+    ]
+   ]
+  },
+  "C": {
+   "n": 8,
+   "success": 0,
+   "safe": 0,
+   "focus": 8,
+   "collision": 8,
+   "out": 0,
+   "etr": 0.50515625,
+   "cases": [
+    [
+     74,
+     447,
+     false,
+     [
+      "body_collision",
+      "v6_lamp_0_collision"
+     ]
+    ],
+    [
+     82,
+     435,
+     false,
+     [
+      "rotor_0_collision",
+      "salon_84"
+     ]
+    ],
+    [
+     79,
+     422,
+     false,
+     [
+      "body_collision",
+      "v6_lamp_0_collision"
+     ]
+    ],
+    [
+     30,
+     399,
+     false,
+     [
+      "rotor_0_collision",
+      "salon_84"
+     ]
+    ],
+    [
+     69,
+     410,
+     false,
+     [
+      "body_collision",
+      "v6_lamp_0_collision"
+     ]
+    ],
+    [
+     22,
+     450,
+     false,
+     [
+      "rotor_0_collision",
+      "salon_116"
+     ]
+    ],
+    [
+     111,
+     368,
+     false,
+     [
+      "body_collision",
+      "v6_lamp_0_collision"
+     ]
+    ],
+    [
+     60,
+     379,
+     false,
+     [
+      "law_office_36",
+      "rotor_0_collision"
+     ]
+    ]
+   ]
+  }
+ },
+ "dv6": {
+  "A": {
+   "n": 8,
+   "success": 7,
+   "safe": 7,
+   "focus": 0,
+   "collision": 1,
+   "out": 0,
+   "etr": 0.9567187500000001,
+   "cases": [
+    [
+     74,
+     800,
+     true,
+     []
+    ],
+    [
+     82,
+     800,
+     true,
+     []
+    ],
+    [
+     79,
+     800,
+     true,
+     []
+    ],
+    [
+     30,
+     800,
+     true,
+     []
+    ],
+    [
+     69,
+     800,
+     true,
+     []
+    ],
+    [
+     22,
+     800,
+     true,
+     []
+    ],
+    [
+     111,
+     800,
+     true,
+     []
+    ],
+    [
+     60,
+     524,
+     false,
+     [
+      "law_office_37",
+      "rotor_3_collision"
+     ]
+    ]
+   ]
+  },
+  "B": {
+   "n": 8,
+   "success": 7,
+   "safe": 7,
+   "focus": 0,
+   "collision": 1,
+   "out": 0,
+   "etr": 0.95625,
+   "cases": [
+    [
+     74,
+     800,
+     true,
+     []
+    ],
+    [
+     82,
+     800,
+     true,
+     []
+    ],
+    [
+     79,
+     800,
+     true,
+     []
+    ],
+    [
+     30,
+     800,
+     true,
+     []
+    ],
+    [
+     69,
+     800,
+     true,
+     []
+    ],
+    [
+     22,
+     800,
+     true,
+     []
+    ],
+    [
+     111,
+     800,
+     true,
+     []
+    ],
+    [
+     60,
+     521,
+     false,
+     [
+      "law_office_37",
+      "rotor_3_collision"
+     ]
+    ]
+   ]
+  },
+  "C": {
+   "n": 8,
+   "success": 0,
+   "safe": 0,
+   "focus": 8,
+   "collision": 8,
+   "out": 0,
+   "etr": 0.50796875,
+   "cases": [
+    [
+     74,
+     447,
+     false,
+     [
+      "rotor_0_collision",
+      "v6_lamp_0_collision"
+     ]
+    ],
+    [
+     82,
+     401,
+     false,
+     [
+      "rotor_3_collision",
+      "salon_84"
+     ]
+    ],
+    [
+     79,
+     452,
+     false,
+     [
+      "body_collision",
+      "rotor_2_collision",
+      "v6_lamp_0_collision"
+     ]
+    ],
+    [
+     30,
+     373,
+     false,
+     [
+      "rotor_0_collision",
+      "rotor_3_collision",
+      "salon_84"
+     ]
+    ],
+    [
+     69,
+     436,
+     false,
+     [
+      "body_collision",
+      "v6_lamp_0_collision"
+     ]
+    ],
+    [
+     22,
+     440,
+     false,
+     [
+      "rotor_0_collision",
+      "salon_116"
+     ]
+    ],
+    [
+     111,
+     392,
+     false,
+     [
+      "body_collision",
+      "v6_lamp_0_collision"
+     ]
+    ],
+    [
+     60,
+     365,
+     false,
+     [
+      "law_office_36",
+      "rotor_0_collision"
+     ]
+    ]
+   ]
+  }
+ },
+ "dv7": {
+  "A": {
+   "n": 8,
+   "success": 8,
+   "safe": 8,
+   "focus": 0,
+   "collision": 0,
+   "out": 0,
+   "etr": 1.0,
+   "cases": [
+    [
+     74,
+     800,
+     true,
+     []
+    ],
+    [
+     82,
+     800,
+     true,
+     []
+    ],
+    [
+     79,
+     800,
+     true,
+     []
+    ],
+    [
+     30,
+     800,
+     true,
+     []
+    ],
+    [
+     69,
+     800,
+     true,
+     []
+    ],
+    [
+     22,
+     800,
+     true,
+     []
+    ],
+    [
+     111,
+     800,
+     true,
+     []
+    ],
+    [
+     60,
+     800,
+     true,
+     []
+    ]
+   ]
+  },
+  "B": {
+   "n": 8,
+   "success": 7,
+   "safe": 7,
+   "focus": 0,
+   "collision": 1,
+   "out": 0,
+   "etr": 0.9903124999999999,
+   "cases": [
+    [
+     74,
+     800,
+     true,
+     []
+    ],
+    [
+     82,
+     800,
+     true,
+     []
+    ],
+    [
+     79,
+     800,
+     true,
+     []
+    ],
+    [
+     30,
+     800,
+     true,
+     []
+    ],
+    [
+     69,
+     739,
+     false,
+     [
+      "lamp_post_6",
+      "rotor_1_collision"
+     ]
+    ],
+    [
+     22,
+     800,
+     true,
+     []
+    ],
+    [
+     111,
+     800,
+     true,
+     []
+    ],
+    [
+     60,
+     800,
+     true,
+     []
+    ]
+   ]
+  },
+  "C": {
+   "n": 8,
+   "success": 0,
+   "safe": 0,
+   "focus": 8,
+   "collision": 8,
+   "out": 0,
+   "etr": 0.51859375,
+   "cases": [
+    [
+     74,
+     446,
+     false,
+     [
+      "body_collision",
+      "v6_lamp_0_collision"
+     ]
+    ],
+    [
+     82,
+     444,
+     false,
+     [
+      "body_collision",
+      "rotor_0_collision",
+      "salon_84"
+     ]
+    ],
+    [
+     79,
+     430,
+     false,
+     [
+      "body_collision",
+      "v6_lamp_0_collision"
+     ]
+    ],
+    [
+     30,
+     406,
+     false,
+     [
+      "body_collision",
+      "rotor_0_collision",
+      "salon_84"
+     ]
+    ],
+    [
+     69,
+     420,
+     false,
+     [
+      "body_collision",
+      "v6_lamp_0_collision"
+     ]
+    ],
+    [
+     22,
+     449,
+     false,
+     [
+      "rotor_0_collision",
+      "salon_116"
+     ]
+    ],
+    [
+     111,
+     386,
+     false,
+     [
+      "body_collision",
+      "rotor_2_collision",
+      "v6_lamp_0_collision"
+     ]
+    ],
+    [
+     60,
+     393,
+     false,
+     [
+      "law_office_36",
+      "rotor_0_collision"
+     ]
+    ]
+   ]
+  }
+ }
+}

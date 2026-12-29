@@ -1,0 +1,65 @@
+{
+  "commit": "8c5a2b7c76359438741e4b7acaed25b5d48fb40e",
+  "ppo_path": "PPO-Ours/B-V5-40s-D256-HV/04-resume-1536/",
+  "dvat_path": "DVAT-Official/B-V5-40s/final-run-20261223-25/",
+  "citysim_v6": "environment/V6-40s/CitySim-V6/",
+  "archive": {
+    "ppo": {
+      "path": "PPO-Ours/B-V5-40s-D256-HV/04-resume-1536/evaluation/report-100.json",
+      "sha": "faca857efd33690168ace194c48c0ce795a3f0651615ae1fcaa3f532b15db834",
+      "summary": {
+        "success": 0.79,
+        "safe_complete": 0.92,
+        "etr": 0.927925,
+        "visible": 0.9604,
+        "occluded": 0,
+        "gap_mae_m": 0.31932285700006874,
+        "altitude_mae_m": 0.03430509914650544,
+        "collision": 0.08,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.08,
+        "steps": 779.4
+      },
+      "count": 100
+    },
+    "dv6": {
+      "path": "DVAT-Official/B-V5-40s/final-run-20261223-25/evaluations/step-0006019200/SUMMARY.json",
+      "sha": "522141246b23a35125a27979253692c479d85ec7b543000bf5f881d05edc5260",
+      "summary": {
+        "success": 0.98,
+        "safe_complete": 0.98,
+        "etr": 0.995375,
+        "visible": 0.9956875,
+        "occluded": 0,
+        "gap_mae_m": 0.07437764621589699,
+        "altitude_mae_m": 0.07781622411674634,
+        "collision": 0,
+        "boundary": 0.02,
+        "distance_event": 0,
+        "early_stop": 0.02,
+        "steps": 796.55
+      },
+      "count": 100
+    },
+    "dv7": {
+      "path": "DVAT-Official/B-V5-40s/final-run-20261223-25/evaluations/step-0007022400/SUMMARY.json",
+      "sha": "a5aad916e9fb4464c465ea91bdf01e1404499aaf3d2c53d1b9d1aec7091c8c35",
+      "summary": {
+        "success": 0.99,
+        "safe_complete": 0.99,
+        "etr": 0.9997375,
+        "visible": 0.99975,
+        "occluded": 0,
+        "gap_mae_m": 0.12892339489147733,
+        "altitude_mae_m": 0.03384357535336471,
+        "collision": 0.01,
+        "boundary": 0,
+        "distance_event": 0,
+        "early_stop": 0.01,
+        "steps": 799.8
+      },
+      "count": 100
+    }
+  }
+}

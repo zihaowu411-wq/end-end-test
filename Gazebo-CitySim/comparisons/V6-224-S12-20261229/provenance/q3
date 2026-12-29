@@ -1,0 +1,7 @@
+source fast.sh
+for m in dv7 dv6 ppo;do
+ while [ $(ps -eo args|grep -c '^gz sim -s') -ge 14 ];do sleep 3;done
+ (for i in 1 2 3;do $py pair.py $m second && break;sleep 3;done) > logs/pair2-$m 2>&1 &
+ sleep 22
+done
+wait

@@ -1,0 +1,9 @@
+3.10.12 (main, Aug 31 2026, 10:18:17) [GCC 11.4.0]
+torch 2.8.0+cu126
+torchvision 0.23.0+cu128
+numpy 2.2.6
+scipy 1.15.3
+gymnasium 1.2.2
+stable_baselines3 2.7.1
+sb3_contrib 2.9.0
+8.15.0

@@ -1,0 +1,3 @@
+audit {'ppo': {'n': 100, 'frames': 38941, 'drift': 1.6927552479735066e-05, 'attempts': 100}, 'dv6': {'n': 100, 'frames': 42263, 'drift': 1.5888218580782548e-14, 'attempts': 71}, 'dv7': {'n': 100, 'frames': 48675, 'drift': 1.5888218580782548e-14, 'attempts': 75}}
+{'train': {'n': 64, 'sites': [1, 3, 5, 7], 'images': 24877, 'feature_rows': 4944, 'focus_hit': 61, 'max_abs_delta': 0.0005745887756347656}, 'val': {'n': 100, 'sites': [0, 8], 'images': 38941, 'feature_rows': 7747, 'focus_hit': 99, 'max_abs_delta': 0.0006289184093475342}}
+verified

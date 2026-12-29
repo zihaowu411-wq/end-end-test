@@ -1,0 +1,3 @@
+source env.sh
+unset PROTOCOL_BUFFERS_PYTHON_IMPLEMENTATION
+export PYTHONPATH="$R/transport:$PYTHONPATH"

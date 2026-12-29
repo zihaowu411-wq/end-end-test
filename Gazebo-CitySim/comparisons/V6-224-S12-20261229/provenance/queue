@@ -1,0 +1,9 @@
+source fast.sh
+for i in 1 2 3; do
+ for m in dv6 dv7; do
+   until [ "$(ps -eo args|grep -c '^/opt/gazebo-visual-tracking/venv/bin/python -B run.py ppo C val')" -lt "$((9-2*i))" ];do sleep 3;done
+   (for k in 1 2 3;do $py run.py "$m" C val "$i" 4 100 && break; sleep 2;done) >logs/$m-C-val-$i.log 2>&1 &
+   sleep 1
+ done
+done
+wait

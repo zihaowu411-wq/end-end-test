@@ -1,0 +1,8 @@
+source fast.sh
+m=$1; v=$2; s=$3; n=$4; total=$5
+for ((k=0;k<n;k++)); do
+ (for i in 1 2 3; do $py -B run.py "$m" "$v" "$s" "$k" "$n" "$total" && break; sleep 3; done) >"logs/$m-$v-$s-$k.log" 2>&1 &
+ sleep .7
+done
+wait
+echo "$(date) finished $*"

@@ -1,0 +1,5 @@
+source fast.sh
+until [ $(ls results/ppo-C-val|wc -l) -ge 100 ];do sleep 3;done
+sleep 5
+bash launchfast ppo C train 2 64
+echo completed
