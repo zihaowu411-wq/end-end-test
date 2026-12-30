@@ -1,0 +1,10 @@
+{
+  "n_frames": 128,
+  "repeated_slots": 2048,
+  "minibatches": 32,
+  "padding": 540,
+  "max_lp_error": 2.384185791015625e-07,
+  "peak_mb": 324.15966796875,
+  "zero_updates": true,
+  "unchanged": "cde195428ea579b5dd2055fb756848a23fc9fe43eb63e752c82bfd897b1a3515"
+}

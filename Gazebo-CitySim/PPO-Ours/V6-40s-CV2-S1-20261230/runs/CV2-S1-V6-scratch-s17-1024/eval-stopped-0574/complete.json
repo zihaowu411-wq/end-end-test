@@ -1,0 +1,18 @@
+{
+  "selected_round": 32,
+  "metrics": {
+    "round": 32,
+    "steps": 731.27,
+    "success": 0.0,
+    "complete": 0.8,
+    "etr": 0.23441250000000002,
+    "visible": 0.42436250000000003,
+    "collision": 0.2,
+    "boundary": 0.0,
+    "focus_hit": 0.15,
+    "gap_mae": 4.403394571680273,
+    "height_mae": 0.6215421810363964
+  },
+  "sha256": "510eb84bbc592d61f37fe025048b7e282f928230a2ea865106ba5871cba82ef6",
+  "independent_validation": 100
+}

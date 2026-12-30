@@ -1,0 +1,7 @@
+{'route': 0, 'type': 'corner_R', 'case': 'reference', 'n': 800, 'seen': 800, 'masked': 0, 'changed': 0, 'max_abs_error': 0.0, 'terminal_reward': 0.29999999153087586, 'collision': False, 'boundary': False}
+{'route': 0, 'type': 'corner_R', 'case': 'contact', 'n': 399, 'seen': 398, 'masked': 1, 'changed': 18, 'max_abs_error': 0.0, 'terminal_reward': -5.0, 'collision': True, 'boundary': False}
+{'route': 0, 'type': 'corner_R', 'case': 'out-of-bounds', 'n': 43, 'seen': 10, 'masked': 33, 'changed': 9, 'max_abs_error': 0.0, 'terminal_reward': -5.0, 'collision': False, 'boundary': True}
+{'route': 16, 'type': 'building_R', 'case': 'reference', 'n': 800, 'seen': 800, 'masked': 0, 'changed': 0, 'max_abs_error': 0.0, 'terminal_reward': 0.2999999984916157, 'collision': False, 'boundary': False}
+{'route': 16, 'type': 'building_R', 'case': 'contact', 'n': 392, 'seen': 392, 'masked': 0, 'changed': 20, 'max_abs_error': 0.0, 'terminal_reward': -5.0, 'collision': True, 'boundary': False}
+{'route': 16, 'type': 'building_R', 'case': 'out-of-bounds', 'n': 43, 'seen': 10, 'masked': 33, 'changed': 9, 'max_abs_error': 0.0, 'terminal_reward': -5.0, 'collision': False, 'boundary': True}
+GAZEBO_PASS checks/gazebo-1798632452617366677 2477

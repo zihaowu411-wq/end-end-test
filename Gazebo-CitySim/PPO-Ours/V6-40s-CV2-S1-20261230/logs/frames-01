@@ -1,0 +1,2 @@
+scripted case selection [(43, np.str_('U_L'), 451, 46), (6, np.str_('U_R'), 465, 45), (27, np.str_('building_L'), 367, 48), (29, np.str_('building_L'), 433, 48), (28, np.str_('building_R'), 431, 47), (30, np.str_('building_R'), 425, 47), (9, np.str_('corner_L'), 397, 46), (8, np.str_('corner_R'), 395, 47)]
+FRAMES_PASS checks/eight-1798632649281833773 [8, 16, 3, 224, 224]

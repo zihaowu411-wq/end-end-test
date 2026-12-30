@@ -1,0 +1,123 @@
+{
+  "args": {
+    "mode": "train",
+    "name": "CV2-S1-V6-scratch-s17-1024",
+    "rounds": 1024,
+    "seed": 17,
+    "envs": 8
+  },
+  "device": "NVIDIA GeForce RTX 3090",
+  "init": "independent_random",
+  "parent": null,
+  "initial_parameter_sha256": "cde195428ea579b5dd2055fb756848a23fc9fe43eb63e752c82bfd897b1a3515",
+  "parameters": 2116239,
+  "steps_per_round": 2048,
+  "architecture": "CV2-S1",
+  "stage": "CitySim V6/train",
+  "shape": [
+    3,
+    224,
+    224
+  ],
+  "hfov": 90,
+  "horizon": 800,
+  "hz": 20,
+  "reward": "V5-HV",
+  "safety_factor": 1.0,
+  "transverse": false,
+  "collision": -5,
+  "n_epochs": 5,
+  "batch_size": 64,
+  "lr": 0.0001,
+  "ent_coef": 0.005,
+  "clip": 0.2,
+  "gamma": 0.9969894400953795,
+  "gae_lambda": 0.9847298018175751,
+  "target_kl": 0.035,
+  "aux_weights": {
+    "collision": 0.1,
+    "tracking": 0.1,
+    "position": 0.1,
+    "visibility": 0.1,
+    "ranking": 0.1
+  },
+  "offsets": [
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.4000000059604645,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      -0.4000000059604645,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.4000000059604645
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      -0.4000000059604645
+    ],
+    [
+      -0.4000000059604645,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.4000000059604645,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.4000000059604645,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -0.4000000059604645,
+      0.0
+    ]
+  ],
+  "TF32": false,
+  "seed_policy": "new random parameters and new Adam, no warm start",
+  "versions": {
+    "torch": "2.8.0+cu126",
+    "sb3-contrib": "2.9.0",
+    "stable-baselines3": "2.7.1",
+    "gymnasium": "1.2.2"
+  },
+  "files": {
+    "city_c.py": "bc2fdbcf0c8947df18ac556e25f04471277629f0ff50f6ba2a4f1426d13f314a",
+    "kinematics.cpp": "b9c912d580cf1563fee74607a93a31678a74d0021fe9445cd9ca5789ccb3020e",
+    "kinematics.so": "8620c26933ca56549343b373b026e4150f7998806f2771ea34571b6ecb9656d2",
+    "policy_s1.py": "af469c430ae7792ba41a9bd7a41170748f3be084451c028ed30003d017c61bf0",
+    "learning_s1.py": "ce177359f97dc7055ec23bd1833a6d5e7d0590c59c6ebf6e05b08f7d002466f1",
+    "auxiliary_s1.py": "a7b67e2a647112c4091e12c26233e2e34f97081a9ae703ece721c1e393d9ec8d",
+    "world_s1.py": "8517ee049f3e794100f9f02631993ceefba85cfedb95f16d0da198274393126b",
+    "geometry_s1.py": "e4c5433a394687ac109729dbeafb91d74ab17a18b1e8e1e49239266047f493d5",
+    "train_s1.py": "04f3d02d9ea5b946bb8ebdd402a07d1e2fd7133e77a3ce09087238bbafcebcfc",
+    "environment.sha256": "d2e476b6b4a6bae74294fe9f4a8101fca35415255b12a3f3876a337fa8c0e8d6",
+    "setup.sh": "ce0f6cc2c911b6ec44371f0112620e364123417e96a7eca1228344e7fa4aacec",
+    "v6/routes/train.npz": "ad4cc6a97fde85a709a482983174b9a87cbfef346bf44f5dc0359273a5e5242e",
+    "v6/frozen224.py": "12ec728bd60c628e5c36c6843cbb5fc49cb67f30727d4363500cb4292f5a421a"
+  }
+}

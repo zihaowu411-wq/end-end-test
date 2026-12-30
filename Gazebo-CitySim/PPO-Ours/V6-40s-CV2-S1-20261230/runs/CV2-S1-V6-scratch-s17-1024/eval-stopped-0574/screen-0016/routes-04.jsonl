@@ -1,0 +1,3 @@
+{"route": 101, "steps": 498, "route_mode": "corner_L", "success": false, "complete": false, "etr": 0.065, "visible": 0.545, "collision": true, "boundary": false, "focus_hit": true, "gap_mae": 1.6929672926734587, "height_mae": 0.7225773032124192}
+{"route": 40, "steps": 358, "route_mode": "corner_R", "success": false, "complete": false, "etr": 0.255, "visible": 0.43125, "collision": true, "boundary": false, "focus_hit": true, "gap_mae": 0.4194386823102432, "height_mae": 0.629416674290131}
+{"route": 97, "steps": 442, "route_mode": "corner_L", "success": false, "complete": false, "etr": 0.17375, "visible": 0.50875, "collision": true, "boundary": false, "focus_hit": true, "gap_mae": 0.7860035574858258, "height_mae": 0.5349949656821675}

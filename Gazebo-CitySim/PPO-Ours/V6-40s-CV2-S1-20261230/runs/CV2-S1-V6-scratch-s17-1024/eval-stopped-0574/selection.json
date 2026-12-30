@@ -1,0 +1,72 @@
+{
+  "selected_round": 32,
+  "checkpoint": "/root/autodl-tmp/CitySim-V6-PPO-CV2-S1-20261230/runs/CV2-S1-V6-scratch-s17-1024/models/round-0032.zip",
+  "sha256": "510eb84bbc592d61f37fe025048b7e282f928230a2ea865106ba5871cba82ef6",
+  "scores": [
+    {
+      "round": 32,
+      "steps": 695.1428571428571,
+      "success": 0.0,
+      "complete": 0.7142857142857143,
+      "etr": 0.2695089285714286,
+      "visible": 0.4450000000000001,
+      "collision": 0.2857142857142857,
+      "boundary": 0.0,
+      "focus_hit": 0.25,
+      "gap_mae": 3.7349982984160746,
+      "height_mae": 0.621810029432364
+    },
+    {
+      "round": 16,
+      "steps": 634.75,
+      "success": 0.0,
+      "complete": 0.5,
+      "etr": 0.25241071428571427,
+      "visible": 0.4563392857142857,
+      "collision": 0.5,
+      "boundary": 0.0,
+      "focus_hit": 0.32142857142857145,
+      "gap_mae": 2.90083959192716,
+      "height_mae": 0.7644184022721614
+    },
+    {
+      "round": 128,
+      "steps": 498.25,
+      "success": 0.0,
+      "complete": 0.2857142857142857,
+      "etr": 0.2101785714285714,
+      "visible": 0.3743303571428571,
+      "collision": 0.6785714285714286,
+      "boundary": 0.03571428571428571,
+      "focus_hit": 0.14285714285714285,
+      "gap_mae": 2.228585503765553,
+      "height_mae": 0.5946486190248407
+    },
+    {
+      "round": 48,
+      "steps": 264.64285714285717,
+      "success": 0.0,
+      "complete": 0.0,
+      "etr": 0.13517857142857143,
+      "visible": 0.32361607142857146,
+      "collision": 0.0,
+      "boundary": 1.0,
+      "focus_hit": 0.0,
+      "gap_mae": 0.8176308324077803,
+      "height_mae": 0.8691731447027509
+    },
+    {
+      "round": 560,
+      "steps": 761.7857142857143,
+      "success": 0.0,
+      "complete": 0.75,
+      "etr": 0.0830357142857143,
+      "visible": 0.5747321428571428,
+      "collision": 0.21428571428571427,
+      "boundary": 0.03571428571428571,
+      "focus_hit": 0.14285714285714285,
+      "gap_mae": 5.442284511889869,
+      "height_mae": 0.7577129522985265
+    }
+  ]
+}
